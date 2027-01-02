@@ -1,0 +1,22 @@
+{
+  "about": "Rules for every place; rules/<language>.json and <place>/data/reference/rules.json change single keys",
+  "roadWidths": { "motorway": 12, "trunk": 12, "primary": 14, "primary_link": 7, "secondary": 7, "secondary_link": 5, "tertiary": 7, "tertiary_link": 5, "residential": 6.5, "living_street": 6, "unclassified": 6, "service": 4.2, "busway": 6 },
+  "pathWidths": { "pedestrian": 5, "footway": 2.4, "path": 1.6, "cycleway": 2.4, "steps": 2.6, "track": 3 },
+  "laneWidth": 3.4,
+  "parkingAisleWidth": 6,
+  "surfaces": {
+    "asphalt": "asphalt", "paved": "asphalt", "concrete": "asphalt", "chipseal": "asphalt", "metal": "asphalt",
+    "paving_stones": "slabs", "paving_stones:lanes": "slabs", "concrete:plates": "slabs", "concrete:lanes": "slabs", "bricks": "pavers",
+    "sett": "setts", "cobblestone": "setts", "unhewn_cobblestone": "setts", "cobblestone:flattened": "setts",
+    "compacted": "soil", "gravel": "soil", "fine_gravel": "soil", "pebblestone": "soil", "ground": "soil", "dirt": "soil", "earth": "soil", "sand": "soil", "unpaved": "soil", "woodchips": "soil", "mud": "soil",
+    "grass": "lawn", "grass_paver": "lawn", "tartan": "asphalt", "rubber": "asphalt", "artificial_turf": "lawn", "wood": "slabs"
+  },
+  "defaultSurface": { "road": "asphalt", "path": "asphalt", "square": "slabs", "parking": "asphalt" },
+  "pavingTones": { "about": "green channel of surface-kinds.png on paving: 0, 128, 190, 255 are the 1st to 4th kind of ground.paving in place.json", "slabs": 0, "pavers": 128, "redPavers": 190, "setts": 255 },
+  "kerbs": { "onlyBeside": ["asphalt", "slabs", "setts", "pavers"], "exceptKinds": [] },
+  "wallApron": 0,
+  "forecourtReach": 3,
+  "lampRows": { "roads": { "every": 32, "aside": 0.8, "kind": "single" }, "paths": { "every": 26, "aside": 1.9, "kind": "bell", "onlyLit": true } },
+  "lampsOnlyMapped": false,
+  "beyondReach": 1300
+}

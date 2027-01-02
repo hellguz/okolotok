@@ -1,0 +1,109 @@
+{
+ "skyline": "none",
+ "name": "marhi",
+ "title": "Москва: МАРХИ",
+ "language": "ru",
+ "centre": {
+  "latitude": 55.7631,
+  "longitude": 37.6226
+ },
+ "half": {
+  "x": 420,
+  "z": 380
+ },
+ "time": {
+  "zone": 3,
+  "summerTime": false
+ },
+ "climate": "moscow",
+ "storage": "marhi ",
+ "ground": {
+  "pattern": true,
+  "streetTurn": 0,
+  "avenueTurn": 0,
+  "paving": [
+   "granite-slabs",
+   "setts-large",
+   "setts-rows",
+   "concrete-tiles"
+  ],
+  "earth": "#4a4038",
+  "wearMap": true
+ },
+ "surfaces": ["limePlaster", "smoothStone", "sandstone", "redBrick", "whiteBrick", "travertine", "slate", "timber", "roadAsphalt", "graniteSlabs"],
+ "start": {
+  "place": {
+   "name": "МАРХИ",
+   "from": [
+    62,
+    12
+   ],
+   "to": [
+    20,
+    9.5
+   ],
+   "up": 0
+  },
+  "scene": "golden-autumn",
+  "view": 1
+ },
+ "views": [
+  {
+   "name": "МАРХИ",
+   "from": [
+    62,
+    12
+   ],
+   "to": [
+    20,
+    9.5
+   ],
+   "up": 0
+  },
+  {
+   "name": "Рождественка",
+   "from": [
+    55,
+    104
+   ],
+   "to": [
+    58,
+    -40
+   ],
+   "up": 0
+  },
+  {
+   "name": "Кузнецкий Мост",
+   "from": [
+    44,
+    112
+   ],
+   "to": [
+    -60,
+    133
+   ],
+   "up": 0
+  },
+  {
+   "name": "С воздуха",
+   "from": [
+    300,
+    420
+   ],
+   "to": [
+    0,
+    0
+   ],
+   "up": 220
+  }
+ ],
+ "traffic": {
+  "cars": true,
+  "trams": false,
+  "people": true,
+  "drivesOn": "right"
+ },
+ "local": {
+  "people": 0.9
+ }
+}

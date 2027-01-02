@@ -1,0 +1,7 @@
+{
+ "about": "Buildings beyond the map extract that photos show from the avenue. Footprints are triangulated from the photos listed, not mapped: good to about 15 m. Company names on them are left out.",
+ "buildings": [
+  { "points": [[-301.2, -412.5], [-349, -392], [-366.8, -433.3], [-319, -453.8]], "height": 38, "rows": 9, "glass": ["#4c7086", "#64879b", "#3a5a6e", "#2a4152"], "photos": "1513600923299534, 1009736629801020, 2090786318455871, 465855477981835, 839844290001999", "note": "nine levels of blue glass panels; its depth along the avenue is a guess" },
+  { "points": [[-252.2, -460.5], [-300, -440], [-317.8, -481.3], [-270, -501.8]], "height": 38, "rows": 9, "glass": ["#4c7086", "#64879b", "#3a5a6e", "#2a4152"], "photos": "839844290001999, 1513600923299534, 3555145888043096", "note": "second block of the same kind; only its front is seen" }
+ ]
+}

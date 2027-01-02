@@ -1,0 +1,2 @@
+/** The ways of cars in green, blue and alpha of the shelter map, three layers so that ways may cross. A layer counts down from the number at edge, right on the line of a tyre, by a metre each metre away from the car, and up between its wheels, faster for tracks that are narrower; 0 is far from every way. Such numbers run evenly over 0.4 metres and more, so a coarse map still holds sharp tracks. aside is metres from the middle of a car to its tyres, thinnest the narrowest track the map can hold */
+export const wayMap = { edge: 1.6, aside: 0.82, thinnest: 0.24 }

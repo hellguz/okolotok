@@ -1,0 +1,7590 @@
+{
+ "about": "Signs of shops seen from the street. Names exact, logos left out.",
+ "howToRead": "wall = edge of rings[0] of the building in area.json; metresAlongWall from the first point of the edge; position x east, z south of the centre. Ids map-... come from the map only: their look is a guess of the trade.",
+ "rules": [
+  "Logos and pictures are not copied.",
+  "Map-only signs: place up to 10 m off."
+ ],
+ "attribution": "Mapillary contributors CC BY-SA 4.0; Wikimedia Commons authors as named in data/raw/commons; OpenStreetMap contributors ODbL; LoD2 and orthophotos: GDI-Th, CC BY 4.0",
+ "items": [
+  {
+   "id": "sign-41897796-2",
+   "kind": "sign",
+   "building": "41897796",
+   "house": "41897796",
+   "part": 1,
+   "address": "Theaterplatz 2a",
+   "wall": 12,
+   "metresAlongWall": 7.05,
+   "wallLength": 35.2,
+   "facing": 158,
+   "position": [
+    -5.6,
+    -27.9
+   ],
+   "text": [
+    "REWE"
+   ],
+   "size": [
+    1.9,
+    0.45
+   ],
+   "bottomToCentre": 4.3,
+   "trade": "food",
+   "newestPhoto": "843503509884047",
+   "photos": [
+    "295329565484266",
+    "843503509884047",
+    "commons-82538492"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2020-06-12"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-41897796-3",
+   "kind": "sign",
+   "building": "41897796",
+   "house": "41897796",
+   "part": 1,
+   "address": "Theaterplatz 2a",
+   "wall": 11,
+   "metresAlongWall": 17.2,
+   "facing": 71,
+   "position": [
+    -0.3,
+    -34.2
+   ],
+   "text": [
+    "Die Techniker"
+   ],
+   "size": [
+    1.9,
+    0.3
+   ],
+   "bottomToCentre": 4.1,
+   "trade": "service",
+   "newestPhoto": "485220752682314",
+   "photos": [
+    "485220752682314"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2020-06-12"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-41897796-5",
+   "kind": "sign",
+   "building": "41897796",
+   "house": "41897796",
+   "part": 1,
+   "address": "Theaterplatz 2a",
+   "wall": 11,
+   "metresAlongWall": 4.5,
+   "facing": 71,
+   "position": [
+    -4.4,
+    -46.2
+   ],
+   "text": [
+    "dm"
+   ],
+   "size": [
+    1.9,
+    0.8
+   ],
+   "bottomToCentre": 4.5,
+   "trade": "goods",
+   "newestPhoto": "326160988945767",
+   "photos": [
+    "326160988945767"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2020-06-12"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-194599386-1",
+   "kind": "sign",
+   "building": "194599386",
+   "house": "194599386",
+   "part": 1,
+   "address": "Theaterplatz 1",
+   "wall": 9,
+   "metresAlongWall": 3.0,
+   "facing": 323,
+   "position": [
+    25.6,
+    25.2
+   ],
+   "text": [
+    "EIS CAFE VENEZIA"
+   ],
+   "size": [
+    4.2,
+    0.45
+   ],
+   "bottomToCentre": 3.3,
+   "trade": "cafe",
+   "newestPhoto": "326160988945767",
+   "photos": [
+    "326160988945767"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2020-06-12"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-235147701-1",
+   "kind": "sign",
+   "building": "235147705",
+   "house": "235147705",
+   "part": 1,
+   "address": "",
+   "wall": 5,
+   "metresAlongWall": 1.1,
+   "facing": 320,
+   "position": [
+    8.9,
+    34.4
+   ],
+   "text": [
+    "CAFE-PIZZA"
+   ],
+   "size": [
+    1.8,
+    0.35
+   ],
+   "bottomToCentre": 3.2,
+   "trade": "cafe",
+   "newestPhoto": "474584887151495",
+   "photos": [
+    "474584887151495"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2018-03-22"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-198749050-1",
+   "kind": "sign",
+   "building": "198749050",
+   "house": "198749050",
+   "part": 1,
+   "address": "Schillerstraße 18",
+   "wall": 8,
+   "metresAlongWall": 4.43,
+   "wallLength": 17.7,
+   "facing": 241,
+   "position": [
+    102.0,
+    51.1
+   ],
+   "text": [
+    "KIND"
+   ],
+   "size": [
+    1.4,
+    0.7
+   ],
+   "bottomToCentre": 3.2,
+   "trade": "service",
+   "newestPhoto": "523075885361432",
+   "photos": [
+    "523075885361432"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2020-06-12"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-198749050-2",
+   "kind": "sign",
+   "building": "198749050",
+   "house": "198749050",
+   "part": 1,
+   "address": "Schillerstraße 18",
+   "wall": 8,
+   "metresAlongWall": 4.43,
+   "wallLength": 17.7,
+   "facing": 241,
+   "position": [
+    102.0,
+    51.1
+   ],
+   "text": [
+    "GA",
+    "LE",
+    "RIE"
+   ],
+   "size": [
+    1.3,
+    2.4
+   ],
+   "bottomToCentre": 7.6,
+   "trade": "service",
+   "newestPhoto": "523075885361432",
+   "photos": [
+    "1852891041545699",
+    "3064411843836503"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2020-06-12"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-198749041-1",
+   "kind": "sign",
+   "building": "198749041",
+   "house": "198749041",
+   "part": 1,
+   "address": "Schillerstraße 16",
+   "wall": 5,
+   "metresAlongWall": 13.08,
+   "wallLength": 18.7,
+   "facing": 240,
+   "position": [
+    106.9,
+    59.9
+   ],
+   "text": [
+    "COMMERZBANK"
+   ],
+   "size": [
+    2.6,
+    0.4
+   ],
+   "bottomToCentre": 4.1,
+   "trade": "service",
+   "newestPhoto": "467143204597435",
+   "photos": [
+    "3064411843836503",
+    "276910837291402",
+    "1852891041545699"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2018-03-22"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-234103170-1",
+   "kind": "sign",
+   "building": "234103170",
+   "house": "234103170",
+   "part": 1,
+   "address": "Schillerstraße 17",
+   "wall": 4,
+   "metresAlongWall": 14.72,
+   "wallLength": 21.0,
+   "facing": 246,
+   "position": [
+    59.5,
+    56.8
+   ],
+   "text": [
+    "Fielmann"
+   ],
+   "size": [
+    3.0,
+    0.5
+   ],
+   "bottomToCentre": 4.0,
+   "trade": "service",
+   "newestPhoto": "140830954735831",
+   "photos": [
+    "140830954735831"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "sign-199025012-1",
+   "kind": "sign",
+   "building": "199025012",
+   "house": "199025012",
+   "part": 1,
+   "address": "Schillerstraße 10",
+   "wall": 5,
+   "metresAlongWall": 6.69,
+   "wallLength": 13.4,
+   "facing": 282,
+   "position": [
+    167.9,
+    100.8
+   ],
+   "text": [
+    "VENEZIA",
+    "PIZZERIA RISTORANTE CAFÉ"
+   ],
+   "size": [
+    3.0,
+    0.9
+   ],
+   "bottomToCentre": 1.6,
+   "trade": "cafe",
+   "newestPhoto": "538593920469833",
+   "photos": [
+    "538593920469833"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2020-06-12"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-41950597-1",
+   "kind": "sign",
+   "building": "41950597",
+   "house": "41950597",
+   "part": 1,
+   "address": "Schillerstraße 11",
+   "wall": 0,
+   "metresAlongWall": 7.68,
+   "wallLength": 15.4,
+   "facing": 58,
+   "position": [
+    117.5,
+    113.7
+   ],
+   "text": [
+    "Giancarlo's Gelateria Italiana"
+   ],
+   "size": [
+    4.2,
+    0.45
+   ],
+   "bottomToCentre": 3.4,
+   "trade": "cafe",
+   "newestPhoto": null,
+   "photos": [],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "sign-198719709-1",
+   "kind": "sign",
+   "building": "198719709",
+   "house": "198719709",
+   "part": 1,
+   "address": "Schillerstraße 9",
+   "wall": 3,
+   "metresAlongWall": 7.99,
+   "wallLength": 16.0,
+   "facing": 12,
+   "position": [
+    140.3,
+    123.6
+   ],
+   "text": [
+    "HOFFMANN'S BUCHHANDLUNG"
+   ],
+   "size": [
+    6.0,
+    0.5
+   ],
+   "bottomToCentre": 3.9,
+   "trade": "goods",
+   "newestPhoto": "153726756717101",
+   "photos": [
+    "153726756717101",
+    "803309223642147"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2020-06-12"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-169345344-1",
+   "kind": "sign",
+   "building": "169345344",
+   "house": "169345344",
+   "part": 1,
+   "address": "Schillerstraße 7",
+   "wall": 4,
+   "metresAlongWall": 10.78,
+   "wallLength": 15.4,
+   "facing": 12,
+   "position": [
+    158.7,
+    127.5
+   ],
+   "text": [
+    "ANTILOPE"
+   ],
+   "size": [
+    2.6,
+    0.4
+   ],
+   "bottomToCentre": 3.6,
+   "trade": "clothes",
+   "newestPhoto": "685584075733767",
+   "photos": [
+    "685584075733767",
+    "206272974471011"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2020-06-12"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-229149510-1",
+   "kind": "sign",
+   "building": "229149510",
+   "house": "229149510",
+   "part": 1,
+   "address": "Schillerstraße 5a",
+   "wall": 1,
+   "metresAlongWall": 7.34,
+   "wallLength": 14.7,
+   "facing": 12,
+   "position": [
+    179.2,
+    131.9
+   ],
+   "text": [
+    "BÜCHER Thalia.de"
+   ],
+   "size": [
+    3.4,
+    0.45
+   ],
+   "bottomToCentre": 4.6,
+   "trade": "goods",
+   "newestPhoto": "949200579245995",
+   "photos": [
+    "949200579245995"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2020-06-12"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-229149507-1",
+   "kind": "sign",
+   "building": "229149507",
+   "house": "229149507",
+   "part": 1,
+   "address": "Schillerstraße 3",
+   "wall": 6,
+   "metresAlongWall": 4.33,
+   "wallLength": 17.3,
+   "facing": 12,
+   "position": [
+    202.6,
+    137.0
+   ],
+   "text": [
+    "Think!"
+   ],
+   "size": [
+    1.6,
+    0.45
+   ],
+   "bottomToCentre": 3.4,
+   "trade": "clothes",
+   "newestPhoto": "301216511568148",
+   "photos": [
+    "301216511568148",
+    "949200579245995"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2018-08-27"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-198749035-1",
+   "kind": "sign",
+   "building": "198749035",
+   "house": "198749035",
+   "part": 1,
+   "address": "Schillerstraße 9a",
+   "wall": 31,
+   "metresAlongWall": 2.4,
+   "wallLength": 4.9,
+   "facing": 317,
+   "position": [
+    79.8,
+    113.4
+   ],
+   "text": [
+    "Schiller",
+    "KAUFHAUS"
+   ],
+   "size": [
+    6.0,
+    1.7
+   ],
+   "bottomToCentre": 11.0,
+   "trade": "clothes",
+   "newestPhoto": "602526614890445",
+   "photos": [
+    "602526614890445"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2022-11-10"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-234103165-1",
+   "kind": "sign",
+   "building": "234103165",
+   "house": "234103165",
+   "part": 1,
+   "address": "",
+   "wall": 0,
+   "metresAlongWall": 4.0,
+   "facing": 330,
+   "position": [
+    57.0,
+    41.9
+   ],
+   "text": [
+    "FRISCHBACK"
+   ],
+   "size": [
+    2.6,
+    0.45
+   ],
+   "bottomToCentre": 4.7,
+   "trade": "food",
+   "newestPhoto": "494326812013248",
+   "photos": [
+    "494326812013248"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2015-03-18"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-235147711-1",
+   "kind": "sign",
+   "building": "235147711",
+   "house": "235147711",
+   "part": 1,
+   "address": "Hummelstraße 6",
+   "wall": 7,
+   "metresAlongWall": 8.44,
+   "wallLength": 18.8,
+   "facing": 195,
+   "position": [
+    -41.4,
+    81.8
+   ],
+   "text": [
+    "VR Bank"
+   ],
+   "size": [
+    2.0,
+    0.5
+   ],
+   "bottomToCentre": 4.6,
+   "trade": "service",
+   "newestPhoto": "267887072682569",
+   "photos": [
+    "267887072682569",
+    "1463299761136624",
+    "487579149023260",
+    "commons-76177489",
+    "commons-76177491"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2023-08-21"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-198207889-1",
+   "kind": "sign",
+   "building": "198207889",
+   "house": "198207889",
+   "part": 1,
+   "address": "Hummelstraße 5",
+   "wall": 3,
+   "metresAlongWall": 2.89,
+   "wallLength": 5.8,
+   "facing": 14,
+   "position": [
+    23.3,
+    118.0
+   ],
+   "text": [
+    "ASIA FOOD SUSHI BAR"
+   ],
+   "size": [
+    3.6,
+    0.4
+   ],
+   "bottomToCentre": 4.0,
+   "trade": "cafe",
+   "newestPhoto": "580534249545056",
+   "photos": [
+    "813443349575312",
+    "336030744528909",
+    "453558372406584",
+    "580534249545056"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2019-11-16"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-198207889-2",
+   "kind": "sign",
+   "building": "198207889",
+   "house": "198207889",
+   "part": 1,
+   "address": "Hummelstraße 5",
+   "wall": 3,
+   "metresAlongWall": 1.5,
+   "facing": 14,
+   "position": [
+    22.0,
+    117.7
+   ],
+   "text": [
+    "SUSHI BAR",
+    "ASIA FOOD"
+   ],
+   "size": [
+    0.45,
+    1.5
+   ],
+   "bottomToCentre": 3.6,
+   "trade": "cafe",
+   "newestPhoto": "580534249545056",
+   "photos": [
+    "580534249545056"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2019-11-16"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-194232142-2",
+   "kind": "sign",
+   "building": "194232142",
+   "house": "194232142",
+   "part": 1,
+   "address": "Hummelstraße 1",
+   "wall": 3,
+   "metresAlongWall": 6.5,
+   "wallLength": 11.6,
+   "facing": 15,
+   "position": [
+    54.8,
+    123.4
+   ],
+   "text": [
+    "vodafone"
+   ],
+   "size": [
+    1.0,
+    0.35
+   ],
+   "bottomToCentre": 2.6,
+   "trade": "service",
+   "newestPhoto": "commons-68141721",
+   "photos": [
+    "commons-68141721"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2018-04-04"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-194599376-1",
+   "kind": "sign",
+   "building": "194599376",
+   "house": "194599376",
+   "part": 1,
+   "address": "Hummelstraße 2A",
+   "wall": 0,
+   "metresAlongWall": 12.03,
+   "facing": 68,
+   "position": [
+    37.1,
+    74.4
+   ],
+   "text": [
+    "CUBE STORE | WEIMAR"
+   ],
+   "size": [
+    4.6,
+    0.7
+   ],
+   "bottomToCentre": 4.9,
+   "trade": "goods",
+   "newestPhoto": "commons-142994325",
+   "photos": [
+    "commons-142994325"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2023-12-25"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-194599382-1",
+   "kind": "sign",
+   "building": "194599382",
+   "house": "194599382",
+   "part": 1,
+   "address": "",
+   "wall": 6,
+   "metresAlongWall": 13.17,
+   "wallLength": 14.8,
+   "facing": 183,
+   "position": [
+    48.2,
+    106.0
+   ],
+   "text": [
+    "SCHUH-MANN"
+   ],
+   "size": [
+    2.8,
+    0.5
+   ],
+   "bottomToCentre": 4.6,
+   "trade": "clothes",
+   "newestPhoto": "140830954735831",
+   "photos": [
+    "919507175539342",
+    "580534249545056",
+    "336030744528909",
+    "commons-142994325"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2019-10-29"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-198749033-1",
+   "kind": "sign",
+   "building": "198749033",
+   "house": "198749033",
+   "part": 1,
+   "address": "Schützengasse 5",
+   "wall": 7,
+   "metresAlongWall": 3.1,
+   "wallLength": 15.1,
+   "facing": 184,
+   "position": [
+    81.1,
+    191.2
+   ],
+   "text": [
+    "AUGE & OHR"
+   ],
+   "size": [
+    0.6,
+    0.9
+   ],
+   "bottomToCentre": 2.5,
+   "trade": "service",
+   "newestPhoto": "846029383436877",
+   "photos": [
+    "846029383436877"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2023-08-21"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-200395473-1",
+   "kind": "sign",
+   "building": "200395473",
+   "house": "200395473",
+   "part": 1,
+   "address": "Am Palais 1",
+   "wall": 3,
+   "metresAlongWall": 3.85,
+   "wallLength": 7.7,
+   "facing": 73,
+   "position": [
+    133.4,
+    -13.5
+   ],
+   "text": [
+    "CRÊPERIE DU PALAIS"
+   ],
+   "size": [
+    4.0,
+    0.5
+   ],
+   "bottomToCentre": 3.4,
+   "trade": "cafe",
+   "newestPhoto": "541991615648408",
+   "photos": [
+    "974351790002345",
+    "2520927768259879",
+    "29469416686006811"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2025-05-11"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-200395473-2",
+   "kind": "sign",
+   "building": "200395473",
+   "house": "200395473",
+   "part": 1,
+   "address": "Am Palais 1",
+   "wall": 2,
+   "metresAlongWall": 13.3,
+   "wallLength": 17.6,
+   "facing": 342,
+   "position": [
+    128.1,
+    -15.9
+   ],
+   "text": [
+    "Café · Restaurant"
+   ],
+   "size": [
+    2.6,
+    0.35
+   ],
+   "bottomToCentre": 3.2,
+   "trade": "cafe",
+   "newestPhoto": "974351790002345",
+   "photos": [
+    "974351790002345"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2020-06-12"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-60818728-1",
+   "kind": "sign",
+   "building": "60818728",
+   "house": "60818728",
+   "part": 1,
+   "address": "Wielandstraße 5",
+   "wall": 2,
+   "metresAlongWall": 6.5,
+   "facing": 61,
+   "position": [
+    -22.0,
+    -102.4
+   ],
+   "text": [
+    "BACK-FACTORY"
+   ],
+   "size": [
+    3.6,
+    0.4
+   ],
+   "bottomToCentre": 4.1,
+   "trade": "food",
+   "newestPhoto": "2048960302251036",
+   "photos": [
+    "2048960302251036"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2025-05-10"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-60818728-2",
+   "kind": "sign",
+   "building": "60818728",
+   "house": "60818728",
+   "part": 1,
+   "address": "Wielandstraße 5",
+   "wall": 1,
+   "metresAlongWall": 6.2,
+   "facing": 63,
+   "position": [
+    -26.2,
+    -109.8
+   ],
+   "text": [
+    "T"
+   ],
+   "size": [
+    3.0,
+    0.35
+   ],
+   "bottomToCentre": 4.2,
+   "trade": "service",
+   "newestPhoto": "2114196915750431",
+   "photos": [
+    "2114196915750431"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2025-05-10"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-198568952-1",
+   "kind": "sign",
+   "building": "198568952",
+   "house": "198568952",
+   "part": 1,
+   "address": "Wielandstraße 3",
+   "wall": 0,
+   "metresAlongWall": 1.89,
+   "wallLength": 9.4,
+   "facing": 76,
+   "position": [
+    -18.0,
+    -93.6
+   ],
+   "text": [
+    "BLUME 2000"
+   ],
+   "size": [
+    2.4,
+    0.4
+   ],
+   "bottomToCentre": 3.9,
+   "trade": "flowers",
+   "newestPhoto": "326183192245482",
+   "photos": [
+    "326183192245482",
+    "2048960302251036"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2020-06-12"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-198568952-2",
+   "kind": "sign",
+   "building": "230346425",
+   "house": "230346425",
+   "part": 1,
+   "address": "Wielandstraße 3",
+   "wall": 10,
+   "metresAlongWall": 2.0,
+   "facing": 75,
+   "position": [
+    -15.8,
+    -84.2
+   ],
+   "text": [
+    "Tabakfachgeschäft - Lotto u. Toto"
+   ],
+   "size": [
+    5.5,
+    0.35
+   ],
+   "bottomToCentre": 4.2,
+   "trade": "goods",
+   "newestPhoto": "326183192245482",
+   "photos": [
+    "326183192245482"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2020-06-12"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-230346439-1",
+   "kind": "sign",
+   "building": "230346439",
+   "house": "230346439",
+   "part": 1,
+   "address": "Wielandstraße 1",
+   "wall": 3,
+   "metresAlongWall": 7.2,
+   "facing": 75,
+   "position": [
+    -12.7,
+    -72.5
+   ],
+   "text": [
+    "NORDSEE"
+   ],
+   "size": [
+    2.8,
+    0.5
+   ],
+   "bottomToCentre": 4.4,
+   "trade": "food",
+   "newestPhoto": "502837737740000",
+   "photos": [
+    "502837737740000"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2020-06-12"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-230852068-1",
+   "kind": "sign",
+   "building": "656794997",
+   "house": "230852068",
+   "part": 1,
+   "address": "Wielandstraße 2",
+   "wall": 3,
+   "metresAlongWall": 9.26,
+   "wallLength": 15.6,
+   "facing": 252,
+   "position": [
+    4.2,
+    -51.1
+   ],
+   "text": [
+    "SUBWAY"
+   ],
+   "size": [
+    1.8,
+    0.4
+   ],
+   "bottomToCentre": 3.6,
+   "trade": "cafe",
+   "newestPhoto": "299581855158975",
+   "photos": [
+    "485220752682314",
+    "299581855158975",
+    "commons-72059937"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2020-06-12"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-230852068-2",
+   "kind": "sign",
+   "building": "656794998",
+   "house": "656794998",
+   "part": 1,
+   "address": "Wielandstraße 2",
+   "wall": 0,
+   "metresAlongWall": 3.5,
+   "facing": 252,
+   "position": [
+    1.2,
+    -60.4
+   ],
+   "text": [
+    "Gusti Leder"
+   ],
+   "size": [
+    2.0,
+    0.4
+   ],
+   "bottomToCentre": 4.5,
+   "trade": "clothes",
+   "newestPhoto": "318528916332526",
+   "photos": [
+    "318528916332526"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2020-06-12"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-242960426-1",
+   "kind": "sign",
+   "building": "242960426",
+   "house": "242960426",
+   "part": 1,
+   "address": "Heinrich-Heine-Straße 20",
+   "wall": 5,
+   "metresAlongWall": 10.84,
+   "wallLength": 14.5,
+   "facing": 131,
+   "position": [
+    -138.8,
+    12.1
+   ],
+   "text": [
+    "VON POLL IMMOBILIEN"
+   ],
+   "size": [
+    2.6,
+    0.35
+   ],
+   "bottomToCentre": 3.3,
+   "trade": "service",
+   "newestPhoto": "997429872602207",
+   "photos": [
+    "997429872602207",
+    "313961180272015"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2025-05-10"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-198590689-1",
+   "kind": "sign",
+   "building": "198590689",
+   "house": "198590689",
+   "part": 1,
+   "address": "Heinrich-Heine-Straße 18",
+   "wall": 0,
+   "metresAlongWall": 8.0,
+   "facing": 129,
+   "position": [
+    -127.9,
+    -0.6
+   ],
+   "text": [
+    "RAD DOKTOR"
+   ],
+   "size": [
+    1.6,
+    0.35
+   ],
+   "bottomToCentre": 3.0,
+   "trade": "service",
+   "newestPhoto": "1391075622134027",
+   "photos": [
+    "1391075622134027"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2025-05-10"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-198590693-1",
+   "kind": "sign",
+   "building": "198590693",
+   "house": "198590693",
+   "part": 1,
+   "address": "Heinrich-Heine-Straße 4",
+   "wall": 7,
+   "metresAlongWall": 5.44,
+   "wallLength": 10.9,
+   "facing": 117,
+   "position": [
+    -68.5,
+    -84.3
+   ],
+   "text": [
+    "ÄNDERUNGSSCHNEIDEREI"
+   ],
+   "size": [
+    2.6,
+    0.4
+   ],
+   "bottomToCentre": 3.2,
+   "trade": "service",
+   "newestPhoto": "570365833978265",
+   "photos": [
+    "1008239791415389",
+    "570365833978265"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2020-06-07"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-675610408-1",
+   "kind": "sign",
+   "building": "675610408",
+   "house": "675610408",
+   "part": 1,
+   "address": "Heinrich-Heine-Straße 4",
+   "wall": 3,
+   "metresAlongWall": 0.3,
+   "facing": 117,
+   "position": [
+    -63.7,
+    -93.8
+   ],
+   "text": [
+    "Uhren",
+    "Schmuck"
+   ],
+   "size": [
+    1.0,
+    0.7
+   ],
+   "bottomToCentre": 3.2,
+   "trade": "goods",
+   "newestPhoto": "159999246073897",
+   "photos": [
+    "159999246073897"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2019-08-30"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-198568954-1",
+   "kind": "sign",
+   "building": "198568954",
+   "house": "198568954",
+   "part": 1,
+   "address": "Heinrich-Heine-Straße 7",
+   "wall": 16,
+   "metresAlongWall": 10.09,
+   "wallLength": 21.0,
+   "facing": 236,
+   "position": [
+    -63.6,
+    -25.9
+   ],
+   "text": [
+    "REWE"
+   ],
+   "size": [
+    1.8,
+    0.45
+   ],
+   "bottomToCentre": 3.4,
+   "trade": "food",
+   "newestPhoto": "931157510981055",
+   "photos": [
+    "931157510981055",
+    "1200927941776704"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2018-05-08"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-194233476-1",
+   "kind": "sign",
+   "building": "194233476",
+   "house": "194233476",
+   "part": 1,
+   "address": "Hegelstraße 2a",
+   "wall": 6,
+   "metresAlongWall": 19.44,
+   "wallLength": 22.9,
+   "facing": 15,
+   "position": [
+    -20.0,
+    103.3
+   ],
+   "text": [
+    "VR Bank"
+   ],
+   "size": [
+    2.6,
+    0.5
+   ],
+   "bottomToCentre": 5.1,
+   "trade": "service",
+   "newestPhoto": "1171141773347962",
+   "photos": [
+    "1171141773347962",
+    "950443955782508",
+    "6583037921786943",
+    "959740358175768"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2019-11-16"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-198207873-1",
+   "kind": "sign",
+   "building": "198207873",
+   "house": "198207873",
+   "part": 1,
+   "address": "Hegelstraße 1",
+   "wall": 6,
+   "metresAlongWall": 2.5,
+   "facing": 15,
+   "position": [
+    8.8,
+    115.0
+   ],
+   "text": [
+    "mythos RHODOS"
+   ],
+   "size": [
+    2.6,
+    0.5
+   ],
+   "bottomToCentre": 5.0,
+   "trade": "cafe",
+   "newestPhoto": "336030744528909",
+   "photos": [
+    "336030744528909"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2019-11-16"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-198571433-1",
+   "kind": "sign",
+   "building": "198571433",
+   "house": "198571433",
+   "part": 1,
+   "address": "Geleitstraße 27",
+   "wall": 0,
+   "metresAlongWall": 6.0,
+   "facing": 343,
+   "position": [
+    5.9,
+    -103.8
+   ],
+   "text": [
+    "DERTOUR"
+   ],
+   "size": [
+    2.4,
+    0.45
+   ],
+   "bottomToCentre": 4.35,
+   "trade": "service",
+   "newestPhoto": "1048117793939071",
+   "photos": [
+    "1048117793939071"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2025-05-10"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-236253934-1",
+   "kind": "sign",
+   "building": "236253934",
+   "house": "236253934",
+   "part": 1,
+   "address": "Geleitstraße 12a",
+   "wall": 1,
+   "metresAlongWall": 0.82,
+   "wallLength": 5.4,
+   "facing": 263,
+   "position": [
+    16.6,
+    -118.7
+   ],
+   "text": [
+    "ANNO",
+    "1900"
+   ],
+   "size": [
+    0.8,
+    1.3
+   ],
+   "bottomToCentre": 3.0,
+   "trade": "cafe",
+   "newestPhoto": "524156927442018",
+   "photos": [
+    "524156927442018",
+    "687152707380570",
+    "2066591567183698"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2025-05-10"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-236253934-2",
+   "kind": "sign",
+   "building": "236253934",
+   "house": "236253934",
+   "part": 1,
+   "address": "Geleitstraße 12a",
+   "wall": 0,
+   "metresAlongWall": 13.5,
+   "facing": 169,
+   "position": [
+    17.3,
+    -118.0
+   ],
+   "text": [
+    "RESTAURANT",
+    "ANNO 1900",
+    "CAFÉ"
+   ],
+   "size": [
+    1.1,
+    0.7
+   ],
+   "bottomToCentre": 4.0,
+   "trade": "cafe",
+   "newestPhoto": "524156927442018",
+   "photos": [
+    "524156927442018"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2025-05-10"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-198571465-1",
+   "kind": "sign",
+   "building": "198571465",
+   "house": "198571465",
+   "part": 1,
+   "address": "Geleitstraße 12",
+   "wall": 1,
+   "metresAlongWall": 3.8,
+   "facing": 260,
+   "position": [
+    29.9,
+    -124.3
+   ],
+   "text": [
+    "Hotel Anna Amalia"
+   ],
+   "size": [
+    3.6,
+    0.6
+   ],
+   "bottomToCentre": 6.8,
+   "trade": "service",
+   "newestPhoto": "2066591567183698",
+   "photos": [
+    "2066591567183698"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2025-05-10"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-230852070-1",
+   "kind": "sign",
+   "building": "230852070",
+   "house": "230852070",
+   "part": 1,
+   "address": "Geleitstraße 23",
+   "wall": 0,
+   "metresAlongWall": 9.0,
+   "facing": 344,
+   "position": [
+    37.2,
+    -112.8
+   ],
+   "text": [
+    "MÖBELHAUS HELMREICH"
+   ],
+   "size": [
+    6.5,
+    0.45
+   ],
+   "bottomToCentre": 3.2,
+   "trade": "goods",
+   "newestPhoto": "687152707380570",
+   "photos": [
+    "687152707380570"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2025-05-10"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-198571452-1",
+   "kind": "sign",
+   "building": "198571452",
+   "house": "198571452",
+   "part": 1,
+   "address": "Geleitstraße 10",
+   "wall": 1,
+   "metresAlongWall": 5.8,
+   "wallLength": 11.6,
+   "facing": 169,
+   "position": [
+    53.1,
+    -124.1
+   ],
+   "text": [
+    "STADTELSTER"
+   ],
+   "size": [
+    1.4,
+    0.5
+   ],
+   "bottomToCentre": 3.2,
+   "trade": "goods",
+   "newestPhoto": "173010664729378",
+   "photos": [
+    "173010664729378",
+    "1133914333776595"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2018-11-28"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-198571461-1",
+   "kind": "sign",
+   "building": "198571461",
+   "house": "198571461",
+   "part": 1,
+   "address": "Geleitstraße 8",
+   "wall": 0,
+   "metresAlongWall": 10.8,
+   "wallLength": 13.4,
+   "facing": 79,
+   "position": [
+    69.3,
+    -130.0
+   ],
+   "text": [
+    "Hotel Anna Amalia"
+   ],
+   "size": [
+    5.0,
+    0.5
+   ],
+   "bottomToCentre": 3.2,
+   "trade": "service",
+   "newestPhoto": "1883279335755647",
+   "photos": [
+    "1883279335755647"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2025-05-11"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-230852066-1",
+   "kind": "sign",
+   "building": "230852065",
+   "house": "230852065",
+   "part": 1,
+   "address": "Geleitstraße 15",
+   "wall": 0,
+   "metresAlongWall": 3.8,
+   "wallLength": 7.6,
+   "facing": 349,
+   "position": [
+    75.2,
+    -120.7
+   ],
+   "text": [
+    "OPTIKER PICHT"
+   ],
+   "size": [
+    2.6,
+    0.4
+   ],
+   "bottomToCentre": 3.0,
+   "trade": "service",
+   "newestPhoto": "4014269485300884",
+   "photos": [
+    "4014269485300884"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2019-10-26"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-28743728-1",
+   "kind": "sign",
+   "building": "28743728",
+   "house": "28743728",
+   "part": 1,
+   "address": "Haus der Erholung",
+   "wall": 13,
+   "metresAlongWall": 13.0,
+   "facing": 283,
+   "position": [
+    15.7,
+    -198.5
+   ],
+   "text": [
+    "mon ami",
+    "Jugend- und Kulturzentrum"
+   ],
+   "size": [
+    2.6,
+    0.7
+   ],
+   "bottomToCentre": 4.7,
+   "trade": "culture",
+   "newestPhoto": "2356639458054991",
+   "photos": [
+    "2356639458054991"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2025-05-10"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-200395479-1",
+   "kind": "sign",
+   "building": "200395479",
+   "house": "200395479",
+   "part": 1,
+   "address": "Windischenstraße 33",
+   "wall": 6,
+   "metresAlongWall": 3.95,
+   "wallLength": 7.6,
+   "facing": 74,
+   "position": [
+    135.6,
+    -6.0
+   ],
+   "text": [
+    "Pizzeria Da Antonio"
+   ],
+   "size": [
+    2.3,
+    0.45
+   ],
+   "bottomToCentre": 3.7,
+   "trade": "cafe",
+   "newestPhoto": "707602735070742",
+   "photos": [
+    "707602735070742"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2025-05-11"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-198749036-1",
+   "kind": "sign",
+   "building": "198749036",
+   "house": "198749036",
+   "part": 1,
+   "address": "Windischenstraße 12",
+   "wall": 4,
+   "metresAlongWall": 10.5,
+   "wallLength": 13.4,
+   "facing": 196,
+   "position": [
+    174.9,
+    53.9
+   ],
+   "text": [
+    "NAPOLI PIZZERIA • RISTORANTE"
+   ],
+   "size": [
+    1.6,
+    0.45
+   ],
+   "bottomToCentre": 3.1,
+   "trade": "cafe",
+   "newestPhoto": "1204049293382048",
+   "photos": [
+    "1204049293382048"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2019-11-16"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-199025011-1",
+   "kind": "sign",
+   "building": "199025011",
+   "house": "199025011",
+   "part": 1,
+   "address": "Windischenstraße 13",
+   "wall": 0,
+   "metresAlongWall": 8.94,
+   "wallLength": 14.9,
+   "facing": 15,
+   "position": [
+    198.0,
+    69.0
+   ],
+   "text": [
+    "WÄSCHE OUTLET"
+   ],
+   "size": [
+    1.4,
+    0.4
+   ],
+   "bottomToCentre": 1.7,
+   "trade": "clothes",
+   "newestPhoto": "212891273763777",
+   "photos": [
+    "212891273763777"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2019-11-16"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-198571426-1",
+   "kind": "sign",
+   "building": "198571426",
+   "house": "198571426",
+   "part": 1,
+   "address": "Marktstraße 22",
+   "wall": 1,
+   "metresAlongWall": 8.0,
+   "wallLength": 12.2,
+   "facing": 220,
+   "position": [
+    146.8,
+    -12.3
+   ],
+   "text": [
+    "Gönnataler",
+    "Wild- und Geflügelfrischmarkt"
+   ],
+   "size": [
+    2.8,
+    0.5
+   ],
+   "bottomToCentre": 1.6,
+   "trade": "food",
+   "newestPhoto": "3897477026988405",
+   "photos": [
+    "3897477026988405"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2020-06-12"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-198571453-1",
+   "kind": "sign",
+   "building": "198571438",
+   "house": "198571438",
+   "part": 1,
+   "address": "Rittergasse 21",
+   "wall": 4,
+   "metresAlongWall": 2.85,
+   "wallLength": 5.7,
+   "facing": 331,
+   "position": [
+    155.6,
+    -57.5
+   ],
+   "text": [
+    "ANNELIES PENNEWITZ"
+   ],
+   "size": [
+    4.4,
+    0.4
+   ],
+   "bottomToCentre": 3.7,
+   "trade": "goods",
+   "newestPhoto": "596948674608140",
+   "photos": [
+    "596948674608140"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2020-06-12"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-198571453-2",
+   "kind": "sign",
+   "building": "198571438",
+   "house": "198571438",
+   "part": 1,
+   "address": "Rittergasse 21",
+   "wall": 4,
+   "metresAlongWall": 2.0,
+   "wallLength": 5.7,
+   "facing": 331,
+   "position": [
+    154.9,
+    -57.0
+   ],
+   "text": [
+    "Fachgeschäft für Schirme & Taschen"
+   ],
+   "size": [
+    2.0,
+    0.35
+   ],
+   "bottomToCentre": 2.2,
+   "trade": "goods",
+   "newestPhoto": "596948674608140",
+   "photos": [
+    "596948674608140"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2020-06-12"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-198672036-1",
+   "kind": "sign",
+   "building": "667907145",
+   "house": "667907145",
+   "part": 1,
+   "address": "",
+   "wall": 0,
+   "metresAlongWall": 13.0,
+   "wallLength": 15.8,
+   "facing": 327,
+   "position": [
+    206.7,
+    -89.1
+   ],
+   "text": [
+    "BRIEFMARKEN"
+   ],
+   "size": [
+    4.2,
+    0.5
+   ],
+   "bottomToCentre": 4.0,
+   "trade": "goods",
+   "newestPhoto": "220597906183846",
+   "photos": [
+    "220597906183846"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2020-06-12"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-198672036-2",
+   "kind": "sign",
+   "building": "667907145",
+   "house": "667907145",
+   "part": 1,
+   "address": "",
+   "wall": 0,
+   "metresAlongWall": 13.0,
+   "wallLength": 15.8,
+   "facing": 327,
+   "position": [
+    206.7,
+    -89.1
+   ],
+   "text": [
+    "BRIEFMARKEN RODE"
+   ],
+   "size": [
+    2.0,
+    0.3
+   ],
+   "bottomToCentre": 2.3,
+   "trade": "goods",
+   "newestPhoto": "220597906183846",
+   "photos": [
+    "220597906183846"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2020-06-12"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-170928611-1",
+   "kind": "sign",
+   "building": "170928611",
+   "house": "170928611",
+   "part": 1,
+   "address": "Goetheplatz 2",
+   "wall": 0,
+   "metresAlongWall": 21.27,
+   "facing": 101,
+   "position": [
+    -51.3,
+    -155.8
+   ],
+   "text": [
+    "GRAND-HOTEL RUSSISCHER HOF WEIMAR"
+   ],
+   "size": [
+    9.0,
+    0.5
+   ],
+   "bottomToCentre": 8.5,
+   "trade": "hotel",
+   "newestPhoto": "commons-51948249",
+   "photos": [
+    "commons-51948249"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2016-09-20"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-170928611-2",
+   "kind": "sign",
+   "building": "170928611",
+   "house": "170928611",
+   "part": 1,
+   "address": "Goetheplatz 2",
+   "wall": 0,
+   "metresAlongWall": 40.0,
+   "facing": 101,
+   "position": [
+    -54.9,
+    -137.4
+   ],
+   "text": [
+    "KAFFEEHAUS"
+   ],
+   "size": [
+    3.0,
+    0.35
+   ],
+   "bottomToCentre": 3.5,
+   "trade": "cafe",
+   "newestPhoto": "commons-51948249",
+   "photos": [
+    "commons-51948249"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2016-09-20"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-230852067-1",
+   "kind": "sign",
+   "building": "230852067",
+   "house": "230852067",
+   "part": 1,
+   "address": "Geleitstraße 19",
+   "wall": 0,
+   "metresAlongWall": 2.88,
+   "wallLength": 5.8,
+   "facing": 350,
+   "position": [
+    52.6,
+    -117.1
+   ],
+   "text": [
+    "Zur alten Laterne"
+   ],
+   "size": [
+    3.4,
+    0.45
+   ],
+   "bottomToCentre": 3.4,
+   "trade": "cafe",
+   "newestPhoto": "853786395346212",
+   "photos": [
+    "853786395346212"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2019-10-26"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-1499608258-1",
+   "kind": "sign",
+   "building": "1499608258",
+   "house": "1499608258",
+   "part": 1,
+   "address": "",
+   "wall": 1,
+   "metresAlongWall": 16.6,
+   "wallLength": 18.5,
+   "facing": 77,
+   "position": [
+    97.3,
+    -145.8
+   ],
+   "text": [
+    "Benediktiner",
+    "im",
+    "JOHANNS HOF"
+   ],
+   "size": [
+    1.9,
+    1.0
+   ],
+   "bottomToCentre": 4.0,
+   "trade": "cafe",
+   "newestPhoto": "1605986383445019",
+   "photos": [
+    "1605986383445019"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2025-05-11"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-223404235-1",
+   "kind": "sign",
+   "building": "223404235",
+   "house": "223404235",
+   "part": 1,
+   "address": "Scherfgasse 4",
+   "wall": 6,
+   "metresAlongWall": 10.9,
+   "wallLength": 14.0,
+   "facing": 168,
+   "position": [
+    103.1,
+    -153.9
+   ],
+   "text": [
+    "WATZDORFER",
+    "Geleitschenke"
+   ],
+   "size": [
+    1.8,
+    0.7
+   ],
+   "bottomToCentre": 2.6,
+   "trade": "cafe",
+   "newestPhoto": "1605986383445019",
+   "photos": [
+    "1605986383445019"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2025-05-11"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-223404232-1",
+   "kind": "sign",
+   "building": "223404232",
+   "house": "223404232",
+   "part": 1,
+   "address": "Scherfgasse 2",
+   "wall": 9,
+   "metresAlongWall": 11.35,
+   "wallLength": 18.2,
+   "facing": 182,
+   "position": [
+    119.2,
+    -125.3
+   ],
+   "text": [
+    "★ BAR ★ RESTAURANT  TEXAS  ★ BAR ★ RESTAURANT"
+   ],
+   "size": [
+    4.7,
+    0.55
+   ],
+   "bottomToCentre": 3.3,
+   "trade": "cafe",
+   "newestPhoto": "579714641813138",
+   "photos": [
+    "579714641813138"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2025-05-11"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-198571463-1",
+   "kind": "sign",
+   "building": "198571463",
+   "house": "198571463",
+   "part": 1,
+   "address": "Eisfeld 2",
+   "wall": 6,
+   "metresAlongWall": 4.0,
+   "wallLength": 8.6,
+   "facing": 261,
+   "position": [
+    126.0,
+    -105.0
+   ],
+   "text": [
+    "Gasthaus „Scharfe Ecke“"
+   ],
+   "size": [
+    3.6,
+    0.45
+   ],
+   "bottomToCentre": 3.6,
+   "trade": "cafe",
+   "newestPhoto": "1366885321298898",
+   "photos": [
+    "1366885321298898"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2025-05-11"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-198571454-1",
+   "kind": "sign",
+   "building": "198571454",
+   "house": "198571454",
+   "part": 1,
+   "address": "Eisfeld 4",
+   "wall": 1,
+   "metresAlongWall": 7.04,
+   "wallLength": 10.8,
+   "facing": 352,
+   "position": [
+    142.8,
+    -119.4
+   ],
+   "text": [
+    "San"
+   ],
+   "size": [
+    0.8,
+    0.8
+   ],
+   "bottomToCentre": 3.0,
+   "trade": "cafe",
+   "newestPhoto": "827533218172184",
+   "photos": [
+    "827533218172184"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2018-11-28"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-198631020-1",
+   "kind": "sign",
+   "building": "198631020",
+   "house": "198631020",
+   "part": 1,
+   "address": "Goetheplatz 1",
+   "wall": 7,
+   "metresAlongWall": 11.29,
+   "wallLength": 22.6,
+   "facing": 101,
+   "position": [
+    -57.7,
+    -123.9
+   ],
+   "text": [
+    "LÖWEN-APOTHEKE"
+   ],
+   "size": [
+    6.4,
+    0.75
+   ],
+   "bottomToCentre": 6.3,
+   "trade": "pharmacy",
+   "newestPhoto": "1034272828677854",
+   "photos": [
+    "1034272828677854",
+    "304342571409395"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2025-05-10"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-198631020-2",
+   "kind": "sign",
+   "building": "198631020",
+   "house": "198631020",
+   "part": 1,
+   "address": "Goetheplatz 1",
+   "wall": 7,
+   "metresAlongWall": 14.45,
+   "wallLength": 22.6,
+   "facing": 101,
+   "position": [
+    -58.3,
+    -120.8
+   ],
+   "text": [
+    "LÖWENAPOTHEKE"
+   ],
+   "size": [
+    2.4,
+    0.5
+   ],
+   "bottomToCentre": 3.4,
+   "trade": "pharmacy",
+   "newestPhoto": "678763268444110",
+   "photos": [
+    "1034272828677854",
+    "304342571409395"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2025-05-10"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "sign-230122151-1",
+   "kind": "sign",
+   "building": "230122151",
+   "house": "230122151",
+   "part": 1,
+   "address": "Karlstraße 8",
+   "wall": 2,
+   "metresAlongWall": 4.4,
+   "wallLength": 8.8,
+   "facing": 258,
+   "position": [
+    139.8,
+    -168.6
+   ],
+   "text": [
+    "CAFÉ LADEN"
+   ],
+   "size": [
+    3.6,
+    0.4
+   ],
+   "bottomToCentre": 3.7,
+   "trade": "cafe",
+   "newestPhoto": "289536236243900",
+   "photos": [
+    "289536236243900"
+   ],
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2019-10-26"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true
+  },
+  {
+   "id": "map-297959517",
+   "kind": "sign",
+   "building": "170928610",
+   "house": "463233928",
+   "part": 1,
+   "address": "",
+   "wall": 0,
+   "metresAlongWall": 10.51,
+   "wallLength": 12.3,
+   "facing": 101,
+   "position": [
+    -46.4,
+    -180.4
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Burkhardt"
+   ],
+   "size": [
+    2.64,
+    0.45
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "bakery",
+   "openingHours": "Mo-Fr 06:30-18:00",
+   "osmId": "n297959517",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/297959517"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-450625232",
+   "kind": "sign",
+   "building": "235147705",
+   "house": "235147705",
+   "part": 1,
+   "address": "Theaterplatz 1a",
+   "wall": 5,
+   "metresAlongWall": 14.7,
+   "facing": 320,
+   "position": [
+    19.3,
+    25.6
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "RISTORANTE"
+   ],
+   "size": [
+    1.8,
+    0.35
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "restaurant",
+   "openingHours": "Tu-Su 11:00-23:00",
+   "osmId": "n450625232",
+   "newestPhoto": "474584887151495",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2018-03-22"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true,
+   "photos": [
+    "474584887151495"
+   ]
+  },
+  {
+   "id": "map-450625237",
+   "kind": "sign",
+   "building": "194599379",
+   "house": "194599379",
+   "part": 1,
+   "address": "Dingelstedtstraße 1b",
+   "wall": 2,
+   "metresAlongWall": 15.15,
+   "facing": 336,
+   "position": [
+    -12.7,
+    40.5
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "CITY KEBAP"
+   ],
+   "size": [
+    2.6,
+    0.45
+   ],
+   "bottomToCentre": 3.6,
+   "lettering": "not photographed",
+   "trade": "restaurant",
+   "openingHours": "Mo-Th 10:00-23:00; Fr-Sa 10:00-24:00; Su 11:00-23:00",
+   "osmId": "n450625237",
+   "newestPhoto": "commons-197947795",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2026-07-23"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true,
+   "photos": [
+    "commons-197947795"
+   ]
+  },
+  {
+   "id": "map-450626446",
+   "kind": "sign",
+   "building": "198749041",
+   "house": "198749041",
+   "part": 1,
+   "address": "Schillerstraße 16",
+   "wall": 5,
+   "metresAlongWall": 11.2,
+   "wallLength": 18.7,
+   "facing": 240,
+   "position": [
+    107.9,
+    61.5
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "WEIMAR HAUS",
+    "DAS ZEITREISE-ERLEBNIS",
+    "Sehen - Hören - Wahrnehmen - STAUNEN",
+    "Der ideale Einstieg für Ihren Besuch in Weimar!"
+   ],
+   "size": [
+    2.4,
+    1.0
+   ],
+   "bottomToCentre": 2.8,
+   "lettering": "not photographed",
+   "trade": "culture",
+   "openingHours": "Apr-Sep: Mo-Su 09:30-18:30; Oct-Mar: Mo-Su 09:30-17:30",
+   "osmId": "n450626446",
+   "newestPhoto": "478373073423704",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2020-06-12"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true,
+   "photos": [
+    "478373073423704"
+   ]
+  },
+  {
+   "id": "map-683447978",
+   "kind": "sign",
+   "building": "91253281",
+   "house": "91253281",
+   "part": 1,
+   "address": "Coudraystraße 5",
+   "wall": 0,
+   "metresAlongWall": 4.01,
+   "wallLength": 11.5,
+   "facing": 343,
+   "position": [
+    -187.9,
+    -70.2
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Bibliothek der Materialforschungs-",
+    "und -prüfanstalt (MFPA)"
+   ],
+   "size": [
+    4.5,
+    0.9
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "culture",
+   "openingHours": null,
+   "osmId": "n683447978",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/683447978"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-1691252861",
+   "kind": "sign",
+   "building": "242960413",
+   "house": "242960413",
+   "part": 1,
+   "address": "Heinrich-Heine-Straße 12",
+   "wall": 3,
+   "metresAlongWall": 2.0,
+   "facing": 127,
+   "position": [
+    -94.2,
+    -44.9
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "MUNZUR KEBAP HAUS"
+   ],
+   "size": [
+    3.3,
+    0.35
+   ],
+   "bottomToCentre": 4.0,
+   "lettering": "not photographed",
+   "trade": "restaurant",
+   "openingHours": "Mo-Th 10:00-01:00, Fr-Sa 10:00-03:00, Su 10:00-24:00",
+   "osmId": "n1691252861",
+   "newestPhoto": "1422739312058145",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2025-05-10"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true,
+   "photos": [
+    "1422739312058145"
+   ]
+  },
+  {
+   "id": "map-2088526795",
+   "kind": "sign",
+   "building": "307487294",
+   "house": "307487294",
+   "part": 1,
+   "address": "Schillerstraße 11a",
+   "wall": 6,
+   "metresAlongWall": 14.5,
+   "wallLength": 18.6,
+   "facing": 326,
+   "position": [
+    101.9,
+    98.2
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "DOUGLAS"
+   ],
+   "size": [
+    2.6,
+    0.4
+   ],
+   "bottomToCentre": 4.3,
+   "lettering": "not photographed",
+   "trade": "goods",
+   "openingHours": "Mo-Sa 09:30-18:00",
+   "osmId": "n2088526795",
+   "newestPhoto": "1240402790150065",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2022-11-10"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true,
+   "photos": [
+    "1240402790150065"
+   ]
+  },
+  {
+   "id": "map-2141930826",
+   "kind": "sign",
+   "building": "198590691",
+   "house": "198590691",
+   "part": 1,
+   "address": "Heinrich-Heine-Straße 22",
+   "wall": 2,
+   "metresAlongWall": 4.24,
+   "facing": 132,
+   "position": [
+    -144.1,
+    17.9
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "MASSON"
+   ],
+   "size": [
+    0.5,
+    0.25
+   ],
+   "bottomToCentre": 1.8,
+   "lettering": "not photographed",
+   "trade": "hairdresser",
+   "openingHours": "Mo-Fr 08:00-18:00; PH off",
+   "osmId": "n2141930826",
+   "newestPhoto": "2750935598489895",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2019-06-24"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true,
+   "photos": [
+    "2750935598489895"
+   ]
+  },
+  {
+   "id": "map-2368420771",
+   "kind": "sign",
+   "building": "229149506",
+   "house": "229149506",
+   "part": 1,
+   "address": "Brauhausgasse 22",
+   "wall": 5,
+   "metresAlongWall": 0.5,
+   "wallLength": 6.2,
+   "facing": 210,
+   "position": [
+    98.7,
+    194.8
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "EL BURRITO"
+   ],
+   "size": [
+    0.7,
+    0.9
+   ],
+   "bottomToCentre": 3.3,
+   "lettering": "not photographed",
+   "trade": "restaurant",
+   "openingHours": "We-Mo 17:00-22:00; Tu off",
+   "osmId": "n2368420771",
+   "newestPhoto": "2027328400810641",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2022-11-07"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true,
+   "photos": [
+    "2027328400810641"
+   ]
+  },
+  {
+   "id": "map-2718586121",
+   "kind": "sign",
+   "building": "200395467",
+   "house": "200395467",
+   "part": 1,
+   "address": "Teichgasse 4",
+   "wall": 0,
+   "metresAlongWall": 8.79,
+   "wallLength": 10.6,
+   "facing": 189,
+   "position": [
+    195.0,
+    -134.8
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "LocalFairBio"
+   ],
+   "size": [
+    3.42,
+    0.45
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "clothes",
+   "openingHours": "Mo-Fr 12:00-18:00; Sa 10:00-16:00",
+   "osmId": "n2718586121",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/2718586121"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-2789167653",
+   "kind": "sign",
+   "building": "463233928",
+   "house": "463233928",
+   "part": 1,
+   "address": "",
+   "wall": 0,
+   "metresAlongWall": 8.4,
+   "facing": 101,
+   "position": [
+    -43.6,
+    -195.4
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "TARGOBANK"
+   ],
+   "size": [
+    2.8,
+    0.4
+   ],
+   "bottomToCentre": 3.3,
+   "lettering": "not photographed",
+   "trade": "bank",
+   "openingHours": "Mo,Th 10:00-13:00,14:00-18:00; Tu,We,Fr 10:00-13:00",
+   "osmId": "n2789167653",
+   "newestPhoto": "1517608316311865",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2025-05-10"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true,
+   "photos": [
+    "1517608316311865"
+   ]
+  },
+  {
+   "id": "map-3120515872",
+   "kind": "sign",
+   "building": "198204184",
+   "house": "198204184",
+   "part": 1,
+   "address": "",
+   "wall": 11,
+   "metresAlongWall": 15.07,
+   "wallLength": 17.4,
+   "facing": 93,
+   "position": [
+    59.1,
+    182.3
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Bäckerei & Konditorei Rost"
+   ],
+   "size": [
+    4.5,
+    0.45
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "bakery",
+   "openingHours": "Mo-Sa 07:00-18:00",
+   "osmId": "n3120515872",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/3120515872"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-3121754128",
+   "kind": "sign",
+   "building": "194232119",
+   "house": "194232119",
+   "part": 1,
+   "address": "Schützengasse 8",
+   "wall": 2,
+   "metresAlongWall": 5.94,
+   "wallLength": 11.8,
+   "facing": 93,
+   "position": [
+    60.0,
+    161.3
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Fritz Mitte"
+   ],
+   "size": [
+    3.16,
+    0.45
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "restaurant",
+   "openingHours": "Mo-Th 11:00-21:00; Fr-Sa 11:00-22:00; Su 11:00-21:00",
+   "osmId": "n3121754128",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/3121754128"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-3161573163",
+   "kind": "sign",
+   "building": "199171003",
+   "house": "199171003",
+   "part": 1,
+   "address": "",
+   "wall": 0,
+   "metresAlongWall": 3.48,
+   "wallLength": 11.5,
+   "facing": 76,
+   "position": [
+    210.9,
+    5.3
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Pudelwohl & Mopsfidel"
+   ],
+   "size": [
+    4.5,
+    0.45
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "goods",
+   "openingHours": "We,Fr 10:00-13:00,14:00-18:00; Sa 10:00-15:00",
+   "osmId": "n3161573163",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/3161573163"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-3161573164",
+   "kind": "sign",
+   "building": "199170993",
+   "house": "199170993",
+   "part": 1,
+   "address": "",
+   "wall": 1,
+   "metresAlongWall": 4.0,
+   "wallLength": 6.4,
+   "facing": 173,
+   "position": [
+    199.1,
+    15.4
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Cara Apfelkern -",
+    "Gewandschneiderei"
+   ],
+   "size": [
+    4.5,
+    0.9
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "other",
+   "openingHours": "Tu-Fr 11:00-16:00; Sa 11:00-15:00",
+   "osmId": "n3161573164",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/3161573164"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-3196694355",
+   "kind": "sign",
+   "building": "170928610",
+   "house": "170928610",
+   "part": 1,
+   "address": "",
+   "wall": 0,
+   "metresAlongWall": 2.7,
+   "facing": 101,
+   "position": [
+    -44.9,
+    -188.1
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "AUF DIE",
+    "SCHNELLE"
+   ],
+   "size": [
+    1.2,
+    0.7
+   ],
+   "bottomToCentre": 2.6,
+   "lettering": "not photographed",
+   "trade": "food",
+   "openingHours": "Mo-Fr 07:00-18:00; Sa 08:00-14:00",
+   "osmId": "n3196694355",
+   "newestPhoto": "1134588103687820",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2020-06-12"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true,
+   "photos": [
+    "1134588103687820"
+   ]
+  },
+  {
+   "id": "map-3475627396",
+   "kind": "sign",
+   "building": "198719708",
+   "house": "198719708",
+   "part": 1,
+   "address": "Brauhausgasse 10",
+   "wall": 1,
+   "metresAlongWall": 6.89,
+   "wallLength": 12.7,
+   "facing": 265,
+   "position": [
+    159.8,
+    177.6
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Erbenhof Hotel"
+   ],
+   "size": [
+    3.94,
+    0.45
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "hotel",
+   "openingHours": null,
+   "osmId": "n3475627396",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/3475627396"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-3481020923",
+   "kind": "sign",
+   "building": "198719708",
+   "house": "198719708",
+   "part": 1,
+   "address": "Brauhausgasse 10",
+   "wall": 11,
+   "metresAlongWall": 13.18,
+   "wallLength": 15.2,
+   "facing": 84,
+   "position": [
+    170.5,
+    191.9
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Erbenhof"
+   ],
+   "size": [
+    2.38,
+    0.45
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "cafe",
+   "openingHours": "Mo-Su 11:30-23:00",
+   "osmId": "n3481020923",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/3481020923"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-3500703413",
+   "kind": "sign",
+   "building": "198571453",
+   "house": "198571453",
+   "part": 1,
+   "address": "Rittergasse 21",
+   "wall": 0,
+   "metresAlongWall": 1.0,
+   "wallLength": 19.9,
+   "facing": 329,
+   "position": [
+    137.3,
+    -45.6
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Franz & Willi"
+   ],
+   "size": [
+    1.2,
+    0.35
+   ],
+   "bottomToCentre": 1.8,
+   "lettering": "not photographed",
+   "trade": "restaurant",
+   "openingHours": "Tu-Su 12:00-21:00",
+   "osmId": "n3500703413",
+   "newestPhoto": "2508469842794122",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2019-03-07"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true,
+   "photos": [
+    "2508469842794122"
+   ]
+  },
+  {
+   "id": "map-3628597099",
+   "kind": "sign",
+   "building": "89164467",
+   "house": "89164467",
+   "part": 1,
+   "address": "",
+   "wall": 1,
+   "metresAlongWall": 5.4,
+   "facing": 206,
+   "position": [
+    -198.8,
+    9.2
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "House of India"
+   ],
+   "size": [
+    3.3,
+    0.45
+   ],
+   "bottomToCentre": 3.3,
+   "lettering": "not photographed",
+   "trade": "restaurant",
+   "openingHours": "Mo-Su 11:30-14:30,17:00-23:00",
+   "osmId": "n3628597099",
+   "newestPhoto": "319743547184822",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2023-08-21"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true,
+   "photos": [
+    "319743547184822"
+   ]
+  },
+  {
+   "id": "map-3629214289",
+   "kind": "sign",
+   "building": "198204184",
+   "house": "198204184",
+   "part": 1,
+   "address": "",
+   "wall": 11,
+   "metresAlongWall": 8.99,
+   "wallLength": 17.4,
+   "facing": 93,
+   "position": [
+    59.4,
+    176.2
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Max Schössler"
+   ],
+   "size": [
+    3.68,
+    0.45
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "goods",
+   "openingHours": "Mo-Fr 09:30-18:00; Sa 09:00-16:00",
+   "osmId": "n3629214289",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/3629214289"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-3629214290",
+   "kind": "sign",
+   "building": "194232142",
+   "house": "194232142",
+   "part": 1,
+   "address": "Hummelstraße 1",
+   "wall": 4,
+   "metresAlongWall": 2.0,
+   "wallLength": 3.9,
+   "facing": 56,
+   "position": [
+    60.8,
+    126.4
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "STEGMANN"
+   ],
+   "size": [
+    3.0,
+    0.5
+   ],
+   "bottomToCentre": 3.6,
+   "lettering": "not photographed",
+   "trade": "optician",
+   "openingHours": "Mo-Fr 09:30-18:00, Sa 09:30-14:00",
+   "osmId": "n3629214290",
+   "newestPhoto": "541260956864111",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2019-10-29"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true,
+   "photos": [
+    "541260956864111"
+   ]
+  },
+  {
+   "id": "map-3629256171",
+   "kind": "sign",
+   "building": "198672044",
+   "house": "198672044",
+   "part": 1,
+   "address": "",
+   "wall": 2,
+   "metresAlongWall": 0.8,
+   "wallLength": 8.5,
+   "facing": 163,
+   "position": [
+    215.0,
+    -13.2
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "JOKERS",
+    "IRISH PUB"
+   ],
+   "size": [
+    0.9,
+    0.6
+   ],
+   "bottomToCentre": 2.3,
+   "lettering": "not photographed",
+   "trade": "service",
+   "openingHours": "Tu-Th 18:00-00:00; Fr,Sa 18:00-01:00",
+   "osmId": "n3629256171",
+   "newestPhoto": "1001869642133180",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2025-05-11"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true,
+   "photos": [
+    "1001869642133180"
+   ]
+  },
+  {
+   "id": "map-3982870510",
+   "kind": "sign",
+   "building": "199025012",
+   "house": "199025012",
+   "part": 1,
+   "address": "Schillerstraße 10",
+   "wall": 4,
+   "metresAlongWall": 10.17,
+   "wallLength": 27.8,
+   "facing": 191,
+   "position": [
+    183.8,
+    110.6
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Schuh Profi"
+   ],
+   "size": [
+    3.16,
+    0.45
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "clothes",
+   "openingHours": "Mo-Sa 10:00-18:00",
+   "osmId": "n3982870510",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/3982870510"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-4047593567",
+   "kind": "sign",
+   "building": "229149509",
+   "house": "229149509",
+   "part": 1,
+   "address": "Schillerstraße 5",
+   "wall": 5,
+   "metresAlongWall": 11.86,
+   "wallLength": 12.3,
+   "facing": 12,
+   "position": [
+    197.9,
+    136.0
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "VITRUVIUS GmbH"
+   ],
+   "size": [
+    0.6,
+    0.4
+   ],
+   "bottomToCentre": 1.6,
+   "lettering": "not photographed",
+   "trade": "service",
+   "openingHours": null,
+   "osmId": "n4047593567",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/4047593567"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-4159571939",
+   "kind": "sign",
+   "building": "198571426",
+   "house": "198571426",
+   "part": 1,
+   "address": "Marktstraße 22",
+   "wall": 4,
+   "metresAlongWall": 15.0,
+   "wallLength": 19.3,
+   "facing": 257,
+   "position": [
+    138.2,
+    -34.5
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "LOVE AFAIR"
+   ],
+   "size": [
+    1.2,
+    0.2
+   ],
+   "bottomToCentre": 1.2,
+   "lettering": "not photographed",
+   "trade": "clothes",
+   "openingHours": "Mo-Fr 10:00-18:30; Sa 10:00-16:00",
+   "osmId": "n4159571939",
+   "newestPhoto": "974351790002345",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2020-06-12"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true,
+   "photos": [
+    "974351790002345"
+   ]
+  },
+  {
+   "id": "map-4159582563",
+   "kind": "sign",
+   "building": "198571426",
+   "house": "198571426",
+   "part": 1,
+   "address": "Marktstraße 22",
+   "wall": 4,
+   "metresAlongWall": 3.46,
+   "wallLength": 19.3,
+   "facing": 257,
+   "position": [
+    140.9,
+    -23.3
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "LebensArt am Palais - Überregionaler",
+    "Laden für Kunst und Kultur"
+   ],
+   "size": [
+    4.5,
+    0.9
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "culture",
+   "openingHours": "Mo-Fr 10:00-18:00; Sa 10:00-14:00",
+   "osmId": "n4159582563",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/4159582563"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-4863871521",
+   "kind": "sign",
+   "building": "194233469",
+   "house": "194233469",
+   "part": 1,
+   "address": "Gropiusstraße 8",
+   "wall": 7,
+   "metresAlongWall": 8.61,
+   "wallLength": 17.7,
+   "facing": 201,
+   "position": [
+    -64.0,
+    109.7
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "HELIOS MVZ Weimar"
+   ],
+   "size": [
+    0.6,
+    0.4
+   ],
+   "bottomToCentre": 1.6,
+   "lettering": "not photographed",
+   "trade": "service",
+   "openingHours": "Mo,Th 08:00-16:00; Tu 08:00-18:00; We,Fr 08:00-12:00",
+   "osmId": "n4863871521",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/4863871521"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-5031826821",
+   "kind": "sign",
+   "building": "198571457",
+   "house": "198571457",
+   "part": 1,
+   "address": "Wielandstraße 4",
+   "wall": 4,
+   "metresAlongWall": 7.7,
+   "facing": 343,
+   "position": [
+    -3.7,
+    -100.8
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "vodafone"
+   ],
+   "size": [
+    2.4,
+    0.45
+   ],
+   "bottomToCentre": 4.0,
+   "lettering": "not photographed",
+   "trade": "goods",
+   "openingHours": "Mo-Fr 09:30-18:00; Sa 09:30-15:30",
+   "osmId": "n5031826821",
+   "newestPhoto": "698993255922063",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2025-05-10"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true,
+   "photos": [
+    "698993255922063"
+   ]
+  },
+  {
+   "id": "map-5043466321",
+   "kind": "sign",
+   "building": "230122182",
+   "house": "230122182",
+   "part": 1,
+   "address": "Karlstraße 6",
+   "wall": 0,
+   "metresAlongWall": 4.89,
+   "wallLength": 10.7,
+   "facing": 257,
+   "position": [
+    142.8,
+    -158.8
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Eckermanns Töchter",
+    "/ Steinboss"
+   ],
+   "size": [
+    4.5,
+    0.9
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "goods",
+   "openingHours": "We 10:00-13:00; Th 15:00-18:00; Fr 13:00-18:00; Sa 10:00-16:00",
+   "osmId": "n5043466321",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/5043466321"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-5093569521",
+   "kind": "sign",
+   "building": "656794998",
+   "house": "656794998",
+   "part": 1,
+   "address": "Wielandstraße 2",
+   "wall": 0,
+   "metresAlongWall": 10.2,
+   "facing": 252,
+   "position": [
+    -0.8,
+    -66.8
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Tchibo"
+   ],
+   "size": [
+    1.9,
+    0.5
+   ],
+   "bottomToCentre": 5.0,
+   "lettering": "not photographed",
+   "trade": "cafe",
+   "openingHours": "Mo-Sa 09:00-18:30",
+   "osmId": "n5093569521",
+   "newestPhoto": "502837737740000",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2020-06-12"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true,
+   "photos": [
+    "502837737740000"
+   ]
+  },
+  {
+   "id": "map-5207222478",
+   "kind": "sign",
+   "building": "41897796",
+   "house": "41897796",
+   "part": 1,
+   "address": "Theaterplatz 2a",
+   "wall": 11,
+   "metresAlongWall": 12.03,
+   "wallLength": 21.1,
+   "facing": 71,
+   "position": [
+    -2.0,
+    -39.1
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Tom Tailor"
+   ],
+   "size": [
+    2.9,
+    0.45
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "clothes",
+   "openingHours": "Mo-Fr 10:00-19:00; Sa 10:00-18:00",
+   "osmId": "n5207222478",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/5207222478"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-5207222479",
+   "kind": "sign",
+   "building": "41897796",
+   "house": "41897796",
+   "part": 1,
+   "address": "Theaterplatz 2a",
+   "wall": 12,
+   "metresAlongWall": 8.7,
+   "facing": 158,
+   "position": [
+    -7.1,
+    -27.2
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Wiener Feinbäcker"
+   ],
+   "size": [
+    1.4,
+    0.35
+   ],
+   "bottomToCentre": 2.6,
+   "lettering": "not photographed",
+   "trade": "bakery",
+   "openingHours": "Mo-Fr 07:00-19:00; Sa 07:00-18:00",
+   "osmId": "n5207222479",
+   "newestPhoto": "843503509884047",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2020-06-12"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true,
+   "photos": [
+    "843503509884047"
+   ]
+  },
+  {
+   "id": "map-5207222480",
+   "kind": "sign",
+   "building": "41897796",
+   "house": "41897796",
+   "part": 1,
+   "address": "Theaterplatz 2a",
+   "wall": 11,
+   "metresAlongWall": 5.82,
+   "wallLength": 21.1,
+   "facing": 71,
+   "position": [
+    -4.1,
+    -45.0
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Box'n Rolls Asian Food"
+   ],
+   "size": [
+    4.5,
+    0.45
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "restaurant",
+   "openingHours": "Mo-Fr 11:30-18:30; Sa 11:30-14:30",
+   "osmId": "n5207222480",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/5207222480"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-5454525027",
+   "kind": "sign",
+   "building": "200395488",
+   "house": "200395488",
+   "part": 1,
+   "address": "Windischenstraße 29",
+   "wall": 9,
+   "metresAlongWall": 5.65,
+   "wallLength": 8.0,
+   "facing": 82,
+   "position": [
+    140.1,
+    11.5
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Die Zwillingsnadeln",
+    "- hat couture"
+   ],
+   "size": [
+    4.5,
+    0.9
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "clothes",
+   "openingHours": "Tu-Th 12:00-18:00 || \"Nach Vereinbarung\"",
+   "osmId": "n5454525027",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/5454525027"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-5470693548",
+   "kind": "sign",
+   "building": "199170996",
+   "house": "199170996",
+   "part": 1,
+   "address": "Windischenstraße 24",
+   "wall": 3,
+   "metresAlongWall": 2.18,
+   "wallLength": 4.2,
+   "facing": 251,
+   "position": [
+    146.8,
+    17.0
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Weltladen Weimar"
+   ],
+   "size": [
+    3.77,
+    0.45
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "goods",
+   "openingHours": "Mo-Fr 12:00-18:00; Sa 10:00-16:00",
+   "osmId": "n5470693548",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/5470693548"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-5470792355",
+   "kind": "sign",
+   "building": "200395484",
+   "house": "200395484",
+   "part": 1,
+   "address": "Windischenstraße 31",
+   "wall": 6,
+   "metresAlongWall": 5.56,
+   "wallLength": 8.9,
+   "facing": 81,
+   "position": [
+    138.8,
+    2.7
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Lieblingsstücke Weimar"
+   ],
+   "size": [
+    4.5,
+    0.45
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "clothes",
+   "openingHours": "Mo-Fr 10:00-18:00; Sa 10:00-16:00",
+   "osmId": "n5470792355",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/5470792355"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-5470794063",
+   "kind": "sign",
+   "building": "235453469",
+   "house": "235453469",
+   "part": 1,
+   "address": "Windischenstraße 19;21;23",
+   "wall": 1,
+   "metresAlongWall": 3.54,
+   "wallLength": 7.6,
+   "facing": 63,
+   "position": [
+    150.9,
+    46.1
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Schuhladen Damen & Kinder"
+   ],
+   "size": [
+    4.5,
+    0.45
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "clothes",
+   "openingHours": "Mo-Fr 11:00-18:00; Sa 10:00-15:00",
+   "osmId": "n5470794063",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/5470794063"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-5470796392",
+   "kind": "sign",
+   "building": "200395476",
+   "house": "200395476",
+   "part": 1,
+   "address": "",
+   "wall": 4,
+   "metresAlongWall": 3.71,
+   "wallLength": 7.9,
+   "facing": 77,
+   "position": [
+    142.6,
+    24.6
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Biebereis - Eismanufaktur",
+    "& Patisserie"
+   ],
+   "size": [
+    4.5,
+    0.9
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "cafe",
+   "openingHours": "Mo-Su 12:00-18:00",
+   "osmId": "n5470796392",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/5470796392"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-5470796393",
+   "kind": "sign",
+   "building": "235472353",
+   "house": "235472353",
+   "part": 1,
+   "address": "Windischenstraße 20",
+   "wall": 3,
+   "metresAlongWall": 4.45,
+   "wallLength": 6.8,
+   "facing": 251,
+   "position": [
+    149.8,
+    25.9
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "fama - Café & Bücher"
+   ],
+   "size": [
+    4.5,
+    0.45
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "restaurant",
+   "openingHours": "Tu-Fr 11:00-18:00; Sa,Su 09:00-18:00; Mo off",
+   "osmId": "n5470796393",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/5470796393"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-5470798455",
+   "kind": "sign",
+   "building": "200395488",
+   "house": "200395488",
+   "part": 1,
+   "address": "Windischenstraße 29",
+   "wall": 9,
+   "metresAlongWall": 1.94,
+   "wallLength": 8.0,
+   "facing": 82,
+   "position": [
+    139.6,
+    7.8
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Keraminka"
+   ],
+   "size": [
+    2.64,
+    0.45
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "goods",
+   "openingHours": "Th 10:00-18:00 || \"Nach Vereinbarung\"",
+   "osmId": "n5470798455",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/5470798455"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-5470799104",
+   "kind": "sign",
+   "building": "235453469",
+   "house": "235453469",
+   "part": 1,
+   "address": "Windischenstraße 19;21;23",
+   "wall": 0,
+   "metresAlongWall": 7.19,
+   "wallLength": 15.4,
+   "facing": 68,
+   "position": [
+    146.2,
+    35.3
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Kaffee, Delikates",
+    "& Teeboutique"
+   ],
+   "size": [
+    4.5,
+    0.9
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "food",
+   "openingHours": "Mo-Fr 10:00-18:00; Sa 10:00-14:00",
+   "osmId": "n5470799104",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/5470799104"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-5470799200",
+   "kind": "sign",
+   "building": "198749047",
+   "house": "198749047",
+   "part": 1,
+   "address": "Windischenstraße 16",
+   "wall": 3,
+   "metresAlongWall": 1.94,
+   "wallLength": 7.1,
+   "facing": 273,
+   "position": [
+    159.4,
+    45.6
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Blumen Welzel"
+   ],
+   "size": [
+    3.68,
+    0.45
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "flowers",
+   "openingHours": "Mo-Fr 08:00-18:00; Sa 08:00-13:00",
+   "osmId": "n5470799200",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/5470799200"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-5470799201",
+   "kind": "sign",
+   "building": "199171006",
+   "house": "199171006",
+   "part": 1,
+   "address": "Windischenstraße 18",
+   "wall": 13,
+   "metresAlongWall": 1.96,
+   "wallLength": 3.7,
+   "facing": 219,
+   "position": [
+    155.7,
+    39.9
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Tusche-Kunst -",
+    "Atelier und Galerie"
+   ],
+   "size": [
+    3.32,
+    0.9
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "culture",
+   "openingHours": "Su-Fr 11:00-17:00",
+   "osmId": "n5470799201",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/5470799201"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-5473263029",
+   "kind": "sign",
+   "building": "199170993",
+   "house": "199170993",
+   "part": 1,
+   "address": "",
+   "wall": 4,
+   "metresAlongWall": 4.46,
+   "wallLength": 9.4,
+   "facing": 354,
+   "position": [
+    196.3,
+    4.1
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Moksha - Concept Store",
+    "- Health Food Deli"
+   ],
+   "size": [
+    4.5,
+    0.9
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "cafe",
+   "openingHours": null,
+   "osmId": "n5473263029",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/5473263029"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-5487256403",
+   "kind": "sign",
+   "building": "176150303",
+   "house": "176150303",
+   "part": 1,
+   "address": "",
+   "wall": 3,
+   "metresAlongWall": 3.6,
+   "wallLength": 11.6,
+   "facing": 82,
+   "position": [
+    181.5,
+    -144.9
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "IKK classic"
+   ],
+   "size": [
+    0.4,
+    0.3
+   ],
+   "bottomToCentre": 2.0,
+   "lettering": "not photographed",
+   "trade": "service",
+   "openingHours": "Mo-We 09:00-14:00; Th 09:00-13:00,14:00-17:00; Fr 09:00-14:00",
+   "osmId": "n5487256403",
+   "newestPhoto": "700926065722229",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2025-05-11"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true,
+   "photos": [
+    "700926065722229"
+   ]
+  },
+  {
+   "id": "map-5499437545",
+   "kind": "sign",
+   "building": "656794998",
+   "house": "656794998",
+   "part": 1,
+   "address": "Wielandstraße 4",
+   "wall": 0,
+   "metresAlongWall": 14.2,
+   "facing": 252,
+   "position": [
+    -2.1,
+    -70.6
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "O2"
+   ],
+   "size": [
+    0.7,
+    0.7
+   ],
+   "bottomToCentre": 4.6,
+   "lettering": "not photographed",
+   "trade": "goods",
+   "openingHours": "Mo-Fr 09:30-18:30; Sa 09:30-14:00",
+   "osmId": "n5499437545",
+   "newestPhoto": "318528916332526",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2020-06-12"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true,
+   "photos": [
+    "318528916332526"
+   ]
+  },
+  {
+   "id": "map-5499440162",
+   "kind": "sign",
+   "building": "198571456",
+   "house": "230852068",
+   "part": 1,
+   "address": "Wielandstraße 2",
+   "wall": 5,
+   "metresAlongWall": 5.21,
+   "wallLength": 8.6,
+   "facing": 252,
+   "position": [
+    8.2,
+    -39.0
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Rituals"
+   ],
+   "size": [
+    2.12,
+    0.45
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "goods",
+   "openingHours": "Mo-Sa 10:00-19:00",
+   "osmId": "n5499440162",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/5499440162"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-5499872548",
+   "kind": "sign",
+   "building": "198631020",
+   "house": "198631020",
+   "part": 1,
+   "address": "Goetheplatz 1",
+   "wall": 0,
+   "metresAlongWall": 0.4,
+   "wallLength": 11.2,
+   "facing": 281,
+   "position": [
+    -75.5,
+    -116.1
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Susanne Flatau"
+   ],
+   "size": [
+    0.6,
+    0.4
+   ],
+   "bottomToCentre": 1.6,
+   "lettering": "not photographed",
+   "trade": "service",
+   "openingHours": "Mo 08:00-12:00,14:00-18:00; Tu 08:00-12:00,14:00-16:00; We,Fr 08:00-12:00; Th 13:00-18:00",
+   "osmId": "n5499872548",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/5499872548"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-5499882306",
+   "kind": "sign",
+   "building": "41897796",
+   "house": "41897796",
+   "part": 1,
+   "address": "Theaterplatz 2a",
+   "wall": 12,
+   "metresAlongWall": 20.7,
+   "wallLength": 35.2,
+   "facing": 158,
+   "position": [
+    -18.2,
+    -22.8
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "O2"
+   ],
+   "size": [
+    0.82,
+    0.45
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "goods",
+   "openingHours": "Mo-Fr 10:00-19:00; Sa 10:00-18:00",
+   "osmId": "n5499882306",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/5499882306"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-5499882308",
+   "kind": "sign",
+   "building": "198631020",
+   "house": "198631020",
+   "part": 1,
+   "address": "Goetheplatz 1",
+   "wall": 8,
+   "metresAlongWall": 8.72,
+   "wallLength": 16.0,
+   "facing": 190,
+   "position": [
+    -68.4,
+    -114.4
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Dr. med. Kristin Runkewitz"
+   ],
+   "size": [
+    0.6,
+    0.4
+   ],
+   "bottomToCentre": 1.6,
+   "lettering": "not photographed",
+   "trade": "service",
+   "openingHours": "Mo 08:00-12:00,14:00-16:00 \"Nach Vereinbarung\"; Tu,We,Fr 08:00-12:00; Th 08:00-12:00 \"Nach Vereinbarung\", 14:00-18:00",
+   "osmId": "n5499882308",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/5499882308"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-5499882727",
+   "kind": "sign",
+   "building": "198631020",
+   "house": "198631020",
+   "part": 1,
+   "address": "Goetheplatz 1",
+   "wall": 8,
+   "metresAlongWall": 11.74,
+   "wallLength": 16.0,
+   "facing": 190,
+   "position": [
+    -71.4,
+    -114.9
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Dr. med. Kristine Ziemer"
+   ],
+   "size": [
+    0.6,
+    0.4
+   ],
+   "bottomToCentre": 1.6,
+   "lettering": "not photographed",
+   "trade": "service",
+   "openingHours": "Mo 08:00-10:30 open; Tu,Th 13:30-17:00; We 08:00-08:45; Fr 08:00-11:00; PH off || Mo 10:30-12:00 open \"OP-Tag\" || Mo 12:30-14:00 open \"OP-Tag\" || We 09:30-12:00 open \"OP-Tag\"",
+   "osmId": "n5499882727",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/5499882727"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-5501921157",
+   "kind": "sign",
+   "building": "198590685",
+   "house": "198590685",
+   "part": 1,
+   "address": "Heinrich-Heine-Straße 2",
+   "wall": 0,
+   "metresAlongWall": 8.02,
+   "wallLength": 15.1,
+   "facing": 101,
+   "position": [
+    -62.1,
+    -101.0
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Daiva Seifert"
+   ],
+   "size": [
+    0.6,
+    0.4
+   ],
+   "bottomToCentre": 1.6,
+   "lettering": "not photographed",
+   "trade": "service",
+   "openingHours": "Mo-Fr 07:00-18:00; Sa \"Nach Vereinbarung\"; Su,PH off",
+   "osmId": "n5501921157",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/5501921157"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-5501921158",
+   "kind": "sign",
+   "building": "198590685",
+   "house": "198590685",
+   "part": 1,
+   "address": "Heinrich-Heine-Straße 2",
+   "wall": 0,
+   "metresAlongWall": 5.45,
+   "wallLength": 15.1,
+   "facing": 101,
+   "position": [
+    -61.7,
+    -103.5
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Zahnarztpraxis Basche"
+   ],
+   "size": [
+    0.6,
+    0.4
+   ],
+   "bottomToCentre": 1.6,
+   "lettering": "not photographed",
+   "trade": "service",
+   "openingHours": "Mo,Fr 07:00-12:00; Tu,Th 07:00-12:00,14:00-17:00; We 07:00-12:00,13:00-17:00 || \"Nach Vereinbarung\"",
+   "osmId": "n5501921158",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/5501921158"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-5501921160",
+   "kind": "sign",
+   "building": "198590692",
+   "house": "198590692",
+   "part": 1,
+   "address": "Heinrich-Heine-Straße 6",
+   "wall": 6,
+   "metresAlongWall": 8.21,
+   "wallLength": 16.0,
+   "facing": 121,
+   "position": [
+    -75.1,
+    -72.4
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Tinti To"
+   ],
+   "size": [
+    2.38,
+    0.45
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "goods",
+   "openingHours": "Mo-Fr 09:00-18:00; Su,PH off",
+   "osmId": "n5501921160",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/5501921160"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-5501921162",
+   "kind": "sign",
+   "building": "229149508",
+   "house": "229149508",
+   "part": 1,
+   "address": "Brauhausgasse 4",
+   "wall": 1,
+   "metresAlongWall": 5.39,
+   "wallLength": 7.8,
+   "facing": 173,
+   "position": [
+    210.3,
+    159.8
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Ginkgo Geschenke",
+    "aus Weimar"
+   ],
+   "size": [
+    4.46,
+    0.9
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "goods",
+   "openingHours": "Mo-Fr 10:00-18:00; Sa 10:00-16:00",
+   "osmId": "n5501921162",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/5501921162"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-5569155612",
+   "kind": "sign",
+   "building": "199025027",
+   "house": "199025027",
+   "part": 1,
+   "address": "Windischenstraße 15",
+   "wall": 3,
+   "metresAlongWall": 11.0,
+   "wallLength": 13.2,
+   "facing": 21,
+   "position": [
+    187.3,
+    65.9
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "unartig",
+    "KUNST • KURIOSES • KREATIVES"
+   ],
+   "size": [
+    1.6,
+    0.7
+   ],
+   "bottomToCentre": 2.6,
+   "lettering": "not photographed",
+   "trade": "culture",
+   "openingHours": "We-Sa 14:00-18:00",
+   "osmId": "n5569155612",
+   "newestPhoto": "212891273763777",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2019-11-16"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true,
+   "photos": [
+    "212891273763777"
+   ]
+  },
+  {
+   "id": "map-5569155617",
+   "kind": "sign",
+   "building": "198749051",
+   "house": "198749051",
+   "part": 1,
+   "address": "",
+   "wall": 4,
+   "metresAlongWall": 2.36,
+   "wallLength": 12.1,
+   "facing": 194,
+   "position": [
+    194.4,
+    59.2
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "No10"
+   ],
+   "size": [
+    0.5,
+    0.5
+   ],
+   "bottomToCentre": 2.8,
+   "lettering": "not photographed",
+   "trade": "clothes",
+   "openingHours": "Tu-Fr 12:00-18:00; Sa 11:00-14:00",
+   "osmId": "n5569155617",
+   "newestPhoto": "212891273763777",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2019-11-16"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true,
+   "photos": [
+    "212891273763777"
+   ]
+  },
+  {
+   "id": "map-5569155618",
+   "kind": "sign",
+   "building": "199025011",
+   "house": "199025011",
+   "part": 1,
+   "address": "Windischenstraße 13",
+   "wall": 0,
+   "metresAlongWall": 7.07,
+   "wallLength": 14.9,
+   "facing": 15,
+   "position": [
+    196.2,
+    68.5
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "sassa"
+   ],
+   "size": [
+    1.6,
+    0.45
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "clothes",
+   "openingHours": "Mo-Fr 10:00-18:00; Sa 10:00-16:00; PH off",
+   "osmId": "n5569155618",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/5569155618"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-5887595985",
+   "kind": "sign",
+   "building": "198749051",
+   "house": "198749051",
+   "part": 1,
+   "address": "",
+   "wall": 4,
+   "metresAlongWall": 7.31,
+   "wallLength": 12.1,
+   "facing": 194,
+   "position": [
+    189.6,
+    57.9
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Reformhaus Dr. Geller"
+   ],
+   "size": [
+    4.5,
+    0.45
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "food",
+   "openingHours": "Mo-We,Sa 10:00-18:00; Th,Fr 10:00-19:00",
+   "osmId": "n5887595985",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/5887595985"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-6572313565",
+   "kind": "sign",
+   "building": "176150303",
+   "house": "176150303",
+   "part": 1,
+   "address": "",
+   "wall": 3,
+   "metresAlongWall": 3.6,
+   "wallLength": 11.6,
+   "facing": 82,
+   "position": [
+    181.5,
+    -144.9
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Profilogische Praxis Silke Karafiat"
+   ],
+   "size": [
+    0.4,
+    0.3
+   ],
+   "bottomToCentre": 1.6,
+   "lettering": "not photographed",
+   "trade": "service",
+   "openingHours": "Mo, We, Th 08:30-15:00, 09:00-18:00; Tu 08:30-18:00; Fr 09:00-12:00",
+   "osmId": "n6572313565",
+   "newestPhoto": "700926065722229",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2025-05-11"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true,
+   "photos": [
+    "700926065722229"
+   ]
+  },
+  {
+   "id": "map-6572321062",
+   "kind": "sign",
+   "building": "230122168",
+   "house": "230122168",
+   "part": 1,
+   "address": "Teichgasse 12a",
+   "wall": 0,
+   "metresAlongWall": 2.35,
+   "wallLength": 17.0,
+   "facing": 260,
+   "position": [
+    184.9,
+    -174.5
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Antiquariat Zwiebelfisch"
+   ],
+   "size": [
+    4.5,
+    0.45
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "goods",
+   "openingHours": "Mo-Fr 11:00-13:00,15:00-18:00; Sa 11:00-14:00",
+   "osmId": "n6572321062",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/6572321062"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-9657690981",
+   "kind": "sign",
+   "building": "110312546",
+   "house": "110312546",
+   "part": 1,
+   "address": "Neugasse 2",
+   "wall": 5,
+   "metresAlongWall": 5.66,
+   "wallLength": 10.0,
+   "facing": 22,
+   "position": [
+    166.4,
+    57.8
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Museumsshop",
+    "Weimarer Klassik"
+   ],
+   "size": [
+    4.46,
+    0.9
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "goods",
+   "openingHours": "Tu-Th,Su 10:00-16:00; Fr,Sa 10:00-18:00",
+   "osmId": "n9657690981",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/9657690981"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-9657759773",
+   "kind": "sign",
+   "building": "1038337469",
+   "house": "1038337469",
+   "part": 1,
+   "address": "",
+   "wall": 5,
+   "metresAlongWall": 8.12,
+   "wallLength": 15.9,
+   "facing": 270,
+   "position": [
+    72.2,
+    93.7
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Hotel Schillerhof"
+   ],
+   "size": [
+    4.5,
+    0.45
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "hotel",
+   "openingHours": null,
+   "osmId": "n9657759773",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/9657759773"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-9676424873",
+   "kind": "sign",
+   "building": "199170999",
+   "house": "199170999",
+   "part": 1,
+   "address": "",
+   "wall": 4,
+   "metresAlongWall": 2.37,
+   "wallLength": 13.6,
+   "facing": 4,
+   "position": [
+    148.5,
+    5.1
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Zünftiges"
+   ],
+   "size": [
+    2.64,
+    0.45
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "goods",
+   "openingHours": "Th,Fr 14:00-18:00; Sa 11:00-18:00",
+   "osmId": "n9676424873",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/9676424873"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-9691671013",
+   "kind": "sign",
+   "building": "198672044",
+   "house": "198672044",
+   "part": 1,
+   "address": "",
+   "wall": 1,
+   "metresAlongWall": 4.38,
+   "wallLength": 10.0,
+   "facing": 79,
+   "position": [
+    214.7,
+    -18.9
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Quaas Stadtplaner_innen"
+   ],
+   "size": [
+    0.6,
+    0.4
+   ],
+   "bottomToCentre": 1.6,
+   "lettering": "not photographed",
+   "trade": "service",
+   "openingHours": null,
+   "osmId": "n9691671013",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/9691671013"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-10273678573",
+   "kind": "sign",
+   "building": "194232142",
+   "house": "194232142",
+   "part": 1,
+   "address": "Hummelstraße 1",
+   "wall": 3,
+   "metresAlongWall": 2.03,
+   "wallLength": 11.6,
+   "facing": 15,
+   "position": [
+    50.5,
+    122.2
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Beauty Lounge",
+    "Verena Labidi"
+   ],
+   "size": [
+    3.68,
+    0.9
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "other",
+   "openingHours": "Mo-Fr 08:00-17:00",
+   "osmId": "n10273678573",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/10273678573"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-10280190480",
+   "kind": "sign",
+   "building": "234103170",
+   "house": "234103170",
+   "part": 1,
+   "address": "Schillerstraße 17",
+   "wall": 1,
+   "metresAlongWall": 9.8,
+   "wallLength": 21.5,
+   "facing": 57,
+   "position": [
+    77.6,
+    50.1
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Frauenheilkunde"
+   ],
+   "size": [
+    0.6,
+    0.4
+   ],
+   "bottomToCentre": 1.6,
+   "lettering": "not photographed",
+   "trade": "service",
+   "openingHours": null,
+   "osmId": "n10280190480",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/10280190480"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-10280223481",
+   "kind": "sign",
+   "building": "230852064",
+   "house": "230852064",
+   "part": 1,
+   "address": "Geleitstraße 11",
+   "wall": 0,
+   "metresAlongWall": 4.64,
+   "wallLength": 8.2,
+   "facing": 352,
+   "position": [
+    83.5,
+    -122.1
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Galerie Profil Weimar"
+   ],
+   "size": [
+    1.0,
+    0.25
+   ],
+   "bottomToCentre": 2.7,
+   "lettering": "not photographed",
+   "trade": "culture",
+   "openingHours": "We-Fr 12:00-18:00; Sa 10:00-16:00",
+   "osmId": "n10280223481",
+   "newestPhoto": "1133914333776595",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2018-11-28"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true,
+   "photos": [
+    "1133914333776595"
+   ]
+  },
+  {
+   "id": "map-10280228256",
+   "kind": "sign",
+   "building": "198207887",
+   "house": "198207887",
+   "part": 1,
+   "address": "Schützengasse 6",
+   "wall": 15,
+   "metresAlongWall": 3.48,
+   "wallLength": 8.3,
+   "facing": 93,
+   "position": [
+    60.6,
+    150.6
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Design We.Love"
+   ],
+   "size": [
+    3.94,
+    0.45
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "goods",
+   "openingHours": "Mo-Sa 11:00-18:30",
+   "osmId": "n10280228256",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/10280228256"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-10280237018",
+   "kind": "sign",
+   "building": "234103170",
+   "house": "234103170",
+   "part": 1,
+   "address": "Schillerstraße 17",
+   "wall": 1,
+   "metresAlongWall": 7.53,
+   "wallLength": 21.5,
+   "facing": 57,
+   "position": [
+    76.4,
+    48.2
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Zahnmedizin"
+   ],
+   "size": [
+    0.6,
+    0.4
+   ],
+   "bottomToCentre": 1.6,
+   "lettering": "not photographed",
+   "trade": "service",
+   "openingHours": null,
+   "osmId": "n10280237018",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/10280237018"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-10280248497",
+   "kind": "sign",
+   "building": "235147709",
+   "house": "235147709",
+   "part": 1,
+   "address": "Schützengasse 2",
+   "wall": 3,
+   "metresAlongWall": 21.45,
+   "wallLength": 39.2,
+   "facing": 66,
+   "position": [
+    52.1,
+    65.9
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Friseursalon",
+    "\"Chaarmant\" Katrin Kraft"
+   ],
+   "size": [
+    4.5,
+    0.9
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "hairdresser",
+   "openingHours": "Mo 11:00-20:00; Tu,We,Fr 08:00-15:00; Th 10:00-19:00",
+   "osmId": "n10280248497",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/10280248497"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-10280260935",
+   "kind": "sign",
+   "building": "198672050",
+   "house": "198672050",
+   "part": 1,
+   "address": "",
+   "wall": 1,
+   "metresAlongWall": 3.8,
+   "wallLength": 13.0,
+   "facing": 177,
+   "position": [
+    179.5,
+    -6.7
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "HAIR FACTORY"
+   ],
+   "size": [
+    1.4,
+    0.25
+   ],
+   "bottomToCentre": 2.9,
+   "lettering": "not photographed",
+   "trade": "hairdresser",
+   "openingHours": "Mo-Fr 09:00-18:00",
+   "osmId": "n10280260935",
+   "newestPhoto": "1031631218929833",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2025-05-11"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true,
+   "photos": [
+    "1031631218929833"
+   ]
+  },
+  {
+   "id": "map-10280271112",
+   "kind": "sign",
+   "building": "234103170",
+   "house": "234103170",
+   "part": 1,
+   "address": "Schillerstraße 17",
+   "wall": 1,
+   "metresAlongWall": 12.72,
+   "wallLength": 21.5,
+   "facing": 57,
+   "position": [
+    79.2,
+    52.6
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Kieferorthopädie"
+   ],
+   "size": [
+    0.6,
+    0.4
+   ],
+   "bottomToCentre": 1.6,
+   "lettering": "not photographed",
+   "trade": "service",
+   "openingHours": null,
+   "osmId": "n10280271112",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/10280271112"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-10280315470",
+   "kind": "sign",
+   "building": "41897796",
+   "house": "41897796",
+   "part": 1,
+   "address": "Theaterplatz 2a",
+   "wall": 11,
+   "metresAlongWall": 14.7,
+   "facing": 71,
+   "position": [
+    -1.1,
+    -36.6
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "NANU-NANA"
+   ],
+   "size": [
+    2.8,
+    0.45
+   ],
+   "bottomToCentre": 3.9,
+   "lettering": "not photographed",
+   "trade": "goods",
+   "openingHours": "Mo-Fr 10:00-19:00; Sa 10:00-18:00",
+   "osmId": "n10280315470",
+   "newestPhoto": "485220752682314",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2020-06-12"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true,
+   "photos": [
+    "485220752682314"
+   ]
+  },
+  {
+   "id": "map-10280334278",
+   "kind": "sign",
+   "building": "41897796",
+   "house": "41897796",
+   "part": 1,
+   "address": "Theaterplatz 2a",
+   "wall": 11,
+   "metresAlongWall": 1.55,
+   "wallLength": 21.1,
+   "facing": 71,
+   "position": [
+    -5.5,
+    -49.0
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Tom Tailor"
+   ],
+   "size": [
+    2.9,
+    0.45
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "clothes",
+   "openingHours": "Mo-Fr 10:00-19:00; Sa 10:00-18:00",
+   "osmId": "n10280334278",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/10280334278"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-10280439972",
+   "kind": "sign",
+   "building": "198672044",
+   "house": "198672044",
+   "part": 1,
+   "address": "",
+   "wall": 1,
+   "metresAlongWall": 1.2,
+   "wallLength": 10.0,
+   "facing": 79,
+   "position": [
+    214.1,
+    -22.0
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Ergotherapie \"ergo.bravo\""
+   ],
+   "size": [
+    0.6,
+    0.4
+   ],
+   "bottomToCentre": 1.6,
+   "lettering": "not photographed",
+   "trade": "service",
+   "openingHours": null,
+   "osmId": "n10280439972",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/10280439972"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-10280441803",
+   "kind": "sign",
+   "building": "230122177",
+   "house": "230122177",
+   "part": 1,
+   "address": "Eisfeld 3",
+   "wall": 4,
+   "metresAlongWall": 2.0,
+   "wallLength": 8.4,
+   "facing": 169,
+   "position": [
+    163.7,
+    -130.5
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Handarbeiten",
+    "Tischwäsche"
+   ],
+   "size": [
+    1.2,
+    0.5
+   ],
+   "bottomToCentre": 1.6,
+   "lettering": "not photographed",
+   "trade": "clothes",
+   "openingHours": null,
+   "osmId": "n10280441803",
+   "newestPhoto": "290326186098688",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2018-11-28"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true,
+   "photos": [
+    "290326186098688"
+   ]
+  },
+  {
+   "id": "map-10280442498",
+   "kind": "sign",
+   "building": "199025009",
+   "house": "199025009",
+   "part": 1,
+   "address": "Neugasse 1",
+   "wall": 0,
+   "metresAlongWall": 19.96,
+   "wallLength": 23.9,
+   "facing": 285,
+   "position": [
+    174.6,
+    75.0
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Rechtsanwältin",
+    "Sabine Häußler"
+   ],
+   "size": [
+    0.6,
+    0.4
+   ],
+   "bottomToCentre": 1.6,
+   "lettering": "not photographed",
+   "trade": "service",
+   "openingHours": "Mo-Th 09:00-18:00; Fr 09:00-13:00",
+   "osmId": "n10280442498",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/10280442498"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-10280454844",
+   "kind": "sign",
+   "building": "230852071",
+   "house": "230852071",
+   "part": 1,
+   "address": "Geleitstraße 3a",
+   "wall": 4,
+   "metresAlongWall": 2.3,
+   "wallLength": 24.1,
+   "facing": 167,
+   "position": [
+    118.6,
+    -95.6
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "… UND 2ND HAND!"
+   ],
+   "size": [
+    2.4,
+    0.4
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "clothes",
+   "openingHours": "Mo-Sa 10:00-18:00",
+   "osmId": "n10280454844",
+   "newestPhoto": "1761277388604082",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2025-05-11"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true,
+   "photos": [
+    "1761277388604082"
+   ]
+  },
+  {
+   "id": "map-10280466393",
+   "kind": "sign",
+   "building": "198571457",
+   "house": "198571457",
+   "part": 1,
+   "address": "Wielandstraße 4",
+   "wall": 3,
+   "metresAlongWall": 15.36,
+   "wallLength": 28.1,
+   "facing": 252,
+   "position": [
+    -7.2,
+    -86.5
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "TaschenLiebelei by Cora"
+   ],
+   "size": [
+    4.5,
+    0.45
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "clothes",
+   "openingHours": "Mo-Fr 10:00-18:00; Sa 10:00-17:00",
+   "osmId": "n10280466393",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/10280466393"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-10753435424",
+   "kind": "sign",
+   "building": "198719708",
+   "house": "198719708",
+   "part": 1,
+   "address": "Brauhausgasse 10",
+   "wall": 6,
+   "metresAlongWall": 2.35,
+   "wallLength": 6.0,
+   "facing": 267,
+   "position": [
+    136.4,
+    168.6
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Bäckerei im Erbenhof"
+   ],
+   "size": [
+    4.5,
+    0.45
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "bakery",
+   "openingHours": "Mo-Su 07:00-17:00",
+   "osmId": "n10753435424",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/10753435424"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-10773301002",
+   "kind": "sign",
+   "building": "230852073",
+   "house": "230852073",
+   "part": 1,
+   "address": "Geleitstraße 7",
+   "wall": 1,
+   "metresAlongWall": 3.29,
+   "wallLength": 5.6,
+   "facing": 19,
+   "position": [
+    106.0,
+    -123.0
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Villa Taschenwerk"
+   ],
+   "size": [
+    4.5,
+    0.45
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "clothes",
+   "openingHours": "Mo,Tu 12:00-17:00; Th,Fr 12:00-17:00; Sa 10:00-13:00; We off",
+   "osmId": "n10773301002",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/10773301002"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-11083188648",
+   "kind": "sign",
+   "building": "41897796",
+   "house": "41897796",
+   "part": 1,
+   "address": "Theaterplatz 2a",
+   "wall": 11,
+   "metresAlongWall": 15.2,
+   "wallLength": 21.1,
+   "facing": 71,
+   "position": [
+    -1.0,
+    -36.1
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "eyes+more"
+   ],
+   "size": [
+    2.64,
+    0.45
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "optician",
+   "openingHours": "Mo-Sa 10:00-18:00",
+   "osmId": "n11083188648",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/11083188648"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-11476728278",
+   "kind": "sign",
+   "building": "198265034",
+   "house": "198265034",
+   "part": 1,
+   "address": "Schillerstraße 22",
+   "wall": 20,
+   "metresAlongWall": 4.1,
+   "wallLength": 6.0,
+   "facing": 65,
+   "position": [
+    96.8,
+    3.0
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "SEN",
+    "Vietnamese street food"
+   ],
+   "size": [
+    1.4,
+    0.6
+   ],
+   "bottomToCentre": 2.7,
+   "lettering": "not photographed",
+   "trade": "service",
+   "openingHours": "Mo-Sa 11:00-15:00,16:00-20:00",
+   "osmId": "n11476728278",
+   "newestPhoto": "291270812548885",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2020-06-12"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true,
+   "photos": [
+    "291270812548885"
+   ]
+  },
+  {
+   "id": "map-11569194323",
+   "kind": "sign",
+   "building": "198749035",
+   "house": "198749035",
+   "part": 1,
+   "address": "Schillerstraße 9a",
+   "wall": 8,
+   "metresAlongWall": 21.57,
+   "wallLength": 23.4,
+   "facing": 184,
+   "position": [
+    86.9,
+    162.1
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Jeans Fritz"
+   ],
+   "size": [
+    3.16,
+    0.45
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "clothes",
+   "openingHours": null,
+   "osmId": "n11569194323",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/11569194323"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-11690098982",
+   "kind": "sign",
+   "building": "194599385",
+   "house": "194599385",
+   "part": 1,
+   "address": "Hummelstraße 4",
+   "wall": 0,
+   "metresAlongWall": 12.99,
+   "wallLength": 17.5,
+   "facing": 15,
+   "position": [
+    13.4,
+    79.3
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Dr. Bettina Klier - Praxis",
+    "für Kieferorthopädie"
+   ],
+   "size": [
+    0.6,
+    0.4
+   ],
+   "bottomToCentre": 1.6,
+   "lettering": "not photographed",
+   "trade": "service",
+   "openingHours": "Mo,Tu 11:00-18:00; We 09:00-18:00; Th 09:00-12:00",
+   "osmId": "n11690098982",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/11690098982"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-11955778368",
+   "kind": "sign",
+   "building": "199171000",
+   "house": "199171000",
+   "part": 1,
+   "address": "",
+   "wall": 2,
+   "metresAlongWall": 1.0,
+   "wallLength": 11.1,
+   "facing": 354,
+   "position": [
+    181.8,
+    5.6
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "CAFÉ"
+   ],
+   "size": [
+    0.8,
+    0.4
+   ],
+   "bottomToCentre": 2.7,
+   "lettering": "not photographed",
+   "trade": "restaurant",
+   "openingHours": null,
+   "osmId": "n11955778368",
+   "newestPhoto": "703448872232707",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2025-05-11"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true,
+   "photos": [
+    "703448872232707"
+   ]
+  },
+  {
+   "id": "map-11955806669",
+   "kind": "sign",
+   "building": "199171015",
+   "house": "199171015",
+   "part": 1,
+   "address": "",
+   "wall": 7,
+   "metresAlongWall": 3.84,
+   "wallLength": 8.6,
+   "facing": 4,
+   "position": [
+    163.5,
+    6.1
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Die Linke"
+   ],
+   "size": [
+    0.6,
+    0.4
+   ],
+   "bottomToCentre": 1.6,
+   "lettering": "not photographed",
+   "trade": "service",
+   "openingHours": null,
+   "osmId": "n11955806669",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/11955806669"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-12064928372",
+   "kind": "sign",
+   "building": "194599379",
+   "house": "194599379",
+   "part": 1,
+   "address": "Dingelstedtstraße 1b",
+   "wall": 2,
+   "metresAlongWall": 9.45,
+   "facing": 336,
+   "position": [
+    -17.9,
+    42.8
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "AUTOMATENKIOSK"
+   ],
+   "size": [
+    3.4,
+    0.4
+   ],
+   "bottomToCentre": 3.6,
+   "lettering": "not photographed",
+   "trade": "food",
+   "openingHours": "Mo-Su,PH 00:00-24:00",
+   "osmId": "n12064928372",
+   "newestPhoto": "commons-197947795",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2026-07-23"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true,
+   "photos": [
+    "commons-197947795"
+   ]
+  },
+  {
+   "id": "map-12108816538",
+   "kind": "sign",
+   "building": "230852074",
+   "house": "230852074",
+   "part": 1,
+   "address": "Geleitstraße 9",
+   "wall": 0,
+   "metresAlongWall": 5.59,
+   "wallLength": 11.2,
+   "facing": 344,
+   "position": [
+    92.7,
+    -123.1
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Liberté"
+   ],
+   "size": [
+    2.12,
+    0.45
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "clothes",
+   "openingHours": null,
+   "osmId": "n12108816538",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/12108816538"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-12200091301",
+   "kind": "sign",
+   "building": "235147709",
+   "house": "235147709",
+   "part": 1,
+   "address": "Schützengasse 2",
+   "wall": 3,
+   "metresAlongWall": 7.85,
+   "wallLength": 39.2,
+   "facing": 66,
+   "position": [
+    46.7,
+    53.5
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "mascha"
+   ],
+   "size": [
+    1.86,
+    0.45
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "cafe",
+   "openingHours": "Sa-Su 14:00-18:00",
+   "osmId": "n12200091301",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/12200091301"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-12304688594",
+   "kind": "sign",
+   "building": "198571461",
+   "house": "198571461",
+   "part": 1,
+   "address": "Geleitstraße 8",
+   "wall": 1,
+   "metresAlongWall": 1.81,
+   "wallLength": 11.2,
+   "facing": 169,
+   "position": [
+    68.0,
+    -127.1
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Alte Liebe"
+   ],
+   "size": [
+    2.9,
+    0.45
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "clothes",
+   "openingHours": "Mo-Sa 11:00-18:00",
+   "osmId": "n12304688594",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/12304688594"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-12304708146",
+   "kind": "sign",
+   "building": "230852066",
+   "house": "230852066",
+   "part": 1,
+   "address": "Geleitstraße 15",
+   "wall": 0,
+   "metresAlongWall": 4.83,
+   "wallLength": 7.2,
+   "facing": 348,
+   "position": [
+    69.1,
+    -119.5
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Xinh Nails"
+   ],
+   "size": [
+    2.9,
+    0.45
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "other",
+   "openingHours": null,
+   "osmId": "n12304708146",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/12304708146"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-12304738372",
+   "kind": "sign",
+   "building": "229149507",
+   "house": "229149507",
+   "part": 1,
+   "address": "Schillerstraße 3",
+   "wall": 6,
+   "metresAlongWall": 13.85,
+   "wallLength": 17.3,
+   "facing": 12,
+   "position": [
+    211.9,
+    139.0
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Leguano"
+   ],
+   "size": [
+    2.12,
+    0.45
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "clothes",
+   "openingHours": "Mo-Sa 10:00-13:00,13:30-18:30",
+   "osmId": "n12304738372",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/12304738372"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-12304742708",
+   "kind": "sign",
+   "building": "198749046",
+   "house": "198749046",
+   "part": 1,
+   "address": "Schillerstraße 14",
+   "wall": 7,
+   "metresAlongWall": 5.59,
+   "wallLength": 10.8,
+   "facing": 215,
+   "position": [
+    131.3,
+    94.4
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "The Comfy Club Weimar"
+   ],
+   "size": [
+    4.5,
+    0.45
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "clothes",
+   "openingHours": "Mo-Sa 10:00-19:00",
+   "osmId": "n12304742708",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/12304742708"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-12304742709",
+   "kind": "sign",
+   "building": "198749049",
+   "house": "198749049",
+   "part": 1,
+   "address": "Schillerstraße 14",
+   "wall": 11,
+   "metresAlongWall": 10.3,
+   "wallLength": 12.4,
+   "facing": 241,
+   "position": [
+    114.4,
+    73.1
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "högl"
+   ],
+   "size": [
+    0.9,
+    0.35
+   ],
+   "bottomToCentre": 2.9,
+   "lettering": "not photographed",
+   "trade": "clothes",
+   "openingHours": "Mo-Sa 10:00-19:00",
+   "osmId": "n12304742709",
+   "newestPhoto": "1240402790150065",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2022-11-10"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true,
+   "photos": [
+    "1240402790150065"
+   ]
+  },
+  {
+   "id": "map-12312343688",
+   "kind": "sign",
+   "building": "199383620",
+   "house": "199383620",
+   "part": 1,
+   "address": "Schillerstraße 22",
+   "wall": 1,
+   "metresAlongWall": 2.75,
+   "wallLength": 7.3,
+   "facing": 237,
+   "position": [
+    88.4,
+    27.2
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Al dente"
+   ],
+   "size": [
+    2.38,
+    0.45
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "restaurant",
+   "openingHours": null,
+   "osmId": "n12312343688",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/12312343688"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-13040773433",
+   "kind": "sign",
+   "building": "198571438",
+   "house": "198571438",
+   "part": 1,
+   "address": "",
+   "wall": 4,
+   "metresAlongWall": 3.6,
+   "wallLength": 5.7,
+   "facing": 331,
+   "position": [
+    156.3,
+    -57.8
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Schirmmuseum"
+   ],
+   "size": [
+    0.9,
+    0.25
+   ],
+   "bottomToCentre": 2.0,
+   "lettering": "not photographed",
+   "trade": "culture",
+   "openingHours": "Mo-Fr 10:00-18:00; Sa 10:00-14:00",
+   "osmId": "n13040773433",
+   "newestPhoto": "596948674608140",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2020-06-12"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true,
+   "photos": [
+    "596948674608140"
+   ]
+  },
+  {
+   "id": "map-13361406601",
+   "kind": "sign",
+   "building": "198590692",
+   "house": "198590692",
+   "part": 1,
+   "address": "Heinrich-Heine-Straße 6",
+   "wall": 6,
+   "metresAlongWall": 2.4,
+   "facing": 121,
+   "position": [
+    -72.1,
+    -77.4
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Post"
+   ],
+   "size": [
+    1.2,
+    0.8
+   ],
+   "bottomToCentre": 3.9,
+   "lettering": "not photographed",
+   "trade": "other",
+   "openingHours": "Mo-Fr 09:00-13:00, Mo-Fr 14:00-18:00, Sa 09:00-12:00; Su,PH off",
+   "osmId": "n13361406601",
+   "newestPhoto": "2197030474062400",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2025-05-10"
+   },
+   "certainty": "read from a photo",
+   "insideArea": true,
+   "photos": [
+    "2197030474062400"
+   ]
+  },
+  {
+   "id": "map-13732279736",
+   "kind": "sign",
+   "building": "223404229",
+   "house": "223404229",
+   "part": 1,
+   "address": "Scherfgasse 5",
+   "wall": 4,
+   "metresAlongWall": 8.41,
+   "wallLength": 11.5,
+   "facing": 344,
+   "position": [
+    80.9,
+    -193.7
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Pavillon-Presse"
+   ],
+   "size": [
+    4.2,
+    0.45
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "culture",
+   "openingHours": "Mo 13:00-17:00; Fr 13:00-17:00",
+   "osmId": "n13732279736",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/13732279736"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-14289669716",
+   "kind": "sign",
+   "building": "245769250",
+   "house": "245769250",
+   "part": 1,
+   "address": "",
+   "wall": 2,
+   "metresAlongWall": 1.49,
+   "wallLength": 3.0,
+   "facing": 12,
+   "position": [
+    -159.7,
+    19.7
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "kiosk.6"
+   ],
+   "size": [
+    2.12,
+    0.45
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "culture",
+   "openingHours": "24/7",
+   "osmId": "n14289669716",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/14289669716"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "map-14372969286",
+   "kind": "sign",
+   "building": "89164478",
+   "house": "89164478",
+   "part": 1,
+   "address": "",
+   "wall": 1,
+   "metresAlongWall": 3.06,
+   "wallLength": 11.5,
+   "facing": 206,
+   "position": [
+    -186.4,
+    15.3
+   ],
+   "placeFrom": "OpenStreetMap point, up to 10 m off",
+   "text": [
+    "Bürofachhandel",
+    "Wersig Papeterie"
+   ],
+   "size": [
+    4.46,
+    0.9
+   ],
+   "bottomToCentre": 3.2,
+   "lettering": "not photographed",
+   "trade": "goods",
+   "openingHours": null,
+   "osmId": "n14372969286",
+   "newestPhoto": null,
+   "stillThere": {
+    "confirmed": "listed",
+    "how": "OpenStreetMap point",
+    "url": "https://www.openstreetmap.org/node/14372969286"
+   },
+   "certainty": "guess: the name comes from the map, no photo shows the sign",
+   "insideArea": true
+  },
+  {
+   "id": "sign-198590689-1-more-1",
+   "kind": "sign",
+   "part": 1,
+   "trade": "none",
+   "insideArea": true,
+   "building": "198590689",
+   "house": "198590689",
+   "wall": 0,
+   "metresAlongWall": 5.5,
+   "text": [
+    "RAD DOKTOR"
+   ],
+   "bottomToCentre": 3.0,
+   "position": [
+    -126.4,
+    -2.6
+   ],
+   "facing": 129,
+   "size": [
+    1.6,
+    0.35
+   ],
+   "newestPhoto": "1391075622134027",
+   "photos": [
+    "1391075622134027"
+   ],
+   "certainty": "read from a photo",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2025-05-10"
+   }
+  },
+  {
+   "id": "sign-198590689-1-more-2",
+   "kind": "sign",
+   "part": 1,
+   "trade": "none",
+   "insideArea": true,
+   "building": "198590689",
+   "house": "198590689",
+   "wall": 0,
+   "metresAlongWall": 1.9,
+   "text": [
+    "RAD DOKTOR"
+   ],
+   "bottomToCentre": 3.0,
+   "position": [
+    -124.1,
+    -5.4
+   ],
+   "facing": 129,
+   "size": [
+    1.6,
+    0.35
+   ],
+   "newestPhoto": "1391075622134027",
+   "photos": [
+    "1391075622134027"
+   ],
+   "certainty": "read from a photo",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2025-05-10"
+   }
+  },
+  {
+   "id": "map-450625232-more-1",
+   "kind": "sign",
+   "part": 1,
+   "trade": "none",
+   "insideArea": true,
+   "building": "235147705",
+   "house": "235147705",
+   "wall": 5,
+   "metresAlongWall": 8.4,
+   "text": [
+    "POMODORO"
+   ],
+   "bottomToCentre": 3.2,
+   "position": [
+    14.5,
+    29.7
+   ],
+   "facing": 320,
+   "size": [
+    1.9,
+    0.35
+   ],
+   "newestPhoto": "474584887151495",
+   "photos": [
+    "474584887151495"
+   ],
+   "certainty": "read from a photo",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2018-03-22"
+   }
+  },
+  {
+   "id": "map-3629214290-more-1",
+   "kind": "sign",
+   "part": 1,
+   "trade": "none",
+   "insideArea": true,
+   "building": "194232142",
+   "house": "194232142",
+   "wall": 3,
+   "metresAlongWall": 10.2,
+   "text": [
+    "OPTIK"
+   ],
+   "bottomToCentre": 3.6,
+   "position": [
+    58.4,
+    124.4
+   ],
+   "facing": 15,
+   "size": [
+    1.6,
+    0.45
+   ],
+   "wallLength": 11.6,
+   "newestPhoto": "541260956864111",
+   "photos": [
+    "541260956864111"
+   ],
+   "certainty": "read from a photo",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2019-10-29"
+   }
+  },
+  {
+   "id": "map-3629214290-more-2",
+   "kind": "sign",
+   "part": 1,
+   "trade": "none",
+   "insideArea": true,
+   "building": "194232142",
+   "house": "194232142",
+   "wall": 3,
+   "metresAlongWall": 8.6,
+   "text": [
+    "OPTIK STEGMANN"
+   ],
+   "bottomToCentre": 1.7,
+   "position": [
+    56.9,
+    124.0
+   ],
+   "facing": 15,
+   "size": [
+    1.2,
+    0.3
+   ],
+   "wallLength": 11.6,
+   "newestPhoto": "541260956864111",
+   "photos": [
+    "541260956864111"
+   ],
+   "certainty": "read from a photo",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2019-10-29"
+   }
+  },
+  {
+   "id": "map-12304742709-more-1",
+   "kind": "sign",
+   "part": 1,
+   "trade": "none",
+   "insideArea": true,
+   "building": "198749049",
+   "house": "198749049",
+   "wall": 11,
+   "metresAlongWall": 8.6,
+   "text": [
+    "högl"
+   ],
+   "bottomToCentre": 2.9,
+   "position": [
+    115.3,
+    74.6
+   ],
+   "facing": 241,
+   "size": [
+    0.9,
+    0.35
+   ],
+   "wallLength": 12.4,
+   "newestPhoto": "1240402790150065",
+   "photos": [
+    "1240402790150065"
+   ],
+   "certainty": "read from a photo",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2022-11-10"
+   }
+  },
+  {
+   "id": "new-map-5569155614",
+   "kind": "sign",
+   "part": 1,
+   "trade": "clothes",
+   "insideArea": true,
+   "building": "235472350",
+   "house": "235472350",
+   "wall": 0,
+   "metresAlongWall": 4.5,
+   "text": [
+    "FUNDUS",
+    "EXKLUSIV • SECOND HAND"
+   ],
+   "bottomToCentre": 2.9,
+   "position": [
+    168.0,
+    51.3
+   ],
+   "facing": 203,
+   "size": [
+    3.0,
+    0.45
+   ],
+   "wallLength": 8.1,
+   "newestPhoto": "1204049293382048",
+   "photos": [
+    "1204049293382048"
+   ],
+   "certainty": "read from a photo",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2019-11-16"
+   }
+  },
+  {
+   "id": "map-10280260935-more-1",
+   "kind": "sign",
+   "part": 1,
+   "trade": "none",
+   "insideArea": true,
+   "building": "198672050",
+   "house": "198672050",
+   "wall": 1,
+   "metresAlongWall": 5.8,
+   "text": [
+    "HAIR FACTORY"
+   ],
+   "bottomToCentre": 2.9,
+   "position": [
+    177.5,
+    -6.6
+   ],
+   "facing": 177,
+   "size": [
+    1.4,
+    0.25
+   ],
+   "wallLength": 13.0,
+   "newestPhoto": "1031631218929833",
+   "photos": [
+    "1031631218929833"
+   ],
+   "certainty": "read from a photo",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2025-05-11"
+   }
+  },
+  {
+   "id": "map-10280260935-more-2",
+   "kind": "sign",
+   "part": 1,
+   "trade": "none",
+   "insideArea": true,
+   "building": "198672050",
+   "house": "198672050",
+   "wall": 1,
+   "metresAlongWall": 8.0,
+   "text": [
+    "HAIR FACTORY"
+   ],
+   "bottomToCentre": 2.9,
+   "position": [
+    175.3,
+    -6.5
+   ],
+   "facing": 177,
+   "size": [
+    1.4,
+    0.25
+   ],
+   "wallLength": 13.0,
+   "newestPhoto": "1031631218929833",
+   "photos": [
+    "1031631218929833"
+   ],
+   "certainty": "read from a photo",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2025-05-11"
+   }
+  },
+  {
+   "id": "map-5569155612-more-1",
+   "kind": "sign",
+   "part": 1,
+   "trade": "none",
+   "insideArea": true,
+   "building": "199025027",
+   "house": "199025027",
+   "wall": 3,
+   "metresAlongWall": 12.2,
+   "text": [
+    "GALERIE"
+   ],
+   "bottomToCentre": 1.7,
+   "position": [
+    188.4,
+    66.3
+   ],
+   "facing": 21,
+   "size": [
+    0.25,
+    1.3
+   ],
+   "wallLength": 13.2,
+   "newestPhoto": "212891273763777",
+   "photos": [
+    "212891273763777"
+   ],
+   "certainty": "read from a photo",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2019-11-16"
+   }
+  },
+  {
+   "id": "new-map-951456017",
+   "kind": "sign",
+   "part": 1,
+   "trade": "restaurant",
+   "insideArea": true,
+   "building": "230122183",
+   "house": "230122183",
+   "wall": 1,
+   "metresAlongWall": 0.3,
+   "text": [
+    "Nem & Phở",
+    "VIETNAM"
+   ],
+   "bottomToCentre": 2.9,
+   "position": [
+    185.8,
+    -146.4
+   ],
+   "facing": 270,
+   "size": [
+    0.8,
+    0.8
+   ],
+   "wallLength": 5.8,
+   "newestPhoto": "700926065722229",
+   "photos": [
+    "700926065722229"
+   ],
+   "certainty": "read from a photo",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2025-05-11"
+   }
+  },
+  {
+   "id": "new-map-5569155616",
+   "kind": "sign",
+   "part": 1,
+   "trade": "goods",
+   "insideArea": true,
+   "building": "198749044",
+   "house": "198749044",
+   "wall": 1,
+   "metresAlongWall": 3.29,
+   "text": [
+    "OSTSHOP"
+   ],
+   "bottomToCentre": 2.9,
+   "position": [
+    208.3,
+    62.0
+   ],
+   "facing": 191,
+   "size": [
+    2.0,
+    0.4
+   ],
+   "wallLength": 15.1,
+   "newestPhoto": "395492974772911",
+   "photos": [
+    "395492974772911"
+   ],
+   "certainty": "read from a photo",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2019-03-13"
+   }
+  },
+  {
+   "id": "sign-223404235-1-more-1",
+   "kind": "sign",
+   "part": 1,
+   "trade": "none",
+   "insideArea": true,
+   "building": "223404235",
+   "house": "223404235",
+   "wall": 6,
+   "metresAlongWall": 13.6,
+   "text": [
+    "WATZDORFER",
+    "Geleitschenke"
+   ],
+   "bottomToCentre": 4.5,
+   "position": [
+    100.4,
+    -153.4
+   ],
+   "facing": 168,
+   "size": [
+    0.8,
+    0.9
+   ],
+   "wallLength": 14.0,
+   "newestPhoto": "1605986383445019",
+   "photos": [
+    "1605986383445019"
+   ],
+   "certainty": "read from a photo",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2025-05-11"
+   }
+  },
+  {
+   "id": "sign-198571454-1-more-1",
+   "kind": "sign",
+   "part": 1,
+   "trade": "none",
+   "insideArea": true,
+   "building": "198571454",
+   "house": "198571454",
+   "wall": 1,
+   "metresAlongWall": 5.4,
+   "text": [
+    "Koreanisches Restaurant"
+   ],
+   "bottomToCentre": 3.0,
+   "position": [
+    141.2,
+    -119.2
+   ],
+   "facing": 352,
+   "size": [
+    2.4,
+    0.25
+   ],
+   "wallLength": 10.8,
+   "newestPhoto": "827533218172184",
+   "photos": [
+    "827533218172184"
+   ],
+   "certainty": "read from a photo",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2018-11-28"
+   }
+  },
+  {
+   "id": "sign-198571426-1-more-1",
+   "kind": "sign",
+   "part": 1,
+   "trade": "none",
+   "insideArea": true,
+   "building": "198571426",
+   "house": "198571426",
+   "wall": 1,
+   "metresAlongWall": 5.5,
+   "text": [
+    "GEFLÜGEL"
+   ],
+   "bottomToCentre": 1.6,
+   "position": [
+    148.7,
+    -10.7
+   ],
+   "facing": 220,
+   "size": [
+    1.3,
+    0.3
+   ],
+   "wallLength": 12.2,
+   "newestPhoto": "3897477026988405",
+   "photos": [
+    "3897477026988405"
+   ],
+   "certainty": "read from a photo",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2020-06-12"
+   }
+  },
+  {
+   "id": "sign-198749036-1-more-1",
+   "kind": "sign",
+   "part": 1,
+   "trade": "none",
+   "insideArea": true,
+   "building": "198749036",
+   "house": "198749036",
+   "wall": 4,
+   "metresAlongWall": 12.5,
+   "text": [
+    "ITALIENISCHE SPEZIALITÄTEN",
+    "PIZZA AUS DEM STEINOFEN"
+   ],
+   "bottomToCentre": 3.1,
+   "position": [
+    173.0,
+    53.4
+   ],
+   "facing": 196,
+   "size": [
+    1.6,
+    0.45
+   ],
+   "wallLength": 13.4,
+   "newestPhoto": "1204049293382048",
+   "photos": [
+    "1204049293382048"
+   ],
+   "certainty": "read from a photo",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2019-11-16"
+   }
+  },
+  {
+   "id": "sign-198749036-1-more-2",
+   "kind": "sign",
+   "part": 1,
+   "trade": "none",
+   "insideArea": true,
+   "building": "198749036",
+   "house": "198749036",
+   "wall": 4,
+   "metresAlongWall": 8.0,
+   "text": [
+    "ZUM MITNEHMEN",
+    "NUDELN • PIZZA • SALATE"
+   ],
+   "bottomToCentre": 3.1,
+   "position": [
+    177.3,
+    54.6
+   ],
+   "facing": 196,
+   "size": [
+    1.6,
+    0.45
+   ],
+   "wallLength": 13.4,
+   "newestPhoto": "1204049293382048",
+   "photos": [
+    "1204049293382048"
+   ],
+   "certainty": "read from a photo",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2019-11-16"
+   }
+  },
+  {
+   "id": "sign-198749036-1-more-3",
+   "kind": "sign",
+   "part": 1,
+   "trade": "none",
+   "insideArea": true,
+   "building": "198749036",
+   "house": "198749036",
+   "wall": 4,
+   "metresAlongWall": 5.2,
+   "text": [
+    "NAPOLI",
+    "PIZZERIA • RISTORANTE"
+   ],
+   "bottomToCentre": 3.1,
+   "position": [
+    180.0,
+    55.4
+   ],
+   "facing": 196,
+   "size": [
+    1.6,
+    0.45
+   ],
+   "wallLength": 13.4,
+   "newestPhoto": "1204049293382048",
+   "photos": [
+    "1204049293382048"
+   ],
+   "certainty": "read from a photo",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2019-11-16"
+   }
+  },
+  {
+   "id": "seen-west-1",
+   "kind": "sign",
+   "part": 1,
+   "trade": "none",
+   "insideArea": true,
+   "building": "170928610",
+   "house": "170928610",
+   "wall": 0,
+   "metresAlongWall": 6.1,
+   "text": [
+    "BARMER"
+   ],
+   "bottomToCentre": 3.3,
+   "position": [
+    -45.6,
+    -184.7
+   ],
+   "newestPhoto": "1517608316311865",
+   "photos": [
+    "1517608316311865"
+   ],
+   "certainty": "read from a photo",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2025-05-10"
+   }
+  },
+  {
+   "id": "seen-west-2",
+   "kind": "sign",
+   "part": 1,
+   "trade": "none",
+   "insideArea": true,
+   "building": "170928611",
+   "house": "170928611",
+   "wall": 0,
+   "metresAlongWall": 2.5,
+   "text": [
+    "RESTAURANT"
+   ],
+   "bottomToCentre": 3.5,
+   "position": [
+    -47.7,
+    -174.2
+   ],
+   "newestPhoto": "215400533462038",
+   "photos": [
+    "215400533462038"
+   ],
+   "certainty": "read from a photo",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2020-06-12"
+   }
+  },
+  {
+   "id": "seen-west-7",
+   "kind": "sign",
+   "part": 1,
+   "trade": "none",
+   "insideArea": true,
+   "building": "230852069",
+   "house": "230852069",
+   "wall": 0,
+   "metresAlongWall": 7.5,
+   "text": [
+    "MUSIK",
+    "NOTEN"
+   ],
+   "bottomToCentre": 5.0,
+   "position": [
+    49.0,
+    -116.4
+   ],
+   "newestPhoto": "687152707380570",
+   "photos": [
+    "687152707380570"
+   ],
+   "certainty": "read from a photo",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2025-05-10"
+   }
+  },
+  {
+   "id": "seen-west-11",
+   "kind": "sign",
+   "part": 1,
+   "trade": "none",
+   "insideArea": true,
+   "building": "194233476",
+   "house": "194233476",
+   "wall": 6,
+   "metresAlongWall": 20.3,
+   "text": [
+    "IMMOBILIEN"
+   ],
+   "bottomToCentre": 3.9,
+   "position": [
+    -19.2,
+    103.5
+   ],
+   "size": [
+    1.4,
+    0.3
+   ],
+   "newestPhoto": "1171141773347962",
+   "photos": [
+    "1171141773347962"
+   ],
+   "certainty": "read from a photo",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2019-11-16"
+   }
+  },
+  {
+   "id": "seen-west-12",
+   "kind": "sign",
+   "part": 1,
+   "trade": "none",
+   "insideArea": true,
+   "building": "194233476",
+   "house": "194233476",
+   "wall": 6,
+   "metresAlongWall": 17.5,
+   "text": [
+    "FINANZ"
+   ],
+   "bottomToCentre": 3.9,
+   "position": [
+    -21.9,
+    102.8
+   ],
+   "size": [
+    1.4,
+    0.3
+   ],
+   "newestPhoto": "1171141773347962",
+   "photos": [
+    "1171141773347962"
+   ],
+   "certainty": "read from a photo",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2019-11-16"
+   }
+  },
+  {
+   "id": "seen-west-13",
+   "kind": "sign",
+   "part": 1,
+   "trade": "none",
+   "insideArea": true,
+   "building": "194233476",
+   "house": "194233476",
+   "wall": 6,
+   "metresAlongWall": 14.7,
+   "text": [
+    "CENTER"
+   ],
+   "bottomToCentre": 3.9,
+   "position": [
+    -24.6,
+    102.1
+   ],
+   "size": [
+    1.4,
+    0.3
+   ],
+   "newestPhoto": "1171141773347962",
+   "photos": [
+    "1171141773347962"
+   ],
+   "certainty": "read from a photo",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2019-11-16"
+   }
+  },
+  {
+   "id": "seen-west-16",
+   "kind": "sign",
+   "part": 1,
+   "trade": "none",
+   "insideArea": true,
+   "building": "41897796",
+   "house": "41897796",
+   "wall": 12,
+   "metresAlongWall": 11.5,
+   "text": [
+    "CECIL"
+   ],
+   "bottomToCentre": 3.2,
+   "position": [
+    -9.7,
+    -26.2
+   ],
+   "newestPhoto": "843503509884047",
+   "photos": [
+    "843503509884047"
+   ],
+   "certainty": "read from a photo",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2020-06-12"
+   }
+  },
+  {
+   "id": "seen-west-21",
+   "kind": "sign",
+   "part": 1,
+   "trade": "none",
+   "insideArea": true,
+   "building": "198590690",
+   "house": "198590690",
+   "wall": 2,
+   "metresAlongWall": 4.7,
+   "text": [
+    "SUSHI"
+   ],
+   "bottomToCentre": 3.7,
+   "position": [
+    -88.9,
+    -52.2
+   ],
+   "newestPhoto": "1422739312058145",
+   "photos": [
+    "1422739312058145"
+   ],
+   "certainty": "read from a photo",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2025-05-10"
+   }
+  },
+  {
+   "id": "seen-west-22",
+   "kind": "sign",
+   "part": 1,
+   "trade": "none",
+   "insideArea": true,
+   "building": "198571452",
+   "house": "198571452",
+   "wall": 1,
+   "metresAlongWall": 7.3,
+   "text": [
+    "Europabüro"
+   ],
+   "bottomToCentre": 3.2,
+   "position": [
+    51.6,
+    -123.8
+   ],
+   "newestPhoto": "173010664729378",
+   "photos": [
+    "173010664729378"
+   ],
+   "certainty": "read from a photo",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2018-11-28"
+   }
+  },
+  {
+   "id": "seen-east-3",
+   "kind": "sign",
+   "part": 1,
+   "trade": "none",
+   "insideArea": true,
+   "building": "307487294",
+   "house": "307487294",
+   "wall": 6,
+   "metresAlongWall": 17.0,
+   "text": [
+    "Schiller",
+    "KAUFHAUS"
+   ],
+   "bottomToCentre": 6.0,
+   "position": [
+    104.0,
+    96.9
+   ],
+   "facing": 326,
+   "size": [
+    3.0,
+    0.9
+   ],
+   "wallLength": 18.6,
+   "newestPhoto": "1240402790150065",
+   "photos": [
+    "1240402790150065"
+   ],
+   "certainty": "read from a photo",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2022-11-10"
+   }
+  },
+  {
+   "id": "seen-east-10",
+   "kind": "sign",
+   "part": 1,
+   "trade": "none",
+   "insideArea": true,
+   "building": "198571463",
+   "house": "198571463",
+   "wall": 0,
+   "metresAlongWall": 3.0,
+   "text": [
+    "Gasthaus „Scharfe Ecke“"
+   ],
+   "bottomToCentre": 3.6,
+   "position": [
+    128.7,
+    -117.6
+   ],
+   "facing": 354,
+   "size": [
+    3.6,
+    0.45
+   ],
+   "wallLength": 10.2,
+   "newestPhoto": "760844734604762",
+   "photos": [
+    "760844734604762"
+   ],
+   "certainty": "read from a photo",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2018-10-01"
+   }
+  },
+  {
+   "id": "seen-east-11",
+   "kind": "sign",
+   "part": 1,
+   "trade": "none",
+   "insideArea": true,
+   "building": "230122177",
+   "house": "230122177",
+   "wall": 4,
+   "metresAlongWall": 5.8,
+   "text": [
+    "CHARLOTTENHOF"
+   ],
+   "bottomToCentre": 4.2,
+   "position": [
+    159.9,
+    -129.8
+   ],
+   "facing": 169,
+   "size": [
+    2.2,
+    0.25
+   ],
+   "wallLength": 8.4,
+   "newestPhoto": "290326186098688",
+   "photos": [
+    "290326186098688"
+   ],
+   "certainty": "read from a photo",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2018-11-28"
+   }
+  },
+  {
+   "id": "seen-east-12",
+   "kind": "sign",
+   "part": 1,
+   "trade": "none",
+   "insideArea": true,
+   "building": "316800001",
+   "house": "316800001",
+   "wall": 1,
+   "metresAlongWall": 6.0,
+   "text": [
+    "Gebrüder Hopf",
+    "Nähtechnik - Fachhandel"
+   ],
+   "bottomToCentre": 1.7,
+   "position": [
+    151.5,
+    -128.1
+   ],
+   "facing": 169,
+   "size": [
+    1.6,
+    0.5
+   ],
+   "wallLength": 8.0,
+   "newestPhoto": "827533218172184",
+   "photos": [
+    "827533218172184"
+   ],
+   "certainty": "read from a photo",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2018-11-28"
+   }
+  },
+  {
+   "id": "seen-east-17",
+   "kind": "sign",
+   "part": 1,
+   "trade": "none",
+   "insideArea": true,
+   "building": "198571447",
+   "house": "198571447",
+   "wall": 2,
+   "metresAlongWall": 3.8,
+   "text": [
+    "Sächsischer Hof"
+   ],
+   "bottomToCentre": 3.6,
+   "position": [
+    223.0,
+    -113.5
+   ],
+   "facing": 98,
+   "size": [
+    3.0,
+    0.45
+   ],
+   "wallLength": 7.8,
+   "newestPhoto": "901192030731415",
+   "photos": [
+    "901192030731415"
+   ],
+   "certainty": "read from a photo",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2018-10-17"
+   }
+  },
+  {
+   "id": "seen-east-19",
+   "kind": "sign",
+   "part": 1,
+   "trade": "none",
+   "insideArea": true,
+   "building": "176150303",
+   "house": "176150303",
+   "wall": 3,
+   "metresAlongWall": 3.6,
+   "text": [
+    "PHYSIOTHERAPIE"
+   ],
+   "bottomToCentre": 2.3,
+   "position": [
+    181.5,
+    -144.9
+   ],
+   "facing": 82,
+   "size": [
+    0.5,
+    0.35
+   ],
+   "wallLength": 11.6,
+   "newestPhoto": "700926065722229",
+   "photos": [
+    "700926065722229"
+   ],
+   "certainty": "read from a photo",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2025-05-11"
+   }
+  },
+  {
+   "id": "seen-east-23",
+   "kind": "sign",
+   "part": 1,
+   "trade": "none",
+   "insideArea": true,
+   "building": "198571453",
+   "house": "198571453",
+   "wall": 0,
+   "metresAlongWall": 1.3,
+   "text": [
+    "Biebereis"
+   ],
+   "bottomToCentre": 2.3,
+   "position": [
+    137.6,
+    -45.7
+   ],
+   "facing": 329,
+   "size": [
+    0.6,
+    1.2
+   ],
+   "wallLength": 19.9,
+   "newestPhoto": "922323718548586",
+   "photos": [
+    "922323718548586"
+   ],
+   "certainty": "read from a photo",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2020-06-12"
+   }
+  },
+  {
+   "id": "seen-east-24",
+   "kind": "sign",
+   "part": 1,
+   "trade": "none",
+   "insideArea": true,
+   "building": "198571467",
+   "house": "198571467",
+   "wall": 3,
+   "metresAlongWall": 1.8,
+   "text": [
+    "Donndorf"
+   ],
+   "bottomToCentre": 4.4,
+   "position": [
+    160.9,
+    -68.7
+   ],
+   "facing": 138,
+   "size": [
+    2.4,
+    0.5
+   ],
+   "wallLength": 11.2,
+   "newestPhoto": "317203093188245",
+   "photos": [
+    "317203093188245"
+   ],
+   "certainty": "read from a photo",
+   "stillThere": {
+    "confirmed": "photo",
+    "how": "street photo",
+    "date": "2020-06-12"
+   }
+  }
+ ]
+}

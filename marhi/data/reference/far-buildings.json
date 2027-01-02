@@ -1,0 +1,47 @@
+{
+ "about": "builtRoads: outlines beyond the edge in which a landmark brings its own asphalt (teatralny-proezd), so that the plain road of the map is not drawn there",
+ "builtRoads": [
+  [
+   [
+    -150,
+    490
+   ],
+   [
+    -150,
+    440
+   ],
+   [
+    -62,
+    425
+   ],
+   [
+    40,
+    400
+   ],
+   [
+    55,
+    380.2
+   ],
+   [
+    185,
+    380.2
+   ],
+   [
+    185,
+    410
+   ],
+   [
+    70,
+    436
+   ],
+   [
+    20,
+    446
+   ],
+   [
+    -60,
+    462
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,1131 @@
+{
+ "attribution": "Mapillary contributors, CC BY-SA 4.0",
+ "about": "Things seen in street photos outside the buildings. Sizes are estimates by eye, about 20 percent off. x is metres east and z metres south of the area centre. Photo ids and authors are in data/sources/street-level.json. Older notes on trees and fences are in notes.md. Photos win over the map.",
+ "objectTypes": [
+  {
+   "type": "highway lamp",
+   "shape": "tapered round pole, two curved arms with flat LED heads, two on one side and one on the other",
+   "sizeM": "11-12 high, arms about 2 each",
+   "colour": "light grey #a9adae",
+   "material": "galvanised steel",
+   "bestPhotos": [
+    "2567070303730619"
+   ],
+   "latest": "2026-07-19",
+   "confidence": "high",
+   "note": "2026 photo. By 2026 the trolleybus wires over the highway are gone, so older photos with wires are out of date"
+  },
+  {
+   "type": "street lamp, single arm",
+   "shape": "tapered pole on a round ribbed foot, one long curved arm",
+   "sizeM": "9-10 high, foot 0.4 wide and 1.2 high",
+   "colour": "light grey",
+   "material": "steel",
+   "bestPhotos": [
+    "375466690972292",
+    "927287604849279"
+   ],
+   "latest": "2021-03-28",
+   "confidence": "high"
+  },
+  {
+   "type": "boulevard lamp",
+   "shape": "square post bent to an angle at the top",
+   "sizeM": "4-5 high, 0.12 thick",
+   "colour": "light grey",
+   "material": "metal",
+   "bestPhotos": [
+    "145738584237626",
+    "2701397426749317"
+   ],
+   "latest": "2020-09-15",
+   "confidence": "high"
+  },
+  {
+   "type": "highway median barrier",
+   "shape": "two horizontal rails, one above the other, on short posts, on both sides of the middle strip",
+   "sizeM": "about 1.1 high",
+   "colour": "dull grey",
+   "material": "galvanised steel",
+   "bestPhotos": [
+    "2567070303730619",
+    "937180853683060"
+   ],
+   "latest": "2026-07-19",
+   "confidence": "high"
+  },
+  {
+   "type": "overpass railing",
+   "shape": "vertical bars in panels with a pattern, thick square posts",
+   "sizeM": "1.2 high, panels about 2 long",
+   "colour": "dull grey-beige",
+   "material": "cast or forged iron",
+   "bestPhotos": [
+    "764562140895956",
+    "1820322598149456"
+   ],
+   "latest": "2021-06-18",
+   "confidence": "high",
+   "note": "Next to the monuments the edge is a low solid parapet of light stone instead, 311902037070067"
+  },
+  {
+   "type": "pavement railing by the highway",
+   "shape": "black posts, thin bars with a curved crossed pattern in the middle",
+   "sizeM": "1.1 high, panels about 2 long",
+   "colour": "black",
+   "material": "steel",
+   "bestPhotos": [
+    "2830590513921915"
+   ],
+   "latest": "2020-09-27",
+   "confidence": "high"
+  },
+  {
+   "type": "park fence",
+   "shape": "white square pillars with small pyramid caps, light vertical bars between them, low white base",
+   "sizeM": "pillars 0.5 x 0.5 x 2.6, bay about 4, bars 2 high",
+   "colour": "white #e8e4da, bars cream",
+   "material": "plastered masonry, steel bars",
+   "bestPhotos": [
+    "382394576228413",
+    "343798917121396",
+    "176133457708612"
+   ],
+   "latest": "2020-09-27",
+   "confidence": "high"
+  },
+  {
+   "type": "institution fence",
+   "shape": "black vertical bars, square posts, low plinth, clipped hedge right behind",
+   "sizeM": "2.2 high, plinth 0.4, posts every 3",
+   "colour": "black; plinth pinkish red",
+   "material": "steel, granite or tile",
+   "bestPhotos": [
+    "869612503769905"
+   ],
+   "latest": "2018-05-08",
+   "confidence": "high"
+  },
+  {
+   "type": "balustrade wall",
+   "shape": "row of turned balusters between white posts on a solid base",
+   "sizeM": "1.6-1.8 high",
+   "colour": "cream #d9cf9f, flaking",
+   "material": "cast concrete, painted",
+   "bestPhotos": [
+    "188603776440707",
+    "3979907872130442"
+   ],
+   "latest": "2020-07-11",
+   "confidence": "high",
+   "note": "The best photo is from 2015"
+  },
+  {
+   "type": "concrete panel fence",
+   "shape": "panels with a relief pattern between posts",
+   "sizeM": "2.2-2.5 high, panels about 3 long",
+   "colour": "green #3f7f68",
+   "material": "concrete, painted",
+   "bestPhotos": [
+    "1123397204838555"
+   ],
+   "latest": "2020-03-08",
+   "confidence": "high"
+  },
+  {
+   "type": "green mesh fence",
+   "shape": "welded mesh panels on thin posts",
+   "sizeM": "2 high",
+   "colour": "green",
+   "material": "coated steel wire",
+   "bestPhotos": [
+    "420296622637284",
+    "375466690972292"
+   ],
+   "latest": "2021-03-28",
+   "confidence": "high"
+  },
+  {
+   "type": "low yard rail",
+   "shape": "curved tube hoops in a row along lawns",
+   "sizeM": "0.5-0.6 high",
+   "colour": "pinkish mauve",
+   "material": "painted steel tube",
+   "bestPhotos": [
+    "962427324527825",
+    "478901429984123"
+   ],
+   "latest": "2016-07-27",
+   "confidence": "high"
+  },
+  {
+   "type": "yard curb",
+   "shape": "standard curb stones, painted in blocks",
+   "sizeM": "0.15 high, blocks 1 long",
+   "colour": "yellow and green, worn",
+   "material": "concrete",
+   "bestPhotos": [
+    "961725664674526",
+    "363804551909949"
+   ],
+   "latest": "2021-04-19",
+   "confidence": "high"
+  },
+  {
+   "type": "tram stop shelter, older",
+   "shape": "thin dark posts, arched translucent roof with dark ribs, glass back, bench, advert panel at one end",
+   "sizeM": "about 4 x 1.5 x 2.6",
+   "colour": "dark grey, white advert panel",
+   "material": "metal and glass",
+   "bestPhotos": [
+    "304783617953452"
+   ],
+   "latest": "2020-09-27",
+   "confidence": "high",
+   "note": "2020"
+  },
+  {
+   "type": "tram stop shelter, newer",
+   "shape": "box of glass walls in a brown frame, gently curved roof, bench inside, bin and blue stop sign beside it",
+   "sizeM": "about 4 x 1.7 x 2.7",
+   "colour": "brown frame, clear glass",
+   "material": "metal and glass",
+   "bestPhotos": [
+    "736043361756455"
+   ],
+   "latest": "2023-12-03",
+   "confidence": "high",
+   "note": "2023, seen at night"
+  },
+  {
+   "type": "bus shelter, by the highway",
+   "shape": "flat white roof on posts, glass walls",
+   "sizeM": "about 4 x 1.5 x 2.6",
+   "colour": "white and glass",
+   "material": "metal and glass",
+   "bestPhotos": [
+    "375466690972292"
+   ],
+   "latest": "2021-03-28",
+   "confidence": "medium"
+  },
+  {
+   "type": "metro pavilion",
+   "shape": "rectangular glass box, grey-silver door front with 4 glass doors, dark granite plinth, wide overhanging roof with a slight slope, red letter M on a short mast",
+   "sizeM": "about 9 x 7 x 4, overhang 1.2",
+   "colour": "grey-silver, roof edge light",
+   "material": "metal panels, glass, granite",
+   "bestPhotos": [
+    "375081691714301",
+    "195967598972827"
+   ],
+   "latest": "2023-12-03",
+   "confidence": "high"
+  },
+  {
+   "type": "advertising column",
+   "shape": "round column with a dark tiled hat roof and a ball on top",
+   "sizeM": "1.4 across, 4 high",
+   "colour": "dark grey roof, posters",
+   "material": "metal",
+   "bestPhotos": [
+    "1807465222789304",
+    "1431668720519270"
+   ],
+   "latest": "2020-09-27",
+   "confidence": "medium"
+  },
+  {
+   "type": "billboard",
+   "shape": "large panel on one round post, two sides",
+   "sizeM": "6 x 3 panel, 8 high",
+   "colour": "grey post, white edges",
+   "material": "steel",
+   "bestPhotos": [
+    "1807465222789304",
+    "764562140895956"
+   ],
+   "latest": "2020-09-27",
+   "confidence": "high"
+  },
+  {
+   "type": "monument",
+   "shape": "stone statue on a tall square plinth, one on each side of the overpass",
+   "sizeM": "plinth 6-7 high, figure about 4",
+   "colour": "grey plinth, darker figure",
+   "material": "granite plinth",
+   "bestPhotos": [
+    "311902037070067",
+    "265484541675141"
+   ],
+   "latest": "2021-01-26",
+   "confidence": "medium"
+  },
+  {
+   "type": "waste shelter",
+   "shape": "brick box open at the front, dark corrugated roof on posts, green bins inside, blue-grey skip beside it",
+   "sizeM": "about 6 x 2.5 x 2.6",
+   "colour": "orange-red brick, dark brown roof",
+   "material": "brick, corrugated steel",
+   "bestPhotos": [
+    "763761264340521"
+   ],
+   "latest": "2021-05-04",
+   "confidence": "high"
+  },
+  {
+   "type": "garage",
+   "shape": "single metal box with double door, slightly sloped roof",
+   "sizeM": "3 x 6 x 2.3",
+   "colour": "light grey",
+   "material": "corrugated steel",
+   "bestPhotos": [
+    "4564085236948654",
+    "982860659175454"
+   ],
+   "latest": "2021-02-24",
+   "confidence": "high"
+  },
+  {
+   "type": "bin at the stop",
+   "shape": "round black bin with a metal rim",
+   "sizeM": "0.4 across, 0.8 high",
+   "colour": "black",
+   "material": "metal",
+   "bestPhotos": [
+    "869612503769905"
+   ],
+   "latest": "2018-05-08",
+   "confidence": "medium"
+  },
+  {
+   "type": "hedge",
+   "shape": "clipped box hedge along paths",
+   "sizeM": "0.7-0.9 high, 0.6 wide",
+   "colour": "dark green",
+   "material": "shrub",
+   "bestPhotos": [
+    "145738584237626",
+    "1244663332617652"
+   ],
+   "latest": "2020-09-15",
+   "confidence": "high"
+  },
+  {
+   "type": "tram",
+   "shape": "three-section or single low car",
+   "sizeM": "single about 15 long, 2.5 wide",
+   "colour": "blue with white wave pattern (2020); white and blue (2023)",
+   "material": "",
+   "bestPhotos": [
+    "304783617953452",
+    "736043361756455"
+   ],
+   "latest": "2023-12-03",
+   "confidence": "high"
+  }
+ ],
+ "surfaces": [
+  {
+   "type": "highway",
+   "shape": "asphalt, 4-5 lanes each way, thin white dashed lane lines, white edge line",
+   "sizeM": "lane 3.5, dash about 4 with gaps of 8",
+   "colour": "dark grey #45474a, smooth and new by 2026",
+   "material": "asphalt",
+   "bestPhotos": [
+    "2567070303730619"
+   ],
+   "latest": "2026-07-19",
+   "confidence": "high"
+  },
+  {
+   "type": "side street",
+   "shape": "asphalt with patches and tar lines, white dashed middle line on Космодемьянских, light curb",
+   "sizeM": "curb 0.15 high",
+   "colour": "mid grey",
+   "material": "asphalt",
+   "bestPhotos": [
+    "1454921434873724",
+    "1172047213218367",
+    "990783741723066"
+   ],
+   "latest": "2021-04-14",
+   "confidence": "high"
+  },
+  {
+   "type": "metro square pavement",
+   "shape": "square tiles in a large diagonal lattice of light and dark bands, light granite curb",
+   "sizeM": "bands about 0.6 wide, lattice about 3",
+   "colour": "light warm grey and mid grey",
+   "material": "concrete or granite tiles",
+   "bestPhotos": [
+    "1177982409345610",
+    "927287604849279",
+    "1023913248377003"
+   ],
+   "latest": "2021-03-25",
+   "confidence": "high"
+  },
+  {
+   "type": "boulevard path",
+   "shape": "small pavers in light and dark cross stripes",
+   "sizeM": "path 3-4 wide, stripes about 0.4",
+   "colour": "light and dark grey",
+   "material": "concrete pavers",
+   "bestPhotos": [
+    "145738584237626",
+    "2701397426749317"
+   ],
+   "latest": "2020-09-15",
+   "confidence": "high"
+  },
+  {
+   "type": "footway by the highway",
+   "shape": "large rectangular pavers, laid along the road, lawn strip beside it",
+   "sizeM": "pavers about 0.6 x 0.3",
+   "colour": "mid grey",
+   "material": "concrete pavers",
+   "bestPhotos": [
+    "1807465222789304"
+   ],
+   "latest": "2020-09-27",
+   "confidence": "high"
+  },
+  {
+   "type": "footway at the north-west by the highway",
+   "shape": "small rectangular pavers in running rows, round cast-iron manholes",
+   "sizeM": "pavers about 0.2 x 0.1",
+   "colour": "brown-grey",
+   "material": "concrete pavers",
+   "bestPhotos": [
+    "2830590513921915"
+   ],
+   "latest": "2020-09-27",
+   "confidence": "high",
+   "note": "Beside a rebuilding site in 2020, may be new now"
+  },
+  {
+   "type": "new footpath on Космодемьянских",
+   "shape": "square slabs in straight rows, bare soil at the edges",
+   "sizeM": "slabs 0.5 x 0.5, path 2.5-3 wide",
+   "colour": "light grey",
+   "material": "concrete slabs",
+   "bestPhotos": [
+    "869612503769905"
+   ],
+   "latest": "2018-05-08",
+   "confidence": "high",
+   "note": "2018"
+  },
+  {
+   "type": "tram track",
+   "shape": "light concrete slabs level with the road, rails set in; inside the loop the track goes around a lawn with round trees",
+   "sizeM": "track slabs 2.4 wide",
+   "colour": "light grey, stained",
+   "material": "concrete slabs, steel rail",
+   "bestPhotos": [
+    "487643939160880",
+    "390695842338349",
+    "219749896632507",
+    "166541125371048"
+   ],
+   "latest": "2020-09-27",
+   "confidence": "high"
+  },
+  {
+   "type": "crossing",
+   "shape": "white stripes with yellow ones between them, or pinkish worn ones in yards",
+   "sizeM": "stripes 0.5 wide, 4 long",
+   "colour": "white and yellow",
+   "material": "road paint",
+   "bestPhotos": [
+    "1023994788431949",
+    "1172047213218367"
+   ],
+   "latest": "2020-11-21",
+   "confidence": "high"
+  },
+  {
+   "type": "yard ground",
+   "shape": "cracked asphalt drives, bare trodden soil with leaves under the trees, little grass",
+   "sizeM": "drive 4-5 wide",
+   "colour": "grey; soil #7b6a55",
+   "material": "asphalt, soil",
+   "bestPhotos": [
+    "961725664674526"
+   ],
+   "latest": "2021-04-19",
+   "confidence": "high"
+  },
+  {
+   "type": "park edge",
+   "shape": "rough lawn with worn patches, trodden dirt path along the fence",
+   "sizeM": "path about 2 wide",
+   "colour": "green, brown path",
+   "material": "grass, soil",
+   "bestPhotos": [
+    "382394576228413"
+   ],
+   "latest": "2018-05-08",
+   "confidence": "high"
+  },
+  {
+   "type": "overpass pavement",
+   "shape": "plain asphalt footway with a light curb",
+   "sizeM": "footway 3-4 wide",
+   "colour": "brown-grey",
+   "material": "asphalt",
+   "bestPhotos": [
+    "764562140895956"
+   ],
+   "latest": "2020-09-27",
+   "confidence": "high"
+  }
+ ],
+ "places": [
+  {
+   "what": "metro square, tiled in a lattice, shops along the building, kiosks",
+   "use": "walking, waiting, shopping",
+   "lat": 55.81764,
+   "lon": 37.498384,
+   "x": -265,
+   "z": -19,
+   "position": "camera position, the object is within about 5-30 m",
+   "photos": [
+    "1177982409345610",
+    "927287604849279",
+    "753693921990777",
+    "192132766109780"
+   ],
+   "latest": "2021-03-25",
+   "confidence": "high"
+  },
+  {
+   "what": "tram loop with lawn and round trees inside",
+   "use": "tram turning loop",
+   "lat": 55.819825,
+   "lon": 37.497997,
+   "x": -290,
+   "z": -263,
+   "position": "camera position, the object is within about 5-30 m",
+   "photos": [
+    "487643939160880",
+    "390695842338349",
+    "219749896632507"
+   ],
+   "latest": "2020-09-27",
+   "confidence": "high"
+  },
+  {
+   "what": "tram stop with older shelter, asphalt platform",
+   "use": "public transport",
+   "lat": 55.818839,
+   "lon": 37.498807,
+   "x": -239,
+   "z": -153,
+   "position": "camera position, the object is within about 5-30 m",
+   "photos": [
+    "304783617953452"
+   ],
+   "latest": "2020-09-27",
+   "confidence": "high"
+  },
+  {
+   "what": "tram stop with newer glass shelter and blue stop sign",
+   "use": "public transport",
+   "lat": 55.817641,
+   "lon": 37.501869,
+   "x": -48,
+   "z": -20,
+   "position": "camera position, the object is within about 5-30 m",
+   "photos": [
+    "736043361756455"
+   ],
+   "latest": "2023-12-03",
+   "confidence": "high"
+  },
+  {
+   "what": "bus stop shelter, lamp, crossing sign",
+   "use": "public transport",
+   "lat": 55.815534,
+   "lon": 37.50023,
+   "x": -150,
+   "z": 215,
+   "position": "estimated in the photo",
+   "photos": [
+    "375466690972292"
+   ],
+   "latest": "2021-03-28",
+   "confidence": "medium"
+  },
+  {
+   "what": "metro entrance 6 pavilion",
+   "use": "metro entrance",
+   "lat": 55.81853,
+   "lon": 37.499111,
+   "x": -220,
+   "z": -118,
+   "position": "camera position, the object is within about 5-30 m",
+   "photos": [
+    "375081691714301"
+   ],
+   "latest": "2023-12-03",
+   "confidence": "high"
+  },
+  {
+   "what": "metro pavilions with curved white roofs, highway side",
+   "use": "metro entrance",
+   "lat": 55.819949,
+   "lon": 37.496911,
+   "x": -358,
+   "z": -276,
+   "position": "camera position, the object is within about 5-30 m",
+   "photos": [
+    "2258919270904612"
+   ],
+   "latest": "2020-01-28",
+   "confidence": "high"
+  },
+  {
+   "what": "boulevard with striped path, hedges, tall trees, shops at the side",
+   "use": "walking, resting",
+   "lat": 55.817481,
+   "lon": 37.496815,
+   "x": -364,
+   "z": -2,
+   "position": "camera position, the object is within about 5-30 m",
+   "photos": [
+    "145738584237626",
+    "2701397426749317",
+    "1448019802206481"
+   ],
+   "latest": "2020-09-15",
+   "confidence": "high"
+  },
+  {
+   "what": "park fence with white pillars, dirt path and lawn outside",
+   "use": "park edge",
+   "lat": 55.818716,
+   "lon": 37.501589,
+   "x": -65,
+   "z": -139,
+   "position": "camera position, the object is within about 5-30 m",
+   "photos": [
+    "382394576228413"
+   ],
+   "latest": "2018-05-08",
+   "confidence": "high"
+  },
+  {
+   "what": "park fence beside the tram line",
+   "use": "park edge",
+   "lat": 55.818715,
+   "lon": 37.498893,
+   "x": -234,
+   "z": -139,
+   "position": "camera position, the object is within about 5-30 m",
+   "photos": [
+    "343798917121396",
+    "176133457708612"
+   ],
+   "latest": "2020-09-27",
+   "confidence": "high"
+  },
+  {
+   "what": "monuments at the overpass",
+   "use": "monument",
+   "lat": 55.815598,
+   "lon": 37.500845,
+   "x": -112,
+   "z": 208,
+   "position": "camera position, the object is within about 5-30 m",
+   "photos": [
+    "311902037070067",
+    "265484541675141"
+   ],
+   "latest": "2021-01-26",
+   "confidence": "high"
+  },
+  {
+   "what": "overpass footway and patterned railing",
+   "use": "walking over the railway",
+   "lat": 55.815165,
+   "lon": 37.501181,
+   "x": -91,
+   "z": 256,
+   "position": "camera position, the object is within about 5-30 m",
+   "photos": [
+    "764562140895956",
+    "1820322598149456"
+   ],
+   "latest": "2021-06-18",
+   "confidence": "high"
+  },
+  {
+   "what": "slope with stairs beside the overpass",
+   "use": "way down from the overpass",
+   "lat": 55.815599,
+   "lon": 37.504361,
+   "x": 108,
+   "z": 208,
+   "position": "camera position, the object is within about 5-30 m",
+   "photos": [
+    "234483818539290"
+   ],
+   "latest": "2021-04-30",
+   "confidence": "medium"
+  },
+  {
+   "what": "advertising column and billboard on the lawn strip in front of the long house",
+   "use": "advertising",
+   "lat": 55.816589,
+   "lon": 37.500022,
+   "x": -163,
+   "z": 98,
+   "position": "camera position, the object is within about 5-30 m",
+   "photos": [
+    "1807465222789304",
+    "1431668720519270"
+   ],
+   "latest": "2020-09-27",
+   "confidence": "high"
+  },
+  {
+   "what": "service road and parking in front of the shops, separated from the highway by a lawn strip",
+   "use": "parking, shop access",
+   "lat": 55.816589,
+   "lon": 37.500022,
+   "x": -163,
+   "z": 98,
+   "position": "camera position, the object is within about 5-30 m",
+   "photos": [
+    "1807465222789304"
+   ],
+   "latest": "2020-09-27",
+   "confidence": "high"
+  },
+  {
+   "what": "grass slope with firs beside the side road",
+   "use": "green strip",
+   "lat": 55.815739,
+   "lon": 37.499803,
+   "x": -177,
+   "z": 192,
+   "position": "camera position, the object is within about 5-30 m",
+   "photos": [
+    "990783741723066"
+   ],
+   "latest": "2021-04-14",
+   "confidence": "high"
+  },
+  {
+   "what": "dark stone stele",
+   "use": "memorial or sign, text not read",
+   "lat": 55.817702,
+   "lon": 37.499238,
+   "x": -212,
+   "z": -26,
+   "position": "camera position, the object is within about 5-30 m",
+   "photos": [
+    "1127220347779268"
+   ],
+   "latest": "2020-09-27",
+   "confidence": "medium"
+  },
+  {
+   "what": "yard with trees on bare soil, painted curbs, cars along the walls",
+   "use": "parking, walking",
+   "lat": 55.816023,
+   "lon": 37.50705,
+   "x": 277,
+   "z": 161,
+   "position": "camera position, the object is within about 5-30 m",
+   "photos": [
+    "961725664674526",
+    "363804551909949"
+   ],
+   "latest": "2021-04-19",
+   "confidence": "high"
+  },
+  {
+   "what": "brick waste shelter with skip",
+   "use": "waste collection",
+   "lat": 55.818117,
+   "lon": 37.508118,
+   "x": 343,
+   "z": -73,
+   "position": "camera position, the object is within about 5-30 m",
+   "photos": [
+    "763761264340521"
+   ],
+   "latest": "2021-05-04",
+   "confidence": "high"
+  },
+  {
+   "what": "garages in the yard",
+   "use": "car storage",
+   "lat": 55.817263,
+   "lon": 37.505923,
+   "x": 206,
+   "z": 23,
+   "position": "camera position, the object is within about 5-30 m",
+   "photos": [
+    "4564085236948654",
+    "982860659175454"
+   ],
+   "latest": "2021-02-24",
+   "confidence": "high"
+  },
+  {
+   "what": "school or kindergarten ground: black bar fence, yellow and green wooden building part or fence",
+   "use": "children, school",
+   "lat": 55.818444,
+   "lon": 37.50564,
+   "x": 188,
+   "z": -109,
+   "position": "camera position, the object is within about 5-30 m",
+   "photos": [
+    "1172047213218367",
+    "306019104449943"
+   ],
+   "latest": "2020-11-21",
+   "confidence": "medium"
+  },
+  {
+   "what": "playground opposite Ленинградское 8 к1",
+   "use": "play",
+   "lat": 55.816735,
+   "lon": 37.503193,
+   "x": 35,
+   "z": 81,
+   "position": "camera position, the object is within about 5-30 m",
+   "photos": [
+    "261750362107198"
+   ],
+   "latest": "2021-04-11",
+   "confidence": "medium",
+   "note": "Only seen at the edge of the photo, equipment not clear"
+  },
+  {
+   "what": "yard entrance with red door, pinkish rails, crossing, parked cars",
+   "use": "housing entrance",
+   "lat": 55.818019,
+   "lon": 37.497114,
+   "x": -345,
+   "z": -62,
+   "position": "camera position, the object is within about 5-30 m",
+   "photos": [
+    "962427324527825",
+    "912136206305317"
+   ],
+   "latest": "2016-07-27",
+   "confidence": "high"
+  },
+  {
+   "what": "new slab footpath, bare soil, white cable cabinet, bin, bus stop",
+   "use": "walking, public transport",
+   "lat": 55.820125,
+   "lon": 37.507147,
+   "x": 283,
+   "z": -296,
+   "position": "camera position, the object is within about 5-30 m",
+   "photos": [
+    "869612503769905"
+   ],
+   "latest": "2018-05-08",
+   "confidence": "high",
+   "note": "2018, planting has probably grown since"
+  },
+  {
+   "what": "street with bus stop sign, trees in the lawn, parked cars",
+   "use": "housing street",
+   "lat": 55.820487,
+   "lon": 37.508284,
+   "x": 354,
+   "z": -336,
+   "position": "camera position, the object is within about 5-30 m",
+   "photos": [
+    "1454921434873724"
+   ],
+   "latest": "2021-01-25",
+   "confidence": "high"
+  },
+  {
+   "what": "book shop front on the tram street, rails in the road, tiled pavement",
+   "use": "shopping",
+   "lat": 55.81832,
+   "lon": 37.501003,
+   "x": -102,
+   "z": -95,
+   "position": "camera position, the object is within about 5-30 m",
+   "photos": [
+    "166541125371048"
+   ],
+   "latest": "2017-08-12",
+   "confidence": "high"
+  },
+  {
+   "what": "gate lodge with stone pillars and iron gates between two houses",
+   "use": "yard entrance",
+   "lat": 55.817475,
+   "lon": 37.501695,
+   "x": -58,
+   "z": -1,
+   "position": "camera position, the object is within about 5-30 m",
+   "photos": [
+    "1514728492683597",
+    "256783099331384"
+   ],
+   "latest": "2023-12-03",
+   "confidence": "high"
+  },
+  {
+   "what": "industrial fence of green relief panels",
+   "use": "closed industrial area",
+   "lat": 55.815212,
+   "lon": 37.504863,
+   "x": 140,
+   "z": 251,
+   "position": "camera position, the object is within about 5-30 m",
+   "photos": [
+    "1123397204838555"
+   ],
+   "latest": "2020-03-08",
+   "confidence": "high"
+  },
+  {
+   "what": "white wall along Волкова",
+   "use": "closed area",
+   "lat": 55.815445,
+   "lon": 37.508577,
+   "x": 372,
+   "z": 225,
+   "position": "camera position, the object is within about 5-30 m",
+   "photos": [
+    "310357610663480"
+   ],
+   "latest": "2020-08-21",
+   "confidence": "high"
+  },
+  {
+   "what": "KFC and rebuilding site, patterned railing, small pavers",
+   "use": "food, walking",
+   "lat": 55.820275,
+   "lon": 37.498274,
+   "x": -272,
+   "z": -313,
+   "position": "camera position, the object is within about 5-30 m",
+   "photos": [
+    "2830590513921915",
+    "1023994788431949"
+   ],
+   "latest": "2020-09-27",
+   "confidence": "high",
+   "note": "Hoarding of 2020 is temporary"
+  },
+  {
+   "what": "new glass office buildings by the highway, just outside the north-west corner",
+   "use": "offices",
+   "lat": 55.819374,
+   "lon": 37.498595,
+   "x": -252,
+   "z": -212,
+   "position": "camera position, the object is within about 5-30 m",
+   "photos": [
+    "2567070303730619",
+    "1392252819458271",
+    "2090786318455871"
+   ],
+   "latest": "2026-07-19",
+   "confidence": "high",
+   "note": "2026 photos"
+  },
+  {
+   "what": "red and white concrete blocks with hoarding",
+   "use": "road works",
+   "lat": 55.820128,
+   "lon": 37.507845,
+   "x": 326,
+   "z": -296,
+   "position": "camera position, the object is within about 5-30 m",
+   "photos": [
+    "371499644545292"
+   ],
+   "latest": "2021-03-21",
+   "confidence": "high",
+   "note": "2020-2021 only, do not model"
+  }
+ ],
+ "outdated": [
+  "trolleybus wires over the highway: gone in 2026 photos",
+  "hoardings and concrete blocks of 2016-2021",
+  "tree wrap on the cinema, 2020",
+  "turquoise metro canopy, 2016-2017",
+  "shop signs: change every few years"
+ ],
+ "coverage": {
+  "method": "50 m grid of the area; a point counts as covered when a saved photo was taken within 35 m. Walls: 8 m or longer, a saved photo within 70 m faces it and no other building is in the way. Trees are not counted, so real visibility is lower.",
+  "gridPoints": 143,
+  "gridPointsWithoutPhoto": 20,
+  "walls": 183,
+  "wallsInView": 88,
+  "wallLengthM": 6046,
+  "wallLengthInViewM": 2675,
+  "areasWithoutPhotos": [
+   "the inside of the park in the north, about x -200 to 50, z -250 to -200: only seen from outside the fence",
+   "closed yards in the middle, about x 100 to 200, z -150 to 0",
+   "the yard side of buildings between the boulevard and 1-й Войковский, about x -300 to -250, z 50 to 150",
+   "the school ground near x 300, z 0 and x 250, z -200"
+  ],
+  "gridGaps": [
+   {
+    "x": -300,
+    "z": 50,
+    "lat": 55.817016,
+    "lon": 37.497832,
+    "nearestPhotoM": 45
+   },
+   {
+    "x": -250,
+    "z": 150,
+    "lat": 55.816118,
+    "lon": 37.498631,
+    "nearestPhotoM": 40
+   },
+   {
+    "x": -200,
+    "z": -250,
+    "lat": 55.819711,
+    "lon": 37.499431,
+    "nearestPhotoM": 39
+   },
+   {
+    "x": -150,
+    "z": -250,
+    "lat": 55.819711,
+    "lon": 37.50023,
+    "nearestPhotoM": 54
+   },
+   {
+    "x": -150,
+    "z": -200,
+    "lat": 55.819262,
+    "lon": 37.50023,
+    "nearestPhotoM": 37
+   },
+   {
+    "x": -100,
+    "z": -250,
+    "lat": 55.819711,
+    "lon": 37.50103,
+    "nearestPhotoM": 88
+   },
+   {
+    "x": -100,
+    "z": -200,
+    "lat": 55.819262,
+    "lon": 37.50103,
+    "nearestPhotoM": 59
+   },
+   {
+    "x": -100,
+    "z": 50,
+    "lat": 55.817016,
+    "lon": 37.50103,
+    "nearestPhotoM": 41
+   },
+   {
+    "x": -50,
+    "z": -250,
+    "lat": 55.819711,
+    "lon": 37.501829,
+    "nearestPhotoM": 94
+   },
+   {
+    "x": -50,
+    "z": -200,
+    "lat": 55.819262,
+    "lon": 37.501829,
+    "nearestPhotoM": 50
+   },
+   {
+    "x": 0,
+    "z": -250,
+    "lat": 55.819711,
+    "lon": 37.502629,
+    "nearestPhotoM": 73
+   },
+   {
+    "x": 0,
+    "z": -200,
+    "lat": 55.819262,
+    "lon": 37.502629,
+    "nearestPhotoM": 37
+   },
+   {
+    "x": 50,
+    "z": -250,
+    "lat": 55.819711,
+    "lon": 37.503428,
+    "nearestPhotoM": 42
+   },
+   {
+    "x": 50,
+    "z": -100,
+    "lat": 55.818364,
+    "lon": 37.503428,
+    "nearestPhotoM": 43
+   },
+   {
+    "x": 100,
+    "z": 0,
+    "lat": 55.817465,
+    "lon": 37.504227,
+    "nearestPhotoM": 39
+   },
+   {
+    "x": 150,
+    "z": -150,
+    "lat": 55.818813,
+    "lon": 37.505027,
+    "nearestPhotoM": 42
+   },
+   {
+    "x": 150,
+    "z": 0,
+    "lat": 55.817465,
+    "lon": 37.505027,
+    "nearestPhotoM": 56
+   },
+   {
+    "x": 200,
+    "z": -50,
+    "lat": 55.817915,
+    "lon": 37.505826,
+    "nearestPhotoM": 46
+   },
+   {
+    "x": 250,
+    "z": -200,
+    "lat": 55.819262,
+    "lon": 37.506626,
+    "nearestPhotoM": 41
+   },
+   {
+    "x": 300,
+    "z": 0,
+    "lat": 55.817465,
+    "lon": 37.507425,
+    "nearestPhotoM": 52
+   }
+  ],
+  "useMapsFor": "paths, benches and play equipment inside the park and closed yards; yard walls of 38749500, 38749501, 7173367, 1190127791, 38749540, 36814764",
+  "notSeenClearly": [
+   "playground equipment",
+   "flower beds",
+   "bike stands",
+   "park paths and park lamps",
+   "roofs from above"
+  ]
+ }
+}

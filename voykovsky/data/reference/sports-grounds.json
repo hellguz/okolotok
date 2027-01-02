@@ -1,0 +1,13 @@
+{
+  "about": "Sports grounds that get a surface of their own; scripts/bake-area.py takes the outline of each from the map. The map says where they are and, for two courts, that they are of tartan. No photo shows any of them from inside, so every colour, all lines and the lawn within the track are guesses. The other pitches (142657938, 980651925, 488482935, 980651243, gorodki 161024687, skate ground 817035412) stay bare ground because nothing tells what covers them.",
+  "grounds": [
+    { "osm": 1092721254, "kind": "track", "colour": "#8a4437", "about": "Tagged athletics; the inner pitches leave a strip of 3.8 m, room for three lanes" },
+    { "osm": 510837537, "kind": "volleyball", "colour": "#3f6b4c", "about": "Inside the track, kind of game unknown" },
+    { "osm": 1092721255, "kind": "plain", "colour": "#3f6b4c", "about": "Inside the track, kind of game unknown" },
+    { "osm": 1092721256, "kind": "plain", "colour": "#3f6b4c", "about": "Inside the track, kind of game unknown" },
+    { "osm": 838519888, "kind": "basketball", "colour": "#8a4437", "about": "Tagged basketball, tartan" },
+    { "osm": 144225397, "kind": "basketball", "colour": "#3f6b4c", "about": "Tagged multi sport, tartan" },
+    { "osm": 451113091, "kind": "basketball", "colour": "#3f6b4c", "about": "Tagged basketball; surface guessed" },
+    { "osm": 162176129, "kind": "basketball", "colour": "#8a4437", "about": "Tagged basketball; surface guessed" }
+  ]
+}

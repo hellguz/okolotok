@@ -1,0 +1,21 @@
+{
+  "zebra": { "length": 4.0, "bar": 0.5, "gap": 0.5, "yellowBetween": true },
+  "middleLine": { "dash": 3, "gap": 3, "width": 0.12, "doubleFrom": 4 },
+  "laneLine": { "dash": 2, "gap": 6, "width": 0.12 },
+  "stopLine": 0.4,
+  "unmarkedKinds": ["service", "residential", "living_street", "track"],
+  "crossingSigns": true,
+  "tactilePlates": true,
+  "pavingTones": { "about": "small concrete tiles, large concrete slabs, gravel of yards", "slabs": 0, "pavers": 128, "redPavers": 190, "setts": 0 },
+  "surfacesOf": { "road": { "gravel": "redPavers", "fine_gravel": "redPavers", "compacted": "redPavers", "pebblestone": "redPavers", "unpaved": "redPavers", "concrete:plates": "pavers" }, "parking": { "gravel": "redPavers", "fine_gravel": "redPavers", "compacted": "redPavers", "unpaved": "redPavers" }, "path": { "concrete:plates": "pavers" } },
+  "defaultLevels": { "kindergarten": 2, "school": 3, "apartments": 5, "house": 1, "detached": 1, "garage": 1, "garages": 1, "retail": 1, "train_station": 1, "yes": 1 },
+  "storey": { "stalinist": 3.3, "public": 3.4, "small": 3.0, "brick": 3.0, "panel": 3.0 },
+  "roofs": { "pitchedUpTo": 2, "pitched": ["house", "detached", "yes", "residential", "semidetached_house", "farm", "shed", "barn", "church", "train_station"], "smallest": 14, "pitchedLargest": 420, "shape": "gabled", "pitch": { "gabled": 30, "hipped": 24, "mansard": 65, "skillion": 10 }, "skin": "waveSheet", "flatSkin": null,
+    "colours": ["#8d8f8b", "#7a2f2a", "#2f5a40", "#8d8f8b", "#4c3426", "#6d7478"], "flatColour": "#77797a" },
+  "walls": { "stalinist": ["#cfbfa3"], "panel": ["#c9c6bc", "#c4c2ba"], "brick": ["#c9c5ba", "#c7b79c", "#9a6a52"], "small": ["#8a6a3c", "#4f7d86", "#5d7a4a", "#c9c5ba", "#96583f", "#d9d2bd"], "public": ["#cdbf9f", "#d8cfb6"] },
+  "wallsByKind": { "garages": ["#a39a8c", "#9a6a52", "#a8a49a"], "garage": ["#a39a8c", "#9a6a52"], "retail": ["#d9d2bd", "#c9c5ba", "#cdbf9f", "#b9bcbc"], "kiosk": ["#b9bcbc", "#d9d2bd"], "warehouse": ["#a8a49a", "#8b8f90"], "industrial": ["#a8a49a", "#c9c5ba"] },
+  "trims": ["#ddd6c6"],
+  "wallSkins": { "small": null },
+  "guessedTrees": { "gardens": 0.0035, "woods": 0.022, "kinds": { "birch": 4, "linden": 2, "maple": 2, "ash": 1, "boxelder": 2, "poplar": 1, "spruce": 1.4, "bird-cherry": 1 } },
+  "shopWords": { "convenience": "Продукты", "pharmacy": "Аптека", "florist": "Цветы", "fast_food": "Кафе", "beauty": "Салон красоты", "bank": "Банк", "outpost": "Пункт выдачи", "clothes": "Одежда", "hairdresser": "Парикмахерская", "pawnbroker": "Ломбард", "butcher": "Мясо", "alcohol": "Вина", "supermarket": "Супермаркет", "cafe": "Кафе", "bakery": "Пекарня", "mobile_phone": "Связь", "furniture": "Мебель", "tobacco": "Табак", "seafood": "Рыба", "optician": "Оптика", "shoes": "Обувь", "newsagent": "Печать", "gift": "Подарки", "toys": "Игрушки", "hardware": "Хозтовары", "greengrocer": "Овощи Фрукты", "doityourself": "Стройматериалы", "car_parts": "Автозапчасти", "confectionery": "Кондитерская", "restaurant": "Ресторан", "books": "Книги", "pet": "Зоотовары", "other": "Магазин" }
+}

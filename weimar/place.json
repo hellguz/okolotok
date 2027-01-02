@@ -1,0 +1,351 @@
+{
+  "skyline": "none",
+  "name": "weimar",
+  "title": "Weimar",
+  "language": "de",
+  "centre": {
+    "latitude": 50.97984,
+    "longitude": 11.32565
+  },
+  "half": {
+    "x": 210,
+    "z": 190
+  },
+  "time": {
+    "zone": 1,
+    "summerTime": true
+  },
+  "climate": "weimar",
+  "storage": "weimar ",
+  "displays": true,
+  "ground": {
+    "pattern": true,
+    "earth": "#332c27",
+    "streetTurn": 0,
+    "avenueTurn": 0,
+    "paving": [
+      "granite-slabs",
+      "setts-large",
+      "setts-rows",
+      "setts-arcs"
+    ]
+  },
+  "surfaces": [
+    "plainTile",
+    "clayTile",
+    "slate",
+    "limePlaster",
+    "sandstone",
+    "smoothStone",
+    "travertine",
+    "timber",
+    "redBrick"
+  ],
+  "surfaceContrast": {
+    "plainTile": 0.5,
+    "clayTile": 0.55
+  },
+  "start": {
+    "place": {
+      "name": "Theaterplatz",
+      "from": [
+        24,
+        -4
+      ],
+      "to": [
+        -17,
+        6
+      ],
+      "up": 0
+    },
+    "scene": "golden-autumn",
+    "view": 1
+  },
+  "views": [
+    {
+      "name": "Theaterplatz",
+      "from": [
+        24,
+        -4
+      ],
+      "to": [
+        -17,
+        6
+      ],
+      "up": 0
+    },
+    {
+      "name": "Schillerstraße",
+      "from": [
+        77,
+        26
+      ],
+      "to": [
+        110,
+        86
+      ],
+      "up": 0
+    },
+    {
+      "name": "Wielandstraße",
+      "from": [
+        3,
+        -34
+      ],
+      "to": [
+        -15,
+        -105
+      ],
+      "up": 0
+    },
+    {
+      "name": "Zeughof",
+      "from": [
+        80.2,
+        -25.3
+      ],
+      "to": [
+        122,
+        -43
+      ],
+      "up": 0
+    },
+    {
+      "name": "Marktstraße",
+      "from": [
+        200,
+        1
+      ],
+      "to": [
+        145,
+        -6
+      ],
+      "up": 0
+    },
+    {
+      "name": "Aus der Luft",
+      "from": [
+        150,
+        230
+      ],
+      "to": [
+        0,
+        0
+      ],
+      "up": 120
+    }
+  ],
+  "traffic": {
+    "cars": true,
+    "trams": false,
+    "people": true,
+    "drivesOn": "right"
+  },
+  "local": {
+    "plates": {
+      "style": "german",
+      "codes": [
+        "WE",
+        "AP",
+        "EF",
+        "J"
+      ]
+    },
+    "cars": {
+      "standIns": {
+        "hatchback": {
+          "hatchback": 0.55,
+          "compact-hatch": 0.45
+        },
+        "sedan": {
+          "estate": 0.4,
+          "small-estate": 0.35,
+          "sedan": 0.25
+        },
+        "estate": {
+          "estate": 0.6,
+          "small-estate": 0.4
+        },
+        "van": {
+          "van": 0.55,
+          "delivery-van": 0.45
+        }
+      },
+      "taxis": {
+        "colour": "#d9d0b0",
+        "share": 0.04,
+        "bodies": [
+          "sedan",
+          "estate"
+        ]
+      }
+    },
+    "words": "german",
+    "speeds": [
+      30,
+      50
+    ],
+    "houseNumbers": "german",
+    "leafShift": [
+      -18,
+      -16,
+      18,
+      20
+    ],
+    "people": 0.8,
+    "standing": [
+      {
+        "kind": "group",
+        "at": [
+          3.6,
+          6.2
+        ],
+        "people": [
+          2,
+          4
+        ],
+        "note": "visitors before the monument, as in photo 464443381283857; place and number are guesses"
+      },
+      {
+        "kind": "group",
+        "at": [
+          7.4,
+          -1.8
+        ],
+        "people": [
+          2,
+          4
+        ],
+        "note": "guess"
+      },
+      {
+        "kind": "group",
+        "at": [
+          -5.6,
+          2.6
+        ],
+        "people": [
+          2,
+          3
+        ],
+        "note": "guess"
+      },
+      {
+        "kind": "group",
+        "at": [
+          24.6,
+          1.2
+        ],
+        "people": [
+          2,
+          4
+        ],
+        "note": "guess: beside the benches"
+      },
+      {
+        "kind": "group",
+        "at": [
+          17.5,
+          -14.2
+        ],
+        "people": [
+          2,
+          3
+        ],
+        "note": "guess: beside the benches"
+      },
+      {
+        "kind": "group",
+        "at": [
+          44.2,
+          12.4
+        ],
+        "people": [
+          2,
+          3
+        ],
+        "note": "guess: beside the benches"
+      },
+      {
+        "kind": "seated",
+        "at": [
+          30.88,
+          2.21
+        ],
+        "look": [
+          26.36,
+          4.22
+        ],
+        "people": [
+          1,
+          2
+        ],
+        "note": "guess: who sits here; the bench is in the data of the street"
+      },
+      {
+        "kind": "seated",
+        "at": [
+          26.86,
+          -6.51
+        ],
+        "look": [
+          22.34,
+          -4.5
+        ],
+        "people": [
+          1,
+          2
+        ],
+        "note": "guess: who sits here; the bench is in the data of the street"
+      },
+      {
+        "kind": "seated",
+        "at": [
+          20.42,
+          -21.31
+        ],
+        "look": [
+          15.9,
+          -19.3
+        ],
+        "people": [
+          0,
+          2
+        ],
+        "note": "guess: who sits here; the bench is in the data of the street"
+      },
+      {
+        "kind": "seated",
+        "at": [
+          47.17,
+          9.68
+        ],
+        "look": [
+          42.76,
+          11.92
+        ],
+        "people": [
+          0,
+          2
+        ],
+        "note": "guess: who sits here; the bench is in the data of the street"
+      },
+      {
+        "kind": "seated",
+        "at": [
+          -35.28,
+          39.3
+        ],
+        "look": [
+          -33.27,
+          43.82
+        ],
+        "people": [
+          0,
+          2
+        ],
+        "note": "guess: who sits here; the bench is in the data of the street"
+      }
+    ]
+  }
+}

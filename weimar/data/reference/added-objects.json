@@ -1,0 +1,3711 @@
+{
+ "about": "design is the 5th value of street.objects. Mapped benches are replaced by slat benches",
+ "ways": [
+  {
+   "id": 9000000001,
+   "about": "Southern third of OSM way 230346439, a house of its own on photos 502837737740000 and 326160988945767",
+   "points": [
+    [
+     -9.99,
+     -62.47
+    ],
+    [
+     -5.97,
+     -50.45
+    ],
+    [
+     -11.23,
+     -48.62
+    ],
+    [
+     -16.05,
+     -63.09
+    ],
+    [
+     -9.99,
+     -62.47
+    ]
+   ],
+   "tags": {
+    "building": "retail",
+    "addr:street": "Wielandstraße",
+    "addr:housenumber": "1",
+    "building:levels": "2",
+    "roof:shape": "mansard"
+   }
+  },
+  {
+   "id": 9000000002,
+   "about": "Raised middle of Schillerstraße 14, a storey higher than both sides on photo 907215926792203 and in the height model",
+   "points": [
+    [
+     126.52,
+     91.89
+    ],
+    [
+     118.92,
+     83.08
+    ],
+    [
+     128.75,
+     74.0
+    ],
+    [
+     135.56,
+     82.24
+    ],
+    [
+     127.07,
+     91.39
+    ],
+    [
+     126.52,
+     91.89
+    ]
+   ],
+   "tags": {
+    "building": "retail",
+    "addr:street": "Schillerstraße",
+    "addr:housenumber": "14",
+    "building:levels": "4",
+    "roof:shape": "gabled"
+   }
+  }
+ ],
+ "objects": [
+  {
+   "kind": "poets",
+   "x": 0,
+   "z": 0,
+   "heading": 66,
+   "source": "OpenStreetMap, monument kit",
+   "sure": "sure",
+   "note": "back to the theatre"
+  },
+  {
+   "kind": "bike-rack",
+   "x": 99.49,
+   "z": -8.45,
+   "heading": 158,
+   "design": 3,
+   "source": "OSM + capacity",
+   "sure": "sure"
+  },
+  {
+   "kind": "slat-bench",
+   "x": -100.91,
+   "z": 54.65,
+   "heading": 246,
+   "design": 1,
+   "source": "OSM",
+   "sure": "guess"
+  },
+  {
+   "kind": "slat-bench",
+   "x": -103.51,
+   "z": 50.15,
+   "heading": 246,
+   "design": 1,
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "slat-bench",
+   "x": 30.93,
+   "z": 2.19,
+   "heading": 246,
+   "design": 0,
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "slat-bench",
+   "x": 29.02,
+   "z": -1.89,
+   "heading": 246,
+   "design": 0,
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "slat-bench",
+   "x": 26.91,
+   "z": -6.53,
+   "heading": 246,
+   "design": 0,
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "slat-bench",
+   "x": 22.62,
+   "z": -16.88,
+   "heading": 246,
+   "design": 0,
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "slat-bench",
+   "x": 20.47,
+   "z": -21.33,
+   "heading": 246,
+   "design": 0,
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "slat-bench",
+   "x": 18.89,
+   "z": -25.98,
+   "heading": 246,
+   "design": 0,
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "slat-bench",
+   "x": 209.96,
+   "z": 120.56,
+   "heading": 191,
+   "design": 1,
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "slat-bench",
+   "x": 145.88,
+   "z": 119.79,
+   "heading": 12,
+   "design": 1,
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "slat-bench",
+   "x": 140.28,
+   "z": 106.97,
+   "heading": 196,
+   "design": 1,
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "slat-bench",
+   "x": 115.19,
+   "z": 80.74,
+   "heading": 241,
+   "design": 1,
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "slat-bench",
+   "x": 82.9,
+   "z": 48.99,
+   "heading": 57,
+   "design": 1,
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "bike-rack",
+   "x": -81.86,
+   "z": 60.18,
+   "heading": 157,
+   "design": 1,
+   "source": "OSM + capacity",
+   "sure": "sure"
+  },
+  {
+   "kind": "bike-rack",
+   "x": -74.95,
+   "z": 57.07,
+   "heading": 157,
+   "design": 2,
+   "source": "OSM + capacity",
+   "sure": "sure"
+  },
+  {
+   "kind": "bike-rack",
+   "x": -68.26,
+   "z": 54.07,
+   "heading": 157,
+   "design": 2,
+   "source": "OSM + capacity",
+   "sure": "sure"
+  },
+  {
+   "kind": "bike-rack",
+   "x": -61.4,
+   "z": 50.98,
+   "heading": 157,
+   "design": 1,
+   "source": "OSM + capacity",
+   "sure": "sure"
+  },
+  {
+   "kind": "bike-rack",
+   "x": -103.72,
+   "z": 45.42,
+   "heading": 246,
+   "design": 5,
+   "source": "OSM + capacity",
+   "sure": "sure"
+  },
+  {
+   "kind": "slat-bench",
+   "x": -42.47,
+   "z": 42.47,
+   "heading": 156,
+   "design": 1,
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "slat-bench",
+   "x": -35.3,
+   "z": 39.25,
+   "heading": 156,
+   "design": 1,
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "slat-bench",
+   "x": -28.53,
+   "z": 36.21,
+   "heading": 176,
+   "design": 1,
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "bike-rack",
+   "x": -111.57,
+   "z": 36.35,
+   "heading": 246,
+   "design": 6,
+   "source": "OSM + capacity",
+   "sure": "sure"
+  },
+  {
+   "kind": "bike-rack",
+   "x": -112.91,
+   "z": 33.34,
+   "heading": 246,
+   "design": 6,
+   "source": "OSM + capacity",
+   "sure": "sure"
+  },
+  {
+   "kind": "slat-bench",
+   "x": -153.22,
+   "z": 154.12,
+   "heading": 291,
+   "design": 1,
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "slat-bench",
+   "x": -151.43,
+   "z": 149.34,
+   "heading": 291,
+   "design": 1,
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "slat-bench",
+   "x": -146.34,
+   "z": 135.75,
+   "heading": 291,
+   "design": 1,
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "slat-bench",
+   "x": -144.6,
+   "z": 131.09,
+   "heading": 291,
+   "design": 1,
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "bike-rack",
+   "x": 111.49,
+   "z": 95.38,
+   "heading": 61,
+   "design": 2,
+   "source": "OSM + capacity",
+   "sure": "sure"
+  },
+  {
+   "kind": "bike-rack",
+   "x": 5.32,
+   "z": -43.35,
+   "heading": 252,
+   "design": 1,
+   "source": "OSM + capacity",
+   "sure": "sure"
+  },
+  {
+   "kind": "bike-rack",
+   "x": -7.85,
+   "z": -64.04,
+   "heading": 74,
+   "design": 3,
+   "source": "OSM + capacity",
+   "sure": "sure"
+  },
+  {
+   "kind": "bike-rack",
+   "x": -6.55,
+   "z": -81.44,
+   "heading": 252,
+   "design": 3,
+   "source": "OSM + capacity",
+   "sure": "sure"
+  },
+  {
+   "kind": "slat-bench",
+   "x": -166.77,
+   "z": 60.8,
+   "heading": 359,
+   "design": 0,
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "slat-bench",
+   "x": -201.72,
+   "z": 67.64,
+   "heading": 183,
+   "design": 0,
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "slat-bench",
+   "x": -199.11,
+   "z": 68.19,
+   "heading": 166,
+   "design": 0,
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "bike-rack",
+   "x": 121.97,
+   "z": -22.77,
+   "heading": 158,
+   "design": 5,
+   "source": "OSM + capacity",
+   "sure": "sure"
+  },
+  {
+   "kind": "bike-rack",
+   "x": 118.91,
+   "z": -21.53,
+   "heading": 158,
+   "design": 3,
+   "source": "OSM + capacity",
+   "sure": "sure"
+  },
+  {
+   "kind": "bike-rack",
+   "x": -171.52,
+   "z": 70.54,
+   "heading": 315,
+   "design": 3,
+   "source": "OSM + capacity",
+   "sure": "sure"
+  },
+  {
+   "kind": "bike-rack",
+   "x": -131.64,
+   "z": 28.78,
+   "heading": 132,
+   "design": 5,
+   "source": "OSM + capacity",
+   "sure": "sure"
+  },
+  {
+   "kind": "bike-rack",
+   "x": -131.01,
+   "z": 41.04,
+   "heading": 246,
+   "design": 5,
+   "source": "OSM + capacity",
+   "sure": "sure"
+  },
+  {
+   "kind": "bike-rack",
+   "x": -108.23,
+   "z": 56.74,
+   "heading": 246,
+   "design": 5,
+   "source": "OSM + capacity",
+   "sure": "sure"
+  },
+  {
+   "kind": "bike-rack",
+   "x": -109.57,
+   "z": 53.73,
+   "heading": 246,
+   "design": 4,
+   "source": "OSM + capacity",
+   "sure": "sure"
+  },
+  {
+   "kind": "bike-rack",
+   "x": -68.83,
+   "z": 64.27,
+   "heading": 266,
+   "design": 2,
+   "source": "OSM + capacity",
+   "sure": "sure"
+  },
+  {
+   "kind": "bike-rack",
+   "x": -144.68,
+   "z": 163.03,
+   "heading": 291,
+   "design": 5,
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "bike-rack",
+   "x": -139.03,
+   "z": 148.39,
+   "heading": 291,
+   "design": 4,
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "slat-bench",
+   "x": 49.33,
+   "z": 14.23,
+   "heading": 243,
+   "design": 1,
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "bike-rack",
+   "x": 156.5,
+   "z": 122.01,
+   "heading": 12,
+   "design": 3,
+   "source": "OSM + capacity",
+   "sure": "sure"
+  },
+  {
+   "kind": "slat-bench",
+   "x": 196.12,
+   "z": 117.67,
+   "heading": 191,
+   "design": 1,
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "slat-bench",
+   "x": 160.75,
+   "z": 122.59,
+   "heading": 12,
+   "design": 1,
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "slat-bench",
+   "x": 47.22,
+   "z": 9.65,
+   "heading": 243,
+   "design": 1,
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "bike-rack",
+   "x": 20.58,
+   "z": -36.21,
+   "heading": 162,
+   "design": 5,
+   "source": "OSM + capacity",
+   "sure": "sure"
+  },
+  {
+   "kind": "bike-rack",
+   "x": 17.44,
+   "z": -35.19,
+   "heading": 162,
+   "design": 4,
+   "source": "OSM + capacity",
+   "sure": "sure"
+  },
+  {
+   "kind": "slat-bench",
+   "x": 180.5,
+   "z": 114.79,
+   "heading": 191,
+   "design": 1,
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "slat-bench",
+   "x": 55.89,
+   "z": 26.87,
+   "heading": 243,
+   "design": 1,
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "slat-bench",
+   "x": 122.6,
+   "z": 94.79,
+   "heading": 229,
+   "design": 1,
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "bike-rack",
+   "x": 103.47,
+   "z": 83.53,
+   "heading": 59,
+   "design": 4,
+   "source": "OSM + capacity",
+   "sure": "sure"
+  },
+  {
+   "kind": "slat-bench",
+   "x": 129.62,
+   "z": 100.47,
+   "heading": 215,
+   "design": 1,
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "bike-rack",
+   "x": 95.05,
+   "z": 46.14,
+   "heading": 241,
+   "design": 3,
+   "source": "OSM + capacity",
+   "sure": "sure"
+  },
+  {
+   "kind": "slat-bench",
+   "x": 51.28,
+   "z": 18.71,
+   "heading": 243,
+   "design": 1,
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "bike-rack",
+   "x": 185.83,
+   "z": 127.51,
+   "heading": 12,
+   "design": 2,
+   "source": "OSM + capacity",
+   "sure": "sure"
+  },
+  {
+   "kind": "bike-rack",
+   "x": 166.55,
+   "z": 102.81,
+   "heading": 282,
+   "design": 1,
+   "source": "OSM + capacity",
+   "sure": "sure"
+  },
+  {
+   "kind": "slat-bench",
+   "x": 89.85,
+   "z": 37.09,
+   "heading": 242,
+   "design": 1,
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "slat-bench",
+   "x": 179.41,
+   "z": 126.48,
+   "heading": 12,
+   "design": 1,
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "slat-bench",
+   "x": 175.69,
+   "z": 125.59,
+   "heading": 12,
+   "design": 1,
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "slat-bench",
+   "x": 53.24,
+   "z": 22.82,
+   "heading": 243,
+   "design": 1,
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "slat-bench",
+   "x": 44.83,
+   "z": 5.31,
+   "heading": 254,
+   "design": 1,
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "bike-rack",
+   "x": -10.43,
+   "z": -93.73,
+   "heading": 252,
+   "design": 2,
+   "source": "OSM + capacity",
+   "sure": "sure"
+  },
+  {
+   "kind": "slat-bench",
+   "x": -168.69,
+   "z": 61.85,
+   "heading": 351,
+   "design": 0,
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "bike-rack",
+   "x": -175.87,
+   "z": 12.76,
+   "heading": 116,
+   "design": 4,
+   "source": "OSM + capacity",
+   "sure": "sure"
+  },
+  {
+   "kind": "bike-rack",
+   "x": -170.08,
+   "z": 65.11,
+   "heading": 341,
+   "design": 2,
+   "source": "OSM + capacity",
+   "sure": "sure"
+  },
+  {
+   "kind": "slat-bench",
+   "x": -119.36,
+   "z": 41.29,
+   "heading": 246,
+   "design": 1,
+   "source": "OSM",
+   "sure": "guess"
+  },
+  {
+   "kind": "bike-rack",
+   "x": -156.69,
+   "z": -10.8,
+   "heading": 292,
+   "design": 2,
+   "source": "OSM + capacity",
+   "sure": "sure"
+  },
+  {
+   "kind": "slat-bench",
+   "x": -153.52,
+   "z": -19.53,
+   "heading": 292,
+   "design": 1,
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "bike-rack",
+   "x": -154.72,
+   "z": 18.3,
+   "heading": 222,
+   "design": 3,
+   "source": "OSM + capacity",
+   "sure": "sure"
+  },
+  {
+   "kind": "slat-bench",
+   "x": -111.69,
+   "z": 48.11,
+   "heading": 209,
+   "design": 1,
+   "source": "OSM",
+   "sure": "guess"
+  },
+  {
+   "kind": "bike-rack",
+   "x": -76.12,
+   "z": 67.55,
+   "heading": 157,
+   "design": 5,
+   "source": "OSM + capacity",
+   "sure": "sure"
+  },
+  {
+   "kind": "bike-rack",
+   "x": -63.79,
+   "z": 68.06,
+   "heading": 245,
+   "design": 2,
+   "source": "OSM + capacity",
+   "sure": "sure"
+  },
+  {
+   "kind": "bike-rack",
+   "x": -114.83,
+   "z": 51.6,
+   "heading": 214,
+   "design": 1,
+   "source": "OSM + capacity",
+   "sure": "sure"
+  },
+  {
+   "kind": "slat-bench",
+   "x": -115.2,
+   "z": 34.26,
+   "heading": 246,
+   "design": 1,
+   "source": "OSM",
+   "sure": "guess"
+  },
+  {
+   "kind": "slat-bench",
+   "x": -116.39,
+   "z": 29.87,
+   "heading": 276,
+   "design": 1,
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "slat-bench",
+   "x": -120.21,
+   "z": 22.19,
+   "heading": 246,
+   "design": 1,
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "slat-bench",
+   "x": -74.15,
+   "z": 72.01,
+   "heading": 248,
+   "design": 1,
+   "source": "OSM",
+   "sure": "guess"
+  },
+  {
+   "kind": "slat-bench",
+   "x": -125.51,
+   "z": 32.23,
+   "heading": 262,
+   "design": 1,
+   "source": "OSM",
+   "sure": "guess"
+  },
+  {
+   "kind": "slat-bench",
+   "x": -1.31,
+   "z": -185.69,
+   "heading": 283,
+   "design": 0,
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "slat-bench",
+   "x": -2.83,
+   "z": -180.22,
+   "heading": 283,
+   "design": 0,
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "slat-bench",
+   "x": -8.75,
+   "z": -175.85,
+   "heading": 77,
+   "design": 0,
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "slat-bench",
+   "x": -3.57,
+   "z": -177.2,
+   "heading": 283,
+   "design": 0,
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "slat-bench",
+   "x": -14.99,
+   "z": -177.57,
+   "heading": 58,
+   "design": 0,
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "slat-bench",
+   "x": -2.02,
+   "z": -182.93,
+   "heading": 283,
+   "design": 0,
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "bike-rack",
+   "x": -36.58,
+   "z": -112.67,
+   "heading": 333,
+   "design": 4,
+   "source": "OSM + capacity",
+   "sure": "sure"
+  },
+  {
+   "kind": "bike-rack",
+   "x": 208.75,
+   "z": -128.94,
+   "heading": 189,
+   "design": 2,
+   "source": "OSM + capacity",
+   "sure": "sure"
+  },
+  {
+   "kind": "bike-rack",
+   "x": 133.36,
+   "z": -159.26,
+   "heading": 78,
+   "design": 1,
+   "source": "OSM + capacity",
+   "sure": "sure"
+  },
+  {
+   "kind": "bike-rack",
+   "x": 180.15,
+   "z": -135.18,
+   "heading": 166,
+   "design": 1,
+   "source": "OSM + capacity",
+   "sure": "sure"
+  },
+  {
+   "kind": "bike-rack",
+   "x": 197.06,
+   "z": -130.79,
+   "heading": 189,
+   "design": 1,
+   "source": "OSM + capacity",
+   "sure": "sure"
+  },
+  {
+   "kind": "bike-rack",
+   "x": 136.02,
+   "z": -146.81,
+   "heading": 78,
+   "design": 3,
+   "source": "OSM + capacity",
+   "sure": "sure"
+  },
+  {
+   "kind": "bike-rack",
+   "x": -7.47,
+   "z": -100.95,
+   "heading": 343,
+   "design": 5,
+   "source": "OSM + capacity",
+   "sure": "sure"
+  },
+  {
+   "kind": "bike-rack",
+   "x": -4.31,
+   "z": -101.92,
+   "heading": 343,
+   "design": 5,
+   "source": "OSM + capacity",
+   "sure": "sure"
+  },
+  {
+   "kind": "slat-bench",
+   "x": -122.87,
+   "z": 176.67,
+   "heading": 200,
+   "design": 0,
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "bike-rack",
+   "x": -203.46,
+   "z": -77.7,
+   "heading": 165,
+   "design": 2,
+   "source": "OSM + capacity",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": 1.0,
+   "z": 29.5,
+   "heading": 0,
+   "design": 0,
+   "source": "street photos + orthophoto 20 cm",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": 4.0,
+   "z": 28.17,
+   "heading": 0,
+   "design": 0,
+   "source": "street photos + orthophoto 20 cm",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": 7.0,
+   "z": 26.83,
+   "heading": 0,
+   "design": 0,
+   "source": "street photos + orthophoto 20 cm",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": 10.0,
+   "z": 25.5,
+   "heading": 0,
+   "design": 0,
+   "source": "street photos + orthophoto 20 cm",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": 13.0,
+   "z": 24.17,
+   "heading": 0,
+   "design": 0,
+   "source": "street photos + orthophoto 20 cm",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": 16.0,
+   "z": 22.83,
+   "heading": 0,
+   "design": 0,
+   "source": "street photos + orthophoto 20 cm",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": 19.0,
+   "z": 21.5,
+   "heading": 0,
+   "design": 0,
+   "source": "street photos + orthophoto 20 cm",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": 2.3,
+   "z": 32.0,
+   "heading": 0,
+   "design": 0,
+   "source": "street photos + orthophoto 20 cm",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": 5.04,
+   "z": 30.8,
+   "heading": 0,
+   "design": 0,
+   "source": "street photos + orthophoto 20 cm",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": 7.78,
+   "z": 29.6,
+   "heading": 0,
+   "design": 0,
+   "source": "street photos + orthophoto 20 cm",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": 10.52,
+   "z": 28.4,
+   "heading": 0,
+   "design": 0,
+   "source": "street photos + orthophoto 20 cm",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": 13.26,
+   "z": 27.2,
+   "heading": 0,
+   "design": 0,
+   "source": "street photos + orthophoto 20 cm",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": 16.0,
+   "z": 26.0,
+   "heading": 0,
+   "design": 0,
+   "source": "street photos + orthophoto 20 cm",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": 22.0,
+   "z": 19.0,
+   "heading": 0,
+   "design": 3,
+   "source": "street photos + orthophoto 20 cm",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": 24.75,
+   "z": 18.0,
+   "heading": 0,
+   "design": 3,
+   "source": "street photos + orthophoto 20 cm",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": 27.5,
+   "z": 17.0,
+   "heading": 0,
+   "design": 3,
+   "source": "street photos + orthophoto 20 cm",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": 30.25,
+   "z": 16.0,
+   "heading": 0,
+   "design": 3,
+   "source": "street photos + orthophoto 20 cm",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": 33.0,
+   "z": 15.0,
+   "heading": 0,
+   "design": 3,
+   "source": "street photos + orthophoto 20 cm",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": 24.0,
+   "z": 22.0,
+   "heading": 0,
+   "design": 3,
+   "source": "street photos + orthophoto 20 cm",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": 27.0,
+   "z": 20.88,
+   "heading": 0,
+   "design": 3,
+   "source": "street photos + orthophoto 20 cm",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": 30.0,
+   "z": 19.75,
+   "heading": 0,
+   "design": 3,
+   "source": "street photos + orthophoto 20 cm",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": 33.0,
+   "z": 18.62,
+   "heading": 0,
+   "design": 3,
+   "source": "street photos + orthophoto 20 cm",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": 36.0,
+   "z": 17.5,
+   "heading": 0,
+   "design": 3,
+   "source": "street photos + orthophoto 20 cm",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": 32.5,
+   "z": 22.75,
+   "heading": 0,
+   "design": 3,
+   "source": "street photos + orthophoto 20 cm",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": 35.75,
+   "z": 21.62,
+   "heading": 0,
+   "design": 3,
+   "source": "street photos + orthophoto 20 cm",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": 39.0,
+   "z": 20.5,
+   "heading": 0,
+   "design": 3,
+   "source": "street photos + orthophoto 20 cm",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": 34.5,
+   "z": 26.0,
+   "heading": 0,
+   "design": 3,
+   "source": "street photos + orthophoto 20 cm",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": 37.25,
+   "z": 25.0,
+   "heading": 0,
+   "design": 3,
+   "source": "street photos + orthophoto 20 cm",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": 40.0,
+   "z": 24.0,
+   "heading": 0,
+   "design": 3,
+   "source": "street photos + orthophoto 20 cm",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": -15.5,
+   "z": -19.5,
+   "heading": 0,
+   "design": 11,
+   "source": "street photos + orthophoto 20 cm",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": -11.75,
+   "z": -21.15,
+   "heading": 0,
+   "design": 11,
+   "source": "street photos + orthophoto 20 cm",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": -8.0,
+   "z": -22.8,
+   "heading": 0,
+   "design": 11,
+   "source": "street photos + orthophoto 20 cm",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": 14.0,
+   "z": -121.5,
+   "heading": 0,
+   "design": 1,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": 20.0,
+   "z": -117.0,
+   "heading": 0,
+   "design": 1,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": 109.0,
+   "z": -139.0,
+   "heading": 0,
+   "design": 3,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": 1.5,
+   "z": -52.0,
+   "heading": 0,
+   "design": 2,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": 3.0,
+   "z": -49.0,
+   "heading": 0,
+   "design": 2,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": 4.5,
+   "z": -46.0,
+   "heading": 0,
+   "design": 2,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": 141.0,
+   "z": 101.0,
+   "heading": 0,
+   "design": 0,
+   "source": "street photos",
+   "sure": "guess"
+  },
+  {
+   "kind": "cafe-table",
+   "x": 58.0,
+   "z": 35.0,
+   "heading": 0,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": 60.67,
+   "z": 33.67,
+   "heading": 0,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": 63.33,
+   "z": 32.33,
+   "heading": 0,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": 66.0,
+   "z": 31.0,
+   "heading": 0,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": 143.0,
+   "z": 4.0,
+   "heading": 0,
+   "design": 11,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": 126.0,
+   "z": -19.5,
+   "heading": 0,
+   "design": 11,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": 129.0,
+   "z": -18.25,
+   "heading": 0,
+   "design": 11,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": -49.67,
+   "z": -153.33,
+   "heading": 0,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": -49.33,
+   "z": -148.67,
+   "heading": 0,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": -49.0,
+   "z": -144.0,
+   "heading": 0,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": -18.0,
+   "z": 41.0,
+   "heading": 0,
+   "design": 4,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "cafe-table",
+   "x": -13.0,
+   "z": 38.5,
+   "heading": 0,
+   "design": 4,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "planter",
+   "x": -46.34,
+   "z": -175.81,
+   "heading": 90,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "planter",
+   "x": -46.96,
+   "z": -172.67,
+   "heading": 90,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "planter",
+   "x": -46.9,
+   "z": -169.4,
+   "heading": 90,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "planter",
+   "x": -46.7,
+   "z": -166.1,
+   "heading": 90,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "planter",
+   "x": -46.5,
+   "z": -162.8,
+   "heading": 90,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "planter",
+   "x": -46.3,
+   "z": -159.5,
+   "heading": 90,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "planter",
+   "x": -46.1,
+   "z": -156.2,
+   "heading": 90,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "planter",
+   "x": -45.9,
+   "z": -152.9,
+   "heading": 90,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "planter",
+   "x": -45.7,
+   "z": -149.6,
+   "heading": 90,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "planter",
+   "x": -45.5,
+   "z": -146.3,
+   "heading": 90,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "planter",
+   "x": -45.3,
+   "z": -143.0,
+   "heading": 90,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "planter",
+   "x": -45.1,
+   "z": -139.7,
+   "heading": 90,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "planter",
+   "x": 60.3,
+   "z": 33.0,
+   "heading": 155,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "planter",
+   "x": 61.7,
+   "z": 32.3,
+   "heading": 155,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "planter",
+   "x": 63.1,
+   "z": 31.6,
+   "heading": 155,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "planter",
+   "x": 64.5,
+   "z": 30.9,
+   "heading": 155,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "planter",
+   "x": 65.9,
+   "z": 30.2,
+   "heading": 155,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "planter",
+   "x": 1.5,
+   "z": 21.6,
+   "heading": 156,
+   "design": 1,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "planter",
+   "x": 4.8,
+   "z": 20.15,
+   "heading": 156,
+   "design": 1,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "planter",
+   "x": 8.1,
+   "z": 18.7,
+   "heading": 156,
+   "design": 1,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "planter",
+   "x": 11.4,
+   "z": 17.25,
+   "heading": 156,
+   "design": 1,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "planter",
+   "x": 14.7,
+   "z": 15.8,
+   "heading": 156,
+   "design": 1,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "planter",
+   "x": 18.0,
+   "z": 14.35,
+   "heading": 156,
+   "design": 1,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "planter",
+   "x": 22.5,
+   "z": 15.8,
+   "heading": 156,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "planter",
+   "x": 26.7,
+   "z": 14.3,
+   "heading": 156,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "planter",
+   "x": 30.9,
+   "z": 12.8,
+   "heading": 156,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "planter",
+   "x": 35.1,
+   "z": 11.3,
+   "heading": 156,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "planter",
+   "x": -33,
+   "z": 46,
+   "heading": 336,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "planter",
+   "x": -29,
+   "z": 45,
+   "heading": 336,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "planter",
+   "x": 108.6,
+   "z": -137,
+   "heading": 20,
+   "design": 2,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "planter",
+   "x": 110.54,
+   "z": -142.92,
+   "heading": 20,
+   "design": 2,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "planter",
+   "x": 121.39,
+   "z": -138.78,
+   "heading": 20,
+   "design": 2,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "stone-fountain",
+   "x": 129.5,
+   "z": 117.6,
+   "heading": 0,
+   "design": 1,
+   "source": "OSM, basin form from street photos",
+   "sure": "guess"
+  },
+  {
+   "kind": "stone-fountain",
+   "x": 108.7,
+   "z": -132.5,
+   "heading": 0,
+   "design": 1,
+   "source": "OSM, basin form from street photos",
+   "sure": "guess"
+  },
+  {
+   "kind": "stone-fountain",
+   "x": -117.7,
+   "z": 25.9,
+   "heading": 0,
+   "design": 0,
+   "source": "OSM",
+   "sure": "guess"
+  },
+  {
+   "kind": "stone-fountain",
+   "x": 140.3,
+   "z": -68.6,
+   "heading": 0,
+   "design": 1,
+   "source": "OSM, basin form from street photos",
+   "sure": "guess"
+  },
+  {
+   "kind": "stone-fountain",
+   "x": -1.9,
+   "z": -122.5,
+   "heading": 0,
+   "design": 0,
+   "source": "OSM",
+   "sure": "guess"
+  },
+  {
+   "kind": "iron-bollard",
+   "x": 142.9,
+   "z": -68.6,
+   "heading": 0,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "iron-bollard",
+   "x": 142.14,
+   "z": -66.76,
+   "heading": 0,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "iron-bollard",
+   "x": 140.3,
+   "z": -66.0,
+   "heading": 0,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "iron-bollard",
+   "x": 138.46,
+   "z": -66.76,
+   "heading": 0,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "iron-bollard",
+   "x": 137.7,
+   "z": -68.6,
+   "heading": 0,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "iron-bollard",
+   "x": 138.46,
+   "z": -70.44,
+   "heading": 0,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "iron-bollard",
+   "x": 140.3,
+   "z": -71.2,
+   "heading": 0,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "iron-bollard",
+   "x": 142.14,
+   "z": -70.44,
+   "heading": 0,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "iron-bollard",
+   "x": -96.11,
+   "z": -25.32,
+   "heading": 0,
+   "design": 2,
+   "source": "street photos, every 3 to 4 m",
+   "sure": "sure"
+  },
+  {
+   "kind": "iron-bollard",
+   "x": -94.01,
+   "z": -28.24,
+   "heading": 0,
+   "design": 2,
+   "source": "street photos, every 3 to 4 m",
+   "sure": "sure"
+  },
+  {
+   "kind": "iron-bollard",
+   "x": -91.91,
+   "z": -31.17,
+   "heading": 0,
+   "design": 2,
+   "source": "street photos, every 3 to 4 m",
+   "sure": "sure"
+  },
+  {
+   "kind": "iron-bollard",
+   "x": -89.81,
+   "z": -34.1,
+   "heading": 0,
+   "design": 2,
+   "source": "street photos, every 3 to 4 m",
+   "sure": "sure"
+  },
+  {
+   "kind": "iron-bollard",
+   "x": -87.72,
+   "z": -37.02,
+   "heading": 0,
+   "design": 2,
+   "source": "street photos, every 3 to 4 m",
+   "sure": "sure"
+  },
+  {
+   "kind": "iron-bollard",
+   "x": -85.62,
+   "z": -39.95,
+   "heading": 0,
+   "design": 2,
+   "source": "street photos, every 3 to 4 m",
+   "sure": "sure"
+  },
+  {
+   "kind": "iron-bollard",
+   "x": -83.52,
+   "z": -42.87,
+   "heading": 0,
+   "design": 2,
+   "source": "street photos, every 3 to 4 m",
+   "sure": "sure"
+  },
+  {
+   "kind": "iron-bollard",
+   "x": -81.42,
+   "z": -45.8,
+   "heading": 0,
+   "design": 2,
+   "source": "street photos, every 3 to 4 m",
+   "sure": "sure"
+  },
+  {
+   "kind": "iron-bollard",
+   "x": -79.33,
+   "z": -48.73,
+   "heading": 0,
+   "design": 2,
+   "source": "street photos, every 3 to 4 m",
+   "sure": "sure"
+  },
+  {
+   "kind": "iron-bollard",
+   "x": -77.23,
+   "z": -51.65,
+   "heading": 0,
+   "design": 2,
+   "source": "street photos, every 3 to 4 m",
+   "sure": "sure"
+  },
+  {
+   "kind": "iron-bollard",
+   "x": -75.13,
+   "z": -54.58,
+   "heading": 0,
+   "design": 2,
+   "source": "street photos, every 3 to 4 m",
+   "sure": "sure"
+  },
+  {
+   "kind": "iron-bollard",
+   "x": -73.04,
+   "z": -57.5,
+   "heading": 0,
+   "design": 2,
+   "source": "street photos, every 3 to 4 m",
+   "sure": "sure"
+  },
+  {
+   "kind": "iron-bollard",
+   "x": -70.94,
+   "z": -60.43,
+   "heading": 0,
+   "design": 2,
+   "source": "street photos, every 3 to 4 m",
+   "sure": "sure"
+  },
+  {
+   "kind": "iron-bollard",
+   "x": -68.84,
+   "z": -63.36,
+   "heading": 0,
+   "design": 2,
+   "source": "street photos, every 3 to 4 m",
+   "sure": "sure"
+  },
+  {
+   "kind": "iron-bollard",
+   "x": -66.74,
+   "z": -66.28,
+   "heading": 0,
+   "design": 2,
+   "source": "street photos, every 3 to 4 m",
+   "sure": "sure"
+  },
+  {
+   "kind": "iron-bollard",
+   "x": -64.69,
+   "z": -69.24,
+   "heading": 0,
+   "design": 2,
+   "source": "street photos, every 3 to 4 m",
+   "sure": "sure"
+  },
+  {
+   "kind": "iron-bollard",
+   "x": -62.72,
+   "z": -72.25,
+   "heading": 0,
+   "design": 2,
+   "source": "street photos, every 3 to 4 m",
+   "sure": "sure"
+  },
+  {
+   "kind": "iron-bollard",
+   "x": -60.75,
+   "z": -75.26,
+   "heading": 0,
+   "design": 2,
+   "source": "street photos, every 3 to 4 m",
+   "sure": "sure"
+  },
+  {
+   "kind": "iron-bollard",
+   "x": -96.36,
+   "z": -38.87,
+   "heading": 0,
+   "design": 2,
+   "source": "street photos, every 3 to 4 m",
+   "sure": "sure"
+  },
+  {
+   "kind": "iron-bollard",
+   "x": -94.26,
+   "z": -41.79,
+   "heading": 0,
+   "design": 2,
+   "source": "street photos, every 3 to 4 m",
+   "sure": "sure"
+  },
+  {
+   "kind": "iron-bollard",
+   "x": -92.17,
+   "z": -44.72,
+   "heading": 0,
+   "design": 2,
+   "source": "street photos, every 3 to 4 m",
+   "sure": "sure"
+  },
+  {
+   "kind": "iron-bollard",
+   "x": -90.07,
+   "z": -47.64,
+   "heading": 0,
+   "design": 2,
+   "source": "street photos, every 3 to 4 m",
+   "sure": "sure"
+  },
+  {
+   "kind": "iron-bollard",
+   "x": -87.97,
+   "z": -50.57,
+   "heading": 0,
+   "design": 2,
+   "source": "street photos, every 3 to 4 m",
+   "sure": "sure"
+  },
+  {
+   "kind": "iron-bollard",
+   "x": -85.87,
+   "z": -53.5,
+   "heading": 0,
+   "design": 2,
+   "source": "street photos, every 3 to 4 m",
+   "sure": "sure"
+  },
+  {
+   "kind": "iron-bollard",
+   "x": -83.78,
+   "z": -56.42,
+   "heading": 0,
+   "design": 2,
+   "source": "street photos, every 3 to 4 m",
+   "sure": "sure"
+  },
+  {
+   "kind": "iron-bollard",
+   "x": -81.68,
+   "z": -59.35,
+   "heading": 0,
+   "design": 2,
+   "source": "street photos, every 3 to 4 m",
+   "sure": "sure"
+  },
+  {
+   "kind": "iron-bollard",
+   "x": -79.58,
+   "z": -62.27,
+   "heading": 0,
+   "design": 2,
+   "source": "street photos, every 3 to 4 m",
+   "sure": "sure"
+  },
+  {
+   "kind": "iron-bollard",
+   "x": -77.48,
+   "z": -65.2,
+   "heading": 0,
+   "design": 2,
+   "source": "street photos, every 3 to 4 m",
+   "sure": "sure"
+  },
+  {
+   "kind": "iron-bollard",
+   "x": -75.39,
+   "z": -68.13,
+   "heading": 0,
+   "design": 2,
+   "source": "street photos, every 3 to 4 m",
+   "sure": "sure"
+  },
+  {
+   "kind": "iron-bollard",
+   "x": -73.29,
+   "z": -71.05,
+   "heading": 0,
+   "design": 2,
+   "source": "street photos, every 3 to 4 m",
+   "sure": "sure"
+  },
+  {
+   "kind": "iron-bollard",
+   "x": -71.24,
+   "z": -74.01,
+   "heading": 0,
+   "design": 2,
+   "source": "street photos, every 3 to 4 m",
+   "sure": "sure"
+  },
+  {
+   "kind": "iron-bollard",
+   "x": -69.27,
+   "z": -77.03,
+   "heading": 0,
+   "design": 2,
+   "source": "street photos, every 3 to 4 m",
+   "sure": "sure"
+  },
+  {
+   "kind": "iron-bollard",
+   "x": -67.3,
+   "z": -80.04,
+   "heading": 0,
+   "design": 2,
+   "source": "street photos, every 3 to 4 m",
+   "sure": "sure"
+  },
+  {
+   "kind": "iron-bollard",
+   "x": -65.36,
+   "z": -83.07,
+   "heading": 0,
+   "design": 2,
+   "source": "street photos, every 3 to 4 m",
+   "sure": "sure"
+  },
+  {
+   "kind": "iron-bollard",
+   "x": -63.72,
+   "z": -86.27,
+   "heading": 0,
+   "design": 2,
+   "source": "street photos, every 3 to 4 m",
+   "sure": "sure"
+  },
+  {
+   "kind": "iron-bollard",
+   "x": -62.09,
+   "z": -89.48,
+   "heading": 0,
+   "design": 2,
+   "source": "street photos, every 3 to 4 m",
+   "sure": "sure"
+  },
+  {
+   "kind": "iron-bollard",
+   "x": -60.51,
+   "z": -92.72,
+   "heading": 0,
+   "design": 2,
+   "source": "street photos, every 3 to 4 m",
+   "sure": "sure"
+  },
+  {
+   "kind": "tree-grate",
+   "x": -33.95,
+   "z": -134.2,
+   "heading": 30,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "tree-grate",
+   "x": -35.2,
+   "z": -141.78,
+   "heading": 30,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "tree-grate",
+   "x": -33.75,
+   "z": -148.73,
+   "heading": 30,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "tree-grate",
+   "x": -32.4,
+   "z": -155.83,
+   "heading": 30,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "tree-grate",
+   "x": -31.15,
+   "z": -162.55,
+   "heading": 30,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "tree-grate",
+   "x": -29.8,
+   "z": -169.44,
+   "heading": 30,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "tree-grate",
+   "x": -28.48,
+   "z": -176.33,
+   "heading": 30,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "tree-grate",
+   "x": -21.23,
+   "z": -182.32,
+   "heading": 30,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "tree-grate",
+   "x": -27.1,
+   "z": -183.28,
+   "heading": 30,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "tree-grate",
+   "x": -19.97,
+   "z": -189.31,
+   "heading": 30,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "tree-grate",
+   "x": 113.7,
+   "z": 99.22,
+   "heading": 30,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "tree-grate",
+   "x": 127.44,
+   "z": 98.57,
+   "heading": 30,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "tree-grate",
+   "x": 119.99,
+   "z": 88.53,
+   "heading": 30,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "tree-grate",
+   "x": 102.75,
+   "z": 81.21,
+   "heading": 30,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "tree-grate",
+   "x": 112.54,
+   "z": 76.22,
+   "heading": 30,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "tree-grate",
+   "x": 98.21,
+   "z": 72.91,
+   "heading": 30,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "tree-grate",
+   "x": 107.58,
+   "z": 67.28,
+   "heading": 30,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "tree-grate",
+   "x": 93.44,
+   "z": 65.22,
+   "heading": 30,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "tree-grate",
+   "x": 88.34,
+   "z": 56.41,
+   "heading": 30,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "tree-grate",
+   "x": 98.36,
+   "z": 51.71,
+   "heading": 30,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "tree-grate",
+   "x": 82.79,
+   "z": 47.98,
+   "heading": 30,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "tree-grate",
+   "x": 93.32,
+   "z": 42.66,
+   "heading": 30,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "tree-grate",
+   "x": 78.03,
+   "z": 38.65,
+   "heading": 30,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "tree-grate",
+   "x": 87.83,
+   "z": 33.5,
+   "heading": 30,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "tree-grate",
+   "x": -1.89,
+   "z": -172.31,
+   "heading": 30,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "glass-shelter",
+   "x": -81.2,
+   "z": 110.5,
+   "heading": 255,
+   "design": 0,
+   "source": "street photos + OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "glass-shelter",
+   "x": -123.8,
+   "z": 186.3,
+   "heading": 60,
+   "design": 0,
+   "source": "street photos + OSM",
+   "sure": "sure"
+  },
+  {
+   "kind": "post-bin",
+   "x": 140.78,
+   "z": -21.47,
+   "heading": 150,
+   "design": 0,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "menu-board",
+   "x": 16.4,
+   "z": 24,
+   "heading": 320,
+   "design": 0,
+   "source": "restaurant in OSM, board as seen elsewhere in photos",
+   "sure": "guess"
+  },
+  {
+   "kind": "menu-board",
+   "x": 136.65,
+   "z": -4.62,
+   "heading": 254,
+   "design": 1,
+   "source": "restaurant in OSM, board as seen elsewhere in photos",
+   "sure": "guess"
+  },
+  {
+   "kind": "menu-board",
+   "x": 117.88,
+   "z": -124.73,
+   "heading": 2,
+   "design": 2,
+   "source": "restaurant in OSM, board as seen elsewhere in photos",
+   "sure": "guess"
+  },
+  {
+   "kind": "menu-board",
+   "x": -4.52,
+   "z": -48.17,
+   "heading": 71,
+   "design": 0,
+   "source": "restaurant in OSM, board as seen elsewhere in photos",
+   "sure": "guess"
+  },
+  {
+   "kind": "menu-board",
+   "x": 148.15,
+   "z": 22.84,
+   "heading": 71,
+   "design": 2,
+   "source": "restaurant in OSM, board as seen elsewhere in photos",
+   "sure": "guess"
+  },
+  {
+   "kind": "name-post",
+   "x": 30.1,
+   "z": 0.75,
+   "heading": 0,
+   "design": 2,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "name-post",
+   "x": 138.7,
+   "z": -57.9,
+   "heading": 0,
+   "design": 2,
+   "source": "street photos",
+   "sure": "sure"
+  }
+ ],
+ "lamps": [
+  {
+   "x": 4,
+   "z": -20.5,
+   "heading": 156,
+   "kind": "historic",
+   "seen": "cast-iron post with four lantern arms, white cylinders under green domes",
+   "source": "street photos + orthophoto 20 cm",
+   "sure": "sure"
+  },
+  {
+   "x": -15,
+   "z": -12.5,
+   "heading": 156,
+   "kind": "historic",
+   "seen": "cast-iron post with four lantern arms, white cylinders under green domes",
+   "source": "street photos + orthophoto 20 cm",
+   "sure": "sure"
+  },
+  {
+   "x": 18,
+   "z": 11.5,
+   "heading": 156,
+   "kind": "historic",
+   "seen": "cast-iron post with four lantern arms, white cylinders under green domes",
+   "source": "street photos + orthophoto 20 cm",
+   "sure": "sure"
+  },
+  {
+   "x": -0.5,
+   "z": 19.5,
+   "heading": 156,
+   "kind": "historic",
+   "seen": "cast-iron post with four lantern arms, white cylinders under green domes",
+   "source": "street photos + orthophoto 20 cm",
+   "sure": "sure"
+  },
+  {
+   "x": -22,
+   "z": 45,
+   "heading": 336,
+   "kind": "bell",
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "x": -50,
+   "z": 56,
+   "heading": 336,
+   "kind": "bell",
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "x": 147,
+   "z": -22,
+   "heading": 150,
+   "kind": "bell",
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "x": 150,
+   "z": -52,
+   "heading": 150,
+   "kind": "bent",
+   "source": "street photos",
+   "sure": "guess"
+  },
+  {
+   "x": 172,
+   "z": -68,
+   "heading": 150,
+   "kind": "bent",
+   "source": "street photos",
+   "sure": "guess"
+  },
+  {
+   "x": -120,
+   "z": 60,
+   "heading": 20,
+   "kind": "double",
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "x": 69.93,
+   "z": 24.9,
+   "heading": 152,
+   "kind": "historic-wall",
+   "seen": "wall lantern, Schillerstraße; the kind is seen, the spot is every 20 to 25 m",
+   "source": "street photos",
+   "sure": "guess"
+  },
+  {
+   "x": 75.95,
+   "z": 47.51,
+   "heading": 57,
+   "kind": "historic-wall",
+   "seen": "wall lantern, Schillerstraße; the kind is seen, the spot is every 20 to 25 m",
+   "source": "street photos",
+   "sure": "guess"
+  },
+  {
+   "x": 104.47,
+   "z": 55.54,
+   "heading": 240,
+   "kind": "historic-wall",
+   "seen": "wall lantern, Schillerstraße; the kind is seen, the spot is every 20 to 25 m",
+   "source": "street photos",
+   "sure": "guess"
+  },
+  {
+   "x": 98.05,
+   "z": 83.42,
+   "heading": 59,
+   "kind": "historic-wall",
+   "seen": "wall lantern, Schillerstraße; the kind is seen, the spot is every 20 to 25 m",
+   "source": "street photos",
+   "sure": "guess"
+  },
+  {
+   "x": 125.4,
+   "z": 90.62,
+   "heading": 229,
+   "kind": "historic-wall",
+   "seen": "wall lantern, Schillerstraße; the kind is seen, the spot is every 20 to 25 m",
+   "source": "street photos",
+   "sure": "guess"
+  },
+  {
+   "x": 150.69,
+   "z": 125.79,
+   "heading": 12,
+   "kind": "historic-wall",
+   "seen": "wall lantern, Schillerstraße; the kind is seen, the spot is every 20 to 25 m",
+   "source": "street photos",
+   "sure": "guess"
+  },
+  {
+   "x": 191.81,
+   "z": 134.65,
+   "heading": 12,
+   "kind": "historic-wall",
+   "seen": "wall lantern, Schillerstraße; the kind is seen, the spot is every 20 to 25 m",
+   "source": "street photos",
+   "sure": "guess"
+  },
+  {
+   "x": -23.72,
+   "z": -105.35,
+   "heading": 61,
+   "kind": "historic-wall",
+   "seen": "wall lantern, Wielandstraße; the kind is seen, the spot is every 20 to 25 m",
+   "source": "street photos",
+   "sure": "guess"
+  },
+  {
+   "x": -6.89,
+   "z": -85.6,
+   "heading": 252,
+   "kind": "historic-wall",
+   "seen": "wall lantern, Wielandstraße; the kind is seen, the spot is every 20 to 25 m",
+   "source": "street photos",
+   "sure": "guess"
+  },
+  {
+   "x": -9.76,
+   "z": -61.79,
+   "heading": 72,
+   "kind": "historic-wall",
+   "seen": "wall lantern, Wielandstraße; the kind is seen, the spot is every 20 to 25 m",
+   "source": "street photos",
+   "sure": "guess"
+  },
+  {
+   "x": 6.53,
+   "z": -44.07,
+   "heading": 252,
+   "kind": "historic-wall",
+   "seen": "wall lantern, Wielandstraße; the kind is seen, the spot is every 20 to 25 m",
+   "source": "street photos",
+   "sure": "guess"
+  },
+  {
+   "x": -26.86,
+   "z": -111.3,
+   "heading": 63,
+   "kind": "historic-wall",
+   "seen": "wall lantern, Geleitstraße; the kind is seen, the spot is every 20 to 25 m",
+   "source": "street photos",
+   "sure": "guess"
+  },
+  {
+   "x": 125.3,
+   "z": -110.45,
+   "heading": 273,
+   "kind": "historic-wall",
+   "seen": "wall lantern, Geleitstraße; the kind is seen, the spot is every 20 to 25 m",
+   "source": "street photos",
+   "sure": "guess"
+  },
+  {
+   "x": 129.35,
+   "z": -87.25,
+   "heading": 259,
+   "kind": "historic-wall",
+   "seen": "wall lantern, Geleitstraße; the kind is seen, the spot is every 20 to 25 m",
+   "source": "street photos",
+   "sure": "guess"
+  },
+  {
+   "x": 19.81,
+   "z": -107.88,
+   "heading": 344,
+   "kind": "historic-wall",
+   "seen": "wall lantern, Geleitstraße; the kind is seen, the spot is every 20 to 25 m",
+   "source": "street photos",
+   "sure": "guess"
+  },
+  {
+   "x": 40.61,
+   "z": -122.04,
+   "heading": 172,
+   "kind": "historic-wall",
+   "seen": "wall lantern, Geleitstraße; the kind is seen, the spot is every 20 to 25 m",
+   "source": "street photos",
+   "sure": "guess"
+  },
+  {
+   "x": 64.93,
+   "z": -118.61,
+   "heading": 348,
+   "kind": "historic-wall",
+   "seen": "wall lantern, Geleitstraße; the kind is seen, the spot is every 20 to 25 m",
+   "source": "street photos",
+   "sure": "guess"
+  },
+  {
+   "x": 85.93,
+   "z": -130.0,
+   "heading": 187,
+   "kind": "historic-wall",
+   "seen": "wall lantern, Geleitstraße; the kind is seen, the spot is every 20 to 25 m",
+   "source": "street photos",
+   "sure": "guess"
+  },
+  {
+   "x": 107.48,
+   "z": -122.53,
+   "heading": 19,
+   "kind": "historic-wall",
+   "seen": "wall lantern, Geleitstraße; the kind is seen, the spot is every 20 to 25 m",
+   "source": "street photos",
+   "sure": "guess"
+  }
+ ],
+ "signs": [
+  {
+   "x": -125.2,
+   "z": 23.1,
+   "heading": 195,
+   "kind": "footpath",
+   "top": 2.7,
+   "source": "photo 997429872602207, 2025-05-10",
+   "sure": "sure"
+  },
+  {
+   "x": -113.44,
+   "z": 1.94,
+   "heading": 205,
+   "kind": "speed-30",
+   "top": 3.19,
+   "source": "photo 1391075622134027, 2025-05-10",
+   "sure": "sure"
+  },
+  {
+   "x": -113.44,
+   "z": 1.94,
+   "heading": 205,
+   "kind": "no-stopping-left",
+   "top": 2.47,
+   "source": "photo 1391075622134027, 2025-05-10",
+   "sure": "sure"
+  },
+  {
+   "x": -90.5,
+   "z": -23.6,
+   "heading": 228,
+   "kind": "calm-zone",
+   "top": 3.4,
+   "source": "photo 3570208473275406, 2025-05-10",
+   "sure": "sure"
+  },
+  {
+   "x": -61.75,
+   "z": -101.0,
+   "heading": 35,
+   "kind": "speed-30",
+   "top": 3.91,
+   "source": "photo 1675833532805363, 2025-05-10",
+   "sure": "sure"
+  },
+  {
+   "x": -61.75,
+   "z": -101.0,
+   "heading": 35,
+   "kind": "no-stopping-both",
+   "top": 3.19,
+   "source": "photo 1675833532805363, 2025-05-10",
+   "sure": "sure"
+  },
+  {
+   "x": -61.75,
+   "z": -101.0,
+   "heading": 35,
+   "kind": "limited-stopping-both",
+   "top": 2.47,
+   "source": "photo 1675833532805363, 2025-05-10",
+   "sure": "sure"
+  },
+  {
+   "x": -44.5,
+   "z": -110.5,
+   "heading": 190,
+   "kind": "straight-only",
+   "top": 3.2,
+   "source": "photo 1214200533748031, 2025-05-10",
+   "sure": "sure"
+  },
+  {
+   "x": -44.5,
+   "z": -110.5,
+   "heading": 190,
+   "kind": "cycles-free",
+   "top": 2.48,
+   "source": "photo 1214200533748031, 2025-05-10",
+   "sure": "sure"
+  },
+  {
+   "x": -41.0,
+   "z": -127.0,
+   "heading": 195,
+   "kind": "priority-road",
+   "top": 4.6,
+   "source": "photo 1214200533748031, 2025-05-10",
+   "sure": "sure"
+  },
+  {
+   "x": -35.9,
+   "z": -138.7,
+   "heading": 190,
+   "kind": "pedestrians-warning",
+   "top": 3.6,
+   "source": "photo 1371196807418372, 2025-05-10",
+   "sure": "sure"
+  },
+  {
+   "x": -35.9,
+   "z": -138.7,
+   "heading": 190,
+   "kind": "speed-20",
+   "top": 2.88,
+   "source": "photo 1371196807418372, 2025-05-10",
+   "sure": "sure"
+  },
+  {
+   "x": -31.65,
+   "z": -136.38,
+   "heading": 152,
+   "kind": "give-way",
+   "top": 3.6,
+   "source": "photo 993964861374975, 2025-05-10",
+   "sure": "sure"
+  },
+  {
+   "x": -31.65,
+   "z": -136.38,
+   "heading": 152,
+   "kind": "right-only",
+   "top": 2.88,
+   "source": "photo 993964861374975, 2025-05-10",
+   "sure": "sure"
+  },
+  {
+   "x": -31.65,
+   "z": -136.38,
+   "heading": 152,
+   "kind": "taxi-free",
+   "top": 2.16,
+   "source": "photo 993964861374975, 2025-05-10",
+   "sure": "sure"
+  },
+  {
+   "x": -31.65,
+   "z": -136.38,
+   "heading": 342,
+   "kind": "calm-zone",
+   "top": 3.6,
+   "source": "photo 993964861374975, 2025-05-10",
+   "sure": "sure"
+  },
+  {
+   "x": -28.7,
+   "z": -121.6,
+   "heading": 125,
+   "kind": "calm-zone-end",
+   "top": 3.3,
+   "source": "photo 993964861374975, 2025-05-10",
+   "sure": "sure"
+  },
+  {
+   "x": -29.0,
+   "z": -180.0,
+   "heading": 157,
+   "kind": "german-stop",
+   "top": 4,
+   "source": "photo 1134588103687820, 2020-06-12",
+   "sure": "sure"
+  },
+  {
+   "x": 131.5,
+   "z": -120.4,
+   "heading": 250,
+   "kind": "no-entry",
+   "top": 3,
+   "source": "photo 290326186098688, 2019-10-26",
+   "sure": "sure"
+  },
+  {
+   "x": 132.85,
+   "z": -75.05,
+   "heading": 180,
+   "kind": "no-entry",
+   "top": 2.84,
+   "source": "photo 661990013660241, 2025-05-11",
+   "sure": "sure"
+  },
+  {
+   "x": 132.85,
+   "z": -75.05,
+   "heading": 180,
+   "kind": "cycles-free",
+   "top": 2.12,
+   "source": "photo 661990013660241, 2025-05-11",
+   "sure": "sure"
+  },
+  {
+   "x": -35.1,
+   "z": -16.1,
+   "heading": 287,
+   "kind": "pedestrian-zone",
+   "top": 2.3,
+   "source": "photo 1443656059308100, 2018-06-02",
+   "sure": "sure"
+  },
+  {
+   "x": 10.0,
+   "z": 16.0,
+   "heading": 255,
+   "kind": "pedestrian-zone",
+   "top": 3,
+   "source": "photo 1062647657592557, 2019-03-07",
+   "sure": "sure"
+  },
+  {
+   "x": -11.0,
+   "z": 33.0,
+   "heading": 278,
+   "kind": "taxi-stand",
+   "top": 3,
+   "source": "photo 461174281635542, 2019-03-07",
+   "sure": "sure"
+  },
+  {
+   "x": -61.0,
+   "z": 52.0,
+   "heading": 230,
+   "kind": "calm-zone",
+   "top": 3.91,
+   "source": "photo 3015253018747819, 2023-08-21",
+   "sure": "sure"
+  },
+  {
+   "x": -61.0,
+   "z": 52.0,
+   "heading": 230,
+   "kind": "dead-end",
+   "top": 3.19,
+   "source": "photo 3015253018747819, 2023-08-21",
+   "sure": "sure"
+  },
+  {
+   "x": -61.0,
+   "z": 52.0,
+   "heading": 230,
+   "kind": "taxi-stand",
+   "top": 2.47,
+   "source": "photo 3015253018747819, 2023-08-21",
+   "sure": "sure"
+  },
+  {
+   "x": -61.0,
+   "z": 52.0,
+   "heading": 50,
+   "kind": "calm-zone-end",
+   "top": 3.91,
+   "source": "photo 3015253018747819, 2023-08-21",
+   "sure": "sure"
+  },
+  {
+   "x": 153.5,
+   "z": -4.7,
+   "heading": 125,
+   "kind": "no-stopping-right",
+   "top": 2.84,
+   "source": "photo 703448872232707, 2025-05-11",
+   "sure": "sure"
+  },
+  {
+   "x": 153.5,
+   "z": -4.7,
+   "heading": 125,
+   "kind": "fire-access",
+   "top": 2.12,
+   "source": "photo 703448872232707, 2025-05-11",
+   "sure": "sure"
+  },
+  {
+   "x": 188.6,
+   "z": -7.0,
+   "heading": 99,
+   "kind": "no-stopping",
+   "top": 3.56,
+   "source": "photo 687865381067490, 2025-05-11",
+   "sure": "sure"
+  },
+  {
+   "x": 188.6,
+   "z": -7.0,
+   "heading": 99,
+   "kind": "german-parking",
+   "top": 2.84,
+   "source": "photo 687865381067490, 2025-05-11",
+   "sure": "sure"
+  },
+  {
+   "x": 188.6,
+   "z": -7.0,
+   "heading": 99,
+   "kind": "residents",
+   "top": 2.12,
+   "source": "photo 687865381067490, 2025-05-11",
+   "sure": "sure"
+  },
+  {
+   "x": 136.5,
+   "z": -58.0,
+   "heading": 90,
+   "kind": "pedestrian-zone",
+   "top": 2.3,
+   "source": "photo 922323718548586, 2020-06-12",
+   "sure": "sure"
+  },
+  {
+   "x": -169.2,
+   "z": 56.8,
+   "heading": 205,
+   "kind": "cycle-track",
+   "top": 3,
+   "source": "photo 3995786934070414, 2025-05-10",
+   "sure": "sure"
+  },
+  {
+   "x": -149.5,
+   "z": 49.3,
+   "heading": 250,
+   "kind": "priority-road",
+   "top": 5,
+   "source": "photo 1685694782318511, 2025-05-10",
+   "sure": "sure"
+  },
+  {
+   "x": -143.5,
+   "z": 52.0,
+   "heading": 261,
+   "kind": "give-way",
+   "top": 3.6,
+   "source": "photo 1685694782318511, 2025-05-10",
+   "sure": "sure"
+  },
+  {
+   "x": -150.9,
+   "z": 56.7,
+   "heading": 279,
+   "kind": "footpath",
+   "top": 2.9,
+   "source": "photo 1685694782318511, 2025-05-10",
+   "sure": "sure"
+  },
+  {
+   "x": -132.0,
+   "z": 62.0,
+   "heading": 279,
+   "kind": "speed-30",
+   "top": 3.4,
+   "source": "photo 1407685390411254, 2025-05-10",
+   "sure": "sure"
+  },
+  {
+   "x": -109.97,
+   "z": 73.45,
+   "heading": 289,
+   "kind": "signals-ahead",
+   "top": 4.4,
+   "source": "photo 1007794894838839, 2025-05-10",
+   "sure": "sure"
+  },
+  {
+   "x": -76.0,
+   "z": 82.0,
+   "heading": 285,
+   "kind": "no-entry",
+   "top": 3,
+   "source": "photo 1464526044380376, 2025-05-10",
+   "sure": "sure"
+  },
+  {
+   "x": -76.0,
+   "z": 82.0,
+   "heading": 285,
+   "kind": "cycles-free",
+   "top": 2.28,
+   "source": "photo 1464526044380376, 2025-05-10",
+   "sure": "sure"
+  },
+  {
+   "x": -54.2,
+   "z": 83.0,
+   "heading": 150,
+   "kind": "give-way",
+   "top": 2.9,
+   "source": "photo 267887072682569, 2023-08-21",
+   "sure": "sure"
+  },
+  {
+   "x": -55.0,
+   "z": 88.3,
+   "heading": 77,
+   "kind": "keep-right",
+   "top": 1.3,
+   "source": "photo 683380929926717, 2023-08-21",
+   "sure": "sure"
+  },
+  {
+   "x": -68.0,
+   "z": 73.5,
+   "heading": 140,
+   "kind": "straight-or-right",
+   "top": 3.3,
+   "source": "photo 683380929926717, 2023-08-21",
+   "sure": "sure"
+  },
+  {
+   "x": -24.5,
+   "z": 95.7,
+   "heading": 135,
+   "kind": "no-stopping-both",
+   "top": 3.93,
+   "source": "photo 6583037921786943, 2023-08-21",
+   "sure": "sure"
+  },
+  {
+   "x": -24.5,
+   "z": 95.7,
+   "heading": 135,
+   "kind": "monday-morning",
+   "top": 3.21,
+   "source": "photo 6583037921786943, 2023-08-21",
+   "sure": "sure"
+  },
+  {
+   "x": -24.5,
+   "z": 95.7,
+   "heading": 135,
+   "kind": "german-parking",
+   "top": 2.84,
+   "source": "photo 6583037921786943, 2023-08-21",
+   "sure": "sure"
+  },
+  {
+   "x": -24.5,
+   "z": 95.7,
+   "heading": 135,
+   "kind": "half-hour",
+   "top": 2.12,
+   "source": "photo 6583037921786943, 2023-08-21",
+   "sure": "sure"
+  },
+  {
+   "x": 4.23,
+   "z": 112.41,
+   "heading": 312,
+   "kind": "one-way",
+   "top": 3.49,
+   "source": "photo 2837998576418534, 2019-11-16",
+   "sure": "sure"
+  },
+  {
+   "x": 4.23,
+   "z": 112.41,
+   "heading": 312,
+   "kind": "no-stopping",
+   "top": 3.19,
+   "source": "photo 2837998576418534, 2019-11-16",
+   "sure": "sure"
+  },
+  {
+   "x": 4.23,
+   "z": 112.41,
+   "heading": 312,
+   "kind": "german-parking",
+   "top": 2.47,
+   "source": "photo 2837998576418534, 2019-11-16",
+   "sure": "sure"
+  },
+  {
+   "x": 6.0,
+   "z": 109.4,
+   "heading": 303,
+   "kind": "no-stopping",
+   "top": 3.56,
+   "source": "photo 2837998576418534, 2019-11-16",
+   "sure": "sure"
+  },
+  {
+   "x": 6.0,
+   "z": 109.4,
+   "heading": 303,
+   "kind": "monday-morning",
+   "top": 2.84,
+   "source": "photo 2837998576418534, 2019-11-16",
+   "sure": "sure"
+  },
+  {
+   "x": 6.0,
+   "z": 109.4,
+   "heading": 303,
+   "kind": "limited-stopping-left",
+   "top": 2.47,
+   "source": "photo 2837998576418534, 2019-11-16",
+   "sure": "sure"
+  },
+  {
+   "x": 25.7,
+   "z": 101.6,
+   "heading": 265,
+   "kind": "no-stopping-both",
+   "top": 3.93,
+   "source": "photo 336030744528909, 2019-11-16",
+   "sure": "sure"
+  },
+  {
+   "x": 25.7,
+   "z": 101.6,
+   "heading": 265,
+   "kind": "monday-morning",
+   "top": 3.21,
+   "source": "photo 336030744528909, 2019-11-16",
+   "sure": "sure"
+  },
+  {
+   "x": 25.7,
+   "z": 101.6,
+   "heading": 265,
+   "kind": "german-parking",
+   "top": 2.84,
+   "source": "photo 336030744528909, 2019-11-16",
+   "sure": "sure"
+  },
+  {
+   "x": 25.7,
+   "z": 101.6,
+   "heading": 265,
+   "kind": "ticket-only",
+   "top": 2.12,
+   "source": "photo 336030744528909, 2019-11-16",
+   "sure": "sure"
+  },
+  {
+   "x": 50.58,
+   "z": 121.83,
+   "heading": 133,
+   "kind": "no-entry",
+   "top": 3.3,
+   "source": "photo 140830954735831, 2019-10-29",
+   "sure": "sure"
+  },
+  {
+   "x": 50.58,
+   "z": 121.83,
+   "heading": 133,
+   "kind": "cycles-free",
+   "top": 2.58,
+   "source": "photo 140830954735831, 2019-10-29",
+   "sure": "sure"
+  },
+  {
+   "x": 73.0,
+   "z": 128.0,
+   "heading": 170,
+   "kind": "one-way",
+   "top": 3.86,
+   "source": "photo 1162585358030570, 2023-08-21",
+   "sure": "sure"
+  },
+  {
+   "x": 73.0,
+   "z": 128.0,
+   "heading": 170,
+   "kind": "cycles-free",
+   "top": 3.56,
+   "source": "photo 1162585358030570, 2023-08-21",
+   "sure": "sure"
+  },
+  {
+   "x": 73.0,
+   "z": 128.0,
+   "heading": 170,
+   "kind": "no-stopping",
+   "top": 3.19,
+   "source": "photo 1162585358030570, 2023-08-21",
+   "sure": "sure"
+  },
+  {
+   "x": 73.0,
+   "z": 128.0,
+   "heading": 170,
+   "kind": "limited-stopping",
+   "top": 2.47,
+   "source": "photo 1162585358030570, 2023-08-21",
+   "sure": "sure"
+  },
+  {
+   "x": 67.8,
+   "z": 181.3,
+   "heading": 168,
+   "kind": "one-way",
+   "top": 3,
+   "source": "photo 709962137640054, 2023-08-21",
+   "sure": "sure"
+  },
+  {
+   "x": 67.8,
+   "z": 181.3,
+   "heading": 168,
+   "kind": "german-parking",
+   "top": 2.7,
+   "source": "photo 709962137640054, 2023-08-21",
+   "sure": "sure"
+  },
+  {
+   "x": 118.55,
+   "z": -95.19,
+   "heading": 144,
+   "kind": "limited-stopping",
+   "top": 3,
+   "source": "photo 1761277388604082, 2025-05-11",
+   "sure": "sure"
+  },
+  {
+   "x": -158.67,
+   "z": -4.46,
+   "heading": 216,
+   "kind": "limited-stopping-left",
+   "top": 3,
+   "source": "photo 748409622513146, 2019-07-06",
+   "sure": "sure"
+  },
+  {
+   "x": -174.47,
+   "z": -62.09,
+   "heading": 350,
+   "kind": "no-stopping-left",
+   "top": 2.6,
+   "source": "photo 757382004957036, 2019-07-11",
+   "sure": "sure"
+  },
+  {
+   "x": -166.0,
+   "z": -20.5,
+   "heading": 0,
+   "kind": "no-stopping-both",
+   "top": 3,
+   "source": "photo 139318574794706, 2019-07-11",
+   "sure": "sure"
+  },
+  {
+   "x": -187.45,
+   "z": -142.61,
+   "heading": 181,
+   "kind": "no-stopping",
+   "top": 3.56,
+   "source": "photo 905466763347051, 2019-07-06",
+   "sure": "sure"
+  },
+  {
+   "x": -187.45,
+   "z": -142.61,
+   "heading": 181,
+   "kind": "german-parking",
+   "top": 2.84,
+   "source": "photo 905466763347051, 2019-07-06",
+   "sure": "sure"
+  },
+  {
+   "x": -187.45,
+   "z": -142.61,
+   "heading": 181,
+   "kind": "ticket-only",
+   "top": 2.12,
+   "source": "photo 905466763347051, 2019-07-06",
+   "sure": "sure"
+  },
+  {
+   "x": -193.5,
+   "z": -156.8,
+   "heading": 160,
+   "kind": "limited-stopping-left",
+   "top": 2.7,
+   "source": "photo 802192067072490, 2019-11-04",
+   "sure": "sure"
+  },
+  {
+   "x": -203.7,
+   "z": -166.2,
+   "heading": 327,
+   "kind": "priority-road",
+   "top": 3,
+   "source": "photo 473737777246875, 2019-07-06",
+   "sure": "sure"
+  },
+  {
+   "x": -200.0,
+   "z": -137.0,
+   "heading": 354,
+   "kind": "german-parking",
+   "top": 3,
+   "source": "photo 893029114609472, 2019-07-11",
+   "sure": "sure"
+  },
+  {
+   "x": -200.0,
+   "z": -137.0,
+   "heading": 354,
+   "kind": "ticket-only",
+   "top": 2.28,
+   "source": "photo 893029114609472, 2019-07-11",
+   "sure": "sure"
+  },
+  {
+   "x": -201.13,
+   "z": -186.52,
+   "heading": 100,
+   "kind": "give-way",
+   "top": 3.4,
+   "source": "photo 253666223180924, 2019-06-24",
+   "sure": "sure"
+  },
+  {
+   "x": -201.13,
+   "z": -186.52,
+   "heading": 100,
+   "kind": "limited-stopping-right",
+   "top": 2.68,
+   "source": "photo 253666223180924, 2019-06-24",
+   "sure": "sure"
+  },
+  {
+   "x": -182.5,
+   "z": -168.2,
+   "heading": 241,
+   "kind": "no-stopping",
+   "top": 3.19,
+   "source": "photo 382333016394142, 2019-11-04",
+   "sure": "sure"
+  },
+  {
+   "x": -182.5,
+   "z": -168.2,
+   "heading": 241,
+   "kind": "dead-end",
+   "top": 2.47,
+   "source": "photo 382333016394142, 2019-11-04",
+   "sure": "sure"
+  },
+  {
+   "x": 210.0,
+   "z": -101.0,
+   "heading": 75,
+   "kind": "no-entry",
+   "top": 3,
+   "source": "photo 220597906183846, 2020-06-12",
+   "sure": "sure"
+  },
+  {
+   "x": 210.0,
+   "z": -101.0,
+   "heading": 75,
+   "kind": "cycles-free",
+   "top": 2.28,
+   "source": "photo 220597906183846, 2020-06-12",
+   "sure": "sure"
+  },
+  {
+   "x": -110.25,
+   "z": 140.33,
+   "heading": 219,
+   "kind": "bus-lane",
+   "top": 4,
+   "source": "photo 215713656776260, 2019-09-18",
+   "sure": "sure"
+  },
+  {
+   "x": -110.25,
+   "z": 140.33,
+   "heading": 219,
+   "kind": "cycles-free",
+   "top": 3.28,
+   "source": "photo 215713656776260, 2019-09-18",
+   "sure": "sure"
+  },
+  {
+   "x": -106.44,
+   "z": 149.54,
+   "heading": 58,
+   "kind": "bus-lane",
+   "top": 3,
+   "source": "photo 827037325718987, 2023-08-21",
+   "sure": "sure"
+  }
+ ],
+ "barriers": [
+  {
+   "kind": "bed-kerb",
+   "points": [
+    [
+     24.5,
+     -14.8
+    ],
+    [
+     31.8,
+     -17.9
+    ],
+    [
+     26.1,
+     -31.0
+    ],
+    [
+     18.8,
+     -27.9
+    ],
+    [
+     24.5,
+     -14.8
+    ]
+   ],
+   "source": "photo 499295447932229",
+   "sure": "sure; the height of 6 cm is a guess"
+  },
+  {
+   "kind": "bed-kerb",
+   "points": [
+    [
+     27.1,
+     -8.7
+    ],
+    [
+     34.6,
+     -12.4
+    ],
+    [
+     40.7,
+     0.1
+    ],
+    [
+     33.2,
+     3.8
+    ],
+    [
+     27.1,
+     -8.7
+    ]
+   ],
+   "source": "photo 499295447932229",
+   "sure": "sure; the height of 6 cm is a guess"
+  },
+  {
+   "kind": "handrail",
+   "points": [
+    [
+     -122,
+     47
+    ],
+    [
+     -116,
+     52
+    ]
+   ],
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "kind": "handrail",
+   "points": [
+    [
+     -188,
+     18
+    ],
+    [
+     -183,
+     22
+    ]
+   ],
+   "source": "street photos",
+   "sure": "sure"
+  }
+ ],
+ "hedges": [
+  [
+   [
+    -136.0,
+    62.0
+   ],
+   [
+    -124.0,
+    57.0
+   ]
+  ]
+ ],
+ "remove": [
+  {
+   "what": "bench",
+   "x": 0,
+   "z": 0,
+   "radius": 400
+  }
+ ],
+ "details": [
+  {
+   "kind": "drain",
+   "x": 13.35,
+   "z": -21.8,
+   "angle": 0.419,
+   "source": "photo 843503509884047",
+   "sure": "sure"
+  },
+  {
+   "kind": "drain",
+   "x": 19.0,
+   "z": -9.1,
+   "angle": 0.419,
+   "source": "photo 477224720058083",
+   "sure": "guess"
+  },
+  {
+   "kind": "drain",
+   "x": 24.6,
+   "z": 3.5,
+   "angle": 0.419,
+   "source": "photo 499295447932229",
+   "sure": "guess"
+  },
+  {
+   "kind": "manhole",
+   "x": 13.8,
+   "z": -25,
+   "angle": 0.419,
+   "source": "orthophoto 20 cm, photo 843503509884047",
+   "sure": "sure"
+  },
+  {
+   "kind": "manhole",
+   "x": 9,
+   "z": -29.5,
+   "angle": 0.419,
+   "source": "orthophoto 20 cm",
+   "sure": "guess"
+  },
+  {
+   "kind": "manhole",
+   "x": 27,
+   "z": 12.5,
+   "angle": 0.419,
+   "source": "orthophoto 20 cm",
+   "sure": "guess"
+  },
+  {
+   "kind": "manhole",
+   "x": 29,
+   "z": 13.5,
+   "angle": 0.419,
+   "source": "orthophoto 20 cm",
+   "sure": "guess"
+  },
+  {
+   "kind": "hatch",
+   "x": 43.4,
+   "z": -0.4,
+   "angle": 0.419,
+   "source": "photo 323551325784932",
+   "sure": "guess"
+  },
+  {
+   "kind": "hatch",
+   "x": 37.6,
+   "z": 5,
+   "angle": 0.419,
+   "source": "photo 2981252415488250",
+   "sure": "guess"
+  }
+ ]
+}

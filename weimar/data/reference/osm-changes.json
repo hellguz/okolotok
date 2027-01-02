@@ -1,0 +1,1541 @@
+{
+ "about": "notes: source of each change",
+ "tags": {
+  "1265184083": {
+   "genus": "Tilia",
+   "height": "5.1",
+   "diameter_crown": "6.0"
+  },
+  "1474505509": {
+   "genus": "Tilia",
+   "height": "13.3",
+   "diameter_crown": "16.0"
+  },
+  "2401286871": {
+   "genus": "Acer",
+   "height": "4.8",
+   "diameter_crown": "4.0"
+  },
+  "2401286873": {
+   "genus": "Tilia",
+   "height": "5.9",
+   "diameter_crown": "3.0"
+  },
+  "2401286875": {
+   "genus": "Tilia",
+   "height": "3.2",
+   "diameter_crown": "3.0"
+  },
+  "2401286879": {
+   "genus": "Tilia",
+   "height": "3.5",
+   "diameter_crown": "2.4"
+  },
+  "2401286891": {
+   "genus": "Tilia",
+   "height": "4.8",
+   "diameter_crown": "2.4"
+  },
+  "2401286903": {
+   "genus": "Tilia",
+   "height": "3.9",
+   "diameter_crown": "4.0"
+  },
+  "2401286914": {
+   "genus": "Tilia",
+   "height": "3.4",
+   "diameter_crown": "3.0"
+  },
+  "2401308383": {
+   "genus": "Acer",
+   "height": "5.8",
+   "diameter_crown": "7.0"
+  },
+  "2401308386": {
+   "genus": "Acer",
+   "height": "4.1",
+   "diameter_crown": "2.4"
+  },
+  "2401308390": {
+   "genus": "Acer",
+   "height": "4.5",
+   "diameter_crown": "2.2"
+  },
+  "2401308392": {
+   "genus": "Acer",
+   "height": "3.7",
+   "diameter_crown": "2.4"
+  },
+  "2401308393": {
+   "genus": "Acer",
+   "height": "3.7",
+   "diameter_crown": "2.4"
+  },
+  "2401308396": {
+   "genus": "Acer",
+   "height": "4.1",
+   "diameter_crown": "2.4"
+  },
+  "2401308398": {
+   "genus": "Acer",
+   "height": "3.4",
+   "diameter_crown": "2.4"
+  },
+  "2401308403": {
+   "genus": "Acer",
+   "height": "4.6",
+   "diameter_crown": "5.0"
+  },
+  "2401308404": {
+   "genus": "Acer",
+   "height": "3.8",
+   "diameter_crown": "2.4"
+  },
+  "2401308413": {
+   "genus": "Acer",
+   "height": "5.5",
+   "diameter_crown": "6.0"
+  },
+  "2403412754": {
+   "genus": "Tilia",
+   "height": "4.5",
+   "diameter_crown": "2.2"
+  },
+  "2403412755": {
+   "genus": "Acer",
+   "height": "4.5",
+   "diameter_crown": "2.2"
+  },
+  "2403412757": {
+   "genus": "Tilia",
+   "height": "4.5",
+   "diameter_crown": "2.2"
+  },
+  "2403412760": {
+   "genus": "Tilia",
+   "height": "4.4",
+   "diameter_crown": "2.4"
+  },
+  "2403412771": {
+   "genus": "Tilia",
+   "height": "10.9",
+   "diameter_crown": "11.0"
+  },
+  "2403412776": {
+   "genus": "Acer",
+   "height": "6.5",
+   "diameter_crown": "9.0"
+  },
+  "2403412782": {
+   "genus": "Acer",
+   "height": "11.4",
+   "diameter_crown": "10.0"
+  },
+  "2403412785": {
+   "genus": "Acer",
+   "height": "11.7",
+   "diameter_crown": "9.0"
+  },
+  "2424050472": {
+   "genus": "Acer",
+   "height": "13.9",
+   "diameter_crown": "9.0"
+  },
+  "2424050481": {
+   "genus": "Acer",
+   "height": "11.5",
+   "diameter_crown": "9.0"
+  },
+  "2424050488": {
+   "genus": "Tilia",
+   "height": "12.0",
+   "diameter_crown": "14.0"
+  },
+  "2424050498": {
+   "genus": "Tilia",
+   "height": "4.5",
+   "diameter_crown": "2.2"
+  },
+  "2424050502": {
+   "genus": "Acer",
+   "height": "14.8",
+   "diameter_crown": "14.0"
+  },
+  "2424050508": {
+   "genus": "Acer",
+   "height": "10.1",
+   "diameter_crown": "12.0"
+  },
+  "2424050512": {
+   "genus": "Tilia",
+   "height": "10.7",
+   "diameter_crown": "10.0"
+  },
+  "2424050518": {
+   "genus": "Tilia",
+   "height": "8.6",
+   "diameter_crown": "6.0"
+  },
+  "2424050519": {
+   "genus": "Tilia",
+   "height": "14.5",
+   "diameter_crown": "11.0"
+  },
+  "2424050520": {
+   "genus": "Acer",
+   "height": "14.9",
+   "diameter_crown": "7.0"
+  },
+  "2424050521": {
+   "genus": "Tilia",
+   "height": "14.3",
+   "diameter_crown": "11.0"
+  },
+  "2424050522": {
+   "genus": "Tilia",
+   "height": "13.7",
+   "diameter_crown": "15.0"
+  },
+  "2424050523": {
+   "genus": "Acer",
+   "height": "10.0",
+   "diameter_crown": "7.0"
+  },
+  "2424050530": {
+   "genus": "Tilia",
+   "height": "7.2",
+   "diameter_crown": "6.0"
+  },
+  "2424050533": {
+   "genus": "Tilia",
+   "height": "13.7",
+   "diameter_crown": "13.0"
+  },
+  "2424050535": {
+   "genus": "Acer",
+   "height": "12.3",
+   "diameter_crown": "14.0"
+  },
+  "2424050537": {
+   "genus": "Acer",
+   "height": "9.7",
+   "diameter_crown": "12.0"
+  },
+  "2424050540": {
+   "genus": "Acer",
+   "height": "8.6",
+   "diameter_crown": "6.0"
+  },
+  "2424050544": {
+   "genus": "Acer",
+   "height": "12.3",
+   "diameter_crown": "7.0"
+  },
+  "2424050549": {
+   "genus": "Acer",
+   "height": "5.0",
+   "diameter_crown": "2.4"
+  },
+  "2424050551": {
+   "genus": "Acer",
+   "height": "7.7",
+   "diameter_crown": "6.0"
+  },
+  "2424050557": {
+   "genus": "Acer",
+   "height": "4.5",
+   "diameter_crown": "2.2"
+  },
+  "2424050559": {
+   "genus": "Acer",
+   "height": "9.5",
+   "diameter_crown": "9.0"
+  },
+  "2424050562": {
+   "genus": "Acer",
+   "height": "14.9",
+   "diameter_crown": "11.0"
+  },
+  "2424050565": {
+   "genus": "Acer",
+   "height": "12.5",
+   "diameter_crown": "9.0"
+  },
+  "2424050568": {
+   "genus": "Acer",
+   "height": "7.6",
+   "diameter_crown": "5.0"
+  },
+  "2424050570": {
+   "genus": "Acer",
+   "height": "15.5",
+   "diameter_crown": "15.0"
+  },
+  "2424050574": {
+   "genus": "Acer",
+   "height": "9.0",
+   "diameter_crown": "9.0"
+  },
+  "2424050575": {
+   "genus": "Acer",
+   "height": "10.9",
+   "diameter_crown": "10.0"
+  },
+  "2432298924": {
+   "genus": "Acer",
+   "height": "4.5",
+   "diameter_crown": "2.2"
+  },
+  "2432325659": {
+   "genus": "Tilia",
+   "height": "19.8",
+   "diameter_crown": "15.0"
+  },
+  "2432325667": {
+   "genus": "Tilia",
+   "height": "15.3",
+   "diameter_crown": "15.0"
+  },
+  "2432325733": {
+   "genus": "Acer",
+   "height": "9.7",
+   "diameter_crown": "11.0"
+  },
+  "2432335337": {
+   "genus": "Tilia",
+   "height": "13.6",
+   "diameter_crown": "18.0"
+  },
+  "2432335338": {
+   "genus": "Acer",
+   "height": "21.6",
+   "diameter_crown": "18.0"
+  },
+  "2432335339": {
+   "genus": "Tilia",
+   "height": "15.4",
+   "diameter_crown": "12.0"
+  },
+  "2432335340": {
+   "genus": "Tilia",
+   "height": "5.5",
+   "diameter_crown": "2.4"
+  },
+  "2432335341": {
+   "genus": "Acer",
+   "height": "15.3",
+   "diameter_crown": "13.0"
+  },
+  "2432335342": {
+   "genus": "Tilia",
+   "height": "8.9",
+   "diameter_crown": "10.0"
+  },
+  "2432335343": {
+   "genus": "Tilia",
+   "height": "15.0",
+   "diameter_crown": "11.0"
+  },
+  "2433477251": {
+   "genus": "Tilia",
+   "height": "11.4",
+   "diameter_crown": "17.0"
+  },
+  "2433477302": {
+   "genus": "Tilia",
+   "height": "13.9",
+   "diameter_crown": "5.0"
+  },
+  "2433477310": {
+   "genus": "Tilia",
+   "height": "11.4",
+   "diameter_crown": "12.0"
+  },
+  "2433477319": {
+   "genus": "Tilia",
+   "height": "10.8",
+   "diameter_crown": "11.0"
+  },
+  "2433477329": {
+   "genus": "Tilia",
+   "height": "12.1",
+   "diameter_crown": "15.0"
+  },
+  "2433477332": {
+   "genus": "Tilia",
+   "height": "12.3",
+   "diameter_crown": "21.0"
+  },
+  "2433677434": {
+   "kind": "lombardy-poplar",
+   "height": "26",
+   "diameter_crown": "6.2"
+  },
+  "2433677438": {
+   "kind": "lombardy-poplar",
+   "height": "28.5",
+   "diameter_crown": "6.8"
+  },
+  "2433677445": {
+   "kind": "lombardy-poplar",
+   "height": "27.5",
+   "diameter_crown": "6.6"
+  },
+  "2433677449": {
+   "kind": "lombardy-poplar",
+   "height": "29",
+   "diameter_crown": "7.0"
+  },
+  "2433677452": {
+   "kind": "lombardy-poplar",
+   "height": "30",
+   "diameter_crown": "7.2"
+  },
+  "2433677456": {
+   "kind": "lombardy-poplar",
+   "height": "28",
+   "diameter_crown": "6.7"
+  },
+  "2433677462": {
+   "kind": "lombardy-poplar",
+   "height": "30.5",
+   "diameter_crown": "7.3"
+  },
+  "2433677466": {
+   "kind": "lombardy-poplar",
+   "height": "29",
+   "diameter_crown": "7.0"
+  },
+  "2433677469": {
+   "kind": "lombardy-poplar",
+   "height": "31",
+   "diameter_crown": "8"
+  },
+  "2433677501": {
+   "genus": "Acer",
+   "height": "3.6",
+   "diameter_crown": "2.4"
+  },
+  "2433677504": {
+   "genus": "Acer",
+   "height": "6.6",
+   "diameter_crown": "4.0"
+  },
+  "2433677508": {
+   "genus": "Acer",
+   "height": "11.4",
+   "diameter_crown": "7.0"
+  },
+  "2433677510": {
+   "genus": "Acer",
+   "height": "5.8",
+   "diameter_crown": "2.4"
+  },
+  "2433677512": {
+   "genus": "Tilia",
+   "height": "5.0",
+   "diameter_crown": "4.0"
+  },
+  "2433677528": {
+   "genus": "Tilia",
+   "height": "4.3",
+   "diameter_crown": "4.0"
+  },
+  "2433677532": {
+   "genus": "Acer",
+   "height": "3.5",
+   "diameter_crown": "2.4"
+  },
+  "2433941056": {
+   "genus": "Tilia",
+   "height": "10.6",
+   "diameter_crown": "4.0"
+  },
+  "2433941060": {
+   "genus": "Tilia",
+   "height": "9.9",
+   "diameter_crown": "13.0"
+  },
+  "2433941065": {
+   "genus": "Tilia",
+   "height": "23.0",
+   "diameter_crown": "14.0"
+  },
+  "2433941071": {
+   "genus": "Tilia",
+   "height": "12.3",
+   "diameter_crown": "21.0"
+  },
+  "2433941074": {
+   "genus": "Tilia",
+   "height": "12.7",
+   "diameter_crown": "11.0"
+  },
+  "2433941106": {
+   "genus": "Acer",
+   "height": "3.3",
+   "diameter_crown": "2.4"
+  },
+  "2433941116": {
+   "genus": "Tilia",
+   "height": "5.1",
+   "diameter_crown": "6.0"
+  },
+  "2433941118": {
+   "genus": "Acer",
+   "height": "15.0",
+   "diameter_crown": "21.0"
+  },
+  "2433941132": {
+   "genus": "Tilia",
+   "height": "16.5",
+   "diameter_crown": "6.0"
+  },
+  "2433941135": {
+   "genus": "Tilia",
+   "height": "4.6",
+   "diameter_crown": "8.0"
+  },
+  "2433941162": {
+   "genus": "Tilia",
+   "height": "4.5",
+   "diameter_crown": "2.2"
+  },
+  "2433941178": {
+   "genus": "Acer",
+   "height": "16.6",
+   "diameter_crown": "20.0"
+  },
+  "2433941182": {
+   "genus": "Tilia",
+   "height": "14.1",
+   "diameter_crown": "19.0"
+  },
+  "2433941186": {
+   "genus": "Tilia",
+   "height": "4.5",
+   "diameter_crown": "2.2"
+  },
+  "2433941198": {
+   "genus": "Tilia",
+   "height": "8.8",
+   "diameter_crown": "2.4"
+  },
+  "2433941199": {
+   "genus": "Acer",
+   "height": "14.6",
+   "diameter_crown": "9.0"
+  },
+  "2433941207": {
+   "genus": "Tilia",
+   "height": "17.1",
+   "diameter_crown": "14.0"
+  },
+  "2433941217": {
+   "genus": "Acer",
+   "height": "21.4",
+   "diameter_crown": "8.0"
+  },
+  "2433941239": {
+   "genus": "Tilia",
+   "height": "15.4",
+   "diameter_crown": "15.0"
+  },
+  "2433941240": {
+   "genus": "Tilia",
+   "height": "9.6",
+   "diameter_crown": "3.0"
+  },
+  "2433941256": {
+   "genus": "Aesculus",
+   "height": "17.8",
+   "diameter_crown": "19.0"
+  },
+  "2433941280": {
+   "genus": "Acer",
+   "height": "17.0",
+   "diameter_crown": "13.0"
+  },
+  "2435253774": {
+   "genus": "Acer",
+   "height": "4.5",
+   "diameter_crown": "2.2"
+  },
+  "2435253783": {
+   "genus": "Acer",
+   "height": "5.4",
+   "diameter_crown": "2.4"
+  },
+  "2443061848": {
+   "height": "14.5",
+   "diameter_crown": "18.0"
+  },
+  "2443061850": {
+   "height": "16.5",
+   "diameter_crown": "21.0"
+  },
+  "2443061853": {
+   "height": "17.9",
+   "diameter_crown": "18.0"
+  },
+  "2443061861": {
+   "genus": "Tilia",
+   "height": "13.9",
+   "diameter_crown": "12.0"
+  },
+  "2529000925": {
+   "genus": "Tilia",
+   "height": "11.6",
+   "diameter_crown": "15.0"
+  },
+  "2788978135": {
+   "genus": "Tilia",
+   "height": "3.4",
+   "diameter_crown": "2.4"
+  },
+  "2788978137": {
+   "genus": "Acer",
+   "height": "5.3",
+   "diameter_crown": "2.4"
+  },
+  "2788978140": {
+   "genus": "Fraxinus",
+   "height": "4.4",
+   "diameter_crown": "3.0"
+  },
+  "2788978143": {
+   "genus": "Fraxinus",
+   "height": "4.5",
+   "diameter_crown": "2.2"
+  },
+  "2788978147": {
+   "genus": "Fraxinus",
+   "height": "3.2",
+   "diameter_crown": "2.4"
+  },
+  "2788978149": {
+   "genus": "Fraxinus",
+   "height": "4.5",
+   "diameter_crown": "2.4"
+  },
+  "2788978160": {
+   "genus": "Fraxinus",
+   "height": "3.8",
+   "diameter_crown": "2.4"
+  },
+  "2788978163": {
+   "genus": "Fraxinus",
+   "height": "5.0",
+   "diameter_crown": "3.0"
+  },
+  "2788978167": {
+   "genus": "Fraxinus",
+   "height": "4.5",
+   "diameter_crown": "2.2"
+  },
+  "2788978169": {
+   "genus": "Fraxinus",
+   "height": "4.4",
+   "diameter_crown": "2.4"
+  },
+  "2788978172": {
+   "genus": "Fraxinus",
+   "height": "5.4",
+   "diameter_crown": "4.0"
+  },
+  "2788978175": {
+   "genus": "Fraxinus",
+   "height": "5.6",
+   "diameter_crown": "2.4"
+  },
+  "2788978178": {
+   "genus": "Fraxinus",
+   "height": "5.2",
+   "diameter_crown": "4.0"
+  },
+  "2788978182": {
+   "genus": "Fraxinus",
+   "height": "3.4",
+   "diameter_crown": "2.4"
+  },
+  "2788978186": {
+   "genus": "Fraxinus",
+   "height": "4.5",
+   "diameter_crown": "2.2"
+  },
+  "2788991240": {
+   "genus": "Fraxinus",
+   "height": "4.5",
+   "diameter_crown": "2.2"
+  },
+  "2789816443": {
+   "genus": "Fraxinus",
+   "height": "4.5",
+   "diameter_crown": "2.2"
+  },
+  "2789951143": {
+   "genus": "Fraxinus",
+   "height": "10.3",
+   "diameter_crown": "7.0"
+  },
+  "2789951146": {
+   "genus": "Fraxinus",
+   "height": "13.6",
+   "diameter_crown": "14.0"
+  },
+  "2790095514": {
+   "genus": "Acer",
+   "height": "5.5",
+   "diameter_crown": "5.0"
+  },
+  "3625856378": {
+   "genus": "Tilia",
+   "height": "4.5",
+   "diameter_crown": "2.2"
+  },
+  "6009896946": {
+   "genus": "Aesculus",
+   "height": "13.1",
+   "diameter_crown": "12.0"
+  },
+  "9183776471": {
+   "genus": "Aesculus",
+   "height": "13.9",
+   "diameter_crown": "11.0"
+  },
+  "9183776484": {
+   "genus": "Acer",
+   "height": "4.5",
+   "diameter_crown": "2.2"
+  },
+  "9183776485": {
+   "genus": "Tilia",
+   "height": "3.4",
+   "diameter_crown": "2.4"
+  },
+  "9183852243": {
+   "genus": "Acer",
+   "height": "4.5",
+   "diameter_crown": "2.2"
+  },
+  "9183852244": {
+   "genus": "Tilia",
+   "height": "3.6",
+   "diameter_crown": "4.0"
+  },
+  "9183852294": {
+   "genus": "Acer",
+   "height": "19.2",
+   "diameter_crown": "9.0"
+  },
+  "9183852295": {
+   "genus": "Tilia",
+   "height": "19.7",
+   "diameter_crown": "2.4"
+  },
+  "9183852301": {
+   "genus": "Tilia",
+   "height": "13.6",
+   "diameter_crown": "13.0"
+  },
+  "9183852302": {
+   "genus": "Tilia",
+   "height": "14.3",
+   "diameter_crown": "12.0"
+  },
+  "9183852303": {
+   "genus": "Acer",
+   "height": "13.5",
+   "diameter_crown": "16.0"
+  },
+  "9183852304": {
+   "genus": "Tilia",
+   "height": "11.1",
+   "diameter_crown": "10.0"
+  },
+  "9183852305": {
+   "genus": "Tilia",
+   "height": "13.6",
+   "diameter_crown": "9.0"
+  },
+  "9193227960": {
+   "genus": "Acer",
+   "height": "17.4",
+   "diameter_crown": "13.0"
+  },
+  "9193227961": {
+   "genus": "Tilia",
+   "height": "15.4",
+   "diameter_crown": "7.0"
+  },
+  "9193227962": {
+   "genus": "Tilia",
+   "height": "3.5",
+   "diameter_crown": "2.4"
+  },
+  "9193227963": {
+   "genus": "Acer",
+   "height": "11.5",
+   "diameter_crown": "12.0"
+  },
+  "9193227964": {
+   "genus": "Tilia",
+   "height": "12.5",
+   "diameter_crown": "10.0"
+  },
+  "9193227965": {
+   "genus": "Tilia",
+   "height": "22.6",
+   "diameter_crown": "15.0"
+  },
+  "9193227966": {
+   "genus": "Acer",
+   "height": "20.8",
+   "diameter_crown": "6.0"
+  },
+  "9193227967": {
+   "genus": "Tilia",
+   "height": "11.4",
+   "diameter_crown": "11.0"
+  },
+  "9193227968": {
+   "genus": "Tilia",
+   "height": "12.1",
+   "diameter_crown": "12.0"
+  },
+  "9193227969": {
+   "genus": "Acer",
+   "height": "10.6",
+   "diameter_crown": "3.0"
+  },
+  "9193227970": {
+   "genus": "Tilia",
+   "height": "9.3",
+   "diameter_crown": "5.0"
+  },
+  "9193227971": {
+   "genus": "Tilia",
+   "height": "6.5",
+   "diameter_crown": "8.0"
+  },
+  "11936819034": {
+   "genus": "Prunus",
+   "kind": "street-cherry",
+   "height": "7.2",
+   "diameter_crown": "4.2"
+  },
+  "11936824724": {
+   "genus": "Prunus",
+   "kind": "street-cherry",
+   "height": "5.6",
+   "diameter_crown": "3.2"
+  },
+  "11936824725": {
+   "genus": "Prunus",
+   "kind": "street-cherry",
+   "height": "6.9",
+   "diameter_crown": "4.0"
+  },
+  "11936829391": {
+   "genus": "Prunus",
+   "kind": "street-cherry",
+   "height": "7.4",
+   "diameter_crown": "4.3"
+  },
+  "11936831400": {
+   "genus": "Prunus",
+   "kind": "street-cherry",
+   "height": "6.6",
+   "diameter_crown": "3.8"
+  },
+  "11936833228": {
+   "genus": "Prunus",
+   "kind": "street-cherry",
+   "height": "7.0",
+   "diameter_crown": "4.1"
+  },
+  "11936833229": {
+   "genus": "Prunus",
+   "kind": "street-cherry",
+   "height": "6.2",
+   "diameter_crown": "3.6"
+  },
+  "11936834078": {
+   "genus": "Prunus",
+   "kind": "street-cherry",
+   "height": "7.3",
+   "diameter_crown": "4.2"
+  },
+  "11936834079": {
+   "genus": "Prunus",
+   "kind": "street-cherry",
+   "height": "6.8",
+   "diameter_crown": "3.9"
+  },
+  "11936834080": {
+   "genus": "Prunus",
+   "kind": "street-cherry",
+   "height": "7.1",
+   "diameter_crown": "4.1"
+  },
+  "11936842369": {
+   "genus": "Prunus",
+   "kind": "street-cherry",
+   "height": "6.4",
+   "diameter_crown": "3.7"
+  },
+  "11936843502": {
+   "genus": "Prunus",
+   "kind": "street-cherry",
+   "height": "7.0",
+   "diameter_crown": "4.1"
+  },
+  "11936849077": {
+   "genus": "Prunus",
+   "kind": "street-cherry",
+   "height": "5.9",
+   "diameter_crown": "3.4"
+  },
+  "11955905963": {
+   "genus": "Tilia",
+   "height": "4.5",
+   "diameter_crown": "2.2"
+  },
+  "11955906527": {
+   "genus": "Tilia",
+   "height": "4.5",
+   "diameter_crown": "2.2"
+  },
+  "11955918949": {
+   "genus": "Tilia",
+   "height": "3.3",
+   "diameter_crown": "2.4"
+  },
+  "11955951293": {
+   "genus": "Tilia",
+   "height": "3.4",
+   "diameter_crown": "2.4"
+  },
+  "11955952622": {
+   "genus": "Tilia",
+   "height": "4.5",
+   "diameter_crown": "2.2"
+  },
+  "11962123572": {
+   "genus": "Acer",
+   "height": "3.6",
+   "diameter_crown": "2.4"
+  },
+  "12023063158": {
+   "genus": "Tilia",
+   "height": "6.1",
+   "diameter_crown": "2.4"
+  },
+  "12023069198": {
+   "genus": "Tilia",
+   "height": "4.5",
+   "diameter_crown": "2.2"
+  },
+  "12023069199": {
+   "genus": "Acer",
+   "height": "3.3",
+   "diameter_crown": "2.4"
+  },
+  "12023070373": {
+   "genus": "Tilia",
+   "height": "4.5",
+   "diameter_crown": "2.2"
+  },
+  "12023070374": {
+   "genus": "Acer",
+   "height": "4.5",
+   "diameter_crown": "2.2"
+  },
+  "12023073715": {
+   "genus": "Acer",
+   "height": "4.5",
+   "diameter_crown": "2.2"
+  },
+  "12023076526": {
+   "genus": "Acer",
+   "height": "4.5",
+   "diameter_crown": "2.2"
+  },
+  "12023076638": {
+   "genus": "Acer",
+   "height": "4.5",
+   "diameter_crown": "2.2"
+  },
+  "12023156148": {
+   "genus": "Acer",
+   "height": "17.5",
+   "diameter_crown": "21.0"
+  },
+  "12023163816": {
+   "genus": "Acer",
+   "height": "4.5",
+   "diameter_crown": "2.2"
+  },
+  "12023177119": {
+   "genus": "Tilia",
+   "height": "4.5",
+   "diameter_crown": "2.2"
+  },
+  "12023194509": {
+   "genus": "Acer",
+   "height": "4.5",
+   "diameter_crown": "2.2"
+  },
+  "12023194809": {
+   "genus": "Acer",
+   "height": "4.5",
+   "diameter_crown": "2.2"
+  },
+  "12023195187": {
+   "genus": "Acer",
+   "height": "4.5",
+   "diameter_crown": "2.2"
+  },
+  "12023205202": {
+   "genus": "Tilia",
+   "height": "4.5",
+   "diameter_crown": "2.2"
+  },
+  "12068164837": {
+   "genus": "Acer",
+   "height": "3.7",
+   "diameter_crown": "2.4"
+  },
+  "12068230351": {
+   "genus": "Tilia",
+   "height": "10.7",
+   "diameter_crown": "4.0"
+  },
+  "12074852349": {
+   "genus": "Acer",
+   "height": "11.5",
+   "diameter_crown": "13.0"
+  },
+  "12335292670": {
+   "genus": "Tilia",
+   "height": "9.8",
+   "diameter_crown": "8.0"
+  },
+  "12335295933": {
+   "genus": "Acer",
+   "height": "9.9",
+   "diameter_crown": "8.0"
+  },
+  "12335296174": {
+   "genus": "Tilia",
+   "height": "6.2",
+   "diameter_crown": "2.4"
+  },
+  "12335297547": {
+   "genus": "Acer",
+   "height": "11.3",
+   "diameter_crown": "3.0"
+  },
+  "12335306828": {
+   "genus": "Tilia",
+   "height": "4.1",
+   "diameter_crown": "2.4"
+  },
+  "12335309748": {
+   "genus": "Acer",
+   "height": "8.2",
+   "diameter_crown": "7.0"
+  },
+  "12335310534": {
+   "genus": "Acer",
+   "height": "4.5",
+   "diameter_crown": "2.2"
+  },
+  "13064044503": {
+   "height": "5.6",
+   "diameter_crown": "4.0"
+  },
+  "13064044504": {
+   "height": "4.5",
+   "diameter_crown": "2.2"
+  },
+  "13064044505": {
+   "height": "12.4",
+   "diameter_crown": "9.0"
+  },
+  "13064044506": {
+   "height": "14.1",
+   "diameter_crown": "12.0"
+  },
+  "14310907372": {
+   "genus": "Fraxinus",
+   "height": "10.5",
+   "diameter_crown": "13.0"
+  },
+  "14310907373": {
+   "genus": "Fraxinus",
+   "height": "11.1",
+   "diameter_crown": "7.0"
+  },
+  "14310907374": {
+   "genus": "Fraxinus",
+   "height": "8.0",
+   "diameter_crown": "7.0"
+  },
+  "14310907375": {
+   "genus": "Fraxinus",
+   "height": "5.2",
+   "diameter_crown": "2.4"
+  },
+  "22719775": {
+   "surface": "sett"
+  },
+  "58890607": {
+   "surface": "sett"
+  },
+  "110308558": {
+   "surface": "paving_stones",
+   "width": "7"
+  },
+  "110308552": {
+   "surface": "sett"
+  },
+  "23023815": {
+   "surface": "paving_stones",
+   "width": "3.6"
+  },
+  "169804079": {
+   "surface": "sett"
+  },
+  "22719774": {
+   "surface": "paving_stones",
+   "width": "4"
+  },
+  "58890606": {
+   "surface": "sett"
+  },
+  "28757476": {
+   "surface": "paving_stones",
+   "width": "3.6"
+  },
+  "132519782": {
+   "surface": "sett"
+  },
+  "141756650": {
+   "surface": "paving_stones",
+   "width": "4.6"
+  },
+  "23023816": {
+   "surface": "unhewn_cobblestone"
+  },
+  "23023817": {
+   "surface": "unhewn_cobblestone"
+  },
+  "22719768": {
+   "surface": "sett"
+  },
+  "110960759": {
+   "surface": "unhewn_cobblestone"
+  },
+  "230346439": {
+   "building:levels": "3",
+   "roof:shape": "gabled"
+  }
+ },
+ "notes": {
+  "1265184083": "species not seen (guess); size from DOM1 minus DGM1",
+  "1474505509": "species not seen (guess); size from DOM1 minus DGM1",
+  "2401286871": "species not seen (guess); size from DOM1 minus DGM1",
+  "2401286873": "species not seen (guess); size from DOM1 minus DGM1",
+  "2401286875": "species not seen (guess); size from DOM1 minus DGM1",
+  "2401286879": "species not seen (guess); size from DOM1 minus DGM1",
+  "2401286891": "species not seen (guess); size from DOM1 minus DGM1",
+  "2401286903": "species not seen (guess); size from DOM1 minus DGM1",
+  "2401286914": "species not seen (guess); size from DOM1 minus DGM1",
+  "2401308383": "double row on Goetheplatz, street photos (sure); size from DOM1 minus DGM1",
+  "2401308386": "double row on Goetheplatz, street photos (sure); size from DOM1 minus DGM1",
+  "2401308390": "double row on Goetheplatz, street photos (sure); no crown in DOM1 minus DGM1: young or gone, size guessed",
+  "2401308392": "double row on Goetheplatz, street photos (sure); size from DOM1 minus DGM1",
+  "2401308393": "double row on Goetheplatz, street photos (sure); size from DOM1 minus DGM1",
+  "2401308396": "double row on Goetheplatz, street photos (sure); size from DOM1 minus DGM1",
+  "2401308398": "double row on Goetheplatz, street photos (sure); size from DOM1 minus DGM1",
+  "2401308403": "double row on Goetheplatz, street photos (sure); size from DOM1 minus DGM1",
+  "2401308404": "double row on Goetheplatz, street photos (sure); size from DOM1 minus DGM1",
+  "2401308413": "double row on Goetheplatz, street photos (sure); size from DOM1 minus DGM1",
+  "2403412754": "species not seen (guess); no crown in DOM1 minus DGM1: young or gone, size guessed",
+  "2403412755": "species not seen (guess); no crown in DOM1 minus DGM1: young or gone, size guessed",
+  "2403412757": "species not seen (guess); no crown in DOM1 minus DGM1: young or gone, size guessed",
+  "2403412760": "species not seen (guess); size from DOM1 minus DGM1",
+  "2403412771": "species not seen (guess); size from DOM1 minus DGM1",
+  "2403412776": "species not seen (guess); size from DOM1 minus DGM1",
+  "2403412782": "species not seen (guess); size from DOM1 minus DGM1",
+  "2403412785": "species not seen (guess); size from DOM1 minus DGM1",
+  "2424050472": "species not seen (guess); size from DOM1 minus DGM1",
+  "2424050481": "species not seen (guess); size from DOM1 minus DGM1",
+  "2424050488": "species not seen (guess); size from DOM1 minus DGM1",
+  "2424050498": "species not seen (guess); no crown in DOM1 minus DGM1: young or gone, size guessed",
+  "2424050502": "species not seen (guess); size from DOM1 minus DGM1",
+  "2424050508": "species not seen (guess); size from DOM1 minus DGM1",
+  "2424050512": "species not seen (guess); size from DOM1 minus DGM1",
+  "2424050518": "species not seen (guess); size from DOM1 minus DGM1",
+  "2424050519": "species not seen (guess); size from DOM1 minus DGM1",
+  "2424050520": "species not seen (guess); size from DOM1 minus DGM1",
+  "2424050521": "species not seen (guess); size from DOM1 minus DGM1",
+  "2424050522": "species not seen (guess); size from DOM1 minus DGM1",
+  "2424050523": "species not seen (guess); size from DOM1 minus DGM1",
+  "2424050530": "species not seen (guess); size from DOM1 minus DGM1",
+  "2424050533": "species not seen (guess); size from DOM1 minus DGM1",
+  "2424050535": "old maples in rows with iron grates, Schillerstraße, street photos (sure); size from DOM1 minus DGM1",
+  "2424050537": "old maples in rows with iron grates, Schillerstraße, street photos (sure); size from DOM1 minus DGM1",
+  "2424050540": "old maples in rows with iron grates, Schillerstraße, street photos (sure); size from DOM1 minus DGM1",
+  "2424050544": "old maples in rows with iron grates, Schillerstraße, street photos (sure); size from DOM1 minus DGM1",
+  "2424050549": "old maples in rows with iron grates, Schillerstraße, street photos (sure); size from DOM1 minus DGM1",
+  "2424050551": "old maples in rows with iron grates, Schillerstraße, street photos (sure); size from DOM1 minus DGM1",
+  "2424050557": "old maples in rows with iron grates, Schillerstraße, street photos (sure); no crown in DOM1 minus DGM1: young or gone, size guessed",
+  "2424050559": "old maples in rows with iron grates, Schillerstraße, street photos (sure); size from DOM1 minus DGM1",
+  "2424050562": "old maples in rows with iron grates, Schillerstraße, street photos (sure); size from DOM1 minus DGM1",
+  "2424050565": "old maples in rows with iron grates, Schillerstraße, street photos (sure); size from DOM1 minus DGM1",
+  "2424050568": "old maples in rows with iron grates, Schillerstraße, street photos (sure); size from DOM1 minus DGM1",
+  "2424050570": "old maples in rows with iron grates, Schillerstraße, street photos (sure); size from DOM1 minus DGM1",
+  "2424050574": "old maples in rows with iron grates, Schillerstraße, street photos (sure); size from DOM1 minus DGM1",
+  "2424050575": "old maples in rows with iron grates, Schillerstraße, street photos (sure); size from DOM1 minus DGM1",
+  "2432298924": "species not seen (guess); no crown in DOM1 minus DGM1: young or gone, size guessed",
+  "2432325659": "species not seen (guess); size from DOM1 minus DGM1",
+  "2432325667": "species not seen (guess); size from DOM1 minus DGM1",
+  "2432325733": "large golden tree at Dingelstedtstraße corner, street photos (guess); size from DOM1 minus DGM1",
+  "2432335337": "species not seen (guess); size from DOM1 minus DGM1",
+  "2432335338": "species not seen (guess); size from DOM1 minus DGM1",
+  "2432335339": "species not seen (guess); size from DOM1 minus DGM1",
+  "2432335340": "species not seen (guess); size from DOM1 minus DGM1",
+  "2432335341": "species not seen (guess); size from DOM1 minus DGM1",
+  "2432335342": "species not seen (guess); size from DOM1 minus DGM1",
+  "2432335343": "species not seen (guess); size from DOM1 minus DGM1",
+  "2433477251": "species not seen (guess); size from DOM1 minus DGM1",
+  "2433477302": "species not seen (guess); size from DOM1 minus DGM1",
+  "2433477310": "species not seen (guess); size from DOM1 minus DGM1",
+  "2433477319": "species not seen (guess); size from DOM1 minus DGM1",
+  "2433477329": "species not seen (guess); size from DOM1 minus DGM1",
+  "2433477332": "species not seen (guess); size from DOM1 minus DGM1",
+  "2433677434": "Lombardy poplar beside the theatre: the eastern one measured about 31 m high and 8 m wide in photos 464443381283857 and 151135546987996; size of this one is a guess after it",
+  "2433677438": "Lombardy poplar beside the theatre: the eastern one measured about 31 m high and 8 m wide in photos 464443381283857 and 151135546987996; size of this one is a guess after it",
+  "2433677445": "Lombardy poplar beside the theatre: the eastern one measured about 31 m high and 8 m wide in photos 464443381283857 and 151135546987996; size of this one is a guess after it",
+  "2433677449": "Lombardy poplar beside the theatre: the eastern one measured about 31 m high and 8 m wide in photos 464443381283857 and 151135546987996; size of this one is a guess after it",
+  "2433677452": "Lombardy poplar beside the theatre: the eastern one measured about 31 m high and 8 m wide in photos 464443381283857 and 151135546987996; size of this one is a guess after it",
+  "2433677456": "Lombardy poplar beside the theatre: the eastern one measured about 31 m high and 8 m wide in photos 464443381283857 and 151135546987996; size of this one is a guess after it",
+  "2433677462": "Lombardy poplar beside the theatre: the eastern one measured about 31 m high and 8 m wide in photos 464443381283857 and 151135546987996; size of this one is a guess after it",
+  "2433677466": "Lombardy poplar beside the theatre: the eastern one measured about 31 m high and 8 m wide in photos 464443381283857 and 151135546987996; size of this one is a guess after it",
+  "2433677469": "Lombardy poplar beside the theatre: the eastern one measured about 31 m high and 8 m wide in photos 464443381283857 and 151135546987996; the canopy raster smooths narrow crowns away",
+  "2433677501": "staked young maples on Sophienstiftsplatz, street photos (guess); size from DOM1 minus DGM1",
+  "2433677504": "staked young maples on Sophienstiftsplatz, street photos (guess); size from DOM1 minus DGM1",
+  "2433677508": "staked young maples on Sophienstiftsplatz, street photos (guess); size from DOM1 minus DGM1",
+  "2433677510": "staked young maples on Sophienstiftsplatz, street photos (guess); size from DOM1 minus DGM1",
+  "2433677512": "species not seen (guess); size from DOM1 minus DGM1",
+  "2433677528": "species not seen (guess); size from DOM1 minus DGM1",
+  "2433677532": "species not seen (guess); size from DOM1 minus DGM1",
+  "2433941056": "species not seen (guess); size from DOM1 minus DGM1",
+  "2433941060": "species not seen (guess); size from DOM1 minus DGM1",
+  "2433941065": "species not seen (guess); size from DOM1 minus DGM1",
+  "2433941071": "species not seen (guess); size from DOM1 minus DGM1",
+  "2433941074": "species not seen (guess); size from DOM1 minus DGM1",
+  "2433941106": "species not seen (guess); size from DOM1 minus DGM1",
+  "2433941116": "species not seen (guess); size from DOM1 minus DGM1",
+  "2433941118": "species not seen (guess); size from DOM1 minus DGM1",
+  "2433941132": "species not seen (guess); size from DOM1 minus DGM1",
+  "2433941135": "species not seen (guess); size from DOM1 minus DGM1",
+  "2433941162": "species not seen (guess); no crown in DOM1 minus DGM1: young or gone, size guessed",
+  "2433941178": "species not seen (guess); size from DOM1 minus DGM1",
+  "2433941182": "species not seen (guess); size from DOM1 minus DGM1",
+  "2433941186": "species not seen (guess); no crown in DOM1 minus DGM1: young or gone, size guessed",
+  "2433941198": "species not seen (guess); size from DOM1 minus DGM1",
+  "2433941199": "species not seen (guess); size from DOM1 minus DGM1",
+  "2433941207": "species not seen (guess); size from DOM1 minus DGM1",
+  "2433941217": "species not seen (guess); size from DOM1 minus DGM1",
+  "2433941239": "species not seen (guess); size from DOM1 minus DGM1",
+  "2433941240": "species not seen (guess); size from DOM1 minus DGM1",
+  "2433941256": "large chestnuts beside the bus loop, street photos (sure); size from DOM1 minus DGM1",
+  "2433941280": "species not seen (guess); size from DOM1 minus DGM1",
+  "2435253774": "species not seen (guess); no crown in DOM1 minus DGM1: young or gone, size guessed",
+  "2435253783": "species not seen (guess); size from DOM1 minus DGM1",
+  "2443061848": "OSM (sure); size from DOM1 minus DGM1",
+  "2443061850": "OSM (sure); size from DOM1 minus DGM1",
+  "2443061853": "OSM (sure); size from DOM1 minus DGM1",
+  "2443061861": "species not seen (guess); size from DOM1 minus DGM1",
+  "2529000925": "species not seen (guess); size from DOM1 minus DGM1",
+  "2788978135": "species not seen (guess); size from DOM1 minus DGM1",
+  "2788978137": "species not seen (guess); size from DOM1 minus DGM1",
+  "2788978140": "row in Coudraystraße, conic crowns, street photos (guess); size from DOM1 minus DGM1",
+  "2788978143": "row in Coudraystraße, conic crowns, street photos (guess); no crown in DOM1 minus DGM1: young or gone, size guessed",
+  "2788978147": "row in Coudraystraße, conic crowns, street photos (guess); size from DOM1 minus DGM1",
+  "2788978149": "row in Coudraystraße, conic crowns, street photos (guess); size from DOM1 minus DGM1",
+  "2788978160": "row in Coudraystraße, conic crowns, street photos (guess); size from DOM1 minus DGM1",
+  "2788978163": "row in Coudraystraße, conic crowns, street photos (guess); size from DOM1 minus DGM1",
+  "2788978167": "row in Coudraystraße, conic crowns, street photos (guess); no crown in DOM1 minus DGM1: young or gone, size guessed",
+  "2788978169": "row in Coudraystraße, conic crowns, street photos (guess); size from DOM1 minus DGM1",
+  "2788978172": "row in Coudraystraße, conic crowns, street photos (guess); size from DOM1 minus DGM1",
+  "2788978175": "row in Coudraystraße, conic crowns, street photos (guess); size from DOM1 minus DGM1",
+  "2788978178": "row in Coudraystraße, conic crowns, street photos (guess); size from DOM1 minus DGM1",
+  "2788978182": "row in Coudraystraße, conic crowns, street photos (guess); size from DOM1 minus DGM1",
+  "2788978186": "row in Coudraystraße, conic crowns, street photos (guess); no crown in DOM1 minus DGM1: young or gone, size guessed",
+  "2788991240": "row in Coudraystraße, conic crowns, street photos (guess); no crown in DOM1 minus DGM1: young or gone, size guessed",
+  "2789816443": "row in Coudraystraße, conic crowns, street photos (guess); no crown in DOM1 minus DGM1: young or gone, size guessed",
+  "2789951143": "row in Coudraystraße, conic crowns, street photos (guess); size from DOM1 minus DGM1",
+  "2789951146": "row in Coudraystraße, conic crowns, street photos (guess); size from DOM1 minus DGM1",
+  "2790095514": "species not seen (guess); size from DOM1 minus DGM1",
+  "3625856378": "no photo shows the leaves (guess); no crown in DOM1 minus DGM1: young or gone, size guessed",
+  "6009896946": "large chestnuts beside the bus loop, street photos (sure); size from DOM1 minus DGM1",
+  "9183776471": "large chestnuts beside the bus loop, street photos (sure); size from DOM1 minus DGM1",
+  "9183776484": "species not seen (guess); no crown in DOM1 minus DGM1: young or gone, size guessed",
+  "9183776485": "species not seen (guess); size from DOM1 minus DGM1",
+  "9183852243": "species not seen (guess); no crown in DOM1 minus DGM1: young or gone, size guessed",
+  "9183852244": "species not seen (guess); size from DOM1 minus DGM1",
+  "9183852294": "species not seen (guess); size from DOM1 minus DGM1",
+  "9183852295": "species not seen (guess); size from DOM1 minus DGM1",
+  "9183852301": "species not seen (guess); size from DOM1 minus DGM1",
+  "9183852302": "species not seen (guess); size from DOM1 minus DGM1",
+  "9183852303": "species not seen (guess); size from DOM1 minus DGM1",
+  "9183852304": "species not seen (guess); size from DOM1 minus DGM1",
+  "9183852305": "species not seen (guess); size from DOM1 minus DGM1",
+  "9193227960": "species not seen (guess); size from DOM1 minus DGM1",
+  "9193227961": "species not seen (guess); size from DOM1 minus DGM1",
+  "9193227962": "species not seen (guess); size from DOM1 minus DGM1",
+  "9193227963": "species not seen (guess); size from DOM1 minus DGM1",
+  "9193227964": "species not seen (guess); size from DOM1 minus DGM1",
+  "9193227965": "species not seen (guess); size from DOM1 minus DGM1",
+  "9193227966": "species not seen (guess); size from DOM1 minus DGM1",
+  "9193227967": "species not seen (guess); size from DOM1 minus DGM1",
+  "9193227968": "species not seen (guess); size from DOM1 minus DGM1",
+  "9193227969": "species not seen (guess); size from DOM1 minus DGM1",
+  "9193227970": "species not seen (guess); size from DOM1 minus DGM1",
+  "9193227971": "species not seen (guess); size from DOM1 minus DGM1",
+  "11936819034": "single-stem street cherry, stem free to about 2.4 m, crown upright oval: street photos 2019-2025; size of this one within the row is a guess",
+  "11936824724": "single-stem street cherry, stem free to about 2.4 m, crown upright oval: street photos 2019-2025; size of this one within the row is a guess",
+  "11936824725": "single-stem street cherry, stem free to about 2.4 m, crown upright oval: street photos 2019-2025; size of this one within the row is a guess",
+  "11936829391": "single-stem street cherry, stem free to about 2.4 m, crown upright oval: street photos 2019-2025; size of this one within the row is a guess",
+  "11936831400": "single-stem street cherry, stem free to about 2.4 m, crown upright oval: street photos 2019-2025; size of this one within the row is a guess",
+  "11936833228": "single-stem street cherry, stem free to about 2.4 m, crown upright oval: street photos 2019-2025; size of this one within the row is a guess",
+  "11936833229": "single-stem street cherry, stem free to about 2.4 m, crown upright oval: street photos 2019-2025; size of this one within the row is a guess",
+  "11936834078": "single-stem street cherry, stem free to about 2.4 m, crown upright oval: street photos 2019-2025; size of this one within the row is a guess",
+  "11936834079": "single-stem street cherry, stem free to about 2.4 m, crown upright oval: street photos 2019-2025; size of this one within the row is a guess",
+  "11936834080": "single-stem street cherry, stem free to about 2.4 m, crown upright oval: street photos 2019-2025; size of this one within the row is a guess",
+  "11936842369": "single-stem street cherry, stem free to about 2.4 m, crown upright oval: street photos 2019-2025; size of this one within the row is a guess",
+  "11936843502": "single-stem street cherry, stem free to about 2.4 m, crown upright oval: street photos 2019-2025; size of this one within the row is a guess",
+  "11936849077": "single-stem street cherry, stem free to about 2.4 m, crown upright oval: street photos 2019-2025; size of this one within the row is a guess",
+  "11955905963": "species not seen (guess); no crown in DOM1 minus DGM1: young or gone, size guessed",
+  "11955906527": "species not seen (guess); no crown in DOM1 minus DGM1: young or gone, size guessed",
+  "11955918949": "species not seen (guess); size from DOM1 minus DGM1",
+  "11955951293": "species not seen (guess); size from DOM1 minus DGM1",
+  "11955952622": "species not seen (guess); no crown in DOM1 minus DGM1: young or gone, size guessed",
+  "11962123572": "species not seen (guess); size from DOM1 minus DGM1",
+  "12023063158": "species not seen (guess); size from DOM1 minus DGM1",
+  "12023069198": "species not seen (guess); no crown in DOM1 minus DGM1: young or gone, size guessed",
+  "12023069199": "staked young maples on Sophienstiftsplatz, street photos (guess); size from DOM1 minus DGM1",
+  "12023070373": "species not seen (guess); no crown in DOM1 minus DGM1: young or gone, size guessed",
+  "12023070374": "staked young maples on Sophienstiftsplatz, street photos (guess); no crown in DOM1 minus DGM1: young or gone, size guessed",
+  "12023073715": "staked young maples on Sophienstiftsplatz, street photos (guess); no crown in DOM1 minus DGM1: young or gone, size guessed",
+  "12023076526": "staked young maples on Sophienstiftsplatz, street photos (guess); no crown in DOM1 minus DGM1: young or gone, size guessed",
+  "12023076638": "staked young maples on Sophienstiftsplatz, street photos (guess); no crown in DOM1 minus DGM1: young or gone, size guessed",
+  "12023156148": "species not seen (guess); size from DOM1 minus DGM1",
+  "12023163816": "staked young maples on Sophienstiftsplatz, street photos (guess); no crown in DOM1 minus DGM1: young or gone, size guessed",
+  "12023177119": "species not seen (guess); no crown in DOM1 minus DGM1: young or gone, size guessed",
+  "12023194509": "staked young maples on Sophienstiftsplatz, street photos (guess); no crown in DOM1 minus DGM1: young or gone, size guessed",
+  "12023194809": "species not seen (guess); no crown in DOM1 minus DGM1: young or gone, size guessed",
+  "12023195187": "staked young maples on Sophienstiftsplatz, street photos (guess); no crown in DOM1 minus DGM1: young or gone, size guessed",
+  "12023205202": "species not seen (guess); no crown in DOM1 minus DGM1: young or gone, size guessed",
+  "12068164837": "double row on Goetheplatz, street photos (sure); size from DOM1 minus DGM1",
+  "12068230351": "species not seen (guess); size from DOM1 minus DGM1",
+  "12074852349": "species not seen (guess); size from DOM1 minus DGM1",
+  "12335292670": "species not seen (guess); size from DOM1 minus DGM1",
+  "12335295933": "species not seen (guess); size from DOM1 minus DGM1",
+  "12335296174": "species not seen (guess); size from DOM1 minus DGM1",
+  "12335297547": "species not seen (guess); size from DOM1 minus DGM1",
+  "12335306828": "species not seen (guess); size from DOM1 minus DGM1",
+  "12335309748": "species not seen (guess); size from DOM1 minus DGM1",
+  "12335310534": "species not seen (guess); no crown in DOM1 minus DGM1: young or gone, size guessed",
+  "13064044503": "OSM (sure); size from DOM1 minus DGM1",
+  "13064044504": "OSM (sure); no crown in DOM1 minus DGM1: young or gone, size guessed",
+  "13064044505": "OSM (sure); size from DOM1 minus DGM1",
+  "13064044506": "OSM (sure); size from DOM1 minus DGM1",
+  "14310907372": "row in Coudraystraße, conic crowns, street photos (guess); size from DOM1 minus DGM1",
+  "14310907373": "row in Coudraystraße, conic crowns, street photos (guess); size from DOM1 minus DGM1",
+  "14310907374": "row in Coudraystraße, conic crowns, street photos (guess); size from DOM1 minus DGM1",
+  "14310907375": "row in Coudraystraße, conic crowns, street photos (guess); size from DOM1 minus DGM1",
+  "22719775": "Theaterplatz: small setts under the slab areas of added-areas, street photos (sure)",
+  "58890607": "Schillerstraße: dark small setts along the houses, street photos (sure)",
+  "110308558": "Schillerstraße: large grey slabs in rows in the middle, street photos (sure)",
+  "110308552": "Schützengasse: setts along the houses, street photos (sure)",
+  "23023815": "Schützengasse: large slabs in the middle, street photos (sure)",
+  "169804079": "Hummelstraße on foot, street photos (sure)",
+  "22719774": "Hummelstraße on foot, street photos (sure)",
+  "58890606": "Neugasse, street photos (sure)",
+  "28757476": "Neugasse: slabs in the middle, street photos (sure)",
+  "132519782": "Wielandstraße: dark small setts 2 m along the houses, street photos (sure)",
+  "141756650": "Dingelstedtstraße: grey slabs in rows between small setts, street photos (sure)",
+  "23023816": "Am Palais: large rough setts, street photos (sure)",
+  "23023817": "Am Palais: large rough setts, street photos (sure)",
+  "22719768": "Zeughof: arcs with gutters, street photos (sure)",
+  "110960759": "lane north of the theatre: large dark setts, street photos (sure)",
+  "230346439": "Two houses on photos 502837737740000 and 326160988945767: this is the white one, its red neighbour is way 9000000001 of added-objects.json",
+  "198749049": "The joint between the two parts moved to the edge of the raised middle, photo 907215926792203",
+  "198749046": "The joint between the two parts moved to the edge of the raised middle, photo 907215926792203"
+ },
+ "points": {
+  "230346439": [
+   [
+    -23.86,
+    -70.09
+   ],
+   [
+    -20.68,
+    -71.11
+   ],
+   [
+    -22.6,
+    -76.54
+   ],
+   [
+    -14.46,
+    -79.48
+   ],
+   [
+    -9.99,
+    -62.47
+   ],
+   [
+    -16.05,
+    -63.09
+   ],
+   [
+    -22.31,
+    -60.86
+   ],
+   [
+    -23.38,
+    -63.64
+   ],
+   [
+    -21.73,
+    -64.27
+   ],
+   [
+    -23.86,
+    -70.09
+   ]
+  ],
+  "198749049": [
+   [
+    131.68,
+    63.78
+   ],
+   [
+    128.03,
+    67.54
+   ],
+   [
+    129.23,
+    68.78
+   ],
+   [
+    127.01,
+    71.09
+   ],
+   [
+    125.67,
+    69.84
+   ],
+   [
+    124.54,
+    71.18
+   ],
+   [
+    125.99,
+    74.18
+   ],
+   [
+    128.03,
+    73.13
+   ],
+   [
+    128.75,
+    74.0
+   ],
+   [
+    118.92,
+    83.08
+   ],
+   [
+    118.66,
+    82.76
+   ],
+   [
+    119.49,
+    82.07
+   ],
+   [
+    113.37,
+    71.24
+   ],
+   [
+    119.94,
+    63.06
+   ],
+   [
+    120.96,
+    64.77
+   ],
+   [
+    125.95,
+    59.47
+   ],
+   [
+    131.03,
+    63.24
+   ],
+   [
+    131.68,
+    63.78
+   ]
+  ],
+  "198749046": [
+   [
+    135.56,
+    82.24
+   ],
+   [
+    137.45,
+    80.64
+   ],
+   [
+    138.7,
+    81.23
+   ],
+   [
+    140.33,
+    77.08
+   ],
+   [
+    140.6,
+    82.7
+   ],
+   [
+    139.79,
+    87.41
+   ],
+   [
+    137.87,
+    91.49
+   ],
+   [
+    135.94,
+    97.54
+   ],
+   [
+    127.07,
+    91.39
+   ],
+   [
+    135.56,
+    82.24
+   ]
+  ]
+ }
+}

@@ -1,0 +1,40 @@
+{
+  "about": "What only this place needs in the scripts after bake-area.py. Points are [x, z] in metres; an outline is a list of points or a name in scripts/added_asphalt.py.",
+  "box": [37.497559, 55.814979, 37.507698, 55.819952],
+  "parking": {
+    "carsAtViewsAbout": "Cars may stand where a view begins: the views left src/config.ts, where bake-parked-cars.py looked for them; false would take two cars away",
+    "carsAtViews": true,
+    "widened": "side_street",
+    "lots": ["volkova_3_parking", "novopodmoskovny_2_court", [[66.5, 180.5], [71.5, 178.3], [81, 200.5], [76, 202.4]]],
+    "lanes": ["volkova_3_lane", "novopodmoskovny_2_front", "novopodmoskovny_2_south", "novopodmoskovny_2_council"],
+    "emptyKerbsAbout": "Photos show no parked cars here: side carriageway by the park, lane beside the west metro entrances, lane before 8 k2, south end of the lane before 9 k1, west end of Volkova street, Volkova street before house 3",
+    "emptyKerbs": [
+      [[-218, -58], [-228.4, -71.6], [-272.8, -170.1], [-320, -275]],
+      [[-300, -115.6], [-268.8, -48], [-264, -10]],
+      [[-180, 0], [-115, 135]],
+      [[-205, 118], [-158, 222]],
+      [[-180, 245.7], [-420, 234]],
+      [[170, 254.1], [364.5, 220.9], [420, 219]]
+    ],
+    "emptyBoxesAbout": "The road under the overpass",
+    "emptyBoxes": [[-125, 246, -50, 350]]
+  },
+  "carWays": { "avenueEndsAbout": "The asphalt of the avenue ends askew below the bridges", "avenueEnds": [-150, 240, -50, 360] },
+  "walks": {
+    "hasFootwaysEverywhere": true,
+    "waysAbout": "Ways that lie elsewhere than OpenStreetMap has them, by the number of the way",
+    "ways": {
+      "100651940": [[138, -233], [133, -244], [107, -300], [97.5, -317], [92.2, -322.5], [66.2, -381.3]],
+      "488482942": [[-396, 10], [-358, -0.5], [-322, -22]]
+    }
+  },
+  "traffic": {
+    "about": "Boxes are west, north, east, south. The avenue lies on the bridge, and other cars drive below its deck; narrow is a way between walls 2.6 m apart, where nobody on foot gets past a car",
+    "bridge": [-150, 235, -40, 362],
+    "deck": [-140, 252, -35, 341],
+    "narrow": [-20, -27, 5, -13],
+    "keptYardAbout": "House 4 with its parking and garden: the parked cars around it are checked against photos, so bake-traffic.py --nudge leaves them",
+    "keptYard": { "building": 36814769, "reach": 60, "file": "novopodmoskovny-4-yard.json" }
+  },
+  "signs": { "about": "Objects that bake-area.py reads wrongly; sign-posters.json knows better", "wrongObjects": [["advert-column"], ["billboard", -124.4, 173]] }
+}

@@ -1,0 +1,501 @@
+{
+ "about": "What the map says wrongly or not yet; ids are those of OpenStreetMap",
+ "tags": {
+  "12488946889": {
+   "highway": "no",
+   "note": "the sign stands as own sign after street photo 1032763914206805"
+  },
+  "6088093637": {
+   "crossing:colour": "yellow",
+   "note": "yellow and white in street photo 1032763914206805"
+  },
+  "2088644166": {
+   "crossing:colour": "yellow",
+   "note": "yellow and white in street photo 270267168184002; the map says zebra:paired"
+  },
+  "11202654763": {
+   "crossing:colour": "yellow",
+   "note": "yellow and white in street photo 1032763914206805"
+  },
+  "1208852704": {
+   "highway": "no",
+   "note": "the yard is one asphalt from wall to wall without kerbs, photo papers/um/16556605fc2634.jpg; laid in added-areas.json"
+  },
+  "15353129": {
+   "building": "yes",
+   "note": "Rozhdestvenka 8 с1: the map says construction, the photos of 2021 show the house standing"
+  },
+  "15353128": {
+   "building": "yes",
+   "note": "Rozhdestvenka 10/2: the map says construction, the photos of 2021 show the house standing"
+  },
+  "1350051143": {
+   "width": "3",
+   "note": "one lane between new pavements, Commons 202697586 of March 2026"
+  },
+  "1196013632": {
+   "width": "3",
+   "note": "one lane between new pavements, Commons 202697586 of March 2026"
+  },
+  "11112884786": {
+   "kind": "linden",
+   "height": "6.8",
+   "diameter_crown": "2.5",
+   "note": "young tree in a raised bed, 6 to 7.5 m, Commons 202697566 of March 2026; the kind is about"
+  },
+  "11112884787": {
+   "kind": "linden",
+   "height": "7.1",
+   "diameter_crown": "2.8",
+   "note": "young tree in a raised bed, 6 to 7.5 m, Commons 202697566 of March 2026; the kind is about"
+  },
+  "11112884792": {
+   "kind": "linden",
+   "height": "7.4",
+   "diameter_crown": "2.3",
+   "note": "young tree in a raised bed, 6 to 7.5 m, Commons 202697566 of March 2026; the kind is about"
+  },
+  "11112884793": {
+   "kind": "linden",
+   "height": "5.8",
+   "diameter_crown": "2.6",
+   "note": "young tree in a raised bed, 6 to 7.5 m, Commons 202697566 of March 2026; the kind is about"
+  },
+  "11112884794": {
+   "kind": "linden",
+   "height": "6.2",
+   "diameter_crown": "2.5",
+   "note": "young tree in a raised bed, 6 to 7.5 m, Commons 202697566 of March 2026; the kind is about"
+  },
+  "11112884795": {
+   "kind": "linden",
+   "height": "6.8",
+   "diameter_crown": "2.8",
+   "note": "young tree in a raised bed, 6 to 7.5 m, Commons 202697566 of March 2026; the kind is about"
+  },
+  "11112884803": {
+   "kind": "linden",
+   "height": "7.1",
+   "diameter_crown": "2.3",
+   "note": "young tree in a raised bed, 6 to 7.5 m, Commons 202697566 of March 2026; the kind is about"
+  },
+  "11112885605": {
+   "kind": "linden",
+   "height": "7.4",
+   "diameter_crown": "2.6",
+   "note": "young tree in a raised bed, 6 to 7.5 m, Commons 202697566 of March 2026; the kind is about"
+  },
+  "11112885609": {
+   "kind": "linden",
+   "height": "5.8",
+   "diameter_crown": "2.5",
+   "note": "young tree in a raised bed, 6 to 7.5 m, Commons 202697566 of March 2026; the kind is about"
+  },
+  "11112885611": {
+   "kind": "linden",
+   "height": "6.2",
+   "diameter_crown": "2.8",
+   "note": "young tree in a raised bed, 6 to 7.5 m, Commons 202697566 of March 2026; the kind is about"
+  },
+  "11112885614": {
+   "kind": "linden",
+   "height": "6.8",
+   "diameter_crown": "2.3",
+   "note": "young tree in a raised bed, 6 to 7.5 m, Commons 202697566 of March 2026; the kind is about"
+  },
+  "11112885616": {
+   "kind": "linden",
+   "height": "7.1",
+   "diameter_crown": "2.6",
+   "note": "young tree in a raised bed, 6 to 7.5 m, Commons 202697566 of March 2026; the kind is about"
+  },
+  "11112885618": {
+   "kind": "linden",
+   "height": "7.4",
+   "diameter_crown": "2.5",
+   "note": "young tree in a raised bed, 6 to 7.5 m, Commons 202697566 of March 2026; the kind is about"
+  },
+  "11112885627": {
+   "kind": "linden",
+   "height": "5.8",
+   "diameter_crown": "2.8",
+   "note": "young tree in a raised bed, 6 to 7.5 m, Commons 202697566 of March 2026; the kind is about"
+  },
+  "11112885629": {
+   "kind": "linden",
+   "height": "6.2",
+   "diameter_crown": "2.3",
+   "note": "young tree in a raised bed, 6 to 7.5 m, Commons 202697566 of March 2026; the kind is about"
+  },
+  "11112885633": {
+   "kind": "linden",
+   "height": "6.8",
+   "diameter_crown": "2.6",
+   "note": "young tree in a raised bed, 6 to 7.5 m, Commons 202697566 of March 2026; the kind is about"
+  },
+  "11112885640": {
+   "kind": "linden",
+   "height": "7.1",
+   "diameter_crown": "2.5",
+   "note": "young tree in a raised bed, 6 to 7.5 m, Commons 202697566 of March 2026; the kind is about"
+  },
+  "11112885642": {
+   "kind": "linden",
+   "height": "7.4",
+   "diameter_crown": "2.8",
+   "note": "young tree in a raised bed, 6 to 7.5 m, Commons 202697566 of March 2026; the kind is about"
+  },
+  "11112885646": {
+   "kind": "linden",
+   "height": "5.8",
+   "diameter_crown": "2.3",
+   "note": "young tree in a raised bed, 6 to 7.5 m, Commons 202697566 of March 2026; the kind is about"
+  },
+  "11112885647": {
+   "kind": "linden",
+   "height": "6.2",
+   "diameter_crown": "2.6",
+   "note": "young tree in a raised bed, 6 to 7.5 m, Commons 202697566 of March 2026; the kind is about"
+  },
+  "11112885648": {
+   "kind": "linden",
+   "height": "6.8",
+   "diameter_crown": "2.5",
+   "note": "young tree in a raised bed, 6 to 7.5 m, Commons 202697566 of March 2026; the kind is about"
+  },
+  "11112885651": {
+   "kind": "linden",
+   "height": "7.1",
+   "diameter_crown": "2.8",
+   "note": "young tree in a raised bed, 6 to 7.5 m, Commons 202697566 of March 2026; the kind is about"
+  },
+  "11112885654": {
+   "kind": "linden",
+   "height": "7.4",
+   "diameter_crown": "2.3",
+   "note": "young tree in a raised bed, 6 to 7.5 m, Commons 202697566 of March 2026; the kind is about"
+  },
+  "11112885657": {
+   "kind": "linden",
+   "height": "5.8",
+   "diameter_crown": "2.6",
+   "note": "young tree in a raised bed, 6 to 7.5 m, Commons 202697566 of March 2026; the kind is about"
+  },
+  "11112885660": {
+   "kind": "linden",
+   "height": "6.2",
+   "diameter_crown": "2.5",
+   "note": "young tree in a raised bed, 6 to 7.5 m, Commons 202697566 of March 2026; the kind is about"
+  },
+  "11112885661": {
+   "kind": "linden",
+   "height": "6.8",
+   "diameter_crown": "2.8",
+   "note": "young tree in a raised bed, 6 to 7.5 m, Commons 202697566 of March 2026; the kind is about"
+  },
+  "11112885664": {
+   "kind": "linden",
+   "height": "7.1",
+   "diameter_crown": "2.3",
+   "note": "young tree in a raised bed, 6 to 7.5 m, Commons 202697566 of March 2026; the kind is about"
+  },
+  "11112885667": {
+   "kind": "linden",
+   "height": "7.4",
+   "diameter_crown": "2.6",
+   "note": "young tree in a raised bed, 6 to 7.5 m, Commons 202697566 of March 2026; the kind is about"
+  },
+  "11112885668": {
+   "kind": "linden",
+   "height": "5.8",
+   "diameter_crown": "2.5",
+   "note": "young tree in a raised bed, 6 to 7.5 m, Commons 202697566 of March 2026; the kind is about"
+  },
+  "11112885671": {
+   "kind": "linden",
+   "height": "6.2",
+   "diameter_crown": "2.8",
+   "note": "young tree in a raised bed, 6 to 7.5 m, Commons 202697566 of March 2026; the kind is about"
+  },
+  "11112885674": {
+   "kind": "linden",
+   "height": "6.8",
+   "diameter_crown": "2.3",
+   "note": "young tree in a raised bed, 6 to 7.5 m, Commons 202697566 of March 2026; the kind is about"
+  },
+  "11112885675": {
+   "kind": "linden",
+   "height": "7.1",
+   "diameter_crown": "2.6",
+   "note": "young tree in a raised bed, 6 to 7.5 m, Commons 202697566 of March 2026; the kind is about"
+  },
+  "11112885676": {
+   "kind": "linden",
+   "height": "7.4",
+   "diameter_crown": "2.5",
+   "note": "young tree in a raised bed, 6 to 7.5 m, Commons 202697566 of March 2026; the kind is about"
+  },
+  "12309870500": {
+   "kind": "linden",
+   "height": "5.8",
+   "diameter_crown": "2.8",
+   "note": "young tree in a raised bed, 6 to 7.5 m, Commons 202697566 of March 2026; the kind is about"
+  },
+  "12309870501": {
+   "kind": "linden",
+   "height": "6.2",
+   "diameter_crown": "2.3",
+   "note": "young tree in a raised bed, 6 to 7.5 m, Commons 202697566 of March 2026; the kind is about"
+  },
+  "12309870506": {
+   "kind": "linden",
+   "height": "6.8",
+   "diameter_crown": "2.6",
+   "note": "young tree in a raised bed, 6 to 7.5 m, Commons 202697566 of March 2026; the kind is about"
+  },
+  "12309870507": {
+   "kind": "linden",
+   "height": "7.1",
+   "diameter_crown": "2.5",
+   "note": "young tree in a raised bed, 6 to 7.5 m, Commons 202697566 of March 2026; the kind is about"
+  },
+  "12309870508": {
+   "kind": "linden",
+   "height": "7.4",
+   "diameter_crown": "2.8",
+   "note": "young tree in a raised bed, 6 to 7.5 m, Commons 202697566 of March 2026; the kind is about"
+  },
+  "12309870513": {
+   "kind": "linden",
+   "height": "5.8",
+   "diameter_crown": "2.3",
+   "note": "young tree in a raised bed, 6 to 7.5 m, Commons 202697566 of March 2026; the kind is about"
+  },
+  "12309870514": {
+   "kind": "linden",
+   "height": "6.2",
+   "diameter_crown": "2.6",
+   "note": "young tree in a raised bed, 6 to 7.5 m, Commons 202697566 of March 2026; the kind is about"
+  },
+  "12309870519": {
+   "kind": "linden",
+   "height": "6.8",
+   "diameter_crown": "2.5",
+   "note": "young tree in a raised bed, 6 to 7.5 m, Commons 202697566 of March 2026; the kind is about"
+  },
+  "12309870531": {
+   "kind": "linden",
+   "height": "7.1",
+   "diameter_crown": "2.8",
+   "note": "young tree in a raised bed, 6 to 7.5 m, Commons 202697566 of March 2026; the kind is about"
+  },
+  "12309870432": {
+   "kind": "linden",
+   "height": "6.5",
+   "diameter_crown": "2.6",
+   "note": "street tree, size is a guess"
+  },
+  "4534715384": {
+   "kind": "linden",
+   "note": "the kind stands in the description of the map"
+  },
+  "4534715755": {
+   "kind": "linden",
+   "note": "the kind stands in the description of the map"
+  },
+  "4534716050": {
+   "kind": "linden",
+   "note": "the kind stands in the description of the map"
+  },
+  "4534718888": {
+   "kind": "linden",
+   "note": "the kind stands in the description of the map"
+  },
+  "4534744321": {
+   "kind": "linden",
+   "note": "the kind stands in the description of the map"
+  },
+  "4534745435": {
+   "kind": "linden",
+   "note": "the kind stands in the description of the map"
+  },
+  "4534739840": {
+   "kind": "chestnut",
+   "note": "the kind stands in the description of the map"
+  },
+  "4534755853": {
+   "kind": "chestnut",
+   "note": "the kind stands in the description of the map"
+  },
+  "4534745674": {
+   "kind": "ash",
+   "note": "the kind stands in the description of the map"
+  },
+  "4534751000": {
+   "kind": "ash",
+   "note": "the kind stands in the description of the map"
+  },
+  "4534746765": {
+   "kind": "poplar",
+   "note": "the kind stands in the description of the map"
+  },
+  "4534750021": {
+   "kind": "poplar",
+   "note": "the kind stands in the description of the map"
+  },
+  "4534750433": {
+   "kind": "poplar",
+   "note": "the kind stands in the description of the map"
+  },
+  "4534750861": {
+   "kind": "maple",
+   "note": "the kind stands in the description of the map"
+  },
+  "4534756208": {
+   "kind": "maple",
+   "note": "the kind stands in the description of the map"
+  },
+  "4534738596": {
+   "kind": "bird-cherry",
+   "note": "the kind stands in the description of the map, a tall bush",
+   "height": "3.6",
+   "diameter_crown": "2.8"
+  },
+  "4534743907": {
+   "kind": "bird-cherry",
+   "note": "the kind stands in the description of the map, a tall bush",
+   "height": "3.6",
+   "diameter_crown": "2.8"
+  },
+  "4534756209": {
+   "kind": "bird-cherry",
+   "note": "the kind stands in the description of the map, a tall bush",
+   "height": "3.6",
+   "diameter_crown": "2.8"
+  },
+  "4534756210": {
+   "kind": "bird-cherry",
+   "note": "the kind stands in the description of the map, a tall bush",
+   "height": "3.6",
+   "diameter_crown": "2.8"
+  },
+  "4534756211": {
+   "kind": "bird-cherry",
+   "note": "the kind stands in the description of the map, a tall bush",
+   "height": "3.6",
+   "diameter_crown": "2.8"
+  },
+  "4834914675": {
+   "kind": "linden",
+   "note": "broadleaved after the map, the kind is a guess"
+  },
+  "4834914676": {
+   "kind": "linden",
+   "note": "broadleaved after the map, the kind is a guess"
+  },
+  "4834914677": {
+   "kind": "linden",
+   "note": "broadleaved after the map, the kind is a guess"
+  },
+  "4834914678": {
+   "kind": "linden",
+   "note": "broadleaved after the map, the kind is a guess"
+  },
+  "4834914679": {
+   "kind": "linden",
+   "note": "broadleaved after the map, the kind is a guess"
+  },
+  "11808136769": {
+   "kind": "linden",
+   "note": "broadleaved after the map, the kind is a guess"
+  },
+  "11808136776": {
+   "kind": "linden",
+   "note": "broadleaved after the map, the kind is a guess"
+  },
+  "11808136781": {
+   "kind": "linden",
+   "note": "broadleaved after the map, the kind is a guess"
+  },
+  "11808136818": {
+   "kind": "linden",
+   "note": "broadleaved after the map, the kind is a guess"
+  },
+  "11808136821": {
+   "kind": "linden",
+   "note": "broadleaved after the map, the kind is a guess"
+  },
+  "11808136826": {
+   "kind": "linden",
+   "note": "broadleaved after the map, the kind is a guess"
+  },
+  "11808136831": {
+   "kind": "linden",
+   "note": "broadleaved after the map, the kind is a guess"
+  },
+  "11808136836": {
+   "kind": "linden",
+   "note": "broadleaved after the map, the kind is a guess"
+  },
+  "11808136841": {
+   "kind": "linden",
+   "note": "broadleaved after the map, the kind is a guess"
+  },
+  "11808136848": {
+   "kind": "linden",
+   "note": "broadleaved after the map, the kind is a guess"
+  },
+  "11808136853": {
+   "kind": "linden",
+   "note": "broadleaved after the map, the kind is a guess"
+  },
+  "11808136858": {
+   "kind": "linden",
+   "note": "broadleaved after the map, the kind is a guess"
+  },
+  "11808118660": {
+   "kind": "linden",
+   "note": "broadleaved after the map, the kind is a guess"
+  },
+  "11808118664": {
+   "kind": "linden",
+   "note": "broadleaved after the map, the kind is a guess"
+  }
+ },
+ "remove": [
+  155603881,
+  51259010,
+  198797037,
+  155603882,
+  530006619,
+  1197820351,
+  1197820352,
+  1197820353,
+  1197820354,
+  1197820355,
+  1197820356,
+  1197820361,
+  1197820363,
+  1197820364,
+  1197820365,
+  1197820366,
+  1197820367,
+  1197820368,
+  1330444708,
+  1330444709,
+  1330444710,
+  1330444711,
+  1330444712,
+  1330444718,
+  1330444722,
+  1680006839,
+  11200485322,
+  1209079154,
+  9302993,
+  9302997,
+  85760,
+  31560527,
+  3146439
+ ],
+ "removeNote": "the gatehouse 198797037 stands as part of marhi-yard, whose place is measured; its outline on the map blocked the southern wicket; the fences on the street and the lane, the ring round the fountain and the fountain itself stand as landmarks of m-1; the 20 raised beds of granite (grass with a retaining wall) stand as granite-bed in added-objects.json; the island post and the posts at the lawn of the workshops stand as half balls of m-1"
+}

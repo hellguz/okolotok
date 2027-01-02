@@ -1,0 +1,219 @@
+{
+ "about": "What solved photo cameras show about the ground: ownKerbs are pavements built from facade-details.json, noTrees spots without a tree, raised paved strips above the terrain, tops wall heights. World metres. `ground` names a spot and the terrain height there when it was measured; if the terrain changes, the heights follow. The terrain itself is lifted by ground-lift.json.",
+ "ownKerbs": [
+  {
+   "note": "The pavement round this corner is built from facade-details.json (820005512258651)",
+   "points": [
+    [
+     83.53,
+     -66.12
+    ],
+    [
+     84.79,
+     -63.4
+    ],
+    [
+     112.75,
+     -75.85
+    ],
+    [
+     115.81,
+     -78.27
+    ],
+    [
+     112.66,
+     -85.52
+    ],
+    [
+     109.94,
+     -84.25
+    ],
+    [
+     112.18,
+     -79.45
+    ]
+   ]
+  },
+  {
+   "note": "Asphalt runs level from the lane to the porch of 2/1, no kerb (148098370563325)",
+   "points": [
+    [
+     47.0,
+     69.8
+    ],
+    [
+     47.6,
+     73.5
+    ],
+    [
+     48.9,
+     78
+    ],
+    [
+     55.6,
+     75.2
+    ],
+    [
+     54.6,
+     66.9
+    ]
+   ]
+  }
+ ],
+ "noTrees": [
+  {
+   "at": [
+    76.3,
+    167.4
+   ],
+   "note": "2112136052261843: a parked car stands here on asphalt, no shrub"
+  },
+  {
+   "at": [
+    112.7,
+    -79.0
+   ],
+   "note": "820005512258651: pavement without a tree"
+  },
+  {
+   "at": [
+    94.5,
+    -60.1
+   ],
+   "note": "820005512258651: guessed tree, the photo shows its trunks elsewhere"
+  },
+  {
+   "at": [
+    98.0,
+    -65.7
+   ],
+   "note": "820005512258651: guessed tree, the photo shows its trunks elsewhere"
+  },
+  {
+   "at": [
+    88.2,
+    -57.3
+   ],
+   "note": "820005512258651: guessed tree, the photo shows its trunks elsewhere"
+  },
+  {
+   "at": [
+    128.1,
+    -85.3
+   ],
+   "note": "820005512258651: guessed tree, the photo shows its trunks elsewhere"
+  },
+  {
+   "at": [
+    129.5,
+    -86.0
+   ],
+   "note": "957172138452264: lawn without a tree here, its trunk stands five metres further"
+  }
+ ],
+ "raised": [
+  {
+   "note": "Raised paving along 4 с2, photo 2912772372385842, solved camera",
+   "drop": 0.14,
+   "edge": [
+    [
+     24.32,
+     -40.42,
+     7.6
+    ],
+    [
+     72.15,
+     -63.42,
+     7.6
+    ],
+    [
+     73.3,
+     -64.4,
+     7.6
+    ],
+    [
+     72.9,
+     -65.56,
+     7.6
+    ],
+    [
+     66.45,
+     -78.84,
+     7.6
+    ]
+   ],
+   "back": [
+    [
+     23.63,
+     -41.86,
+     7.72
+    ],
+    [
+     71.1,
+     -64.69,
+     7.74
+    ],
+    [
+     71.45,
+     -64.86,
+     7.74
+    ],
+    [
+     71.3,
+     -65.2,
+     7.74
+    ],
+    [
+     65.01,
+     -78.14,
+     7.72
+    ]
+   ],
+   "ground": {
+    "at": [
+     112.7,
+     -79.03
+    ],
+    "y": 7.02
+   }
+  }
+ ],
+ "tops": [
+  {
+   "building": 577853458,
+   "y": 37.91,
+   "note": "wall top solved with the cameras of zoi-4k3-corner",
+   "ground": {
+    "at": [
+     112.7,
+     -79.03
+    ],
+    "y": 7.02
+   }
+  },
+  {
+   "building": 36814769,
+   "y": 39.61,
+   "note": "fits its belts, solved with the same cameras",
+   "ground": {
+    "at": [
+     112.7,
+     -79.03
+    ],
+    "y": 7.02
+   }
+  },
+  {
+   "building": 358536193,
+   "y": 11.3,
+   "note": "eaves at the corner, photo 2912772372385842, solved camera",
+   "ground": {
+    "at": [
+     112.7,
+     -79.03
+    ],
+    "y": 7.02
+   }
+  }
+ ]
+}

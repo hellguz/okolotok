@@ -1,0 +1,1015 @@
+{
+  "attribution": "Photos: authors and licences per photo in data/sources/open-photos.json (CC BY, CC BY-SA, CC0, public domain)",
+  "about": "What the open photos from Wikimedia Commons and iNaturalist show. Keys are \"key\" in data/sources/open-photos.json. Building ids are OSM ids. x is metres east, z metres south of 55.8174655, 37.5026285. Only things seen in the photos are written here; sizes and floor counts are judged by eye. \"latest\" is the newest photo of the object: many are ten years old or more. Merge with facades.json and street-observations.json: the newer photo wins.",
+  "rights": "Under Russian law freedom of panorama covers buildings for any use, but sculptures and monuments only for non-commercial use (found in search results on the Civil Code, article 1276; not checked with a lawyer). Do not copy the statues or murals in detail for a commercial use. Faces and number plates must be blurred in any texture.",
+  "buildings": {
+    "36814762": {
+      "address": "1-й Новоподмосковный переулок 2/1",
+      "floors": "main block: 9 window rows are visible above the trees in the 2011 photo and the lowest rows are hidden, so about 10-11. Side wings end about 3 rows lower, so about 7-8",
+      "material": "stone-look facing tile with visible block joints",
+      "wall": "#d2b999",
+      "wallNote": "mean of a sunlit crop in warm autumn light (2026); #c2beb1 in neutral spring light (2011); grey-beige with black dirt streaks in shade (2016)",
+      "roof": "flat behind a parapet. Two open belvederes at the ends of the main block, square columns, urns on the corners, dark red metal frame with a mast on top. Belvederes are clearly whiter than the walls in 2011",
+      "details": [
+        "two half-round pediments with a round medallion on the parapet of the main block, about one quarter in from each end",
+        "urns on the parapet, balustrade sections between them",
+        "flagpole with a red flag in the middle",
+        "shiny metal roof vents",
+        "flat pilasters over the full height, relief panels and round medallions between the windows of the top row",
+        "four half-octagon bays, in two pairs, that end 2 floors below the cornice with a small balustrade",
+        "brown balconies stacked between the bays of each pair",
+        "thin string course at the height of the wing cornice, running across the main block",
+        "wings have wide half-octagon corner bays"
+      ],
+      "mapConflict": "OSM says 9 floors for the whole outline. The photo shows a main block about 3 floors higher than the wings, plus two belvederes. Split the massing",
+      "position": "caption and view agree",
+      "confidence": "high",
+      "photos": [
+        "commons-202384523",
+        "commons-113601549",
+        "commons-70317341",
+        "commons-70317339",
+        "commons-39404660",
+        "commons-156479875",
+        "commons-59413762",
+        "commons-59413995"
+      ],
+      "latestPhoto": "2026-10-24"
+    },
+    "36814764": {
+      "address": "Ленинградское шоссе 10",
+      "floors": 3,
+      "material": "painted plaster, ground floor with horizontal grooves",
+      "wall": "#8fa8a8",
+      "wallNote": "pale blue by eye; crops are in shade and measured #70807f",
+      "trim": "white",
+      "panels": "cream-yellow panels between windows (2018); not there in 2007, when the wall was all pale blue with white",
+      "roof": "low pitched, thin roof railing along the eaves, wide low gable in the middle of the long side and on the short side",
+      "windows": "dark brown wood frames with small panes; second floor tall with moulded frames and keystones, third floor small and almost square, ground floor with iron grilles",
+      "details": [
+        "dentil cornice with brackets between floors 2 and 3",
+        "rounded corner bay at the short side, white columns with capitals on floors 2-3",
+        "small dormer-like gable with a round-arched window in the axis of the entrance (2018)",
+        "half-round rainbow sign over the entrance: «Детско-юношеский центр «Войковский»»",
+        "black iron fence about 2 m, spear tips and rings",
+        "ramp with metal rail at the entrance"
+      ],
+      "function": "children's and youth centre",
+      "mapConflict": null,
+      "position": "address in the caption of the 2007 photo; the statue in front matches the park",
+      "confidence": "high",
+      "photos": [
+        "commons-178132676",
+        "commons-178132673",
+        "commons-178132675",
+        "commons-39289870",
+        "commons-176544894",
+        "commons-178954975"
+      ],
+      "latestPhoto": "2020-03-03"
+    },
+    "36814761": {
+      "address": "Ленинградское шоссе 8 к3",
+      "floors": 8,
+      "material": "tile blocks, pinkish cream, rusticated lower part",
+      "roof": "flat, heavy white cornice; balustrade on the lower part at the left; illuminated roof sign «ПОЧТА БАНК» with a blue emblem (Dec 2023)",
+      "details": [
+        "string courses above floors 4 and 6, white",
+        "white balcony slabs on brackets, some with balusters",
+        "tall ground floor with arched shop windows",
+        "large arched portal",
+        "small square vents above the top windows"
+      ],
+      "groundFloor": [
+        {
+          "use": "bakery",
+          "sign": "French Bakery / Французская выпечка",
+          "seen": "2023-12"
+        },
+        {
+          "use": "bookshop",
+          "sign": "Дом книги, green half-round awning",
+          "seen": "2010-02"
+        },
+        {
+          "use": "shoe shop",
+          "sign": "Обувь",
+          "seen": "2004-2006"
+        }
+      ],
+      "function": "housing, shops on the ground floor",
+      "mapConflict": null,
+      "position": "coordinates and shape of the corner",
+      "confidence": "high",
+      "photos": [
+        "commons-114621777",
+        "commons-195713254",
+        "commons-59414285",
+        "commons-156480240",
+        "commons-156480264",
+        "commons-141772570",
+        "commons-141772834",
+        "commons-154779410",
+        "commons-46816331",
+        "commons-57337591",
+        "commons-70125934"
+      ],
+      "latestPhoto": "2023-12-03"
+    },
+    "396795660": {
+      "address": "Ленинградское шоссе 8 к1",
+      "details": [
+        "corner turret with pairs of small round-arched windows, balustrade and finials"
+      ],
+      "mapConflict": null,
+      "position": "read from the view direction",
+      "confidence": "medium",
+      "photos": [
+        "commons-156480240",
+        "commons-156480264"
+      ],
+      "latestPhoto": "2004-05-23"
+    },
+    "577853458": {
+      "address": "улица Зои и Александра Космодемьянских 4 к1",
+      "floors": "8 full window rows above the shops in the 2006 photo, so 9",
+      "material": "tan-orange brick, thin joints",
+      "wall": "#a7957f",
+      "wallNote": "middle value of a winter crop including windows",
+      "roof": "flat, small plain cornice, chimneys",
+      "details": [
+        "balconies stacked in columns, solid red-brown parapets, many glazed in later by owners in different ways",
+        "bays of the facade step forward by one balcony depth",
+        "dark red painted plinth and ground floor in 2006",
+        "high passage through the building at its right end (2006)"
+      ],
+      "groundFloor": [
+        {
+          "use": "pharmacy",
+          "sign": "Аптека, green cross",
+          "seen": "2010-02"
+        }
+      ],
+      "function": "housing, shops on the ground floor",
+      "mapConflict": null,
+      "position": "coordinates",
+      "confidence": "high",
+      "photos": [
+        "commons-195713439",
+        "commons-195713344",
+        "commons-154779410",
+        "commons-59413733",
+        "commons-156480264",
+        "commons-57337591",
+        "commons-141772923"
+      ],
+      "latestPhoto": "2023-12-03"
+    },
+    "28609004": {
+      "address": "площадь Ганецкого 1",
+      "floors": "wide low box, about 2 high storeys",
+      "material": "beige square tiles on the upper part, dark red-brown band under it, glass below",
+      "wall": "#b9ad9c",
+      "wallNote": "by eye",
+      "roof": "flat, plain grey higher box behind for the hall",
+      "details": [
+        "upper part leans outward and comes to a sharp prow at the corner",
+        "letters «Варшава» and posters on the tiles",
+        "ground floor glazed and set back, orange and white striped awnings of a street cafe",
+        "red-brown annex at the right with signs"
+      ],
+      "function": "cinema and shops (2016)",
+      "mapConflict": "This is the state BEFORE the rebuild. The street-level photos of 2020 show it wrapped, 2026 photos show something new nearby. Do not model this version as today",
+      "position": "named in the caption",
+      "confidence": "high",
+      "photos": [
+        "commons-70317307",
+        "commons-40769837",
+        "commons-40769842"
+      ],
+      "latestPhoto": "2016-06-18"
+    },
+    "391198583": {
+      "address": "old tram stop pavilion, Ленинградское шоссе",
+      "floors": 1,
+      "material": "brick, painted dark grey-blue; plaster patches and brick-red repainted patches on the end walls",
+      "wall": "#333635",
+      "wallNote": "crop in heavy overcast, looks like #5b6470 by eye. The street-level photo of 2020 shows a light grey #a9b1ae, so it was probably repainted: use the newer colour",
+      "roof": "thin metal sheets with overhang; the middle part is taller and has a low gable, wings have low single slopes. Not flat",
+      "details": [
+        "cross-shaped middle part taller than the wings",
+        "round half-column with capital at the corner of the middle part",
+        "blind arch in the gable",
+        "three tall barred windows on one long side",
+        "bricked-up openings"
+      ],
+      "function": "tram stop pavilion of 1926 (caption), closed",
+      "mapConflict": "facades.json says flat roof and no windows on the street side. These photos show low pitched roofs and three barred windows on one long side",
+      "position": "named in the caption, coordinates 10 m off",
+      "confidence": "high",
+      "photos": [
+        "commons-70317308",
+        "commons-70317318",
+        "commons-103722191"
+      ],
+      "latestPhoto": "2016-06-18"
+    },
+    "38749508": {
+      "address": "Ленинградское шоссе 13 к1",
+      "floors": "middle tower about 13, side wings about 9-10",
+      "material": "tile, ochre-yellow",
+      "roof": "flat, tower with bracket cornice",
+      "details": [
+        "entrance portico: two smooth round columns, block above, small pediment, bracket cornice over it"
+      ],
+      "groundFloor": [
+        {
+          "use": "bank",
+          "sign": "Мастер-Банк (closed since)",
+          "seen": "2013-11"
+        }
+      ],
+      "mapConflict": "OSM has 13 floors for the whole outline; the wings are lower",
+      "position": "view direction and coordinates of the detail",
+      "confidence": "medium",
+      "photos": [
+        "commons-46816555",
+        "commons-143135572",
+        "commons-143135578"
+      ],
+      "latestPhoto": "2016-01-10"
+    },
+    "28171587": {
+      "address": "улица Космонавта Волкова 3",
+      "floors": 9,
+      "material": "tile, grey-brown; dark red lower part",
+      "roof": "flat, strongly projecting cornice, stone finial on the corner",
+      "details": [
+        "bays over several floors",
+        "white baluster fence beside it"
+      ],
+      "function": "housing",
+      "mapConflict": null,
+      "position": "named in the caption",
+      "confidence": "high",
+      "photos": [
+        "commons-70125921"
+      ],
+      "latestPhoto": "2015-08-27"
+    },
+    "336745370": {
+      "address": "Ленинградское шоссе 6",
+      "floors": "12 rows visible above the trees, so 13-14 in all",
+      "material": "grey concrete bands, white-framed windows in continuous strips",
+      "roof": "flat, small structure on top",
+      "details": [
+        "dark vertical slot with recessed openings in the narrow side"
+      ],
+      "mapConflict": null,
+      "position": "caption and position by the bridge",
+      "confidence": "high",
+      "photos": [
+        "commons-70317338",
+        "commons-70106539",
+        "commons-199219450",
+        "commons-40730396"
+      ],
+      "latestPhoto": "2026-03-27"
+    },
+    "110086651": {
+      "address": "МАИ building by the railway",
+      "floors": 7,
+      "material": "dark grey concrete with vertical fins",
+      "roof": "flat, white billboard with a blue «МАИ» shield at the corner",
+      "details": [
+        "white-framed windows in pairs, many AC boxes",
+        "stair part with small windows at the corner"
+      ],
+      "function": "university",
+      "mapConflict": null,
+      "position": "position by the platform and roof sign",
+      "confidence": "high",
+      "photos": [
+        "commons-70125928",
+        "commons-70317325",
+        "commons-59413865",
+        "commons-40730396"
+      ],
+      "latestPhoto": "2016-06-18"
+    },
+    "2814223": {
+      "address": "улица Зои и Александра Космодемьянских 8 к1",
+      "floors": 7,
+      "material": "stone, grey-pink; dark red stone round the portals",
+      "roof": "flat, stepped attic with balustrade in the middle",
+      "details": [
+        "three arched portals, two floors high, dark red stone, gold grilles",
+        "middle part with a recessed loggia over 3 floors, square columns",
+        "round-arched windows in the top floor of the middle part",
+        "heavy bracket cornice",
+        "ends of the building taller, like corner blocks",
+        "blue spruces in front"
+      ],
+      "function": "police academy: gold letters «Академия управления МВД России»",
+      "mapConflict": "facades.json reports that OSM way 1189351060 is the same building; these photos show one continuous front",
+      "position": "sign on the building",
+      "confidence": "high",
+      "photos": [
+        "commons-39884052",
+        "commons-39884051",
+        "commons-40770933",
+        "commons-59510584",
+        "commons-40770930"
+      ],
+      "latestPhoto": "2015-04-28"
+    },
+    "30790581": {
+      "address": "улица Зои и Александра Космодемьянских 3/2",
+      "floors": "3 window rows and a blank band above them with small square panels; middle block higher",
+      "material": "light grey-white cladding panels, white pilasters",
+      "wall": "#c4c8c8",
+      "wallNote": "between mean #a9aba2 (includes windows) and lit wall #dcdbd7",
+      "roof": "flat",
+      "windows": "dark brown frames; the middle block has 6 tall windows over two floors with small brown panes, between white pilasters",
+      "details": [
+        "flat canopy on columns over the entrance",
+        "vertical row of round windows in the end wall",
+        "black steel fence about 2 m, dark guard booth",
+        "columnar thujas along the front",
+        "lamp posts with several curved arms and cameras in front"
+      ],
+      "function": "school (201), new building that repeats the old school",
+      "mapConflict": "facades.json says cream plaster; photos of 2025 and 2026 show light grey-white panels. The old school was a concrete frame under construction in April 2015, so photos before about 2016 show another building",
+      "position": "named in the caption, coordinates",
+      "confidence": "high",
+      "photos": [
+        "commons-174988859",
+        "commons-174988858",
+        "commons-199219615",
+        "commons-43807542",
+        "commons-43807543"
+      ],
+      "latestPhoto": "2026-03-27"
+    },
+    "36814770": {
+      "address": "улица Зои и Александра Космодемьянских 6",
+      "details": [
+        "end wall with a lift shaft glazed over the full height",
+        "red balcony parapets",
+        "light grey drainpipes, AC boxes, barred ground-floor windows, red-brown plinth"
+      ],
+      "material": "tan brick or tile",
+      "mapConflict": null,
+      "position": "yard near house 8, end building recognised by its shape",
+      "confidence": "medium",
+      "photos": [
+        "commons-155426260",
+        "commons-155426257"
+      ],
+      "latestPhoto": "2024-05-31"
+    },
+    "100651937": {
+      "address": "metro entrance 6, Войковская",
+      "floors": 1,
+      "material": "glass, grey metal, granite plinth",
+      "roof": "flat, wide overhang, red-brown edge, white light strips below",
+      "details": [
+        "four glass doors in a grey metal portal",
+        "red letter M on a mast",
+        "sign «Московский метрополитен имени В.И. Ленина станция Войковская»"
+      ],
+      "function": "metro entrance",
+      "mapConflict": "older photos (2012, 2013, 2016: commons keys in streetObjects) show the pavilion before the rebuild, with corrugated walls and a green roof edge",
+      "position": "sign text and coordinates",
+      "confidence": "high",
+      "photos": [
+        "commons-141772424"
+      ],
+      "latestPhoto": "2023-12-03"
+    }
+  },
+  "streetObjects": [
+    {
+      "type": "park lamp",
+      "shape": "black fluted post, round ribbed base, one or two arms with a hanging bell shade",
+      "sizeM": "about 4-5 high",
+      "colour": "black, white under the shade",
+      "material": "cast metal",
+      "where": "along the paths of Парк Воровского",
+      "lat": 55.8195,
+      "lon": 37.5005,
+      "x": -133,
+      "z": -226,
+      "photos": [
+        "commons-40775979",
+        "commons-151270933",
+        "commons-151270936",
+        "commons-151270946",
+        "commons-155426241",
+        "commons-155426238",
+        "commons-155133823",
+        "inat-197750518"
+      ],
+      "latest": "2024-06",
+      "confidence": "high"
+    },
+    {
+      "type": "square lamp",
+      "shape": "two thin square posts side by side with a tilted flat reflector on top",
+      "sizeM": "about 5 high",
+      "colour": "light grey",
+      "material": "metal",
+      "where": "Volkov square",
+      "lat": 55.8153,
+      "lon": 37.5025,
+      "x": -8,
+      "z": 241,
+      "photos": [
+        "commons-70317338",
+        "commons-70317341"
+      ],
+      "latest": "2016-06",
+      "confidence": "high"
+    },
+    {
+      "type": "slim lamp",
+      "shape": "slim grey post with a flat round or small tilted head",
+      "sizeM": "about 4-5 high",
+      "colour": "grey",
+      "where": "behind the Volkov bust; newer than the square lamps of 2016",
+      "lat": 55.8156,
+      "lon": 37.5024,
+      "x": -14,
+      "z": 208,
+      "photos": [
+        "commons-199219264"
+      ],
+      "latest": "2026-03",
+      "confidence": "medium"
+    },
+    {
+      "type": "old street lamp",
+      "shape": "ornate post, two arms, spearhead on top",
+      "colour": "dark",
+      "where": "Космодемьянских, school side",
+      "lat": 55.82028,
+      "lon": 37.50419,
+      "x": 98,
+      "z": -313,
+      "photos": [
+        "commons-119456915"
+      ],
+      "latest": "2013-07",
+      "confidence": "medium"
+    },
+    {
+      "type": "tram stop lamp",
+      "shape": "globe on a tapered ornate post with a wide base",
+      "sizeM": "about 4 high",
+      "colour": "grey, warm white light",
+      "where": "tram stop and crossing at Космодемьянских",
+      "lat": 55.8184,
+      "lon": 37.5,
+      "x": -164,
+      "z": -104,
+      "photos": [
+        "commons-141772923",
+        "commons-57337591",
+        "commons-46816331"
+      ],
+      "latest": "2023-12",
+      "confidence": "medium"
+    },
+    {
+      "type": "lamp posts with cameras",
+      "shape": "grey post with several curved arms",
+      "where": "in front of the school",
+      "lat": 55.8202,
+      "lon": 37.5048,
+      "x": 136,
+      "z": -304,
+      "photos": [
+        "commons-174988859"
+      ],
+      "latest": "2025-08",
+      "confidence": "medium"
+    },
+    {
+      "type": "park fence",
+      "shape": "white square pillars with pointed or ball caps, panels of dark or grey vertical bars between",
+      "sizeM": "about 2.5-3 high, pillars about every 4-5",
+      "colour": "white pillars, grey to black bars",
+      "material": "concrete or plaster, steel",
+      "where": "around Парк Воровского, tram loop side",
+      "lat": 55.819,
+      "lon": 37.4991,
+      "x": -221,
+      "z": -171,
+      "photos": [
+        "commons-143135705",
+        "commons-59413839",
+        "commons-141792297",
+        "commons-141772834",
+        "commons-70317318",
+        "inat-443889512",
+        "inat-443889548"
+      ],
+      "latest": "2024-10",
+      "confidence": "high"
+    },
+    {
+      "type": "gate of the yard of 8 к1 and 8 к3",
+      "shape": "cream pillars with white caps and urns, arched door for people, ironwork, barrier for cars",
+      "sizeM": "pillars about 3.5 high",
+      "colour": "cream-yellow, white, dark iron",
+      "where": "gap between 8 к1 and 8 к3 (camera position)",
+      "lat": 55.81747,
+      "lon": 37.50169,
+      "x": -59,
+      "z": -1,
+      "photos": [
+        "commons-141771914"
+      ],
+      "latest": "2023-12",
+      "confidence": "high"
+    },
+    {
+      "type": "low fence, turquoise",
+      "shape": "lattice of thin bars",
+      "sizeM": "about 0.5 high",
+      "colour": "turquoise",
+      "where": "in front of the old tram pavilion",
+      "lat": 55.8199,
+      "lon": 37.4978,
+      "x": -302,
+      "z": -271,
+      "photos": [
+        "commons-70317318"
+      ],
+      "latest": "2016-06",
+      "confidence": "medium"
+    },
+    {
+      "type": "low rail fence",
+      "shape": "two rails, posts with ball tops",
+      "sizeM": "about 0.6 high",
+      "where": "academy front, Космодемьянских",
+      "lat": 55.8194,
+      "lon": 37.5068,
+      "x": 261,
+      "z": -215,
+      "photos": [
+        "commons-40770929",
+        "commons-39884051"
+      ],
+      "latest": "2015-04",
+      "confidence": "medium"
+    },
+    {
+      "type": "bench",
+      "shape": "red-orange wood slats, black cast sides with curls",
+      "sizeM": "about 1.8 long",
+      "where": "Парк Воровского",
+      "lat": 55.8195,
+      "lon": 37.5005,
+      "x": -133,
+      "z": -226,
+      "photos": [
+        "commons-176544896",
+        "commons-151270933"
+      ],
+      "latest": "2024-06",
+      "confidence": "high"
+    },
+    {
+      "type": "bench on the square",
+      "shape": "wood seat on concrete blocks",
+      "where": "Volkov square",
+      "lat": 55.8155,
+      "lon": 37.5023,
+      "x": -21,
+      "z": 219,
+      "photos": [
+        "commons-199219264"
+      ],
+      "latest": "2026-03",
+      "confidence": "high"
+    },
+    {
+      "type": "litter bin",
+      "shape": "black and grey cylinder with a tilting lid",
+      "sizeM": "about 0.9 high",
+      "where": "Парк Воровского",
+      "lat": 55.8195,
+      "lon": 37.5005,
+      "x": -133,
+      "z": -226,
+      "photos": [
+        "commons-155426241"
+      ],
+      "latest": "2024-06",
+      "confidence": "high"
+    },
+    {
+      "type": "playground",
+      "shape": "blue, red and yellow rubber ground; carousel, slides, green sun panel, wooden toy train in maroon and blue",
+      "where": "Парк Воровского; exact place in the park not known",
+      "photos": [
+        "commons-155426238",
+        "commons-155133823"
+      ],
+      "latest": "2024-06",
+      "confidence": "high"
+    },
+    {
+      "type": "yard playground",
+      "shape": "red play equipment beside a paver path",
+      "where": "yard near Космодемьянских 8; exact place not known",
+      "photos": [
+        "commons-155426247"
+      ],
+      "latest": "2024-05",
+      "confidence": "medium"
+    },
+    {
+      "type": "sports court",
+      "shape": "red-brown and blue rubber, green mesh cage, basketball hoops",
+      "sizeM": "cage about 4 high",
+      "where": "Парк Воровского; exact place in the park not known",
+      "photos": [
+        "commons-40775981"
+      ],
+      "latest": "2015-06",
+      "confidence": "high"
+    },
+    {
+      "type": "outdoor gym",
+      "shape": "posts and bars with yellow parts",
+      "where": "Volkov square",
+      "lat": 55.8153,
+      "lon": 37.5029,
+      "x": 17,
+      "z": 241,
+      "photos": [
+        "commons-70317341"
+      ],
+      "latest": "2016-06",
+      "confidence": "medium"
+    },
+    {
+      "type": "statue «Павшим и живым»",
+      "shape": "white winged figure on two round steps, round flower bed with a path around it",
+      "sizeM": "about 4 high with steps, bed about 15 across",
+      "colour": "white",
+      "where": "in front of Ленинградское шоссе 10",
+      "lat": 55.81938,
+      "lon": 37.50029,
+      "x": -146,
+      "z": -213,
+      "rights": "sculpture: see the rights note",
+      "photos": [
+        "commons-176544894",
+        "commons-178954975",
+        "commons-176965423",
+        "commons-110147614",
+        "commons-110147614"
+      ],
+      "latest": "2021-09",
+      "confidence": "high"
+    },
+    {
+      "type": "bust of Volkov",
+      "shape": "green bronze head on a dark round column with two fins, on a large black granite platform cut by lines",
+      "sizeM": "about 5 high, platform about 15 x 10",
+      "where": "Volkov square",
+      "lat": 55.81545,
+      "lon": 37.50245,
+      "x": -11,
+      "z": 224,
+      "rights": "sculpture: see the rights note",
+      "photos": [
+        "commons-199219264",
+        "commons-70317339",
+        "commons-113601549"
+      ],
+      "latest": "2026-03",
+      "confidence": "high"
+    },
+    {
+      "type": "bridge statues",
+      "shape": "bronze soldiers on tall brown granite pedestals",
+      "sizeM": "pedestal about 6-7 high",
+      "where": "bridge ramp on the highway",
+      "lat": 55.8154,
+      "lon": 37.50044,
+      "x": -137,
+      "z": 230,
+      "rights": "sculpture: see the rights note",
+      "photos": [
+        "commons-70317325",
+        "commons-199219450"
+      ],
+      "latest": "2026-03",
+      "confidence": "high"
+    },
+    {
+      "type": "twin technical pavilion",
+      "shape": "two small square buildings joined at a corner, each with a pyramid roof of light metal sheets",
+      "sizeM": "each about 5 x 5, 5 high",
+      "colour": "yellow walls in 2011; covered with a dark purple and orange space mural in 2016",
+      "where": "behind the Volkov bust, seen from the avenue; not matched to an OSM id",
+      "photos": [
+        "commons-70317339",
+        "commons-113601549"
+      ],
+      "latest": "2016-06",
+      "confidence": "high"
+    },
+    {
+      "type": "old metro pavilion",
+      "shape": "flat wide canopy, corrugated grey walls, green profiled roof edge, red M",
+      "where": "entrances at the tram loop; replaced by 2023 at entrance 6",
+      "lat": 55.8187,
+      "lon": 37.4991,
+      "x": -221,
+      "z": -137,
+      "status": "outdated",
+      "photos": [
+        "commons-70317317",
+        "commons-18089483",
+        "commons-143135588"
+      ],
+      "latest": "2016-06",
+      "confidence": "high"
+    },
+    {
+      "type": "kiosks",
+      "shape": "row of small shops, yellow and white, bakery sign",
+      "where": "tram stop at Космодемьянских",
+      "lat": 55.81817,
+      "lon": 37.4996,
+      "x": -189,
+      "z": -78,
+      "photos": [
+        "commons-46816331"
+      ],
+      "latest": "2016-01",
+      "confidence": "medium"
+    },
+    {
+      "type": "stone sign «Площадь Ганецкого»",
+      "shape": "black and red-brown granite block with cut letters",
+      "sizeM": "about 1.6 high",
+      "where": "in front of the cinema, north of the area; may be gone after the rebuild",
+      "photos": [
+        "commons-40769837"
+      ],
+      "latest": "2015 (the camera date says February, the leaves say summer)",
+      "confidence": "high"
+    },
+    {
+      "type": "overpass",
+      "shape": "beige-white concrete wall and beam, black cast baluster railing with thick posts, rows of round columns",
+      "sizeM": "railing about 1.1 high",
+      "where": "highway over the railway and tram, south edge",
+      "lat": 55.8146,
+      "lon": 37.501,
+      "x": -102,
+      "z": 319,
+      "photos": [
+        "commons-156479888",
+        "commons-70125928",
+        "commons-156479875",
+        "commons-59413995",
+        "commons-59414251",
+        "commons-195832912",
+        "commons-40730396"
+      ],
+      "latest": "2015-08",
+      "confidence": "high"
+    },
+    {
+      "type": "guard booth",
+      "shape": "grey flat pavilion, white pilasters, sign «Пункт охраны»",
+      "where": "next to a sports court; exact place not known",
+      "photos": [
+        "commons-176159403"
+      ],
+      "latest": "2021-03",
+      "confidence": "medium"
+    },
+    {
+      "type": "garden figures",
+      "shape": "mushroom and deer figures",
+      "where": "Парк Воровского",
+      "rights": "sculpture: see the rights note",
+      "photos": [
+        "commons-151270936"
+      ],
+      "latest": "2024-06",
+      "confidence": "medium"
+    }
+  ],
+  "ground": [
+    {
+      "where": "park paths, Парк Воровского",
+      "surface": "small concrete pavers laid like bricks, concrete kerb level with the soil",
+      "colour": "grey-brown, lighter grey at entrances",
+      "sizeM": "paver about 0.2 x 0.1, path about 3 wide",
+      "condition": "flat, clean; petals and dirt along the edges, bare soil under the trees beside the path",
+      "photos": [
+        "commons-178842753",
+        "commons-151270933",
+        "commons-151270936",
+        "commons-151270946",
+        "commons-155426240",
+        "commons-155426241",
+        "commons-110147569"
+      ],
+      "latest": "2024-06",
+      "confidence": "high"
+    },
+    {
+      "where": "square in the park, round the statue",
+      "surface": "pinkish slabs, red, yellow and grey paver patterns, metal grate",
+      "photos": [
+        "commons-110147614",
+        "commons-110147569"
+      ],
+      "latest": "2021-09",
+      "confidence": "high"
+    },
+    {
+      "where": "Volkov square",
+      "surface": "large light granite slabs in a radial pattern, dark strip drains, grey pavers beside",
+      "colour": "light grey",
+      "condition": "clean, some stains; in 2011 this was still plain asphalt (commons-113601549)",
+      "photos": [
+        "commons-70317338",
+        "commons-70125929",
+        "commons-70317339",
+        "commons-70317341",
+        "commons-199219264"
+      ],
+      "latest": "2026-03",
+      "confidence": "high"
+    },
+    {
+      "where": "pavement along Космодемьянских, green side",
+      "surface": "red-brown tinted asphalt path between grass strips",
+      "colour": "warm grey-brown",
+      "sizeM": "about 3-4 wide",
+      "condition": "smooth, one puddle; low concrete kerb, dandelion lawn",
+      "photos": [
+        "commons-152131998",
+        "commons-155156685",
+        "commons-152131997"
+      ],
+      "latest": "2024-06",
+      "confidence": "high"
+    },
+    {
+      "where": "pavement along the highway",
+      "surface": "light concrete pavers, grey granite kerb",
+      "photos": [
+        "commons-70125934"
+      ],
+      "latest": "2015-08",
+      "confidence": "high"
+    },
+    {
+      "where": "tram track, Космодемьянских",
+      "surface": "concrete slabs between and beside the rails; stone setts at the crossing with 1-й Новоподмосковный (2003-04)",
+      "condition": "worn, dirt and grass in the joints. Old photos: the newest view of the track without snow is from 2015, so check with street-level photos",
+      "photos": [
+        "commons-156445160",
+        "commons-153508528",
+        "commons-153512890",
+        "commons-59510584",
+        "commons-156480240",
+        "commons-156480264",
+        "commons-156480290"
+      ],
+      "latest": "2015-05",
+      "confidence": "medium"
+    },
+    {
+      "where": "tram loop at the metro",
+      "surface": "asphalt and concrete slabs, bare soil and mud at the edges",
+      "photos": [
+        "commons-59413839",
+        "commons-70317317",
+        "commons-70317308"
+      ],
+      "latest": "2016-06",
+      "confidence": "medium"
+    },
+    {
+      "where": "ground round the old tram pavilion",
+      "surface": "cracked concrete slabs, dirt path, rough grass",
+      "photos": [
+        "commons-70317308",
+        "commons-70317318"
+      ],
+      "latest": "2016-06",
+      "confidence": "high"
+    },
+    {
+      "where": "bridge ramp slopes",
+      "surface": "rolled turf",
+      "condition": "turf dying in patches in 2015, green in 2016",
+      "photos": [
+        "commons-70125934",
+        "commons-70125932",
+        "commons-70317325"
+      ],
+      "latest": "2016-06",
+      "confidence": "high"
+    },
+    {
+      "where": "yard near Космодемьянских 8",
+      "surface": "asphalt drive, cars parked nose-in without gaps, paver path about 1.2 wide",
+      "photos": [
+        "commons-155426260",
+        "commons-155426247",
+        "commons-155426257"
+      ],
+      "latest": "2024-05",
+      "confidence": "high"
+    },
+    {
+      "where": "Volkov square and streets in winter",
+      "surface": "snow, brown slush at kerbs",
+      "photos": [
+        "commons-154779410",
+        "commons-195713439",
+        "commons-141772923",
+        "commons-141792297",
+        "commons-141772834"
+      ],
+      "latest": "2023-12",
+      "confidence": "high"
+    }
+  ],
+  "notIdentified": [
+    {
+      "what": "ornate cream building with bracket cornice, relief panels and low-arched windows",
+      "guess": "one of Ленинградское шоссе 8 к1-к3 or 1-й Новоподмосковный 2/1",
+      "photos": [
+        "commons-39404658"
+      ]
+    },
+    {
+      "what": "4-floor stone-tile building with a half-octagon bay, deep bracket cornice, red plinth, blue sign; tram stop in front",
+      "guess": "another building of the police academy",
+      "photos": [
+        "commons-40770929"
+      ]
+    },
+    {
+      "what": "flat light-tan building with vertical stone strips, 6 or more floors, at a crossing",
+      "guess": "academy building on Космодемьянских; the file name gives only the street",
+      "photos": [
+        "commons-40770930"
+      ]
+    },
+    {
+      "what": "building across Volkov square with a tower part and the roof sign «PROLOGY»",
+      "photos": [
+        "commons-70125929",
+        "commons-199219264"
+      ]
+    },
+    {
+      "what": "tall tan panel or brick block with white glazed balconies, relief frame on the end wall",
+      "guess": "Космодемьянских, side not certain",
+      "photos": [
+        "commons-155156685"
+      ]
+    }
+  ],
+  "outsideArea": [
+    {
+      "what": "white tiled building with ornate balconies and shops: Коптево, not this area. Style reference only",
+      "photos": [
+        "commons-40770935",
+        "commons-40770931",
+        "commons-126782933"
+      ]
+    },
+    {
+      "what": "Ленинградское шоссе 15: 9 floors, brown-beige, roof sign «ФЕЛИКС»; just north of the area",
+      "photos": [
+        "commons-70317317",
+        "commons-18089483"
+      ]
+    },
+    {
+      "what": "hardware market «Дачник», grey and red pavilions, to be demolished (caption, 2015)",
+      "photos": [
+        "commons-70125927"
+      ]
+    }
+  ],
+  "photosNote": "Photos that are not listed were viewed too, but add nothing new or only show trees or trams"
+}

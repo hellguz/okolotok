@@ -1,0 +1,202 @@
+{
+"about": "Ground floors as photos show them, for scripts/bake-signs.py. at is metres from the first point of the edge (seen from the street the metres grow to the left). Heights are in metres in the frame of the reading; ground lists that frame's pavement as [metre, height], without it heights count from the pavement. A null sill or foot stands on the pavement. use names an entry of presets, whose values the opening may overrule. shops lays fronts of one shop each side by side, cycle repeats such fronts over a stretch that no photo shows closely (look: guess).",
+"presets": {
+ "window": {"kind": "window"},
+ "door": {"kind": "door"},
+ "stairs-door": {"kind": "leaf", "frame": "#6d7176", "isHome": true},
+ "stairs-window": {"kind": "window", "panes": [2, 3], "frame": "#4a3f38", "isHome": true},
+ "wooden-window": {"kind": "window", "panes": [3, 4], "frame": "#8a5a33"},
+ "wooden-door": {"kind": "door", "panes": [3, 5], "frame": "#8a5a33"},
+ "recess": {"kind": "recess"},
+ "gate": {"kind": "gate", "frame": "#d9d9d6"},
+ "board": {"kind": "board"}
+},
+"mansards": [
+ {"building": 283113697, "part": 1, "colour": "#46322a", "low": 3.15, "high": 4.5, "out": 0.5, "back": 0.1, "source": "Mapillary 455812255488308, sign pictures g1b-row-2021 and g1b-cinema-2021"}
+],
+"fronts": [
+{"building": 396795661, "part": 1, "edge": 2, "look": "photo", "source": "Mapillary sequence of 2020-09-27, seven solved cameras in solved-signs.json",
+ "ground": [[0, 2.2], [32, 2.2], [45, 2.5], [64, 2.75], [72, 2.93], [84, 3.2], [100, 3.75], [111, 4.08], [131, 4.15], [159.5, 4.2]],
+ "wall": "#e6dfc8", "skin": "plaster", "frame": "#dedcd4", "plinth": {"colour": "#a9adb0", "height": 0.55},
+ "panels": [
+  {"at": [22.1, 24.4], "y": [5.6, 6.4], "colour": "#ead2c0", "depth": 0.05},
+  {"at": [24.7, 26], "y": [null, 8], "colour": "#efece4", "depth": 0.14},
+  {"at": [28.3, 29.4], "y": [null, 8], "colour": "#efece4", "depth": 0.14},
+  {"at": [32, 33.4], "y": [null, 8], "colour": "#efece4", "depth": 0.14},
+  {"at": [35.6, 36.9], "y": [null, 8], "colour": "#efece4", "depth": 0.14},
+  {"at": [73.6, 75], "y": [null, 8], "colour": "#efece4", "depth": 0.14},
+  {"at": [70.2, 71.4], "y": [null, 8], "colour": "#efece4", "depth": 0.14},
+  {"at": [102, 103.4], "y": [null, 9], "colour": "#efece4", "depth": 0.16},
+  {"at": [105.3, 106.7], "y": [null, 9], "colour": "#efece4", "depth": 0.16},
+  {"at": [109.4, 110.7], "y": [null, 9], "colour": "#efece4", "depth": 0.16},
+  {"at": [112.7, 114.9], "y": [null, 5.2], "colour": "#d8d8d2", "depth": 0.3},
+  {"at": [112.9, 114.7], "y": [5.2, 9], "colour": "#efece4", "depth": 0.18},
+  {"at": [115, 118.2], "y": [8.18, 8.33], "colour": "#2f7fc0", "depth": 0.08},
+  {"at": [121.6, 125], "y": [8.18, 8.33], "colour": "#2f7fc0", "depth": 0.08},
+  {"at": [140.6, 149], "y": [null, 7.4], "colour": "#e6e5e0", "skin": "metal", "depth": 2.2},
+  {"at": [140.5, 149.1], "y": [7.4, 7.6], "colour": "#c9c8c2", "skin": "metal", "depth": 2.35},
+  {"at": [142.7, 145.1], "y": [4.9, 6.9], "colour": "#3d6f8f", "skin": "metal", "depth": 2.23},
+  {"at": [146.4, 148.8], "y": [4.9, 6.9], "colour": "#b5533c", "skin": "metal", "depth": 2.23}
+ ],
+ "holes": [
+  {"at": [1, 3.6], "y": [3, 5.4], "use": "window"},
+  {"at": [4.2, 6], "y": [null, 5.2], "use": "door"},
+  {"at": [6.6, 9], "y": [3, 5.4], "use": "window"},
+  {"at": [11.7, 13.3], "y": [null, 5.2], "use": "stairs-door", "portal": {"colour": "#efece4", "wide": 0.35, "high": 5.6}},
+  {"at": [22.4, 23.9], "y": [null, 5.4], "use": "door", "frame": "#2b2c30", "hasBars": true, "isHome": true},
+  {"at": [26.35, 27.6], "y": [2.9, 5.4], "use": "window", "frame": "#3a3432", "film": {"colour": "#b8262a", "share": 0.88}},
+  {"at": [30, 31.2], "y": [null, 4.6], "use": "stairs-door", "frame": "#8b918f", "portal": {"colour": "#efece4", "wide": 0.4, "high": 5.1}, "canopy": {"kind": "sheet", "colour": "#6b6f73", "y": 5.45, "depth": 1.1}},
+  {"at": [30.1, 31.1], "y": [6, 7.5], "use": "stairs-window"},
+  {"at": [33.9, 35.2], "y": [2.9, 5.7], "use": "window"},
+  {"at": [37.6, 39.7], "y": [3, 5.9], "use": "window"},
+  {"at": [41.2, 43.2], "y": [null, 5.3], "use": "door", "canopy": {"kind": "glass", "colour": "#aeb9bb", "y": 5.35, "depth": 1.4}},
+  {"at": [45, 47.1], "y": [3.1, 5.95], "use": "window"},
+  {"at": [49, 50.7], "y": [null, 4.95], "use": "stairs-door", "portal": {"colour": "#efece4", "wide": 0.45, "high": 5.9}},
+  {"at": [49.5, 50.5], "y": [6.3, 7.7], "use": "stairs-window"},
+  {"at": [52.6, 54.7], "y": [3.2, 6.05], "use": "window"},
+  {"at": [56.6, 58.7], "y": [null, 6.15], "use": "door"},
+  {"at": [60.3, 62.3], "y": [3.4, 6.15], "use": "window"},
+  {"at": [64.3, 65.6], "y": [3.5, 6.2], "use": "window"},
+  {"at": [67.8, 69.3], "y": [null, 5.2], "use": "stairs-door", "frame": "#3a3634", "portal": {"colour": "#efece4", "wide": 0.45, "high": 5.7}},
+  {"at": [68.2, 69.2], "y": [6.5, 7.9], "use": "stairs-window"},
+  {"at": [71.8, 73.1], "y": [3.7, 6.4], "use": "window"},
+  {"at": [75.9, 77.9], "y": [3.6, 6.5], "use": "window", "film": {"colour": "#e8ecef", "share": 0.4}},
+  {"at": [79.6, 81.7], "y": [null, 6.6], "use": "door"},
+  {"at": [83.3, 85.5], "y": [4, 6.65], "use": "window"},
+  {"at": [87.1, 89.2], "y": [null, 5.45], "use": "stairs-door", "frame": "#7b5a40", "portal": {"colour": "#efece4", "wide": 0.45, "high": 6.55}},
+  {"at": [87.7, 88.7], "y": [7.1, 8.5], "use": "stairs-window"},
+  {"at": [91.2, 93.2], "y": [4.3, 7], "use": "window", "frame": "#5e3a2e"},
+  {"at": [95.1, 97.3], "y": [null, 7.1], "use": "door", "frame": "#6d2f28"},
+  {"at": [98.7, 100.8], "y": [4.3, 7.22], "use": "window", "frame": "#6d2f28", "film": {"colour": "#5a2a52", "share": 0.42}},
+  {"at": [103.7, 104.9], "y": [4.5, 7.3], "use": "window", "frame": "#5e3a2e"},
+  {"at": [107.2, 108.9], "y": [null, 6.3], "use": "door", "frame": "#e4e2dc", "portal": {"colour": "#efece4", "wide": 0.4, "high": 7.2}},
+  {"at": [111, 112.3], "y": [4.8, 7.55], "use": "window", "film": {"colour": "#c8d8e2", "share": 0.4}},
+  {"at": [115.4, 117.4], "y": [4.85, 7.55], "use": "window", "film": {"colour": "#a9c9dc", "share": 0.42}},
+  {"at": [119.2, 121.3], "y": [4.5, 7.55], "use": "door"},
+  {"at": [122.8, 124.9], "y": [4.85, 7.55], "use": "window", "film": {"colour": "#a9c9dc", "share": 0.42}},
+  {"at": [127.2, 128.6], "y": [null, 6.25], "use": "stairs-door", "portal": {"colour": "#efece4", "wide": 0.5, "high": 7.1}},
+  {"at": [127.4, 128.4], "y": [7.7, 9], "use": "stairs-window"},
+  {"at": [130.8, 132.8], "y": [4.85, 7.6], "use": "window"},
+  {"at": [134.5, 136.6], "y": [4.45, 7.6], "use": "door", "frame": "#7a5a43"},
+  {"at": [138.1, 140.2], "y": [4.85, 7.6], "use": "window"},
+  {"at": [146.4, 147.4], "y": [7.7, 9], "use": "stairs-window"},
+  {"at": [149.6, 151.4], "y": [4.65, 7.6], "use": "door"},
+  {"at": [153.5, 156.9], "y": [5.2, 7.5], "use": "board", "frame": "#e6e5e0"}
+ ]},
+{"building": 396795661, "part": 2, "edge": 0, "look": "photo", "source": "Mapillary 497061368281801, seen at a flat angle",
+ "wall": "#e6dfc8", "skin": "plaster", "frame": "#dedcd4", "plinth": {"colour": "#a9adb0", "height": 0.55},
+ "panels": [{"at": [0.4, 1.4], "y": [null, 5], "colour": "#efece4", "depth": 0.14}, {"at": [16, 16.9], "y": [null, 5], "colour": "#efece4", "depth": 0.14}],
+ "holes": [
+  {"at": [2.1, 5.1], "y": [null, 2.9], "use": "gate"},
+  {"at": [6, 8.1], "y": [0.75, 3.35], "use": "window"},
+  {"at": [9.8, 11.1], "y": [0.75, 3.35], "use": "window"},
+  {"at": [12.9, 15.2], "y": [null, 3.1], "use": "door"}
+ ]},
+{"building": 38749495, "part": 1, "edge": 0, "isLevel": true, "look": "photo", "source": "Mapillary sequence of 2020-09-27, metres 58 to 122 read from uncorrected cameras; the rest repeats their rhythm",
+ "wall": "#cfc6b4", "skin": "plaster", "frame": "#4a4c4d", "plinth": {"colour": "#5e4433", "height": 0.45}, "gallery": {"depth": 0.9, "roof": "#8f8f8c"},
+ "band": [2.72, 3.5], "glass": [0.5, 2.66],
+ "panels": [
+  {"at": [98.2, 103.3], "y": [null, 3.55], "colour": "#3b2d26", "skin": "metal", "depth": 0.06},
+  {"at": [67.2, 68], "y": [null, 3.55], "colour": "#2c2b2b", "skin": "metal", "depth": 0.06},
+  {"at": [67.25, 67.95], "y": [0.6, 1.1], "colour": "#e2e2de", "skin": "metal", "depth": 0.36},
+  {"at": [67.25, 67.95], "y": [1.3, 1.8], "colour": "#e2e2de", "skin": "metal", "depth": 0.36},
+  {"at": [67.25, 67.95], "y": [2, 2.5], "colour": "#e2e2de", "skin": "metal", "depth": 0.36},
+  {"at": [58, 60.6], "y": [null, 3.55], "colour": "#e4e3de", "skin": "metal", "depth": 0.05}
+ ],
+ "holes": [
+  {"at": [101, 102], "y": [null, 2.2], "use": "door", "frame": "#2a2321"},
+  {"at": [99.2, 100.3], "y": [null, 2.2], "use": "door", "frame": "#2a2321"},
+  {"at": [68.3, 72.7], "y": [null, 2.75], "use": "recess", "frame": "#37302c"},
+  {"at": [58.7, 59.8], "y": [null, 2.2], "use": "stairs-door", "frame": "#cfcfca"}
+ ],
+ "shops": [
+  {"at": [113, 122], "band": "#2b3a33", "frame": "#d8cfb8", "parts": [[0.3, 2.9], [3.1, 5.7, "door"], [5.9, 8.7]]},
+  {"at": [103.5, 112.5], "band": "#234338", "frame": "#e4e3de", "parts": [[0.2, 2.9], [3.1, 5.8], [6, 7.2, "door"], [7.4, 8.8]]},
+  {"at": [91.2, 98.2], "band": "#3fa63a", "frame": "#5a3b2a", "parts": [[0.2, 2.3], [2.5, 4.1, "door"], [4.3, 6.8]], "film": {"colour": "#4fb3ad", "share": 0.3}},
+  {"at": [87.5, 91], "band": "#efeee8", "strip": "#c3272b", "frame": "#5a3b2a", "parts": [[0.15, 1.9], [2, 3.3, "door"]]},
+  {"at": [83, 87.5], "band": "#17181a", "frame": "#b9bcbe", "parts": [[0.15, 2.6], [2.8, 4.3, "door"]]},
+  {"at": [79.5, 83], "band": "#17181a", "frame": "#3c4146", "parts": [[0.15, 1.5, "door"], [1.6, 3.35]]},
+  {"at": [73.2, 79.5], "band": "#f1f1ee", "frame": "#efefec", "parts": [[0.2, 3.1], [3.3, 6.1]], "panes": [4, 2]},
+  {"at": [61, 67.2], "band": "#4c4644", "frame": "#3a3230", "parts": [[0.15, 2.3], [2.4, 3.7, "door"], [3.8, 6]], "film": {"colour": "#d5d0c4", "share": 0.62}}
+ ],
+ "cycle": [
+  {"from": [[0.3, 57.8], [122.4, 186.4]], "shops": [
+   {"wide": 7.2, "band": "#2f3a4a", "frame": "#3c4146", "parts": [[0.2, 2.7], [2.9, 4.3, "door"], [4.5, 7]]},
+   {"wide": 5.2, "band": "#e6e3da", "frame": "#e4e3de", "parts": [[0.2, 1.5, "door"], [1.7, 5]]},
+   {"wide": 6.4, "band": "#7a2f26", "frame": "#5a3b2a", "parts": [[0.2, 3], [3.2, 4.6, "door"], [4.8, 6.2]]},
+   {"wide": 3.4, "band": "#d9d2c2", "frame": "#3c4146", "wall": "#b88a63", "parts": [[1, 2.3, "door"]]},
+   {"wide": 6, "band": "#1f5a52", "frame": "#c9c4b6", "parts": [[0.2, 2.8], [3, 5.8]]}
+  ]}
+ ]},
+{"building": 396795660, "part": 1, "edge": 7, "look": "photo", "source": "Mapillary sequence of 2020-09-27, metres 11 to 29 read from uncorrected cameras (1 to 2 m); the other openings continue their rhythm",
+ "wall": "#efe6d4", "skin": "plaster", "frame": "#8a5a33", "plinth": {"colour": "#a7a39a", "height": 0.4},
+ "panels": [
+  {"at": [20.8, 23.4], "y": [3.35, 3.47], "colour": "#d8cdb9", "depth": 0.22},
+  {"at": [16.3, 19.1], "y": [3.35, 3.47], "colour": "#d8cdb9", "depth": 0.22},
+  {"at": [11.6, 14.4], "y": [3.35, 3.47], "colour": "#d8cdb9", "depth": 0.22}
+ ],
+ "holes": [
+  {"at": [2.6, 4.8], "y": [0.42, 3.3], "use": "wooden-window", "look": "guess"},
+  {"at": [7.2, 9.4], "y": [null, 3.3], "use": "wooden-door", "look": "guess"},
+  {"at": [11.9, 14.1], "y": [0.42, 3.3], "use": "wooden-window"},
+  {"at": [16.6, 18.8], "y": [0.42, 3.3], "use": "wooden-window"},
+  {"at": [21.1, 23.1], "y": [null, 3.3], "use": "wooden-door"},
+  {"at": [26.6, 28.2], "y": [null, 2.5], "use": "stairs-door", "frame": "#6f7f8a"},
+  {"at": [26.9, 27.9], "y": [3, 3.9], "use": "stairs-window", "panes": [2, 1]},
+  {"at": [35.6, 37.8], "y": [0.42, 3.3], "use": "wooden-window", "look": "guess"},
+  {"at": [40.2, 42.4], "y": [null, 3.3], "use": "wooden-door", "look": "guess"},
+  {"at": [44.8, 47], "y": [0.42, 3.3], "use": "wooden-window", "look": "guess"},
+  {"at": [49.4, 51.6], "y": [0.42, 3.3], "use": "wooden-window", "look": "guess"},
+  {"at": [54, 56.2], "y": [null, 3.3], "use": "wooden-door", "look": "guess"},
+  {"at": [58.6, 60.8], "y": [0.42, 3.3], "use": "wooden-window", "look": "guess"}
+ ]},
+{"building": 283113697, "part": 1, "edge": 0, "isLevel": true, "look": "photo", "source": "Mapillary 455812255488308 and 397340648285171, metres measured with the solved cameras; the door at 2.9 stands behind people and is a guess",
+ "wall": "#d2c6b0", "skin": "plaster", "frame": "#d8cbb0", "plinth": {"colour": "#5b4a3f", "height": 0.18},
+ "panels": [
+  {"at": [0, 1.45], "y": [null, 3.2], "colour": "#4f4039", "skin": "facing", "depth": 0.1},
+  {"at": [9.85, 10.3], "y": [null, 2.25], "colour": "#5b473c", "skin": "facing", "depth": 0.05},
+  {"at": [14.9, 15.3], "y": [null, 2.25], "colour": "#5b473c", "skin": "facing", "depth": 0.05},
+  {"at": [22.75, 23.1], "y": [null, 3.2], "colour": "#4f4039", "skin": "facing", "depth": 0.06},
+  {"at": [7.6, 9.8], "y": [0.3, 2.3], "colour": "#e0d5ba", "depth": 0.03},
+  {"at": [13.55, 14.85], "y": [0.2, 2.3], "colour": "#e0d5ba", "depth": 0.03},
+  {"at": [16.9, 17.25], "y": [null, 2.3], "colour": "#e0d5ba", "depth": 0.04}
+ ],
+ "holes": [
+  {"at": [21.55, 22.45], "y": [null, 2.15], "use": "door", "frame": "#4a2f26"},
+  {"at": [17.95, 19.95], "y": [0.9, 2.25], "use": "window", "frame": "#3b3431"},
+  {"at": [15.4, 16.85], "y": [null, 2.25], "use": "door"},
+  {"at": [13.75, 14.75], "y": [0.35, 2.2], "use": "window"},
+  {"at": [10.4, 11.45], "y": [null, 2.2], "use": "door"},
+  {"at": [7.85, 9.65], "y": [0.45, 2.15], "use": "window"},
+  {"at": [5.4, 6.3], "y": [null, 2.15], "use": "door"},
+  {"at": [2.9, 3.9], "y": [null, 2.15], "use": "door"}
+ ]},
+{"building": 283113697, "part": 1, "edge": 9, "isLevel": true, "look": "guess", "source": "Continues the front of edge 0",
+ "wall": "#d2c6b0", "skin": "plaster", "frame": "#d8cbb0", "plinth": {"colour": "#5b4a3f", "height": 0.18},
+ "panels": [{"at": [19.4, 20.3], "y": [null, 3], "colour": "#4f4039", "skin": "facing", "depth": 0.1}],
+ "holes": [
+  {"at": [17.8, 18.7], "y": [null, 2.2], "use": "door"},
+  {"at": [15.4, 16.9], "y": [0.75, 2.15], "use": "window"},
+  {"at": [11, 12.5], "y": [0.75, 2.15], "use": "window"},
+  {"at": [8.8, 9.7], "y": [null, 2.2], "use": "door"},
+  {"at": [5.6, 7.1], "y": [0.75, 2.15], "use": "window"},
+  {"at": [2, 3], "y": [null, 2.1], "use": "stairs-door", "frame": "#5a463a"}
+ ]},
+{"building": 28161731, "part": 1, "edge": 2, "isLevel": true, "look": "photo", "source": "Sign picture k7-1-front",
+ "wall": "#cbb49c", "skin": "plaster", "frame": "#e4e3de", "plinth": {"colour": "#8d7b6c", "height": 0.4},
+ "panels": [
+  {"at": [0, 0.65], "y": [null, 4.3], "colour": "#5e2529", "depth": 0.05},
+  {"at": [14.85, 15.5], "y": [null, 4.3], "colour": "#5e2529", "depth": 0.05},
+  {"at": [4.26, 4.8], "y": [null, 4.3], "colour": "#5e2529", "depth": 0.03},
+  {"at": [10.7, 11.24], "y": [null, 4.3], "colour": "#5e2529", "depth": 0.03},
+  {"at": [14.55, 15.4], "y": [3.27, 3.42], "colour": "#c4261f", "skin": "metal", "depth": 0.08},
+  {"at": [11.95, 12.45], "y": [3.27, 3.42], "colour": "#c4261f", "skin": "metal", "depth": 0.08},
+  {"at": [9.15, 9.85], "y": [3.27, 3.42], "colour": "#c4261f", "skin": "metal", "depth": 0.08},
+  {"at": [1.6, 2.6], "y": [3.27, 3.42], "colour": "#c4261f", "skin": "metal", "depth": 0.08}
+ ],
+ "holes": [
+  {"at": [7.35, 8.45], "y": [0.55, 3], "use": "window", "hasBars": true},
+  {"at": [5.85, 7.25], "y": [0.45, 3], "use": "door"}
+ ]}
+]
+}

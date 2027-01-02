@@ -1,0 +1,975 @@
+{
+ "about": "Rules for the town houses between Neglinnaya and Lubyanka in Moscow: plastered fronts with white trims, storeys of about 4 m, flat hipped roofs of painted sheet metal with standing seams. Pairs are [least, most] in metres, lists of colours are drawn per house. Shares are estimates from street photos; single houses are in house-readings.json",
+ "byYear": [
+  [
+   1830,
+   "classicist"
+  ],
+  [
+   1917,
+   "gruenderzeit"
+  ],
+  [
+   1990,
+   "postwar"
+  ],
+  [
+   2100,
+   "modern"
+  ]
+ ],
+ "byStreet": {},
+ "shopStreets": [
+  "улица Кузнецкий Мост",
+  "улица Петровка",
+  "Пушечная улица",
+  "улица Петровские Линии"
+ ],
+ "otherwise": {
+  "classicist": 0.8,
+  "oldTown": 0.2
+ },
+ "styles": {
+  "oldTown": {
+   "floors": {
+    "ground": [
+     3.2,
+     3.6
+    ],
+    "upper": [
+     3.0,
+     3.4
+    ],
+    "top": [
+     2.8,
+     3.1
+    ]
+   },
+   "plinth": [
+    0.4,
+    0.8
+   ],
+   "bay": [
+    2.3,
+    2.9
+   ],
+   "window": {
+    "width": [
+     1.0,
+     1.15
+    ],
+    "height": [
+     1.6,
+     1.85
+    ],
+    "sill": [
+     0.8,
+     0.9
+    ],
+    "panes": "transom",
+    "colour": [
+     "#eeebe2",
+     "#e8e4d8",
+     "#eeebe2",
+     "#5d3d2c",
+     "#6b4a38"
+    ]
+   },
+   "skin": "limePlaster",
+   "walls": [
+    "#e3c98a",
+    "#dfbf7c",
+    "#e6d5a8",
+    "#cfd6bf",
+    "#bccbb8",
+    "#e0b9a4",
+    "#d8d4c8",
+    "#e2d9c3",
+    "#c8cdc9",
+    "#dcc9a8"
+   ],
+   "trims": [
+    "#efece2",
+    "#e9e5d9",
+    "#f0ede6"
+   ],
+   "plinthColours": [
+    "#8f8a80",
+    "#a09a8e",
+    "#7f7b74"
+   ],
+   "plinthSkin": "limePlaster",
+   "surround": {
+    "flat": 0.8,
+    "none": 0.2
+   },
+   "heads": "none",
+   "belts": {
+    "first": 0.7,
+    "each": 0.3
+   },
+   "quoins": 0.25,
+   "cornice": {
+    "depth": [
+     0.45,
+     0.65
+    ],
+    "height": [
+     0.4,
+     0.55
+    ],
+    "dentils": 0.4
+   },
+   "base": 0.5,
+   "shutters": 0,
+   "shutterColours": [],
+   "door": {
+    "colours": [
+     "#4a3226",
+     "#5a3a2a",
+     "#3a3f3d",
+     "#46392f"
+    ],
+    "isArched": 0.3,
+    "hasCanopy": 0.25
+   },
+   "gate": 0.3,
+   "roof": {
+    "shapes": {
+     "hipped": 0.75,
+     "gabled": 0.25
+    },
+    "slope": [
+     17,
+     25
+    ],
+    "skin": "roofMetal",
+    "colours": [
+     "#7f8688",
+     "#8d9395",
+     "#6d4a40",
+     "#7c4a3e",
+     "#5f7566",
+     "#788580"
+    ],
+    "dormers": {
+     "none": 0.72,
+     "segment": 0.1,
+     "gable": 0.18
+    },
+    "windows": 0.05,
+    "row": "second"
+   },
+   "gables": {
+    "none": 0.85,
+    "pediment": 0.1,
+    "storey": 0.05
+   }
+  },
+  "classicist": {
+   "floors": {
+    "ground": [
+     3.8,
+     4.2
+    ],
+    "upper": [
+     3.7,
+     4.2
+    ],
+    "top": [
+     3.2,
+     3.6
+    ]
+   },
+   "plinth": [
+    0.4,
+    0.8
+   ],
+   "bay": [
+    2.4,
+    3.0
+   ],
+   "window": {
+    "width": [
+     1.1,
+     1.25
+    ],
+    "height": [
+     1.95,
+     2.3
+    ],
+    "sill": [
+     0.8,
+     0.9
+    ],
+    "panes": "transom",
+    "colour": [
+     "#eeebe2",
+     "#e8e4d8",
+     "#eeebe2",
+     "#5d3d2c",
+     "#6b4a38"
+    ]
+   },
+   "skin": "limePlaster",
+   "walls": [
+    "#e3c98a",
+    "#dfbf7c",
+    "#e6d5a8",
+    "#cfd6bf",
+    "#bccbb8",
+    "#e0b9a4",
+    "#d8d4c8",
+    "#e2d9c3",
+    "#c8cdc9",
+    "#dcc9a8"
+   ],
+   "trims": [
+    "#efece2",
+    "#e9e5d9",
+    "#f0ede6"
+   ],
+   "plinthColours": [
+    "#8f8a80",
+    "#a09a8e",
+    "#7f7b74"
+   ],
+   "plinthSkin": "limePlaster",
+   "surround": {
+    "moulded": 0.75,
+    "flat": 0.25
+   },
+   "heads": "ledge",
+   "belts": {
+    "first": 0.7,
+    "each": 0.3
+   },
+   "quoins": 0.25,
+   "cornice": {
+    "depth": [
+     0.45,
+     0.65
+    ],
+    "height": [
+     0.4,
+     0.55
+    ],
+    "dentils": 0.4
+   },
+   "base": 0.5,
+   "shutters": 0,
+   "shutterColours": [],
+   "door": {
+    "colours": [
+     "#4a3226",
+     "#5a3a2a",
+     "#3a3f3d",
+     "#46392f"
+    ],
+    "isArched": 0.3,
+    "hasCanopy": 0.25
+   },
+   "gate": 0.3,
+   "roof": {
+    "shapes": {
+     "hipped": 0.75,
+     "gabled": 0.25
+    },
+    "slope": [
+     17,
+     25
+    ],
+    "skin": "roofMetal",
+    "colours": [
+     "#7f8688",
+     "#8d9395",
+     "#6d4a40",
+     "#7c4a3e",
+     "#5f7566",
+     "#788580"
+    ],
+    "dormers": {
+     "none": 0.72,
+     "segment": 0.1,
+     "gable": 0.18
+    },
+    "windows": 0.05,
+    "row": "second"
+   },
+   "gables": {
+    "none": 0.85,
+    "pediment": 0.1,
+    "storey": 0.05
+   }
+  },
+  "gruenderzeit": {
+   "floors": {
+    "ground": [
+     4.2,
+     4.7
+    ],
+    "upper": [
+     3.9,
+     4.3
+    ],
+    "top": [
+     3.5,
+     3.8
+    ]
+   },
+   "plinth": [
+    0.4,
+    0.8
+   ],
+   "bay": [
+    2.5,
+    3.2
+   ],
+   "window": {
+    "width": [
+     1.2,
+     1.4
+    ],
+    "height": [
+     2.2,
+     2.5
+    ],
+    "sill": [
+     0.8,
+     0.9
+    ],
+    "panes": "transom",
+    "colour": [
+     "#eeebe2",
+     "#e8e4d8",
+     "#eeebe2",
+     "#5d3d2c",
+     "#6b4a38"
+    ]
+   },
+   "skin": "limePlaster",
+   "walls": [
+    "#e3c98a",
+    "#dfbf7c",
+    "#e6d5a8",
+    "#cfd6bf",
+    "#bccbb8",
+    "#e0b9a4",
+    "#d8d4c8",
+    "#e2d9c3",
+    "#c8cdc9",
+    "#dcc9a8"
+   ],
+   "trims": [
+    "#efece2",
+    "#e9e5d9",
+    "#f0ede6"
+   ],
+   "plinthColours": [
+    "#8f8a80",
+    "#a09a8e",
+    "#7f7b74"
+   ],
+   "plinthSkin": "limePlaster",
+   "surround": {
+    "moulded": 0.75,
+    "flat": 0.25
+   },
+   "heads": "pediments",
+   "belts": {
+    "each": 0.7,
+    "first": 0.3
+   },
+   "quoins": 0.3,
+   "cornice": {
+    "depth": [
+     0.6,
+     0.85
+    ],
+    "height": [
+     0.5,
+     0.65
+    ],
+    "dentils": 0.8
+   },
+   "base": 0.8,
+   "shutters": 0,
+   "shutterColours": [],
+   "door": {
+    "colours": [
+     "#4a3226",
+     "#5a3a2a",
+     "#3a3f3d",
+     "#46392f"
+    ],
+    "isArched": 0.3,
+    "hasCanopy": 0.25
+   },
+   "gate": 0.3,
+   "roof": {
+    "shapes": {
+     "hipped": 0.75,
+     "gabled": 0.25
+    },
+    "slope": [
+     17,
+     25
+    ],
+    "skin": "roofMetal",
+    "colours": [
+     "#7f8688",
+     "#8d9395",
+     "#6d4a40",
+     "#7c4a3e",
+     "#5f7566",
+     "#788580"
+    ],
+    "dormers": {
+     "none": 0.72,
+     "segment": 0.1,
+     "gable": 0.18
+    },
+    "windows": 0.05,
+    "row": "second"
+   },
+   "gables": {
+    "none": 0.85,
+    "pediment": 0.1,
+    "storey": 0.05
+   },
+   "brickShare": 0,
+   "brickWalls": [
+    "#9a5f4c"
+   ]
+  },
+  "villa": {
+   "floors": {
+    "ground": [
+     3.8,
+     4.2
+    ],
+    "upper": [
+     3.6,
+     4.0
+    ],
+    "top": [
+     3.2,
+     3.6
+    ]
+   },
+   "plinth": [
+    0.4,
+    0.8
+   ],
+   "bay": [
+    2.5,
+    3.1
+   ],
+   "window": {
+    "width": [
+     1.1,
+     1.25
+    ],
+    "height": [
+     1.9,
+     2.2
+    ],
+    "sill": [
+     0.8,
+     0.9
+    ],
+    "panes": "transom",
+    "colour": [
+     "#eeebe2",
+     "#e8e4d8",
+     "#eeebe2",
+     "#5d3d2c",
+     "#6b4a38"
+    ]
+   },
+   "skin": "limePlaster",
+   "walls": [
+    "#e3c98a",
+    "#dfbf7c",
+    "#e6d5a8",
+    "#cfd6bf",
+    "#bccbb8",
+    "#e0b9a4",
+    "#d8d4c8",
+    "#e2d9c3",
+    "#c8cdc9",
+    "#dcc9a8"
+   ],
+   "trims": [
+    "#efece2",
+    "#e9e5d9",
+    "#f0ede6"
+   ],
+   "plinthColours": [
+    "#8f8a80",
+    "#a09a8e",
+    "#7f7b74"
+   ],
+   "plinthSkin": "limePlaster",
+   "surround": {
+    "moulded": 0.75,
+    "flat": 0.25
+   },
+   "heads": "ledge",
+   "belts": {
+    "first": 0.7,
+    "each": 0.3
+   },
+   "quoins": 0.25,
+   "cornice": {
+    "depth": [
+     0.45,
+     0.65
+    ],
+    "height": [
+     0.4,
+     0.55
+    ],
+    "dentils": 0.4
+   },
+   "base": 0.5,
+   "shutters": 0,
+   "shutterColours": [],
+   "door": {
+    "colours": [
+     "#4a3226",
+     "#5a3a2a",
+     "#3a3f3d",
+     "#46392f"
+    ],
+    "isArched": 0.3,
+    "hasCanopy": 0.25
+   },
+   "gate": 0.3,
+   "roof": {
+    "shapes": {
+     "hipped": 0.75,
+     "gabled": 0.25
+    },
+    "slope": [
+     17,
+     25
+    ],
+    "skin": "roofMetal",
+    "colours": [
+     "#7f8688",
+     "#8d9395",
+     "#6d4a40",
+     "#7c4a3e",
+     "#5f7566",
+     "#788580"
+    ],
+    "dormers": {
+     "none": 0.72,
+     "segment": 0.1,
+     "gable": 0.18
+    },
+    "windows": 0.05,
+    "row": "second"
+   },
+   "gables": {
+    "none": 0.85,
+    "pediment": 0.1,
+    "storey": 0.05
+   }
+  },
+  "postwar": {
+   "floors": {
+    "ground": [
+     3.6,
+     4.0
+    ],
+    "upper": [
+     3.1,
+     3.3
+    ],
+    "top": [
+     3.1,
+     3.3
+    ]
+   },
+   "plinth": [
+    0.4,
+    0.8
+   ],
+   "bay": [
+    2.8,
+    3.3
+   ],
+   "window": {
+    "width": [
+     1.4,
+     1.6
+    ],
+    "height": [
+     1.6,
+     1.8
+    ],
+    "sill": [
+     0.8,
+     0.9
+    ],
+    "panes": "double",
+    "colour": [
+     "#eeebe2",
+     "#e8e4d8",
+     "#eeebe2",
+     "#5d3d2c",
+     "#6b4a38"
+    ]
+   },
+   "skin": "limePlaster",
+   "walls": [
+    "#e3c98a",
+    "#dfbf7c",
+    "#e6d5a8",
+    "#cfd6bf",
+    "#bccbb8",
+    "#e0b9a4",
+    "#d8d4c8",
+    "#e2d9c3",
+    "#c8cdc9",
+    "#dcc9a8"
+   ],
+   "trims": [
+    "#efece2",
+    "#e9e5d9",
+    "#f0ede6"
+   ],
+   "plinthColours": [
+    "#8f8a80",
+    "#a09a8e",
+    "#7f7b74"
+   ],
+   "plinthSkin": "limePlaster",
+   "surround": {
+    "none": 0.6,
+    "flat": 0.4
+   },
+   "heads": "none",
+   "belts": {
+    "first": 1
+   },
+   "quoins": 0,
+   "cornice": {
+    "depth": [
+     0.45,
+     0.65
+    ],
+    "height": [
+     0.4,
+     0.55
+    ],
+    "dentils": 0.4
+   },
+   "base": 0.3,
+   "shutters": 0,
+   "shutterColours": [],
+   "door": {
+    "colours": [
+     "#4a3226",
+     "#5a3a2a",
+     "#3a3f3d",
+     "#46392f"
+    ],
+    "isArched": 0.3,
+    "hasCanopy": 0.25
+   },
+   "gate": 0.1,
+   "roof": {
+    "shapes": {
+     "hipped": 0.75,
+     "gabled": 0.25
+    },
+    "slope": [
+     17,
+     25
+    ],
+    "skin": "roofMetal",
+    "colours": [
+     "#7f8688",
+     "#8d9395",
+     "#6d4a40",
+     "#7c4a3e",
+     "#5f7566",
+     "#788580"
+    ],
+    "dormers": {
+     "none": 0.72,
+     "segment": 0.1,
+     "gable": 0.18
+    },
+    "windows": 0.05,
+    "row": "second"
+   },
+   "gables": {
+    "none": 0.85,
+    "pediment": 0.1,
+    "storey": 0.05
+   }
+  },
+  "modern": {
+   "floors": {
+    "ground": [
+     4.2,
+     4.6
+    ],
+    "upper": [
+     3.5,
+     3.8
+    ],
+    "top": [
+     3.5,
+     3.8
+    ]
+   },
+   "plinth": [
+    0.4,
+    0.8
+   ],
+   "bay": [
+    3.2,
+    3.9
+   ],
+   "window": {
+    "width": [
+     2.2,
+     2.7
+    ],
+    "height": [
+     2.2,
+     2.5
+    ],
+    "sill": [
+     0.8,
+     0.9
+    ],
+    "panes": "wide",
+    "colour": [
+     "#3c4043",
+     "#54483f"
+    ]
+   },
+   "skin": [
+    "smoothStone",
+    "plaster"
+   ],
+   "walls": [
+    "#cfcabe",
+    "#bdb8ac",
+    "#d8d2c4"
+   ],
+   "trims": [
+    "#efece2",
+    "#e9e5d9",
+    "#f0ede6"
+   ],
+   "plinthColours": [
+    "#8f8a80",
+    "#a09a8e",
+    "#7f7b74"
+   ],
+   "plinthSkin": "limePlaster",
+   "surround": {
+    "none": 1
+   },
+   "heads": "none",
+   "belts": {
+    "none": 1
+   },
+   "quoins": 0,
+   "cornice": {
+    "depth": [
+     0.1,
+     0.2
+    ],
+    "height": [
+     0.2,
+     0.3
+    ],
+    "dentils": 0
+   },
+   "base": 0,
+   "shutters": 0,
+   "shutterColours": [],
+   "door": {
+    "colours": [
+     "#4a3226",
+     "#5a3a2a",
+     "#3a3f3d",
+     "#46392f"
+    ],
+    "isArched": 0.3,
+    "hasCanopy": 0.25
+   },
+   "gate": 0,
+   "roof": {
+    "shapes": {
+     "hipped": 0.75,
+     "gabled": 0.25
+    },
+    "slope": [
+     17,
+     25
+    ],
+    "skin": "roofMetal",
+    "colours": [
+     "#7f8688",
+     "#8d9395",
+     "#6d4a40",
+     "#7c4a3e",
+     "#5f7566",
+     "#788580"
+    ],
+    "dormers": {
+     "none": 0.72,
+     "segment": 0.1,
+     "gable": 0.18
+    },
+    "windows": 0.05,
+    "row": "second"
+   },
+   "gables": {
+    "none": 1
+   }
+  },
+  "outbuilding": {
+   "floors": {
+    "ground": [
+     3.0,
+     3.5
+    ],
+    "upper": [
+     2.9,
+     3.2
+    ],
+    "top": [
+     2.9,
+     3.2
+    ]
+   },
+   "plinth": [
+    0.4,
+    0.8
+   ],
+   "bay": [
+    3.0,
+    3.8
+   ],
+   "window": {
+    "width": [
+     1.0,
+     1.2
+    ],
+    "height": [
+     1.3,
+     1.5
+    ],
+    "sill": [
+     0.8,
+     0.9
+    ],
+    "panes": "cross",
+    "colour": [
+     "#eeebe2",
+     "#e8e4d8",
+     "#eeebe2",
+     "#5d3d2c",
+     "#6b4a38"
+    ]
+   },
+   "skin": "plaster",
+   "walls": [
+    "#e3c98a",
+    "#dfbf7c",
+    "#e6d5a8",
+    "#cfd6bf",
+    "#bccbb8",
+    "#e0b9a4",
+    "#d8d4c8",
+    "#e2d9c3",
+    "#c8cdc9",
+    "#dcc9a8"
+   ],
+   "trims": [
+    "#efece2",
+    "#e9e5d9",
+    "#f0ede6"
+   ],
+   "plinthColours": [
+    "#8f8a80",
+    "#a09a8e",
+    "#7f7b74"
+   ],
+   "plinthSkin": "limePlaster",
+   "surround": {
+    "none": 1
+   },
+   "heads": "none",
+   "belts": {
+    "none": 1
+   },
+   "quoins": 0,
+   "cornice": {
+    "depth": [
+     0.2,
+     0.3
+    ],
+    "height": [
+     0.16,
+     0.22
+    ],
+    "dentils": 0
+   },
+   "base": 0,
+   "shutters": 0,
+   "shutterColours": [],
+   "door": {
+    "colours": [
+     "#4a3226",
+     "#5a3a2a",
+     "#3a3f3d",
+     "#46392f"
+    ],
+    "isArched": 0.3,
+    "hasCanopy": 0.25
+   },
+   "gate": 0.5,
+   "roof": {
+    "shapes": {
+     "hipped": 0.75,
+     "gabled": 0.25
+    },
+    "slope": [
+     17,
+     25
+    ],
+    "skin": "roofMetal",
+    "colours": [
+     "#7f8688",
+     "#8d9395",
+     "#6d4a40",
+     "#7c4a3e",
+     "#5f7566",
+     "#788580"
+    ],
+    "dormers": {
+     "none": 0.72,
+     "segment": 0.1,
+     "gable": 0.18
+    },
+    "windows": 0.05,
+    "row": "second"
+   },
+   "gables": {
+    "none": 1
+   }
+  }
+ },
+ "houses": {}
+}

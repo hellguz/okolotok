@@ -1,0 +1,3336 @@
+{
+ "about": "Camera positions of real photos, corrected by lining up building corners and rooflines with the v1 massing. Used by scripts/compare-with-photos.mjs.",
+ "units": {
+  "x": "metres east of the area centre",
+  "z": "metres south of the area centre",
+  "height": "metres above the model ground",
+  "heading": "degrees clockwise from north",
+  "pitch": "degrees up",
+  "roll": "degrees, camera turned counter-clockwise",
+  "fov": "vertical, degrees, full frame",
+  "keepTop": "share of the frame kept, the rest is dashboard",
+  "blur": "boxes [left, top, width, height] as shares of the full frame, for people on top of the blur by Mapillary",
+  "hide": "what the model hides in this view because the camera would stand in it",
+  "panorama": "direction of the panorama centre column",
+  "hour": "Moscow time of the photo, clockFast is by how many hours its own clock ran fast and is already taken off",
+  "weather": "cloudCover and cloudDensity for --season, guessed by eye from the sky in the photo",
+  "lens": "focal length as a share of the longer side and two radial distortion terms, to straighten the photo"
+ },
+ "views": [
+  {
+   "name": "avenue-north-2026",
+   "shows": "Leningradskoe avenue looking north, 15 on the left, offices beyond the area",
+   "subjects": [
+    "avenue",
+    "guardrail",
+    "lamps"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "2567070303730619",
+    "page": "https://www.mapillary.com/app/?pKey=2567070303730619",
+    "author": "kirikset",
+    "licence": "CC BY-SA 4.0",
+    "date": "2026-07-19",
+    "aspect": 1.3333,
+    "hour": 9.84
+   },
+   "camera": {
+    "x": -308.5,
+    "z": -214.58,
+    "height": 1.43,
+    "heading": 350.97,
+    "pitch": 5.02,
+    "roll": -0.42,
+    "fov": 78.73
+   },
+   "recorded": {
+    "x": -276,
+    "z": -130.6,
+    "heading": 27
+   },
+   "correction": {
+    "positionMetres": 90.1,
+    "x": -32.5,
+    "z": -84,
+    "headingDegrees": -36
+   },
+   "alignment": {
+    "quality": "medium",
+    "note": "GPS was about 90 m off; wide lens; moved 11 m west into the through lanes, between the two guardrails"
+   },
+   "keepTop": 0.88,
+   "weather": {
+    "cloudCover": 0
+   }
+  },
+  {
+   "name": "avenue-8k2-june",
+   "shows": "Avenue looking north, 8 k2 on the right, 9 k1 and 13 k1 on the left",
+   "subjects": [
+    "avenue",
+    "stalin-era block",
+    "guardrail",
+    "billboards"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "880962516102003",
+    "page": "https://www.mapillary.com/app/?pKey=880962516102003",
+    "author": "phoneuploader",
+    "licence": "CC BY-SA 4.0",
+    "date": "2021-06-20",
+    "aspect": 1.7778,
+    "hour": 15.93
+   },
+   "camera": {
+    "x": -133.24,
+    "z": 186.83,
+    "height": 1.47,
+    "heading": 341.51,
+    "pitch": -4.53,
+    "roll": 0.04,
+    "fov": 38.22
+   },
+   "recorded": {
+    "x": -134.4,
+    "z": 187.5,
+    "heading": 334.5
+   },
+   "correction": {
+    "positionMetres": 1.4,
+    "x": 1.2,
+    "z": -0.7,
+    "headingDegrees": 7.1
+   },
+   "alignment": {
+    "quality": "good",
+    "note": "Building corners and rooflines line up"
+   },
+   "keepTop": 0.64,
+   "weather": {
+    "cloudCover": 0
+   }
+  },
+  {
+   "name": "avenue-south-metro",
+   "shows": "Avenue looking south, 8 k2 on the left with a metro pavilion in front, 9 k1 on the right",
+   "subjects": [
+    "avenue",
+    "stalin-era block",
+    "metro"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "2004976999655045",
+    "page": "https://www.mapillary.com/app/?pKey=2004976999655045",
+    "author": "Mapillary contributor",
+    "licence": "CC BY-SA 4.0",
+    "date": "2020-07-25",
+    "aspect": 1.7778,
+    "hour": 17.44
+   },
+   "camera": {
+    "x": -264.57,
+    "z": -102.28,
+    "height": 1.33,
+    "heading": 151.5,
+    "pitch": -0.83,
+    "roll": 0.55,
+    "fov": 38.33
+   },
+   "recorded": {
+    "x": -271.6,
+    "z": -99.4,
+    "heading": 154.4
+   },
+   "correction": {
+    "positionMetres": 7.7,
+    "x": 7.1,
+    "z": -2.9,
+    "headingDegrees": -2.9
+   },
+   "alignment": {
+    "quality": "good",
+    "note": "Building corners and rooflines line up"
+   },
+   "keepTop": 0.68,
+   "weather": {
+    "cloudCover": 0.29,
+    "cloudDensity": 0.15
+   }
+  },
+  {
+   "name": "metro-pavilion-west",
+   "shows": "West metro pavilion beside the side road, 8 k2 beyond",
+   "subjects": [
+    "metro",
+    "side road"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "166219395581433",
+    "page": "https://www.mapillary.com/app/?pKey=166219395581433",
+    "author": "phoneuploader",
+    "licence": "CC BY-SA 4.0",
+    "date": "2021-04-26",
+    "aspect": 1.7778,
+    "hour": 13.89
+   },
+   "camera": {
+    "x": -289.13,
+    "z": -91.16,
+    "height": 1.29,
+    "heading": 154.81,
+    "pitch": -5.26,
+    "roll": 1.94,
+    "fov": 35.6
+   },
+   "recorded": {
+    "x": -294.8,
+    "z": -103.7,
+    "heading": 153.6
+   },
+   "correction": {
+    "positionMetres": 13.8,
+    "x": 5.7,
+    "z": 12.6,
+    "headingDegrees": 1.2
+   },
+   "alignment": {
+    "quality": "good",
+    "note": "Building corners and rooflines line up"
+   },
+   "keepTop": 0.67,
+   "weather": {
+    "cloudCover": 1,
+    "cloudDensity": 0.6
+   }
+  },
+  {
+   "name": "avenue-9k1-panel",
+   "shows": "Side road along 9 k1, 13 k1 tower ahead",
+   "subjects": [
+    "brick block",
+    "side road",
+    "trees"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "2910265665904629",
+    "page": "https://www.mapillary.com/app/?pKey=2910265665904629",
+    "author": "phoneuploader",
+    "licence": "CC BY-SA 4.0",
+    "date": "2021-03-28",
+    "aspect": 1,
+    "hour": 14.33
+   },
+   "camera": {
+    "x": -168.28,
+    "z": 199.33,
+    "height": 1.36,
+    "heading": 331.36,
+    "pitch": 7.36,
+    "roll": -0.03,
+    "fov": 51.27
+   },
+   "recorded": {
+    "x": -166.6,
+    "z": 198.2,
+    "heading": 337.6
+   },
+   "correction": {
+    "positionMetres": 2,
+    "x": -1.6,
+    "z": 1.1,
+    "headingDegrees": -6.3
+   },
+   "alignment": {
+    "quality": "good",
+    "note": "Building corners and rooflines line up"
+   },
+   "keepTop": 0.84,
+   "hide": [
+    "cars"
+   ],
+   "weather": {
+    "cloudCover": 0.25,
+    "cloudDensity": 0.4
+   }
+  },
+  {
+   "name": "overpass-north",
+   "shows": "View from the avenue overpass to 8 k2 and 9 k1, two monuments on tall plinths",
+   "subjects": [
+    "overpass",
+    "avenue",
+    "monuments"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "4231087650273663",
+    "page": "https://www.mapillary.com/app/?pKey=4231087650273663",
+    "author": "phoneuploader",
+    "licence": "CC BY-SA 4.0",
+    "date": "2021-04-10",
+    "aspect": 1.7778,
+    "hour": 10.03
+   },
+   "camera": {
+    "x": -84.8,
+    "z": 291,
+    "height": 1.4,
+    "heading": 336.5,
+    "pitch": -1.6,
+    "roll": -0.32,
+    "fov": 38.36
+   },
+   "recorded": {
+    "x": -82.4,
+    "z": 294.5,
+    "heading": 335.5
+   },
+   "correction": {
+    "positionMetres": 4.2,
+    "x": -2.4,
+    "z": -3.5,
+    "headingDegrees": 1
+   },
+   "alignment": {
+    "quality": "good",
+    "note": "Set again on the modelled overpass: beside the median, 1.4 m above the deck"
+   },
+   "keepTop": 0.68,
+   "weather": {
+    "cloudCover": 0
+   }
+  },
+  {
+   "name": "tram-street-8k",
+   "shows": "Tram track with concrete slabs, park on the left, stalin-era block on the right",
+   "subjects": [
+    "tram",
+    "park",
+    "stalin-era block"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "968823457206624",
+    "page": "https://www.mapillary.com/app/?pKey=968823457206624",
+    "author": "trolleway",
+    "licence": "CC BY-SA 4.0",
+    "date": "2016-08-22",
+    "aspect": 1.7778,
+    "hour": 18.25
+   },
+   "camera": {
+    "x": 173.37,
+    "z": -236.04,
+    "height": 1.37,
+    "heading": 61.59,
+    "pitch": 3.24,
+    "roll": -0.19,
+    "fov": 33.97
+   },
+   "recorded": {
+    "x": 172.9,
+    "z": -236.9,
+    "heading": 62
+   },
+   "correction": {
+    "positionMetres": 6.1,
+    "x": 2.6,
+    "z": 5.5,
+    "headingDegrees": -0.4
+   },
+   "alignment": {
+    "quality": "good",
+    "note": "Building corners and rooflines line up"
+   },
+   "weather": {
+    "cloudCover": 0.14,
+    "cloudDensity": 0.3
+   }
+  },
+  {
+   "name": "park-fence",
+   "shows": "Park fence and footway",
+   "subjects": [
+    "park",
+    "fence",
+    "footway"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "787352038593041",
+    "page": "https://www.mapillary.com/app/?pKey=787352038593041",
+    "author": "dmbreaker",
+    "licence": "CC BY-SA 4.0",
+    "date": "2019-06-17",
+    "aspect": 1.3333,
+    "hour": 16.16
+   },
+   "camera": {
+    "x": 81.9,
+    "z": -345.5,
+    "height": 1.4,
+    "heading": 149.59,
+    "pitch": -3.81,
+    "roll": -0.04,
+    "fov": 51.06
+   },
+   "recorded": {
+    "x": 84.7,
+    "z": -334.5,
+    "heading": 162.3
+   },
+   "correction": {
+    "positionMetres": 11.4,
+    "x": -2.8,
+    "z": -11,
+    "headingDegrees": -12.7
+   },
+   "alignment": {
+    "quality": "medium",
+    "note": "Heading from building corners; moved 12 m back along the outside of the fence, whose length ahead matches the photo"
+   },
+   "weather": {
+    "cloudCover": 1,
+    "cloudDensity": 0.5
+   }
+  },
+  {
+   "name": "zoi-10",
+   "shows": "Zoi i Aleksandra Kosmodemyanskikh 10, tiled panel block",
+   "subjects": [
+    "panel block"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "3724309894335408",
+    "page": "https://www.mapillary.com/app/?pKey=3724309894335408",
+    "author": "phoneuploader",
+    "licence": "CC BY-SA 4.0",
+    "date": "2021-02-02",
+    "aspect": 1.7778,
+    "hour": 14.81
+   },
+   "camera": {
+    "x": 364.28,
+    "z": -331.83,
+    "height": 1.4,
+    "heading": 168.6,
+    "pitch": 0.01,
+    "roll": 0,
+    "fov": 37.5
+   },
+   "recorded": {
+    "x": 364.5,
+    "z": -331.9,
+    "heading": 166.4
+   },
+   "correction": {
+    "positionMetres": 0.2,
+    "x": -0.2,
+    "z": 0,
+    "headingDegrees": 2.2
+   },
+   "alignment": {
+    "quality": "good",
+    "note": "Building corners and rooflines line up"
+   },
+   "keepTop": 0.95,
+   "weather": {
+    "cloudCover": 0.14,
+    "cloudDensity": 0.3
+   }
+  },
+  {
+   "name": "zoi-7k1-shops",
+   "shows": "Zoi i Aleksandra Kosmodemyanskikh street beside 7 k1 with shops and a zebra crossing",
+   "subjects": [
+    "panel block",
+    "shops",
+    "zebra"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "592805281708528",
+    "page": "https://www.mapillary.com/app/?pKey=592805281708528",
+    "author": "phoneuploader",
+    "licence": "CC BY-SA 4.0",
+    "date": "2021-02-02",
+    "aspect": 1.7778,
+    "hour": 14.77
+   },
+   "camera": {
+    "x": 363.89,
+    "z": -324.32,
+    "height": 1.4,
+    "heading": 353.05,
+    "pitch": -0.12,
+    "roll": 0.01,
+    "fov": 37.49
+   },
+   "recorded": {
+    "x": 364.1,
+    "z": -324.1,
+    "heading": 351.3
+   },
+   "correction": {
+    "positionMetres": 0.3,
+    "x": -0.3,
+    "z": -0.2,
+    "headingDegrees": 1.7
+   },
+   "alignment": {
+    "quality": "medium",
+    "note": "Few corners in view"
+   },
+   "keepTop": 0.93,
+   "blur": [
+    [
+     0.165,
+     0.5,
+     0.03,
+     0.04
+    ]
+   ],
+   "weather": {
+    "cloudCover": 0
+   }
+  },
+  {
+   "name": "novopodmoskovny-east",
+   "shows": "Street with brick, panel and tower blocks",
+   "subjects": [
+    "side street",
+    "panel block"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "4561080263958380",
+    "page": "https://www.mapillary.com/app/?pKey=4561080263958380",
+    "author": "phoneuploader",
+    "licence": "CC BY-SA 4.0",
+    "date": "2021-04-07",
+    "aspect": 1.7778,
+    "hour": 13.13
+   },
+   "camera": {
+    "x": 373.14,
+    "z": -232.63,
+    "height": 1.4,
+    "heading": 336.89,
+    "pitch": -0.92,
+    "roll": 0.12,
+    "fov": 46.32
+   },
+   "recorded": {
+    "x": 379.6,
+    "z": -231.9,
+    "heading": 333.8
+   },
+   "correction": {
+    "positionMetres": 6.5,
+    "x": -6.4,
+    "z": -0.8,
+    "headingDegrees": 3.1
+   },
+   "alignment": {
+    "quality": "good",
+    "note": "Building corners and rooflines line up"
+   },
+   "keepTop": 0.73,
+   "weather": {
+    "cloudCover": 0.22,
+    "cloudDensity": 0.4
+   }
+  },
+  {
+   "name": "zoi-8k2-street",
+   "shows": "Tree-lined street beside 8 k2 of Zoi i Aleksandra Kosmodemyanskikh",
+   "subjects": [
+    "side street",
+    "trees",
+    "stone cladding"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "511177716910944",
+    "page": "https://www.mapillary.com/app/?pKey=511177716910944",
+    "author": "phoneuploader",
+    "licence": "CC BY-SA 4.0",
+    "date": "2021-05-04",
+    "aspect": 1.7778,
+    "hour": 13.95
+   },
+   "camera": {
+    "x": 342.78,
+    "z": -299.87,
+    "height": 1.4,
+    "heading": 173.69,
+    "pitch": -1.41,
+    "roll": 0.12,
+    "fov": 39.19
+   },
+   "recorded": {
+    "x": 342.3,
+    "z": -299.3,
+    "heading": 160.1
+   },
+   "correction": {
+    "positionMetres": 0.7,
+    "x": 0.4,
+    "z": -0.6,
+    "headingDegrees": 13.6
+   },
+   "alignment": {
+    "quality": "good",
+    "note": "Building corners and rooflines line up"
+   },
+   "keepTop": 0.7,
+   "blur": [
+    [
+     0.525,
+     0.465,
+     0.03,
+     0.04
+    ],
+    [
+     0.575,
+     0.47,
+     0.03,
+     0.04
+    ]
+   ],
+   "weather": {
+    "cloudCover": 1,
+    "cloudDensity": 0.8
+   }
+  },
+  {
+   "name": "zoi-8k3-yard",
+   "shows": "Yard beside 8 k3 with entrance porch",
+   "subjects": [
+    "courtyard",
+    "entrance"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "467319867703066",
+    "page": "https://www.mapillary.com/app/?pKey=467319867703066",
+    "author": "phoneuploader",
+    "licence": "CC BY-SA 4.0",
+    "date": "2020-07-11",
+    "aspect": 1.7778,
+    "hour": 13.06
+   },
+   "camera": {
+    "x": 230.79,
+    "z": -131.44,
+    "height": 1.49,
+    "heading": 342,
+    "pitch": -4.03,
+    "roll": 0.3,
+    "fov": 30.57
+   },
+   "recorded": {
+    "x": 233.3,
+    "z": -130.9,
+    "heading": 340.5
+   },
+   "correction": {
+    "positionMetres": 2.6,
+    "x": -2.5,
+    "z": -0.5,
+    "headingDegrees": 1.5
+   },
+   "alignment": {
+    "quality": "good",
+    "note": "Building corners and rooflines line up"
+   },
+   "keepTop": 0.62,
+   "weather": {
+    "cloudCover": 0
+   }
+  },
+  {
+   "name": "volkova-3-yard",
+   "shows": "Yard of Kosmonavta Volkova 3",
+   "subjects": [
+    "courtyard",
+    "parked cars"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "404659251092301",
+    "page": "https://www.mapillary.com/app/?pKey=404659251092301",
+    "author": "phoneuploader",
+    "licence": "CC BY-SA 4.0",
+    "date": "2021-04-19",
+    "aspect": 1.7778,
+    "hour": 10.31
+   },
+   "camera": {
+    "x": 206.76,
+    "z": 168.85,
+    "height": 1.37,
+    "heading": 89.56,
+    "pitch": -6,
+    "roll": -0.05,
+    "fov": 42.63
+   },
+   "recorded": {
+    "x": 208.1,
+    "z": 168.7,
+    "heading": 91.6
+   },
+   "correction": {
+    "positionMetres": 1.4,
+    "x": -1.4,
+    "z": 0.1,
+    "headingDegrees": -2
+   },
+   "alignment": {
+    "quality": "good",
+    "note": "Building corners and rooflines line up"
+   },
+   "keepTop": 0.67,
+   "weather": {
+    "cloudCover": 1,
+    "cloudDensity": 0.5
+   }
+  },
+  {
+   "name": "volkova-balustrade",
+   "shows": "Balustrade wall along Kosmonavta Volkova street",
+   "subjects": [
+    "wall",
+    "side street"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "532719101436831",
+    "page": "https://www.mapillary.com/app/?pKey=532719101436831",
+    "author": "phoneuploader",
+    "licence": "CC BY-SA 4.0",
+    "date": "2020-09-27",
+    "aspect": 1.7778,
+    "hour": 14.33
+   },
+   "camera": {
+    "x": 262.75,
+    "z": 188.72,
+    "height": 1.4,
+    "heading": 74.3,
+    "pitch": -3.21,
+    "roll": -0.05,
+    "fov": 37.5
+   },
+   "recorded": {
+    "x": 259.5,
+    "z": 187.8,
+    "heading": 96.6
+   },
+   "correction": {
+    "positionMetres": 3.4,
+    "x": 3.3,
+    "z": 0.9,
+    "headingDegrees": -22.3
+   },
+   "alignment": {
+    "quality": "medium",
+    "note": "Few corners in view"
+   },
+   "keepTop": 0.8,
+   "blur": [
+    [
+     0.842,
+     0.375,
+     0.03,
+     0.04
+    ]
+   ],
+   "weather": {
+    "cloudCover": 0.11,
+    "cloudDensity": 0.2
+   }
+  },
+  {
+   "name": "volkova-3-shops",
+   "shows": "Red rusticated ground floor with shops, Kosmonavta Volkova 3",
+   "subjects": [
+    "shops",
+    "ground floor"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "828383297813310",
+    "page": "https://www.mapillary.com/app/?pKey=828383297813310",
+    "author": "phoneuploader",
+    "licence": "CC BY-SA 4.0",
+    "date": "2020-09-27",
+    "aspect": 1.7778,
+    "hour": 14.33
+   },
+   "camera": {
+    "x": 158.62,
+    "z": 195.62,
+    "height": 1.4,
+    "heading": 72.58,
+    "pitch": -3,
+    "roll": -0.06,
+    "fov": 37.51
+   },
+   "recorded": {
+    "x": 158.5,
+    "z": 193.9,
+    "heading": 86.1
+   },
+   "correction": {
+    "positionMetres": 1.8,
+    "x": 0.1,
+    "z": 1.7,
+    "headingDegrees": -13.5
+   },
+   "alignment": {
+    "quality": "good",
+    "note": "Building corners and rooflines line up"
+   },
+   "keepTop": 0.8,
+   "weather": {
+    "cloudCover": 0.11,
+    "cloudDensity": 0.2
+   }
+  },
+  {
+   "name": "volkova-street",
+   "shows": "Kosmonavta Volkova street looking east, brick block on the left",
+   "subjects": [
+    "side street",
+    "brick block"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "4551850628166461",
+    "page": "https://www.mapillary.com/app/?pKey=4551850628166461",
+    "author": "phoneuploader",
+    "licence": "CC BY-SA 4.0",
+    "date": "2021-03-28",
+    "aspect": 1,
+    "hour": 14.22
+   },
+   "camera": {
+    "x": 279.36,
+    "z": 229.13,
+    "height": 1.39,
+    "heading": 80.31,
+    "pitch": 7.46,
+    "roll": 0.19,
+    "fov": 53.78
+   },
+   "recorded": {
+    "x": 272.2,
+    "z": 233.1,
+    "heading": 84.7
+   },
+   "correction": {
+    "positionMetres": 8.2,
+    "x": 7.2,
+    "z": -4,
+    "headingDegrees": -4.4
+   },
+   "alignment": {
+    "quality": "good",
+    "note": "Building corners and rooflines line up"
+   },
+   "keepTop": 0.86,
+   "weather": {
+    "cloudCover": 0.29,
+    "cloudDensity": 0.4
+   }
+  },
+  {
+   "name": "tower-5k2",
+   "shows": "Brick tower Kosmonavta Volkova 5 k2",
+   "subjects": [
+    "brick tower",
+    "courtyard"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "413305606784348",
+    "page": "https://www.mapillary.com/app/?pKey=413305606784348",
+    "author": "phoneuploader",
+    "licence": "CC BY-SA 4.0",
+    "date": "2021-02-24",
+    "aspect": 1,
+    "hour": 12.46
+   },
+   "camera": {
+    "x": 237.68,
+    "z": 128.73,
+    "height": 1.4,
+    "heading": 358.06,
+    "pitch": 0.51,
+    "roll": -0.28,
+    "fov": 49.51
+   },
+   "recorded": {
+    "x": 236,
+    "z": 130.1,
+    "heading": 0.1
+   },
+   "correction": {
+    "positionMetres": 2.2,
+    "x": 1.7,
+    "z": -1.4,
+    "headingDegrees": -2.1
+   },
+   "alignment": {
+    "quality": "good",
+    "note": "Building corners and rooflines line up"
+   },
+   "keepTop": 0.69,
+   "hide": [
+    "cars"
+   ],
+   "weather": {
+    "cloudCover": 1,
+    "cloudDensity": 0.8
+   }
+  },
+  {
+   "name": "tram-side-street",
+   "shows": "Side street with tram tracks",
+   "subjects": [
+    "tram",
+    "side street"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "373056524176954",
+    "page": "https://www.mapillary.com/app/?pKey=373056524176954",
+    "author": "phoneuploader",
+    "licence": "CC BY-SA 4.0",
+    "date": "2021-04-28",
+    "aspect": 1.7778,
+    "hour": 19.14
+   },
+   "camera": {
+    "x": -4.41,
+    "z": 49.99,
+    "height": 1.4,
+    "heading": 334.42,
+    "pitch": -4.47,
+    "roll": 0.02,
+    "fov": 31
+   },
+   "recorded": {
+    "x": -11.6,
+    "z": 42.6,
+    "heading": 335.9
+   },
+   "correction": {
+    "positionMetres": 10.4,
+    "x": 7.2,
+    "z": 7.4,
+    "headingDegrees": -1.5
+   },
+   "alignment": {
+    "quality": "good",
+    "note": "Building corners and rooflines line up"
+   },
+   "keepTop": 0.68,
+   "weather": {
+    "cloudCover": 1,
+    "cloudDensity": 0.6
+   }
+  },
+  {
+   "name": "square-8k1",
+   "shows": "Street along 8 k1 with pruned trees and shops",
+   "subjects": [
+    "stalin-era block",
+    "shops",
+    "trees"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "3116686835229405",
+    "page": "https://www.mapillary.com/app/?pKey=3116686835229405",
+    "author": "phoneuploader",
+    "licence": "CC BY-SA 4.0",
+    "date": "2021-04-11",
+    "aspect": 1,
+    "hour": 13.08
+   },
+   "camera": {
+    "x": 0,
+    "z": 92,
+    "height": 1.4,
+    "heading": 249,
+    "pitch": 1.7,
+    "roll": 0.5,
+    "fov": 55.05
+   },
+   "recorded": {
+    "x": 2.5,
+    "z": 83.2,
+    "heading": 239.8
+   },
+   "correction": {
+    "positionMetres": 9.2,
+    "x": -2.5,
+    "z": 8.8,
+    "headingDegrees": 9.2
+   },
+   "alignment": {
+    "quality": "medium",
+    "note": "Set by eye: road edges, facade and far tower line up to about 15 px (of 600)"
+   },
+   "keepTop": 0.74,
+   "blur": [
+    [
+     0.845,
+     0.535,
+     0.05,
+     0.03
+    ]
+   ],
+   "weather": {
+    "cloudCover": 0
+   }
+  },
+  {
+   "name": "yard-4-red-base",
+   "shows": "Yard street, block with red rusticated ground floor",
+   "subjects": [
+    "courtyard",
+    "ground floor"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "4334262339929254",
+    "page": "https://www.mapillary.com/app/?pKey=4334262339929254",
+    "author": "phoneuploader",
+    "licence": "CC BY-SA 4.0",
+    "date": "2021-05-19",
+    "aspect": 1.7778,
+    "hour": 8.21
+   },
+   "camera": {
+    "x": 81.28,
+    "z": 49.4,
+    "height": 1.305,
+    "heading": 250.17,
+    "pitch": -3.33,
+    "roll": -0.02,
+    "fov": 36.9
+   },
+   "recorded": {
+    "x": 93.4,
+    "z": 46.9,
+    "heading": 243
+   },
+   "correction": {
+    "positionMetres": 12.4,
+    "x": -12.1,
+    "z": 2.5,
+    "headingDegrees": 7.2
+   },
+   "alignment": {
+    "quality": "good",
+    "note": "Building corners and rooflines line up"
+   },
+   "keepTop": 0.68,
+   "weather": {
+    "cloudCover": 0
+   }
+  },
+  {
+   "name": "underpass",
+   "shows": "Street passing under the avenue overpass, embankment on the right",
+   "subjects": [
+    "overpass",
+    "embankment"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "548904689620181",
+    "page": "https://www.mapillary.com/app/?pKey=548904689620181",
+    "author": "phoneuploader",
+    "licence": "CC BY-SA 4.0",
+    "date": "2021-05-16",
+    "aspect": 1,
+    "hour": 13.67
+   },
+   "camera": {
+    "x": -39.72,
+    "z": 263.28,
+    "height": 1.41,
+    "heading": 281.33,
+    "pitch": 6.34,
+    "roll": -0.2,
+    "fov": 53.83
+   },
+   "recorded": {
+    "x": -40.1,
+    "z": 264.7,
+    "heading": 272.1
+   },
+   "correction": {
+    "positionMetres": 1.5,
+    "x": 0.4,
+    "z": -1.4,
+    "headingDegrees": 9.2
+   },
+   "alignment": {
+    "quality": "good",
+    "note": "Building corners and rooflines line up"
+   },
+   "keepTop": 0.76,
+   "weather": {
+    "cloudCover": 0.25,
+    "cloudDensity": 0.4
+   }
+  },
+  {
+   "name": "boulevard",
+   "shows": "Boulevard with striped paving, shop on the right",
+   "subjects": [
+    "footway",
+    "trees",
+    "shops"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "134286138658282",
+    "page": "https://www.mapillary.com/app/?pKey=134286138658282",
+    "author": "dmbreaker",
+    "licence": "CC BY-SA 4.0",
+    "date": "2020-09-15",
+    "aspect": 1.7778,
+    "hour": 10.25
+   },
+   "camera": {
+    "x": -357.94,
+    "z": -0.56,
+    "height": 1.31,
+    "heading": 255.79,
+    "pitch": -1.9,
+    "roll": -0.22,
+    "fov": 38.66
+   },
+   "recorded": {
+    "x": -360.9,
+    "z": -6.1,
+    "heading": 238.1
+   },
+   "correction": {
+    "positionMetres": 6.3,
+    "x": 3,
+    "z": 5.5,
+    "headingDegrees": 17.7
+   },
+   "alignment": {
+    "quality": "good",
+    "note": "Building corners and rooflines line up"
+   },
+   "weather": {
+    "cloudCover": 1,
+    "cloudDensity": 0.6
+   }
+  },
+  {
+   "name": "leningradskoe-13k1",
+   "shows": "Side road along 13 k1 with shops, bus stop and metro pavilion",
+   "subjects": [
+    "shops",
+    "bus stop",
+    "metro"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "320057743046085",
+    "page": "https://www.mapillary.com/app/?pKey=320057743046085",
+    "author": "phoneuploader",
+    "licence": "CC BY-SA 4.0",
+    "date": "2020-06-29",
+    "aspect": 1.7778,
+    "hour": 12.76
+   },
+   "camera": {
+    "x": -314.7,
+    "z": -137.88,
+    "height": 1.36,
+    "heading": 154.63,
+    "pitch": -2.32,
+    "roll": 0.56,
+    "fov": 39.69
+   },
+   "recorded": {
+    "x": -313.9,
+    "z": -136.6,
+    "heading": 155.2
+   },
+   "correction": {
+    "positionMetres": 1.5,
+    "x": -0.8,
+    "z": -1.3,
+    "headingDegrees": -0.6
+   },
+   "alignment": {
+    "quality": "good",
+    "note": "Building corners and rooflines line up"
+   },
+   "keepTop": 0.68,
+   "weather": {
+    "cloudCover": 0.32,
+    "cloudDensity": 0.3
+   }
+  },
+  {
+   "name": "volkova-west",
+   "shows": "Kosmonavta Volkova street, west end, brick gable, railway on the right",
+   "subjects": [
+    "brick block",
+    "side road"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "867794307169617",
+    "page": "https://www.mapillary.com/app/?pKey=867794307169617",
+    "author": "phoneuploader",
+    "licence": "CC BY-SA 4.0",
+    "date": "2021-03-28",
+    "aspect": 1,
+    "hour": 14.21
+   },
+   "camera": {
+    "x": -331.6,
+    "z": 236.55,
+    "height": 1.44,
+    "heading": 91.44,
+    "pitch": 6.74,
+    "roll": -0.22,
+    "fov": 51.71
+   },
+   "recorded": {
+    "x": -333,
+    "z": 240.2,
+    "heading": 95.1
+   },
+   "correction": {
+    "positionMetres": 3.9,
+    "x": 1.4,
+    "z": -3.6,
+    "headingDegrees": -3.7
+   },
+   "alignment": {
+    "quality": "good",
+    "note": "Building corners and rooflines line up"
+   },
+   "keepTop": 0.83,
+   "weather": {
+    "cloudCover": 0.29,
+    "cloudDensity": 0.4
+   }
+  },
+  {
+   "name": "facade-8k2",
+   "shows": "Avenue facade of 8 k2, straight on",
+   "subjects": [
+    "stalin-era block",
+    "shops",
+    "spruces"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "2961039667500395",
+    "page": "https://www.mapillary.com/app/?pKey=2961039667500395",
+    "author": "vovenarg",
+    "licence": "CC BY-SA 4.0",
+    "date": "2020-09-27",
+    "aspect": 1.5,
+    "hour": 15.74,
+    "clockFast": 3
+   },
+   "camera": {
+    "x": -171.89,
+    "z": 64.15,
+    "height": 2.02,
+    "heading": 80,
+    "pitch": 9,
+    "roll": 0,
+    "fov": 62
+   },
+   "recorded": {
+    "x": -177,
+    "z": 66.4,
+    "heading": 350
+   },
+   "correction": {
+    "positionMetres": 5.6,
+    "x": 5.1,
+    "z": -2.2,
+    "headingDegrees": null
+   },
+   "alignment": {
+    "quality": "good",
+    "note": "Building corners and rooflines line up"
+   },
+   "panorama": {
+    "heading": 149.32,
+    "pitch": -20.51,
+    "roll": -7.18
+   },
+   "weather": {
+    "cloudCover": 0
+   }
+  },
+  {
+   "name": "park-and-metro",
+   "shows": "Metro pavilion at the park side, 8 k2 beyond",
+   "subjects": [
+    "metro",
+    "square"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "819723708979261",
+    "page": "https://www.mapillary.com/app/?pKey=819723708979261",
+    "author": "vovenarg",
+    "licence": "CC BY-SA 4.0",
+    "date": "2020-09-27",
+    "aspect": 1.5,
+    "hour": 15.76,
+    "clockFast": 3
+   },
+   "camera": {
+    "x": -222.43,
+    "z": -113.88,
+    "height": 2.02,
+    "heading": 178,
+    "pitch": 6,
+    "roll": 0,
+    "fov": 65
+   },
+   "recorded": {
+    "x": -226.7,
+    "z": -110.8,
+    "heading": 350
+   },
+   "correction": {
+    "positionMetres": 5.3,
+    "x": 4.3,
+    "z": -3.1,
+    "headingDegrees": null
+   },
+   "alignment": {
+    "quality": "good",
+    "note": "Building corners and rooflines line up"
+   },
+   "panorama": {
+    "heading": 157.98,
+    "pitch": -7.87,
+    "roll": -0.97
+   },
+   "weather": {
+    "cloudCover": 0
+   }
+  },
+  {
+   "name": "tower-13k1",
+   "shows": "13 k1 seen from the tram loop",
+   "subjects": [
+    "stalin-era block"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "390695842338349",
+    "page": "https://www.mapillary.com/app/?pKey=390695842338349",
+    "author": "vovenarg",
+    "licence": "CC BY-SA 4.0",
+    "date": "2020-09-27",
+    "aspect": 1.5,
+    "hour": 15.78,
+    "clockFast": 3
+   },
+   "camera": {
+    "x": -269.38,
+    "z": -244.69,
+    "height": 2,
+    "heading": 226,
+    "pitch": 12,
+    "roll": 0,
+    "fov": 50
+   },
+   "recorded": {
+    "x": -285.1,
+    "z": -254.7,
+    "heading": 350
+   },
+   "correction": {
+    "positionMetres": 18.6,
+    "x": 15.7,
+    "z": 10,
+    "headingDegrees": null
+   },
+   "alignment": {
+    "quality": "good",
+    "note": "Building corners and rooflines line up"
+   },
+   "panorama": {
+    "heading": 139.74,
+    "pitch": -1.94,
+    "roll": 0.91
+   },
+   "keepTop": 0.68,
+   "weather": {
+    "cloudCover": 0
+   }
+  },
+  {
+   "name": "tram-stop",
+   "shows": "Tram stop beside the park, 8 k2 beyond",
+   "subjects": [
+    "tram",
+    "park",
+    "stop"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "304783617953452",
+    "page": "https://www.mapillary.com/app/?pKey=304783617953452",
+    "author": "vovenarg",
+    "licence": "CC BY-SA 4.0",
+    "date": "2020-09-27",
+    "aspect": 1.5,
+    "hour": 15.77,
+    "clockFast": 3
+   },
+   "camera": {
+    "x": -229.27,
+    "z": -141.46,
+    "height": 2,
+    "heading": 160,
+    "pitch": 5,
+    "roll": 0,
+    "fov": 60
+   },
+   "recorded": {
+    "x": -245.5,
+    "z": -146.7,
+    "heading": 350
+   },
+   "correction": {
+    "positionMetres": 17,
+    "x": 16.2,
+    "z": 5.2,
+    "headingDegrees": null
+   },
+   "alignment": {
+    "quality": "good",
+    "note": "Building corners and rooflines line up"
+   },
+   "panorama": {
+    "heading": 146.91,
+    "pitch": -0.08,
+    "roll": 1.11
+   },
+   "blur": [
+    [
+     0.585,
+     0.66,
+     0.07,
+     0.06
+    ],
+    [
+     0.66,
+     0.62,
+     0.05,
+     0.06
+    ]
+   ],
+   "weather": {
+    "cloudCover": 0
+   }
+  },
+  {
+   "name": "monument-overpass",
+   "shows": "Monument at the overpass ramp with its parapet",
+   "subjects": [
+    "monument",
+    "overpass"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "311902037070067",
+    "page": "https://www.mapillary.com/app/?pKey=311902037070067",
+    "author": "vovenarg",
+    "licence": "CC BY-SA 4.0",
+    "date": "2020-09-27",
+    "aspect": 1.5,
+    "hour": 15.73,
+    "clockFast": 3
+   },
+   "camera": {
+    "x": -109.6,
+    "z": 211.5,
+    "height": 1.9,
+    "heading": 100,
+    "pitch": 14,
+    "roll": 0,
+    "fov": 75
+   },
+   "recorded": {
+    "x": -111.9,
+    "z": 204.6,
+    "heading": 350
+   },
+   "correction": {
+    "positionMetres": 7.3,
+    "x": 2.3,
+    "z": 6.9,
+    "headingDegrees": null
+   },
+   "alignment": {
+    "quality": "low",
+    "note": "Set again from the size and place of the monument and its parapet on the raised avenue"
+   },
+   "panorama": {
+    "heading": 157.72,
+    "pitch": -14.27,
+    "roll": 1.28
+   },
+   "weather": {
+    "cloudCover": 0
+   }
+  },
+  {
+   "name": "novopodmoskovny-4-garden-2020",
+   "shows": "Garden fence and lane, novopodmoskovny 4 behind",
+   "subjects": [
+    "garden",
+    "kerbs",
+    "trees"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "293391908936329",
+    "page": "https://www.mapillary.com/app/?pKey=293391908936329",
+    "author": "phoneuploader",
+    "licence": "CC BY-SA 4.0",
+    "date": "2020-03-08",
+    "aspect": 1.7778,
+    "hour": 13.91
+   },
+   "camera": {
+    "x": 24.1,
+    "z": 79.83,
+    "height": 0.842,
+    "heading": 33.23,
+    "pitch": -0.69,
+    "roll": 1.67,
+    "fov": 41.94
+   },
+   "alignment": {
+    "quality": "good",
+    "note": "Solved from house corners, fence posts and kerbs"
+   },
+   "keepTop": 0.7,
+   "weather": {
+    "cloudCover": 1,
+    "cloudDensity": 0.8
+   }
+  },
+  {
+   "name": "novopodmoskovny-4-garden-2021",
+   "shows": "Garden fence with vent column and lane, novopodmoskovny 4 behind",
+   "subjects": [
+    "garden",
+    "kerbs",
+    "trees"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "658125242237916",
+    "page": "https://www.mapillary.com/app/?pKey=658125242237916",
+    "author": "phoneuploader",
+    "licence": "CC BY-SA 4.0",
+    "date": "2021-04-30",
+    "aspect": 1.7778,
+    "hour": 7.54
+   },
+   "camera": {
+    "x": 22.27,
+    "z": 82.64,
+    "height": 0.825,
+    "heading": 24.88,
+    "pitch": -4.25,
+    "roll": -0.79,
+    "fov": 40.38
+   },
+   "alignment": {
+    "quality": "good",
+    "note": "Solved from house corners, fence posts and kerbs"
+   },
+   "keepTop": 0.62,
+   "weather": {
+    "cloudCover": 1,
+    "cloudDensity": 0.5
+   }
+  },
+  {
+   "name": "novopodmoskovny-4-corner",
+   "shows": "Garden corner, crossing and playground from the south",
+   "subjects": [
+    "garden",
+    "crossing",
+    "playground"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "261750362107198",
+    "page": "https://www.mapillary.com/app/?pKey=261750362107198",
+    "author": "phoneuploader",
+    "licence": "CC BY-SA 4.0",
+    "date": "2021-04-11",
+    "aspect": 1,
+    "hour": 13.07
+   },
+   "camera": {
+    "x": 20.26,
+    "z": 87.99,
+    "height": 0.995,
+    "heading": 337.18,
+    "pitch": 2.27,
+    "roll": 1.31,
+    "fov": 51.58
+   },
+   "alignment": {
+    "quality": "good",
+    "note": "Solved from house corners, fence posts and kerbs"
+   },
+   "keepTop": 0.74,
+   "weather": {
+    "cloudCover": 0
+   }
+  },
+  {
+   "name": "8k2-south",
+   "shows": "8 к2, metres 0 to 30",
+   "subjects": [
+    "8k2"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "497061368281801-65",
+    "page": "https://www.mapillary.com/app/?pKey=497061368281801",
+    "author": "vovenarg",
+    "licence": "CC BY-SA 4.0",
+    "date": "2020-09-27",
+    "aspect": 1.0,
+    "hour": 15.73,
+    "clockFast": 3
+   },
+   "camera": {
+    "x": -143.949,
+    "z": 133.178,
+    "height": 2.297,
+    "heading": 64.813,
+    "pitch": -1.758,
+    "roll": -1.17,
+    "fov": 89.985,
+    "lens": [
+     0.50013,
+     0,
+     0
+    ]
+   },
+   "recorded": {
+    "x": -149.4,
+    "z": 126.6,
+    "heading": 65
+   },
+   "correction": {
+    "positionMetres": 8.5,
+    "x": 5.5,
+    "z": 6.5,
+    "headingDegrees": -0.2
+   },
+   "alignment": {
+    "quality": "solved",
+    "note": "scripts/match-cameras.py: 1.12 px mean error over 6 marks of a 2048 px photo, position to about 0.4 m"
+   },
+   "keepTop": 1,
+   "weather": {
+    "cloudCover": 0
+   }
+  },
+  {
+   "name": "8k2-arch",
+   "shows": "8 к2, arch and stele",
+   "subjects": [
+    "8k2"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "1807465222789304-65",
+    "page": "https://www.mapillary.com/app/?pKey=1807465222789304",
+    "author": "vovenarg",
+    "licence": "CC BY-SA 4.0",
+    "date": "2020-09-27",
+    "aspect": 1.0,
+    "hour": 15.73,
+    "clockFast": 3
+   },
+   "camera": {
+    "x": -157.51,
+    "z": 104.021,
+    "height": 2.115,
+    "heading": 65.067,
+    "pitch": -1.245,
+    "roll": -0.663,
+    "fov": 89.985,
+    "lens": [
+     0.50013,
+     0,
+     0
+    ]
+   },
+   "recorded": {
+    "x": -163.0,
+    "z": 97.6,
+    "heading": 65
+   },
+   "correction": {
+    "positionMetres": 8.5,
+    "x": 5.5,
+    "z": 6.5,
+    "headingDegrees": 0.1
+   },
+   "alignment": {
+    "quality": "solved",
+    "note": "scripts/match-cameras.py: 1.07 px mean error over 8 marks of a 2048 px photo, position to about 0.3 m"
+   },
+   "keepTop": 1,
+   "weather": {
+    "cloudCover": 0
+   }
+  },
+  {
+   "name": "8k2-post",
+   "shows": "8 к2, post office and shoes",
+   "subjects": [
+    "8k2"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "2961039667500395-65",
+    "page": "https://www.mapillary.com/app/?pKey=2961039667500395",
+    "author": "vovenarg",
+    "licence": "CC BY-SA 4.0",
+    "date": "2020-09-27",
+    "aspect": 1.0,
+    "hour": 15.74,
+    "clockFast": 3
+   },
+   "camera": {
+    "x": -170.365,
+    "z": 74.769,
+    "height": 2.184,
+    "heading": 64.967,
+    "pitch": -1.109,
+    "roll": -0.384,
+    "fov": 89.985,
+    "lens": [
+     0.50013,
+     0,
+     0
+    ]
+   },
+   "recorded": {
+    "x": -175.8,
+    "z": 68.2,
+    "heading": 65
+   },
+   "correction": {
+    "positionMetres": 8.5,
+    "x": 5.4,
+    "z": 6.5,
+    "headingDegrees": -0.0
+   },
+   "alignment": {
+    "quality": "solved",
+    "note": "scripts/match-cameras.py: 0.64 px mean error over 6 marks of a 2048 px photo, position to about 0.3 m"
+   },
+   "keepTop": 1,
+   "weather": {
+    "cloudCover": 0
+   }
+  },
+  {
+   "name": "8k2-pharmacy",
+   "shows": "8 к2, pharmacy, bank, sweets",
+   "subjects": [
+    "8k2"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "267575158492654-65",
+    "page": "https://www.mapillary.com/app/?pKey=267575158492654",
+    "author": "vovenarg",
+    "licence": "CC BY-SA 4.0",
+    "date": "2020-09-27",
+    "aspect": 1.0,
+    "hour": 15.74,
+    "clockFast": 3
+   },
+   "camera": {
+    "x": -184.036,
+    "z": 45.757,
+    "height": 2.205,
+    "heading": 65.042,
+    "pitch": -0.183,
+    "roll": -0.985,
+    "fov": 89.985,
+    "lens": [
+     0.50013,
+     0,
+     0
+    ]
+   },
+   "recorded": {
+    "x": -189.5,
+    "z": 39.2,
+    "heading": 65
+   },
+   "correction": {
+    "positionMetres": 8.5,
+    "x": 5.5,
+    "z": 6.5,
+    "headingDegrees": 0.0
+   },
+   "alignment": {
+    "quality": "solved",
+    "note": "scripts/match-cameras.py: 0.39 px mean error over 4 marks of a 2048 px photo, position to about 0.4 m"
+   },
+   "keepTop": 1,
+   "weather": {
+    "cloudCover": 0
+   }
+  },
+  {
+   "name": "8k2-bank",
+   "shows": "8 к2, bank",
+   "subjects": [
+    "8k2"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "5657607124314440-65",
+    "page": "https://www.mapillary.com/app/?pKey=5657607124314440",
+    "author": "vovenarg",
+    "licence": "CC BY-SA 4.0",
+    "date": "2020-09-27",
+    "aspect": 1.0,
+    "hour": 15.75,
+    "clockFast": 3
+   },
+   "camera": {
+    "x": -180.69,
+    "z": 8.049,
+    "height": 2.17,
+    "heading": 64.375,
+    "pitch": -1.533,
+    "roll": -0.161,
+    "fov": 89.985,
+    "lens": [
+     0.50013,
+     0,
+     0
+    ]
+   },
+   "recorded": {
+    "x": -186.2,
+    "z": 1.5,
+    "heading": 65
+   },
+   "correction": {
+    "positionMetres": 8.6,
+    "x": 5.5,
+    "z": 6.6,
+    "headingDegrees": -0.6
+   },
+   "alignment": {
+    "quality": "solved",
+    "note": "scripts/match-cameras.py: 1.57 px mean error over 9 marks of a 2048 px photo, position to about 0.3 m"
+   },
+   "keepTop": 1,
+   "weather": {
+    "cloudCover": 0
+   }
+  },
+  {
+   "name": "8k2-north",
+   "shows": "8 к2, pharmacy and bank",
+   "subjects": [
+    "8k2"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "718908735469599-65",
+    "page": "https://www.mapillary.com/app/?pKey=718908735469599",
+    "author": "vovenarg",
+    "licence": "CC BY-SA 4.0",
+    "date": "2020-09-27",
+    "aspect": 1.0,
+    "hour": 15.75,
+    "clockFast": 3
+   },
+   "camera": {
+    "x": -189.039,
+    "z": 4.953,
+    "height": 2.065,
+    "heading": 64.927,
+    "pitch": 0.365,
+    "roll": 0.16,
+    "fov": 89.985,
+    "lens": [
+     0.50013,
+     0,
+     0
+    ]
+   },
+   "recorded": {
+    "x": -194.4,
+    "z": -1.5,
+    "heading": 65
+   },
+   "correction": {
+    "positionMetres": 8.4,
+    "x": 5.3,
+    "z": 6.5,
+    "headingDegrees": -0.1
+   },
+   "alignment": {
+    "quality": "solved",
+    "note": "scripts/match-cameras.py: 2.55 px mean error over 8 marks of a 2048 px photo, position to about 0.3 m"
+   },
+   "keepTop": 1,
+   "weather": {
+    "cloudCover": 0
+   }
+  },
+  {
+   "name": "8k2-metro",
+   "shows": "8 к2, north end and metro",
+   "subjects": [
+    "8k2"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "980377726083508-65",
+    "page": "https://www.mapillary.com/app/?pKey=980377726083508",
+    "author": "vovenarg",
+    "licence": "CC BY-SA 4.0",
+    "date": "2020-09-27",
+    "aspect": 1.0,
+    "hour": 15.74,
+    "clockFast": 3
+   },
+   "camera": {
+    "x": -194.819,
+    "z": -8.052,
+    "height": 2.365,
+    "heading": 64.854,
+    "pitch": 0.861,
+    "roll": 0.339,
+    "fov": 89.985,
+    "lens": [
+     0.50013,
+     0,
+     0
+    ]
+   },
+   "recorded": {
+    "x": -200.4,
+    "z": -14.6,
+    "heading": 65
+   },
+   "correction": {
+    "positionMetres": 8.6,
+    "x": 5.6,
+    "z": 6.5,
+    "headingDegrees": -0.1
+   },
+   "alignment": {
+    "quality": "solved",
+    "note": "scripts/match-cameras.py: 0.63 px mean error over 5 marks of a 2048 px photo, position to about 0.4 m"
+   },
+   "keepTop": 1,
+   "weather": {
+    "cloudCover": 0
+   }
+  },
+  {
+   "name": "metro-pavilion-front",
+   "shows": "pavilion by the metro, cinema behind",
+   "subjects": [
+    "pavilion"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "455812255488308",
+    "page": "https://www.mapillary.com/app/?pKey=455812255488308",
+    "author": "phoneuploader",
+    "licence": "CC BY-SA 4.0",
+    "date": "2021-06-21",
+    "aspect": 1.7778,
+    "hour": 16.82
+   },
+   "camera": {
+    "x": -264.346,
+    "z": -320.842,
+    "height": 1.475,
+    "heading": 63.074,
+    "pitch": 1.265,
+    "roll": 0.395,
+    "fov": 38.745,
+    "lens": [
+     0.79988,
+     0,
+     0
+    ]
+   },
+   "recorded": {
+    "x": -266.0,
+    "z": -323.4,
+    "heading": 63.5
+   },
+   "correction": {
+    "positionMetres": 3.0,
+    "x": 1.7,
+    "z": 2.6,
+    "headingDegrees": -0.5
+   },
+   "alignment": {
+    "quality": "solved",
+    "note": "scripts/match-cameras.py: 2.34 px mean error over 12 marks of a 2048 px photo, position to about 2.5 m"
+   },
+   "keepTop": 1,
+   "weather": {
+    "cloudCover": 0.35
+   },
+   "hide": [
+    "cars"
+   ]
+  },
+  {
+   "name": "metro-cinema",
+   "shows": "former cinema and end of the pavilion",
+   "subjects": [
+    "cinema"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "397340648285171",
+    "page": "https://www.mapillary.com/app/?pKey=397340648285171",
+    "author": "phoneuploader",
+    "licence": "CC BY-SA 4.0",
+    "date": "2021-06-21",
+    "aspect": 1.7778,
+    "hour": 16.82
+   },
+   "camera": {
+    "x": -242.701,
+    "z": -336.516,
+    "height": 1.362,
+    "heading": 64.984,
+    "pitch": 0.789,
+    "roll": 1.081,
+    "fov": 38.745,
+    "lens": [
+     0.79988,
+     0,
+     0
+    ]
+   },
+   "recorded": {
+    "x": -239.8,
+    "z": -336.4,
+    "heading": 63.7
+   },
+   "correction": {
+    "positionMetres": 2.9,
+    "x": -2.9,
+    "z": -0.1,
+    "headingDegrees": 1.3
+   },
+   "alignment": {
+    "quality": "solved",
+    "note": "scripts/match-cameras.py: 1.94 px mean error over 23 marks of a 2048 px photo, position to about 1.2 m"
+   },
+   "keepTop": 1,
+   "weather": {
+    "cloudCover": 0.05
+   },
+   "hide": [
+    "cars"
+   ]
+  },
+  {
+   "name": "np4-garden",
+   "shows": "1-й Новоподмосковный 4, long wall across the garden",
+   "subjects": [
+    "novopodmoskovny-4",
+    "parking"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "658125242237916",
+    "page": "https://www.mapillary.com/app/?pKey=658125242237916",
+    "author": "phoneuploader",
+    "licence": "CC BY-SA 4.0",
+    "date": "2021-04-30",
+    "aspect": 1.7778,
+    "hour": 7.54
+   },
+   "camera": {
+    "x": 20.969,
+    "z": 85.052,
+    "height": 1.455,
+    "heading": 23.717,
+    "pitch": -3.783,
+    "roll": -1.519,
+    "fov": 38.784,
+    "lens": [
+     0.79901,
+     0.0,
+     0.0
+    ]
+   },
+   "recorded": {
+    "x": 23.6,
+    "z": 82.2,
+    "heading": 47.9
+   },
+   "correction": {
+    "positionMetres": 3.9,
+    "x": -2.6,
+    "z": 2.9,
+    "headingDegrees": -24.2
+   },
+   "alignment": {
+    "quality": "solved",
+    "note": "scripts/match-cameras.py: 1.83 px mean error over 22 marks of a 2048 px photo, position to about 1.8 m; height moved with the ground of the model."
+   },
+   "keepTop": 0.88,
+   "weather": {
+    "cloudCover": 1,
+    "cloudDensity": 0.5
+   }
+  },
+  {
+   "name": "np4-wall-south",
+   "shows": "1-й Новоподмосковный 4, long wall by the first entrance",
+   "subjects": [
+    "novopodmoskovny-4",
+    "parking"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "525068585410742",
+    "page": "https://www.mapillary.com/app/?pKey=525068585410742",
+    "author": "phoneuploader",
+    "licence": "CC BY-SA 4.0",
+    "date": "2021-04-30",
+    "aspect": 1.7778,
+    "hour": 7.54
+   },
+   "camera": {
+    "x": 50.826,
+    "z": 46.209,
+    "height": 0.748,
+    "heading": 335.556,
+    "pitch": -4.298,
+    "roll": -0.258,
+    "fov": 38.784,
+    "lens": [
+     0.79901,
+     0.0,
+     0.0
+    ]
+   },
+   "recorded": {
+    "x": 53.8,
+    "z": 50.7,
+    "heading": 342.3
+   },
+   "correction": {
+    "positionMetres": 5.4,
+    "x": -3.0,
+    "z": -4.5,
+    "headingDegrees": -6.7
+   },
+   "alignment": {
+    "quality": "solved",
+    "note": "scripts/match-cameras.py: 2.0 px mean error over 26 marks of a 2048 px photo, position to about 0.4 m; height moved with the ground of the model."
+   },
+   "keepTop": 0.6,
+   "weather": {
+    "cloudCover": 1,
+    "cloudDensity": 0.5
+   }
+  },
+  {
+   "name": "np4-wall-arch",
+   "shows": "1-й Новоподмосковный 4, long wall by the arched entrance",
+   "subjects": [
+    "novopodmoskovny-4",
+    "parking"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "582929146208687",
+    "page": "https://www.mapillary.com/app/?pKey=582929146208687",
+    "author": "phoneuploader",
+    "licence": "CC BY-SA 4.0",
+    "date": "2021-04-30",
+    "aspect": 1.7778,
+    "hour": 7.54
+   },
+   "camera": {
+    "x": 47.446,
+    "z": 39.436,
+    "height": 0.942,
+    "heading": 331.853,
+    "pitch": -4.221,
+    "roll": 0.259,
+    "fov": 38.784,
+    "lens": [
+     0.79901,
+     0.0,
+     0.0
+    ]
+   },
+   "recorded": {
+    "x": 50.6,
+    "z": 40.4,
+    "heading": 331.6
+   },
+   "correction": {
+    "positionMetres": 3.2,
+    "x": -3.1,
+    "z": -0.9,
+    "headingDegrees": 0.2
+   },
+   "alignment": {
+    "quality": "solved",
+    "note": "scripts/match-cameras.py: 1.75 px mean error over 31 marks of a 2048 px photo, position to about 0.4 m; height moved with the ground of the model."
+   },
+   "keepTop": 0.6,
+   "weather": {
+    "cloudCover": 1,
+    "cloudDensity": 0.5
+   }
+  },
+  {
+   "name": "np4-wall-shop",
+   "shows": "1-й Новоподмосковный 4, long wall by the furniture shop",
+   "subjects": [
+    "novopodmoskovny-4",
+    "parking"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "1190077938160343",
+    "page": "https://www.mapillary.com/app/?pKey=1190077938160343",
+    "author": "phoneuploader",
+    "licence": "CC BY-SA 4.0",
+    "date": "2021-04-30",
+    "aspect": 1.7778,
+    "hour": 7.54
+   },
+   "camera": {
+    "x": 44.409,
+    "z": 33.939,
+    "height": 1.008,
+    "heading": 331.069,
+    "pitch": -4.529,
+    "roll": 0.724,
+    "fov": 38.784,
+    "lens": [
+     0.79901,
+     0.0,
+     0.0
+    ]
+   },
+   "recorded": {
+    "x": 44.7,
+    "z": 29.5,
+    "heading": 336.8
+   },
+   "correction": {
+    "positionMetres": 4.5,
+    "x": -0.3,
+    "z": 4.5,
+    "headingDegrees": -5.8
+   },
+   "alignment": {
+    "quality": "solved",
+    "note": "scripts/match-cameras.py: 1.19 px mean error over 31 marks of a 2048 px photo, position to about 0.5 m; height moved with the ground of the model."
+   },
+   "keepTop": 0.6,
+   "weather": {
+    "cloudCover": 1,
+    "cloudDensity": 0.5
+   }
+  },
+  {
+   "name": "np4-wall-north",
+   "shows": "1-й Новоподмосковный 4, long wall, north half",
+   "subjects": [
+    "novopodmoskovny-4",
+    "parking"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "4488207704569027",
+    "page": "https://www.mapillary.com/app/?pKey=4488207704569027",
+    "author": "phoneuploader",
+    "licence": "CC BY-SA 4.0",
+    "date": "2021-04-30",
+    "aspect": 1.7778,
+    "hour": 7.54
+   },
+   "camera": {
+    "x": 38.411,
+    "z": 24.066,
+    "height": 1.077,
+    "heading": 332.273,
+    "pitch": -4.054,
+    "roll": 0.125,
+    "fov": 38.784,
+    "lens": [
+     0.79901,
+     0.0,
+     0.0
+    ]
+   },
+   "recorded": {
+    "x": 43.2,
+    "z": 11.7,
+    "heading": 172.8
+   },
+   "correction": {
+    "positionMetres": 13.2,
+    "x": -4.8,
+    "z": 12.4,
+    "headingDegrees": 159.4
+   },
+   "alignment": {
+    "quality": "solved",
+    "note": "scripts/match-cameras.py: 2.56 px mean error over 28 marks of a 2048 px photo, position to about 0.5 m; height moved with the ground of the model."
+   },
+   "keepTop": 0.6,
+   "weather": {
+    "cloudCover": 1,
+    "cloudDensity": 0.5
+   }
+  },
+  {
+   "name": "np4-wall-spring",
+   "shows": "1-й Новоподмосковный 4, long wall in March 2020",
+   "subjects": [
+    "novopodmoskovny-4",
+    "parking"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "469404777681148",
+    "page": "https://www.mapillary.com/app/?pKey=469404777681148",
+    "author": "phoneuploader",
+    "licence": "CC BY-SA 4.0",
+    "date": "2020-03-08",
+    "aspect": 1.7778,
+    "hour": 13.9
+   },
+   "camera": {
+    "x": 52.473,
+    "z": 50.448,
+    "height": 0.733,
+    "heading": 319.812,
+    "pitch": -0.686,
+    "roll": 1.303,
+    "fov": 42.461,
+    "lens": [
+     0.72395,
+     0.0,
+     0.0
+    ]
+   },
+   "recorded": {
+    "x": 56.4,
+    "z": 49.3,
+    "heading": 221.0
+   },
+   "correction": {
+    "positionMetres": 4.1,
+    "x": -3.9,
+    "z": 1.2,
+    "headingDegrees": 98.8
+   },
+   "alignment": {
+    "quality": "solved",
+    "note": "scripts/match-cameras.py: 2.33 px mean error over 23 marks of a 2048 px photo, position to about 0.4 m; height moved with the ground of the model."
+   },
+   "keepTop": 0.85,
+   "weather": {
+    "cloudCover": 1,
+    "cloudDensity": 0.5,
+    "wetness": 0.8
+   }
+  },
+  {
+   "name": "np4-front",
+   "shows": "1-й Новоподмосковный 4, long wall from the garden",
+   "subjects": [
+    "novopodmoskovny-4",
+    "parking"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "204551824599450",
+    "page": "https://www.mapillary.com/app/?pKey=204551824599450",
+    "author": "wowik",
+    "licence": "CC BY-SA 4.0",
+    "date": "2015-03-30",
+    "aspect": 1.3333,
+    "hour": 13
+   },
+   "camera": {
+    "x": 24.629,
+    "z": 80.724,
+    "height": 0.559,
+    "heading": 48.019,
+    "pitch": 9.71,
+    "roll": 3.046,
+    "fov": 47.646,
+    "lens": [
+     0.84931,
+     0.12207,
+     -0.17001
+    ]
+   },
+   "recorded": {
+    "x": 26.8,
+    "z": 77.1,
+    "heading": 54.9
+   },
+   "correction": {
+    "positionMetres": 4.3,
+    "x": -2.2,
+    "z": 3.6,
+    "headingDegrees": -6.9
+   },
+   "alignment": {
+    "quality": "solved",
+    "note": "scripts/match-cameras.py: 1.54 px mean error over 39 marks of a 2048 px photo, position to about 1.7 m; height moved with the ground of the model."
+   },
+   "keepTop": 1,
+   "weather": {
+    "cloudCover": 1,
+    "cloudDensity": 0.5
+   }
+  },
+  {
+   "name": "zoi-4k3-corner",
+   "shows": "Зои Космодемьянских 4 к3, corner with the stairs",
+   "subjects": [
+    "zoi-4k3",
+    "stairs",
+    "drainpipe",
+    "ramp"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "820005512258651",
+    "page": "https://www.mapillary.com/app/?pKey=820005512258651",
+    "author": "phoneuploader",
+    "licence": "CC BY-SA 4.0",
+    "date": "2020-11-21",
+    "aspect": 1.0,
+    "hour": 12.5
+   },
+   "camera": {
+    "x": 122.725,
+    "z": -81.874,
+    "height": 1.32,
+    "heading": 247.468,
+    "pitch": -2.009,
+    "roll": -0.412,
+    "fov": 54.357,
+    "lens": [
+     0.97379,
+     0.0161,
+     -0.01274
+    ]
+   },
+   "recorded": {
+    "x": 106.1,
+    "z": -82.1,
+    "heading": 243.4
+   },
+   "correction": {
+    "positionMetres": 16.6,
+    "x": 16.6,
+    "z": 0.3,
+    "headingDegrees": 4.1
+   },
+   "alignment": {
+    "quality": "solved",
+    "note": "scripts/match-cameras.py: 2.16 px mean error over 34 marks of a 2048 px photo, position to about 0.7 m; hour and weather are estimates"
+   },
+   "keepTop": 0.655,
+   "weather": {
+    "cloudCover": 1,
+    "cloudDensity": 0.6,
+    "wetness": 0.8
+   }
+  },
+  {
+   "name": "zoi-4k3-east",
+   "shows": "Зои Космодемьянских 4 к3, east side",
+   "subjects": [
+    "zoi-4k3",
+    "stairs",
+    "fence"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "957172138452264",
+    "page": "https://www.mapillary.com/app/?pKey=957172138452264",
+    "author": "phoneuploader",
+    "licence": "CC BY-SA 4.0",
+    "date": "2020-11-21",
+    "aspect": 1.0,
+    "hour": 12.5
+   },
+   "camera": {
+    "x": 136.302,
+    "z": -88.222,
+    "height": 1.281,
+    "heading": 249.664,
+    "pitch": -2.314,
+    "roll": -0.212,
+    "fov": 54.357,
+    "lens": [
+     0.97379,
+     0.0161,
+     -0.01274
+    ]
+   },
+   "recorded": {
+    "x": 117.4,
+    "z": -88.5,
+    "heading": 245.4
+   },
+   "correction": {
+    "positionMetres": 18.9,
+    "x": 18.9,
+    "z": 0.2,
+    "headingDegrees": 4.3
+   },
+   "alignment": {
+    "quality": "solved",
+    "note": "scripts/match-cameras.py: 3.48 px mean error over 16 marks of a 2048 px photo, position to about 0.9 m; hour and weather are estimates"
+   },
+   "keepTop": 0.64,
+   "weather": {
+    "cloudCover": 1,
+    "cloudDensity": 0.6,
+    "wetness": 0.8
+   }
+  },
+  {
+   "name": "zoi-4k3-lane",
+   "shows": "Зои Космодемьянских 4 к3, lane side",
+   "subjects": [
+    "zoi-4k3",
+    "stairs",
+    "shed"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "518966932610964",
+    "page": "https://www.mapillary.com/app/?pKey=518966932610964",
+    "author": "phoneuploader",
+    "licence": "CC BY-SA 4.0",
+    "date": "2020-11-21",
+    "aspect": 1.0,
+    "hour": 12.5
+   },
+   "camera": {
+    "x": 105.782,
+    "z": -73.38,
+    "height": 1.277,
+    "heading": 247.831,
+    "pitch": -1.92,
+    "roll": -0.957,
+    "fov": 54.357,
+    "lens": [
+     0.97379,
+     0.0161,
+     -0.01274
+    ]
+   },
+   "recorded": {
+    "x": 93.0,
+    "z": -74.4,
+    "heading": 243.7
+   },
+   "correction": {
+    "positionMetres": 12.8,
+    "x": 12.8,
+    "z": 1.0,
+    "headingDegrees": 4.1
+   },
+   "alignment": {
+    "quality": "solved",
+    "note": "scripts/match-cameras.py: 1.52 px mean error over 14 marks of a 2048 px photo, position to about 0.8 m; hour and weather are estimates"
+   },
+   "keepTop": 0.66,
+   "weather": {
+    "cloudCover": 1,
+    "cloudDensity": 0.6,
+    "wetness": 0.8
+   }
+  },
+  {
+   "name": "zoi-4k1-end",
+   "shows": "Зои Космодемьянских 4 к1 and the shed",
+   "subjects": [
+    "zoi-4k1",
+    "shed",
+    "novopodmoskovny-4"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "2912772372385842",
+    "page": "https://www.mapillary.com/app/?pKey=2912772372385842",
+    "author": "phoneuploader",
+    "licence": "CC BY-SA 4.0",
+    "date": "2020-11-21",
+    "aspect": 1.0,
+    "hour": 12.5
+   },
+   "camera": {
+    "x": 93.803,
+    "z": -67.748,
+    "height": 1.413,
+    "heading": 249.127,
+    "pitch": -1.73,
+    "roll": -0.721,
+    "fov": 54.357,
+    "lens": [
+     0.97379,
+     0.0161,
+     -0.01274
+    ]
+   },
+   "recorded": {
+    "x": 83.1,
+    "z": -68.9,
+    "heading": 244.9
+   },
+   "correction": {
+    "positionMetres": 10.8,
+    "x": 10.7,
+    "z": 1.2,
+    "headingDegrees": 4.2
+   },
+   "alignment": {
+    "quality": "solved",
+    "note": "scripts/match-cameras.py: 1.88 px mean error over 21 marks of a 2048 px photo, position to about 0.7 m; hour and weather are estimates"
+   },
+   "keepTop": 0.65,
+   "weather": {
+    "cloudCover": 1,
+    "cloudDensity": 0.6,
+    "wetness": 0.8
+   }
+  },
+  {
+   "name": "tower-2-1",
+   "shows": "2/1: north wing return and the main block",
+   "subjects": [
+    "novopodmoskovny-2-1"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "412566006862378",
+    "page": "https://www.mapillary.com/app/?pKey=412566006862378",
+    "author": "phoneuploader",
+    "licence": "CC BY-SA 4.0",
+    "date": "2021-04-11",
+    "aspect": 1.0,
+    "hour": 13.07
+   },
+   "camera": {
+    "x": 51.638,
+    "z": 154.166,
+    "height": 1.154,
+    "heading": 339.23,
+    "pitch": 3.328,
+    "roll": 0.25,
+    "fov": 58.768,
+    "lens": [
+     0.88794,
+     6.5462681722569e-06,
+     1.3826384159142e-05
+    ]
+   },
+   "recorded": {
+    "x": 69.9,
+    "z": 153.5,
+    "heading": 326.6
+   },
+   "correction": {
+    "positionMetres": 18.3,
+    "x": -18.3,
+    "z": 0.6,
+    "headingDegrees": 12.6
+   },
+   "alignment": {
+    "quality": "solved",
+    "note": "facts-2-1/solve.py: 2.22 px over 70 marks of a 2048 px photo"
+   },
+   "keepTop": 0.78,
+   "weather": {
+    "cloudCover": 0
+   }
+  },
+  {
+   "name": "2-1-south-court",
+   "shows": "2/1: court of the south wing, Студия красоты",
+   "subjects": [
+    "novopodmoskovny-2-1"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "2112136052261843",
+    "page": "https://www.mapillary.com/app/?pKey=2112136052261843",
+    "author": "city_admin",
+    "licence": "CC BY-SA 4.0",
+    "date": "2020-01-21",
+    "aspect": 1.7778,
+    "hour": 12.5
+   },
+   "camera": {
+    "x": 73.549,
+    "z": 175.519,
+    "height": 1.268,
+    "heading": 58.956,
+    "pitch": 0.95,
+    "roll": 2.543,
+    "fov": 62.919,
+    "lens": [
+     0.45969,
+     -0.051357597061184,
+     0.0015742753128778
+    ],
+    "type": "fisheye"
+   },
+   "recorded": {
+    "x": 71.6,
+    "z": 175.5,
+    "heading": 61.4
+   },
+   "correction": {
+    "positionMetres": 1.9,
+    "x": 1.9,
+    "z": 0.1,
+    "headingDegrees": -2.4
+   },
+   "alignment": {
+    "quality": "solved",
+    "note": "facts-2-1/solve.py: 4.04 px over 63 marks of a 2048 px photo; hour and clouds estimated"
+   },
+   "keepTop": 0.7,
+   "weather": {
+    "cloudCover": 1,
+    "cloudDensity": 0.5
+   }
+  },
+  {
+   "name": "2-1-north-corner",
+   "shows": "2/1: north corner with the pharmacy and the main block",
+   "subjects": [
+    "novopodmoskovny-2-1"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "546158166552733",
+    "page": "https://www.mapillary.com/app/?pKey=546158166552733",
+    "author": "phoneuploader",
+    "licence": "CC BY-SA 4.0",
+    "date": "2020-04-18",
+    "aspect": 1.7778,
+    "hour": 12
+   },
+   "camera": {
+    "x": 15.112,
+    "z": 87.706,
+    "height": 1.048,
+    "heading": 96.434,
+    "pitch": -3.674,
+    "roll": 2.483,
+    "fov": 40.873,
+    "lens": [
+     0.75478,
+     0.0052079257692108,
+     -0.0021853795663454
+    ]
+   },
+   "recorded": {
+    "x": 15.8,
+    "z": 86.2,
+    "heading": 99.3
+   },
+   "correction": {
+    "positionMetres": 1.7,
+    "x": -0.7,
+    "z": 1.5,
+    "headingDegrees": -2.9
+   },
+   "alignment": {
+    "quality": "solved",
+    "note": "facts-2-1/solve.py: 3.77 px over 48 marks of a 2048 px photo; hour and clouds estimated"
+   },
+   "keepTop": 0.7,
+   "weather": {
+    "cloudCover": 0.6,
+    "cloudDensity": 0.3
+   }
+  },
+  {
+   "name": "2-1-lane",
+   "shows": "2/1: lane side with the gas pipe",
+   "subjects": [
+    "novopodmoskovny-2-1"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "148098370563325",
+    "page": "https://www.mapillary.com/app/?pKey=148098370563325",
+    "author": "phoneuploader",
+    "licence": "CC BY-SA 4.0",
+    "date": "2020-03-08",
+    "aspect": 1.7778,
+    "hour": 13.9
+   },
+   "camera": {
+    "x": 53.076,
+    "z": 59.085,
+    "height": 0.705,
+    "heading": 199.141,
+    "pitch": 0.004,
+    "roll": 0.932,
+    "fov": 41.776,
+    "lens": [
+     0.73699,
+     -0.0026231494585381,
+     -0.00066988789166054
+    ]
+   },
+   "recorded": {
+    "x": 57.8,
+    "z": 58.9,
+    "heading": 197.1
+   },
+   "correction": {
+    "positionMetres": 4.7,
+    "x": -4.7,
+    "z": 0.1,
+    "headingDegrees": 2.0
+   },
+   "alignment": {
+    "quality": "solved",
+    "note": "facts-2-1/solve.py: 3.95 px over 23 marks of a 2048 px photo; hour and clouds estimated"
+   },
+   "keepTop": 0.62,
+   "weather": {
+    "cloudCover": 1,
+    "cloudDensity": 0.5
+   }
+  },
+  {
+   "name": "2-1-dentist",
+   "shows": "2/1: arches in the court of the north wing",
+   "subjects": [
+    "novopodmoskovny-2-1"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "953647948794289",
+    "page": "https://www.mapillary.com/app/?pKey=953647948794289",
+    "author": "phoneuploader",
+    "licence": "CC BY-SA 4.0",
+    "date": "2020-09-14",
+    "aspect": 1.7778,
+    "hour": 12
+   },
+   "camera": {
+    "x": 31.63,
+    "z": 110.988,
+    "height": 1.505,
+    "heading": 83.673,
+    "pitch": -3.077,
+    "roll": 0.491,
+    "fov": 35.319,
+    "lens": [
+     0.88342,
+     0,
+     0
+    ]
+   },
+   "recorded": {
+    "x": 35.2,
+    "z": 108.3,
+    "heading": 99.1
+   },
+   "correction": {
+    "positionMetres": 4.5,
+    "x": -3.6,
+    "z": 2.7,
+    "headingDegrees": -15.5
+   },
+   "alignment": {
+    "quality": "solved",
+    "note": "facts-2-1/solve.py: 4.64 px over 15 marks of a 2048 px photo; hour and clouds estimated"
+   },
+   "keepTop": 0.7,
+   "weather": {
+    "cloudCover": 0.5,
+    "cloudDensity": 0.3
+   },
+   "hide": [
+    "cars"
+   ]
+  },
+  {
+   "name": "2-1-front",
+   "shows": "2/1: front and entrance of the main block",
+   "subjects": [
+    "novopodmoskovny-2-1"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "500830124389672",
+    "page": "https://www.mapillary.com/app/?pKey=500830124389672",
+    "author": "phoneuploader",
+    "licence": "CC BY-SA 4.0",
+    "date": "2020-09-14",
+    "aspect": 1.7778,
+    "hour": 12
+   },
+   "camera": {
+    "x": 57.601,
+    "z": 119.542,
+    "height": 1.337,
+    "heading": 149.518,
+    "pitch": -6.593,
+    "roll": -0.131,
+    "fov": 39.378,
+    "lens": [
+     0.78598,
+     0.0046173526586626,
+     0.0017385963697999
+    ]
+   },
+   "recorded": {
+    "x": 57.2,
+    "z": 124.9,
+    "heading": 128.8
+   },
+   "correction": {
+    "positionMetres": 5.4,
+    "x": 0.4,
+    "z": -5.4,
+    "headingDegrees": 20.7
+   },
+   "alignment": {
+    "quality": "solved",
+    "note": "facts-2-1/solve.py: 1.93 px over 54 marks of a 2048 px photo; hour and clouds estimated"
+   },
+   "keepTop": 0.7,
+   "weather": {
+    "cloudCover": 0.5,
+    "cloudDensity": 0.3
+   }
+  },
+  {
+   "name": "2-1-uprava",
+   "shows": "2/1: south corner with the porch of the Управа",
+   "subjects": [
+    "novopodmoskovny-2-1"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "2965982580322340",
+    "page": "https://www.mapillary.com/app/?pKey=2965982580322340",
+    "author": "city_admin",
+    "licence": "CC BY-SA 4.0",
+    "date": "2020-01-21",
+    "aspect": 1.7778,
+    "hour": 12.5
+   },
+   "camera": {
+    "x": 62.383,
+    "z": 179.765,
+    "height": 0.443,
+    "heading": 120.53,
+    "pitch": 1.071,
+    "roll": 1.47,
+    "fov": 62.732,
+    "lens": [
+     0.46138,
+     -0.055288328271018,
+     0.0023382147837324
+    ],
+    "type": "fisheye"
+   },
+   "recorded": {
+    "x": 60.7,
+    "z": 178.8,
+    "heading": 121.9
+   },
+   "correction": {
+    "positionMetres": 1.9,
+    "x": 1.7,
+    "z": 1.0,
+    "headingDegrees": -1.4
+   },
+   "alignment": {
+    "quality": "solved",
+    "note": "facts-2-1/solve.py: 3.42 px over 42 marks of a 2048 px photo; hour and clouds estimated"
+   },
+   "keepTop": 0.7,
+   "weather": {
+    "cloudCover": 1,
+    "cloudDensity": 0.5
+   }
+  },
+  {
+   "name": "2-1-far",
+   "shows": "2/1: whole front from 295 m",
+   "subjects": [
+    "novopodmoskovny-2-1"
+   ],
+   "photo": {
+    "source": "commons",
+    "id": "202384523",
+    "page": "https://commons.wikimedia.org/wiki/File:Moscow,_Leningradskoye_Highway,_1st_Novopodmoskovny_2_Oct_2026_07.jpg",
+    "author": "Retired electrician",
+    "licence": "CC0",
+    "date": "2026-10-24",
+    "aspect": 1.4953,
+    "hour": 13
+   },
+   "camera": {
+    "x": -221.46,
+    "z": 235.044,
+    "height": 6.54,
+    "heading": 71.146,
+    "pitch": 6.281,
+    "roll": 0.051,
+    "fov": 7.969,
+    "lens": [
+     4.80043,
+     0,
+     0
+    ]
+   },
+   "alignment": {
+    "quality": "solved",
+    "note": "facts-2-1/solve.py: 1.6 px over 214 marks of a 2048 px photo; distance to about 16 m; hour and clouds estimated"
+   },
+   "keepTop": 1,
+   "weather": {
+    "cloudCover": 0.3,
+    "cloudDensity": 0.2
+   }
+  },
+  {
+   "name": "4k1-shops",
+   "shows": "4 к1: south-east corner with the yellow concrete block",
+   "subjects": [
+    "zoi-4k1"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "1023330801532324",
+    "page": "https://www.mapillary.com/app/?pKey=1023330801532324",
+    "author": "phoneuploader",
+    "licence": "CC BY-SA 4.0",
+    "date": "2020-11-21",
+    "aspect": 1.0,
+    "hour": 12.5
+   },
+   "camera": {
+    "x": 21.2,
+    "z": -39.321,
+    "height": 1.01,
+    "heading": 247.184,
+    "pitch": -1.37,
+    "roll": -1.191,
+    "fov": 54.465,
+    "lens": [
+     0.97155,
+     0.0161,
+     -0.01274
+    ]
+   },
+   "alignment": {
+    "quality": "solved",
+    "note": "facts-4k1: 1.96 px over 20 marks; hour and clouds estimated"
+   },
+   "keepTop": 0.65,
+   "weather": {
+    "cloudCover": 1,
+    "cloudDensity": 0.5
+   },
+   "hide": [
+    "cars"
+   ]
+  },
+  {
+   "name": "4k1-street",
+   "shows": "4 к1: street wall",
+   "subjects": [
+    "zoi-4k1"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "217320923303438",
+    "page": "https://www.mapillary.com/app/?pKey=217320923303438",
+    "author": "phoneuploader",
+    "licence": "CC BY-SA 4.0",
+    "date": "2020-11-21",
+    "aspect": 1.0,
+    "hour": 12.5
+   },
+   "camera": {
+    "x": 34.618,
+    "z": -45.235,
+    "height": 1.172,
+    "heading": 249.126,
+    "pitch": -1.259,
+    "roll": -0.885,
+    "fov": 54.465,
+    "lens": [
+     0.97155,
+     0.0161,
+     -0.01274
+    ]
+   },
+   "alignment": {
+    "quality": "solved",
+    "note": "facts-4k1: 0.87 px over 19 marks; hour and clouds estimated"
+   },
+   "keepTop": 0.65,
+   "weather": {
+    "cloudCover": 1,
+    "cloudDensity": 0.5
+   },
+   "hide": [
+    "cars"
+   ]
+  },
+  {
+   "name": "4k1-long",
+   "shows": "4 к1: street wall, long",
+   "subjects": [
+    "zoi-4k1"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "749826832351281",
+    "page": "https://www.mapillary.com/app/?pKey=749826832351281",
+    "author": "phoneuploader",
+    "licence": "CC BY-SA 4.0",
+    "date": "2020-11-21",
+    "aspect": 1.0,
+    "hour": 12.5
+   },
+   "camera": {
+    "x": 60.144,
+    "z": -55.747,
+    "height": 1.481,
+    "heading": 249.791,
+    "pitch": -1.574,
+    "roll": -1.357,
+    "fov": 54.465,
+    "lens": [
+     0.97155,
+     0.0161,
+     -0.01274
+    ]
+   },
+   "alignment": {
+    "quality": "solved",
+    "note": "facts-4k1: 0.78 px over 32 marks; hour and clouds estimated"
+   },
+   "keepTop": 0.65,
+   "weather": {
+    "cloudCover": 1,
+    "cloudDensity": 0.5
+   },
+   "hide": [
+    "cars"
+   ]
+  },
+  {
+   "name": "4k1-back",
+   "shows": "4 к1: north wall",
+   "subjects": [
+    "zoi-4k1"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "1036849873804595",
+    "page": "https://www.mapillary.com/app/?pKey=1036849873804595",
+    "author": "phoneuploader",
+    "licence": "CC BY-SA 4.0",
+    "date": "2021-03-21",
+    "aspect": 1.7778,
+    "hour": 13
+   },
+   "camera": {
+    "x": -27.924,
+    "z": -135.102,
+    "height": 2.517,
+    "heading": 238.31,
+    "pitch": -5.917,
+    "roll": 3.968,
+    "fov": 37.97,
+    "lens": [
+     0.8175,
+     0.01118,
+     0.00451
+    ]
+   },
+   "alignment": {
+    "quality": "solved",
+    "note": "facts-4k1: 1.49 px over 20 marks; hour and clouds estimated"
+   },
+   "keepTop": 0.65,
+   "weather": {
+    "cloudCover": 1,
+    "cloudDensity": 0.5
+   },
+   "hide": [
+    "cars"
+   ]
+  },
+  {
+   "name": "4k1-old",
+   "shows": "4 к1: north corner in 2004",
+   "subjects": [
+    "zoi-4k1"
+   ],
+   "photo": {
+    "source": "mapillary",
+    "id": "460502505025194",
+    "page": "https://www.mapillary.com/app/?pKey=460502505025194",
+    "author": "trolleway",
+    "licence": "CC BY-SA 4.0",
+    "date": "2004-05-23",
+    "aspect": 1.3333,
+    "hour": 14
+   },
+   "camera": {
+    "x": -91.704,
+    "z": -120.141,
+    "height": 1.874,
+    "heading": 126.475,
+    "pitch": 6.736,
+    "roll": 0.863,
+    "fov": 43.981,
+    "lens": [
+     0.9286,
+     0.0,
+     0.0
+    ]
+   },
+   "alignment": {
+    "quality": "solved",
+    "note": "facts-4k1: 3.92 px over 55 marks; hour and clouds estimated"
+   },
+   "keepTop": 0.65,
+   "weather": {
+    "cloudCover": 1,
+    "cloudDensity": 0.5
+   },
+   "hide": [
+    "cars"
+   ]
+  }
+ ],
+ "dropped": [
+  {
+   "name": "corner-8k2-north",
+   "id": "173089524785342",
+   "reason": "Two camera solutions disagree by about 25 degrees"
+  },
+  {
+   "name": "overpass-south",
+   "id": "782784209047732",
+   "reason": "No matching corners; the bridge height is not in the model"
+  },
+  {
+   "name": "gate-8k1",
+   "id": "4599465623397262",
+   "reason": "Only the heading could be fitted"
+  },
+  {
+   "name": "tram-loop",
+   "id": "390695842338349",
+   "reason": "Trees only, a cyclist fills the foreground"
+  },
+  {
+   "name": "volkova-5k1-yard",
+   "id": "2849456665307076",
+   "reason": "Washed out, few corners"
+  },
+  {
+   "name": "sidewalk-8k2",
+   "id": "192453816134501",
+   "reason": "Position known from GPS only, people in front"
+  },
+  {
+   "name": "leningradskoe-9k1-north",
+   "id": "927287604849279",
+   "reason": "Same block as avenue-9k1-panel, position had to be set by hand"
+  },
+  {
+   "name": "tram-junction",
+   "id": "545113189970929",
+   "reason": "Winter and temporary construction hoardings"
+  },
+  {
+   "name": "tram-street-2016",
+   "id": "153480780044835",
+   "reason": "Nearly the same as tram-street-8k"
+  },
+  {
+   "name": "west-yard",
+   "id": "910511883103640",
+   "reason": "Building could not be identified"
+  }
+ ]
+}

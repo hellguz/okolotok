@@ -1,0 +1,1545 @@
+{
+ "about": "laying of the pavings, read by scripts/place/paving_pattern.py: layings (kinds of paving), usual (laying of each surface), streets (which way the rows run), fields and bands (polygons and strips over them, later ones on top), gutters. turn = compass heading of the rows, or across / along the street or band. dirt = 0 to 1, stains and damp joints; spots = share of 31 cm squares with a spot of gum or lichen. kerbs, steps, redLanes and missingKinds are not read yet",
+ "rows": [
+  {
+   "name": "Theaterplatz",
+   "turn": 156,
+   "laying": "slabs .4 to .6 m deep in running rows",
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "name": "Wielandstraße",
+   "turn": 156,
+   "laying": "slab rows across the walking direction",
+   "source": "street photos",
+   "sure": "guess"
+  },
+  {
+   "name": "Schillerstraße",
+   "turn": "across the street line",
+   "laying": "slab rows about .5 m",
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "name": "Dingelstedtstraße",
+   "turn": 66,
+   "laying": "slab rows",
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "name": "Schützengasse",
+   "turn": "across the street line",
+   "laying": "large slabs",
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "name": "Neugasse",
+   "turn": "across the street line",
+   "laying": "large slabs",
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "name": "Geleitstraße",
+   "turn": "along the street",
+   "laying": "arcs, in places rows",
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "name": "Marktstraße",
+   "turn": "along the street",
+   "laying": "arcs, cross rows of larger setts at the bend",
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "name": "Donndorf-Brunnen crossing",
+   "turn": "along the street",
+   "laying": "large worn setts, then arcs",
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "name": "Am Palais",
+   "turn": "across the street",
+   "laying": "large rough setts in rows",
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "name": "Gänsemännchenbrunnen",
+   "turn": "rings round 129.5,117.6",
+   "laying": "setts in circles",
+   "source": "street photos",
+   "sure": "sure"
+  }
+ ],
+ "gutters": [
+  {
+   "name": "Schillerstraße",
+   "source": "street photos",
+   "sure": "sure",
+   "width": 0.5,
+   "points": [
+    [
+     68.58,
+     34.71
+    ],
+    [
+     73.65,
+     32.07
+    ],
+    [
+     74.59,
+     32.06
+    ],
+    [
+     75.67,
+     32.72
+    ],
+    [
+     76.98,
+     34.44
+    ],
+    [
+     107.39,
+     87.96
+    ],
+    [
+     107.66,
+     88.37
+    ],
+    [
+     124.32,
+     110.34
+    ],
+    [
+     124.61,
+     110.68
+    ],
+    [
+     124.94,
+     110.98
+    ],
+    [
+     130.61,
+     115.57
+    ],
+    [
+     130.9,
+     115.79
+    ],
+    [
+     131.22,
+     115.97
+    ],
+    [
+     131.55,
+     116.13
+    ],
+    [
+     131.89,
+     116.25
+    ],
+    [
+     138.82,
+     118.32
+    ],
+    [
+     139.24,
+     118.42
+    ],
+    [
+     157.22,
+     121.62
+    ],
+    [
+     170.54,
+     124.37
+    ],
+    [
+     170.61,
+     124.38
+    ],
+    [
+     201.74,
+     130.22
+    ],
+    [
+     241.07,
+     137.63
+    ]
+   ],
+   "laying": "gutter setts"
+  },
+  {
+   "name": "Schillerstraße",
+   "source": "street photos",
+   "sure": "sure",
+   "width": 0.5,
+   "points": [
+    [
+     71.39,
+     24.82
+    ],
+    [
+     71.65,
+     24.73
+    ],
+    [
+     72.0,
+     24.64
+    ],
+    [
+     72.35,
+     24.59
+    ],
+    [
+     72.71,
+     24.57
+    ],
+    [
+     75.63,
+     24.56
+    ],
+    [
+     75.98,
+     24.57
+    ],
+    [
+     76.32,
+     24.62
+    ],
+    [
+     76.66,
+     24.7
+    ],
+    [
+     76.98,
+     24.81
+    ],
+    [
+     77.3,
+     24.94
+    ],
+    [
+     77.6,
+     25.11
+    ],
+    [
+     80.18,
+     26.69
+    ],
+    [
+     80.47,
+     26.89
+    ],
+    [
+     80.74,
+     27.11
+    ],
+    [
+     80.98,
+     27.35
+    ],
+    [
+     81.21,
+     27.62
+    ],
+    [
+     83.1,
+     30.1
+    ],
+    [
+     83.38,
+     30.52
+    ],
+    [
+     113.79,
+     84.04
+    ],
+    [
+     130.02,
+     105.44
+    ],
+    [
+     134.75,
+     109.28
+    ],
+    [
+     140.76,
+     111.07
+    ],
+    [
+     158.58,
+     114.24
+    ],
+    [
+     158.68,
+     114.26
+    ],
+    [
+     172.02,
+     117.01
+    ],
+    [
+     203.12,
+     122.85
+    ],
+    [
+     244.5,
+     130.64
+    ],
+    [
+     244.52,
+     130.65
+    ],
+    [
+     244.91,
+     130.73
+    ]
+   ],
+   "laying": "gutter setts"
+  },
+  {
+   "name": "Neugasse",
+   "source": "street photos",
+   "sure": "sure",
+   "width": 0.5,
+   "points": [
+    [
+     159.92,
+     118.39
+    ],
+    [
+     162.89,
+     105.42
+    ],
+    [
+     163.85,
+     101.92
+    ],
+    [
+     166.42,
+     99.53
+    ],
+    [
+     166.55,
+     99.4
+    ],
+    [
+     166.67,
+     99.26
+    ],
+    [
+     166.77,
+     99.1
+    ],
+    [
+     166.86,
+     98.94
+    ],
+    [
+     166.93,
+     98.78
+    ],
+    [
+     166.99,
+     98.6
+    ],
+    [
+     171.47,
+     83.22
+    ],
+    [
+     171.51,
+     83.04
+    ],
+    [
+     171.54,
+     82.85
+    ],
+    [
+     171.55,
+     82.67
+    ],
+    [
+     171.54,
+     82.48
+    ],
+    [
+     171.52,
+     82.3
+    ],
+    [
+     171.48,
+     82.12
+    ],
+    [
+     170.7,
+     79.16
+    ],
+    [
+     175.77,
+     61.42
+    ],
+    [
+     176.72,
+     58.51
+    ]
+   ],
+   "laying": "gutter setts"
+  },
+  {
+   "name": "Neugasse",
+   "source": "street photos",
+   "sure": "sure",
+   "width": 0.5,
+   "points": [
+    [
+     155.93,
+     117.48
+    ],
+    [
+     158.91,
+     104.46
+    ],
+    [
+     158.93,
+     104.38
+    ],
+    [
+     160.05,
+     100.27
+    ],
+    [
+     160.11,
+     100.09
+    ],
+    [
+     160.18,
+     99.92
+    ],
+    [
+     160.27,
+     99.75
+    ],
+    [
+     160.38,
+     99.59
+    ],
+    [
+     160.5,
+     99.44
+    ],
+    [
+     160.63,
+     99.31
+    ],
+    [
+     163.22,
+     96.91
+    ],
+    [
+     167.37,
+     82.62
+    ],
+    [
+     166.59,
+     79.66
+    ],
+    [
+     166.54,
+     79.45
+    ],
+    [
+     166.52,
+     79.23
+    ],
+    [
+     166.53,
+     79.01
+    ],
+    [
+     166.55,
+     78.79
+    ],
+    [
+     166.6,
+     78.57
+    ],
+    [
+     171.84,
+     60.26
+    ],
+    [
+     171.86,
+     60.19
+    ],
+    [
+     172.82,
+     57.24
+    ]
+   ],
+   "laying": "gutter setts"
+  }
+ ],
+ "kerbs": [
+  {
+   "streets": [
+    "Heinrich-Heine-Straße",
+    "Goetheplatz",
+    "Coudraystraße",
+    "Hummelstraße",
+    "Hegelstraße",
+    "Gropiusstraße",
+    "Sophienstiftsplatz",
+    "Marktstraße"
+   ],
+   "height": 0.1,
+   "stone": "granite, .15 to .2 m wide",
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "streets": [
+    "Schillerstraße",
+    "Wielandstraße",
+    "Theaterplatz",
+    "Schützengasse north",
+    "Neugasse",
+    "Dingelstedtstraße"
+   ],
+   "height": 0,
+   "stone": "none, gutter only",
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "streets": [
+    "Geleitstraße",
+    "Rittergasse",
+    "Am Palais"
+   ],
+   "height": 0.04,
+   "stone": "low granite edge",
+   "source": "street photos",
+   "sure": "guess"
+  }
+ ],
+ "steps": [
+  {
+   "points": [
+    [
+     79.8,
+     19.7
+    ],
+    [
+     78.8,
+     18.5
+    ],
+    [
+     81.9,
+     16.9
+    ]
+   ],
+   "surface": "sett",
+   "steps": "22",
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "points": [
+    [
+     162.1,
+     93.7
+    ],
+    [
+     161.3,
+     96.4
+    ]
+   ],
+   "surface": "concrete",
+   "steps": "6",
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "points": [
+    [
+     16.5,
+     -147.3
+    ],
+    [
+     16.8,
+     -145.6
+    ]
+   ],
+   "surface": "paving_stones",
+   "steps": "3",
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "points": [
+    [
+     26.9,
+     -155.8
+    ],
+    [
+     25.5,
+     -158.4
+    ]
+   ],
+   "surface": "metal",
+   "steps": "10",
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "points": [
+    [
+     -7.2,
+     -147.3
+    ],
+    [
+     -8.5,
+     -147.5
+    ]
+   ],
+   "surface": "paving_stones",
+   "steps": "2",
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "points": [
+    [
+     -16.4,
+     -185.1
+    ],
+    [
+     -15.1,
+     -184.8
+    ]
+   ],
+   "surface": "paving_stones",
+   "steps": "3",
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "points": [
+    [
+     -145.1,
+     104.5
+    ],
+    [
+     -150.0,
+     102.6
+    ]
+   ],
+   "surface": "paving_stones",
+   "steps": "12",
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "points": [
+    [
+     -139.7,
+     106.6
+    ],
+    [
+     -135.4,
+     108.3
+    ]
+   ],
+   "surface": "paving_stones",
+   "steps": "12",
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "points": [
+    [
+     -60.9,
+     74.5
+    ],
+    [
+     -58.7,
+     73.6
+    ]
+   ],
+   "surface": "concrete",
+   "steps": "8",
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "points": [
+    [
+     -114.0,
+     85.7
+    ],
+    [
+     -115.5,
+     89.5
+    ]
+   ],
+   "surface": "paving_stones",
+   "steps": "14",
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "points": [
+    [
+     -149.6,
+     71.4
+    ],
+    [
+     -151.2,
+     75.3
+    ]
+   ],
+   "surface": "concrete",
+   "steps": "12",
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "points": [
+    [
+     -186.2,
+     103.1
+    ],
+    [
+     -189.0,
+     102.2
+    ]
+   ],
+   "surface": "concrete",
+   "steps": "5",
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "points": [
+    [
+     55.9,
+     -4.9
+    ],
+    [
+     54.6,
+     -7.9
+    ],
+    [
+     54.1,
+     -8.9
+    ]
+   ],
+   "surface": "paving_stones",
+   "steps": "9",
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "points": [
+    [
+     62.9,
+     -19.1
+    ],
+    [
+     60.3,
+     -18.0
+    ]
+   ],
+   "surface": "paving_stones",
+   "steps": "6",
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "points": [
+    [
+     52.8,
+     -40.0
+    ],
+    [
+     52.2,
+     -41.3
+    ]
+   ],
+   "surface": null,
+   "steps": "5",
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "points": [
+    [
+     15.3,
+     79.7
+    ],
+    [
+     16.1,
+     76.5
+    ]
+   ],
+   "surface": null,
+   "steps": "6",
+   "source": "OSM",
+   "sure": "sure"
+  },
+  {
+   "points": [
+    [
+     -19,
+     -10
+    ],
+    [
+     -15,
+     0
+    ],
+    [
+     -9,
+     14
+    ],
+    [
+     -5,
+     21
+    ]
+   ],
+   "surface": "sandstone",
+   "steps": null,
+   "source": "street photos: stair and ramp walls before the theatre",
+   "sure": "sure"
+  }
+ ],
+ "redLanes": [
+  {
+   "points": [
+    [
+     -130,
+     57
+    ],
+    [
+     -105,
+     69
+    ],
+    [
+     -92,
+     75
+    ],
+    [
+     -82,
+     82
+    ]
+   ],
+   "source": "orthophoto 20 cm",
+   "sure": "sure"
+  },
+  {
+   "points": [
+    [
+     -167,
+     41
+    ],
+    [
+     -159,
+     46
+    ]
+   ],
+   "source": "orthophoto 20 cm",
+   "sure": "sure"
+  },
+  {
+   "points": [
+    [
+     -129,
+     21
+    ],
+    [
+     -127,
+     27
+    ]
+   ],
+   "source": "orthophoto 20 cm",
+   "sure": "sure"
+  }
+ ],
+ "missingKinds": [
+  {
+   "what": "wall lantern: glass cylinder under a green cap, 3.5 m up, every 20 to 25 m",
+   "where": "Schillerstraße, Wielandstraße, Geleitstraße",
+   "sure": "sure"
+  },
+  {
+   "what": "lamp hanging from a wire across the street",
+   "where": "Hummelstraße every 30 m, Hegelstraße -24,132",
+   "sure": "sure"
+  },
+  {
+   "what": "candelabra with four glass cylinders",
+   "where": "Theaterplatz, four",
+   "sure": "sure"
+  },
+  {
+   "what": "red bike lane",
+   "where": "Sophienstiftsplatz",
+   "sure": "sure"
+  },
+  {
+   "what": "chains between bollards",
+   "where": "Donndorf-Brunnen",
+   "sure": "sure"
+  },
+  {
+   "what": "show case of the theatre on two posts",
+   "where": "Dingelstedtstraße, three",
+   "sure": "sure"
+  },
+  {
+   "what": "wheelie bins",
+   "where": "Am Palais 112,-14",
+   "sure": "sure"
+  },
+  {
+   "what": "motorcycles",
+   "where": "Hummelstraße 45,108",
+   "sure": "sure"
+  }
+ ],
+ "layings": {
+  "red slabs": {
+   "scan": null,
+   "tone": "#86716e",
+   "row": 0.5,
+   "length": 0.95,
+   "joint": 0.006,
+   "variety": 0.07,
+   "source": "photo 72059393 + orthophoto 20 cm; warmer after 464443381283857",
+   "sure": "sure",
+   "dirt": 0.9,
+   "spots": 0.12
+  },
+  "grey slabs": {
+   "scan": null,
+   "tone": "#898986",
+   "row": 0.5,
+   "length": 0.75,
+   "joint": 0.009,
+   "variety": 0.08,
+   "source": "photos 90489171, 90489172 + orthophoto",
+   "sure": "sure",
+   "dirt": 0.85,
+   "spots": 0.14
+  },
+  "path slabs": {
+   "scan": null,
+   "tone": "#999792",
+   "row": 0.5,
+   "length": 0.8,
+   "joint": 0.007,
+   "variety": 0.05,
+   "source": "orthophoto 20 cm",
+   "sure": "guess",
+   "dirt": 0.75,
+   "spots": 0.12
+  },
+  "pale slabs": {
+   "scan": null,
+   "tone": "#a0a39e",
+   "row": 0.6,
+   "length": 0.9,
+   "joint": 0.007,
+   "variety": 0.04,
+   "source": "photo 72059393 + orthophoto 20 cm",
+   "sure": "sure",
+   "dirt": 0.6,
+   "spots": 0.1
+  },
+  "light setts": {
+   "scan": "setts-rows",
+   "tone": "#908f8a",
+   "contrast": 0.42,
+   "source": "photo 72059393 + orthophoto 20 cm",
+   "sure": "sure",
+   "dirt": 0.7
+  },
+  "gutter setts": {
+   "scan": "setts-rows",
+   "tone": "#827f79",
+   "contrast": 0.46,
+   "source": "street photos",
+   "sure": "guess",
+   "dirt": 0.9
+  },
+  "dark setts": {
+   "scan": "setts-arcs",
+   "tone": "#807d74",
+   "contrast": 0.46,
+   "source": "photo 2197030474062400 + street photos",
+   "sure": "guess",
+   "dirt": 0.8
+  },
+  "rough setts": {
+   "scan": "setts-large",
+   "tone": "#74736f",
+   "contrast": 0.8,
+   "source": "street photos",
+   "sure": "guess",
+   "dirt": 0.8
+  },
+  "square setts": {
+   "scan": "setts-arcs",
+   "tone": "#8a8780",
+   "contrast": 0.5,
+   "dirt": 0.85,
+   "source": "photos 499295447932229, 843503509884047, 951227385664930 + orthophoto 20 cm",
+   "sure": "sure"
+  }
+ },
+ "usual": {
+  "slabs": "grey slabs",
+  "setts": "dark setts",
+  "pavers": "rough setts",
+  "redPavers": "gutter setts"
+ },
+ "streets": [
+  {
+   "name": "Schillerstraße",
+   "turn": "across",
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "name": "Schützengasse",
+   "turn": "across",
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "name": "Neugasse",
+   "turn": "across",
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "name": "Dingelstedtstraße",
+   "turn": 66,
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "name": "Wielandstraße",
+   "turn": 66,
+   "source": "street photos",
+   "sure": "guess"
+  },
+  {
+   "name": "Geleitstraße",
+   "turn": "across",
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "name": "Marktstraße",
+   "turn": "across",
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "name": "Am Palais",
+   "turn": "across",
+   "source": "street photos",
+   "sure": "sure"
+  },
+  {
+   "name": "Rittergasse",
+   "turn": "across",
+   "source": "street photos",
+   "sure": "guess"
+  },
+  {
+   "name": "Scherfgasse",
+   "turn": "across",
+   "source": "street photos",
+   "sure": "guess"
+  },
+  {
+   "name": "Rosmariengasse",
+   "turn": "across",
+   "source": "street photos",
+   "sure": "guess"
+  },
+  {
+   "name": "Eisfeld",
+   "turn": "across",
+   "source": "street photos",
+   "sure": "guess"
+  },
+  {
+   "name": "Goetheplatz",
+   "turn": "across",
+   "source": "street photos",
+   "sure": "guess"
+  },
+  {
+   "name": "Böttchergasse",
+   "turn": "across",
+   "source": "street photos",
+   "sure": "guess"
+  },
+  {
+   "name": "Karlstraße",
+   "turn": "across",
+   "source": "street photos",
+   "sure": "guess"
+  },
+  {
+   "name": "Windischenstraße",
+   "turn": "across",
+   "source": "street photos",
+   "sure": "guess"
+  },
+  {
+   "name": "Brauhausgasse",
+   "turn": "across",
+   "source": "street photos",
+   "sure": "guess"
+  },
+  {
+   "name": "Teichgasse",
+   "turn": "across",
+   "source": "street photos",
+   "sure": "guess"
+  },
+  {
+   "name": "Zeughof",
+   "turn": "across",
+   "source": "street photos",
+   "sure": "guess"
+  },
+  {
+   "name": "Hummelstraße",
+   "turn": "across",
+   "source": "street photos",
+   "sure": "guess"
+  },
+  {
+   "name": "Steubenstraße",
+   "turn": "across",
+   "source": "street photos",
+   "sure": "guess"
+  }
+ ],
+ "fields": [
+  {
+   "name": "Theaterplatz",
+   "laying": "grey slabs",
+   "turn": 156,
+   "points": null,
+   "source": "photo 72059393 + orthophoto 20 cm",
+   "sure": "sure",
+   "area": 22719775,
+   "surfaces": [
+    "setts",
+    "slabs",
+    "redPavers",
+    "pavers"
+   ]
+  },
+  {
+   "name": "Theaterplatz, path along the houses",
+   "laying": "path slabs",
+   "turn": 156,
+   "points": [
+    [
+     7.61,
+     -34.04
+    ],
+    [
+     2.31,
+     -31.68
+    ],
+    [
+     22.24,
+     13.08
+    ],
+    [
+     27.54,
+     10.72
+    ]
+   ],
+   "source": "photo 72059393 + orthophoto 20 cm",
+   "sure": "guess"
+  },
+  {
+   "name": "Theaterplatz, setts in arcs before the houses",
+   "laying": "square setts",
+   "turn": 156,
+   "points": [
+    [
+     7.61,
+     -34.04
+    ],
+    [
+     27.54,
+     10.72
+    ],
+    [
+     40.2,
+     5
+    ],
+    [
+     46,
+     16.5
+    ],
+    [
+     53.4,
+     16
+    ],
+    [
+     49,
+     4
+    ],
+    [
+     44,
+     -7
+    ],
+    [
+     40,
+     -14
+    ],
+    [
+     34,
+     -24
+    ],
+    [
+     30.5,
+     -33.5
+    ],
+    [
+     25.8,
+     -31.5
+    ],
+    [
+     19,
+     -29.2
+    ],
+    [
+     10.97,
+     -26.5
+    ]
+   ],
+   "source": "photos 499295447932229, 843503509884047, 951227385664930, 2981252415488250 + orthophoto 20 cm",
+   "sure": "sure; its end at 40,5 to 53,16 is a guess"
+  },
+  {
+   "name": "Theaterplatz, slabs along the house in the north",
+   "laying": "path slabs",
+   "turn": 66,
+   "points": [
+    [
+     7.61,
+     -34.04
+    ],
+    [
+     10.97,
+     -26.5
+    ],
+    [
+     19,
+     -29.2
+    ],
+    [
+     25.8,
+     -31.5
+    ],
+    [
+     30.5,
+     -33.5
+    ],
+    [
+     29,
+     -40
+    ],
+    [
+     7,
+     -40
+    ]
+   ],
+   "source": "photo 843503509884047, OSM way 1569196059",
+   "sure": "guess"
+  },
+  {
+   "name": "Theaterplatz, red field",
+   "laying": "red slabs",
+   "turn": 156,
+   "points": [
+    [
+     5.53,
+     -24.46
+    ],
+    [
+     -26.99,
+     -9.98
+    ],
+    [
+     -10.28,
+     27.56
+    ],
+    [
+     22.24,
+     13.08
+    ]
+   ],
+   "source": "photo 72059393 + orthophoto 20 cm",
+   "sure": "sure"
+  },
+  {
+   "name": "Theaterplatz, ramp north",
+   "laying": "path slabs",
+   "turn": 66,
+   "points": [
+    [
+     -19.67,
+     -10.51
+    ],
+    [
+     -26.34,
+     -7.54
+    ],
+    [
+     -23.25,
+     -0.59
+    ],
+    [
+     -16.58,
+     -3.56
+    ]
+   ],
+   "source": "photo 72059393 + orthophoto 20 cm",
+   "sure": "guess"
+  },
+  {
+   "name": "Theaterplatz, ramp south",
+   "laying": "path slabs",
+   "turn": 66,
+   "points": [
+    [
+     -8.45,
+     14.71
+    ],
+    [
+     -15.12,
+     17.68
+    ],
+    [
+     -11.7,
+     25.35
+    ],
+    [
+     -5.03,
+     22.38
+    ]
+   ],
+   "source": "photo 72059393 + orthophoto 20 cm",
+   "sure": "guess"
+  },
+  {
+   "name": "Theaterplatz, red field inside",
+   "laying": "red slabs",
+   "turn": 156,
+   "points": [
+    [
+     3.52,
+     -19.63
+    ],
+    [
+     -19.23,
+     -9.5
+    ],
+    [
+     -18.68,
+     -6.79
+    ],
+    [
+     -17.99,
+     -4.03
+    ],
+    [
+     -9.45,
+     15.15
+    ],
+    [
+     -7.53,
+     18.24
+    ],
+    [
+     -5.48,
+     21.38
+    ],
+    [
+     17.27,
+     11.25
+    ]
+   ],
+   "source": "photo 72059393 + orthophoto 20 cm",
+   "sure": "sure"
+  },
+  {
+   "name": "Theaterplatz, round the monument",
+   "laying": "pale slabs",
+   "turn": 156,
+   "points": [
+    [
+     1.84,
+     -5.69
+    ],
+    [
+     -5.46,
+     -2.44
+    ],
+    [
+     -1.84,
+     5.69
+    ],
+    [
+     5.46,
+     2.44
+    ]
+   ],
+   "source": "photo 72059393 + orthophoto 20 cm",
+   "sure": "sure"
+  },
+  {
+   "name": "Theaterplatz, before the doors",
+   "laying": "pale slabs",
+   "turn": 156,
+   "points": [
+    [
+     -13.89,
+     0.27
+    ],
+    [
+     -15.72,
+     1.09
+    ],
+    [
+     -11.08,
+     11.5
+    ],
+    [
+     -9.25,
+     10.69
+    ]
+   ],
+   "source": "photo 72059393 + orthophoto 20 cm",
+   "sure": "guess"
+  }
+ ],
+ "bands": [
+  {
+   "name": "Theaterplatz, rows between slabs and arcs",
+   "laying": "gutter setts",
+   "width": 0.24,
+   "turn": "along",
+   "points": [
+    [
+     10.97,
+     -26.5
+    ],
+    [
+     27.4,
+     10.4
+    ],
+    [
+     40.2,
+     4.7
+    ]
+   ],
+   "source": "photos 477224720058083, 499295447932229",
+   "sure": "sure"
+  },
+  {
+   "name": "Theaterplatz, rows between red and grey slabs",
+   "laying": "gutter setts",
+   "width": 0.4,
+   "turn": "along",
+   "points": [
+    [
+     5.53,
+     -24.46
+    ],
+    [
+     22.24,
+     13.08
+    ]
+   ],
+   "source": "photos 385696489274525, 161511882557847, 1622156854638098",
+   "sure": "sure"
+  },
+  {
+   "name": "Theaterplatz, band west",
+   "laying": "light setts",
+   "width": 1.1,
+   "turn": "along",
+   "points": [
+    [
+     4.3,
+     -20.58
+    ],
+    [
+     -19.45,
+     -10.0
+    ]
+   ],
+   "source": "photo 72059393 + orthophoto 20 cm",
+   "sure": "sure"
+  },
+  {
+   "name": "Theaterplatz, band east",
+   "laying": "light setts",
+   "width": 1.1,
+   "turn": "along",
+   "points": [
+    [
+     18.5,
+     11.3
+    ],
+    [
+     -5.26,
+     21.88
+    ]
+   ],
+   "source": "photo 72059393 + orthophoto 20 cm",
+   "sure": "sure"
+  },
+  {
+   "name": "Theaterplatz, band along the street",
+   "laying": "light setts",
+   "width": 1.1,
+   "turn": "along",
+   "points": [
+    [
+     4.02,
+     -19.85
+    ],
+    [
+     17.77,
+     11.02
+    ]
+   ],
+   "source": "photo 72059393 + orthophoto 20 cm",
+   "sure": "sure"
+  }
+ ]
+}

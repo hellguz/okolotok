@@ -1,0 +1,8532 @@
+{
+ "about": "Axes per wall. walls: edge numbers of rings[0] in area.json of the place bake. pattern: one letter per axis from left to right seen from outside, W window, P wide or paired window; ground: W window, D door, G gate, S shop window, E shop entrance, B wall. Walls called yard are guesses.",
+ "attribution": "Mapillary contributors CC BY-SA 4.0; Wikimedia Commons authors as named in data/raw/commons; OpenStreetMap contributors ODbL; LoD2 and orthophotos: GDI-Th, CC BY 4.0",
+ "buildings": {
+  "28743728": {
+   "name": "Haus der Erholung",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 2,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "cornice": {
+    "depth": 0.45,
+    "height": 0.4
+   },
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      9
+     ],
+     "pattern": "WWWW",
+     "ground": "WWWW"
+    },
+    {
+     "walls": [
+      11
+     ],
+     "pattern": "WWW",
+     "ground": "WWW"
+    },
+    {
+     "walls": [
+      13
+     ],
+     "pattern": "WWWWW",
+     "ground": "WWWWD"
+    }
+   ],
+   "seen": "3 walls, photos 1255613158174727,311870490299979,1749006682703489,702439555772977",
+   "guessed": "yard walls"
+  },
+  "41897796": {
+   "name": "Theaterplatz 2a",
+   "levels": 4,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      11
+     ],
+     "pattern": "PPPPP",
+     "ground": "SSSSS"
+    },
+    {
+     "walls": [
+      12
+     ],
+     "pattern": "PPPPPPPP",
+     "ground": "SSSSSSSE"
+    }
+   ],
+   "seen": "2 walls, photos 295329565484266,843503509884047,c82538492",
+   "guessed": "yard walls"
+  },
+  "41950597": {
+   "name": "Schillerstraße 11",
+   "levels": 3,
+   "levelsNote": "map: OSM building:levels",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "WWWWW",
+     "ground": "SSESS"
+    }
+   ],
+   "seen": "1 walls, photos none",
+   "guessed": "yard walls, axes"
+  },
+  "43933506": {
+   "name": "Lesemuseum",
+   "levels": 2,
+   "levelsNote": "photo",
+   "belts": [],
+   "cornice": {
+    "depth": 0.45,
+    "height": 0.4
+   },
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "P",
+     "ground": "D"
+    },
+    {
+     "walls": [
+      2
+     ],
+     "pattern": "PPPP",
+     "ground": "WWWW"
+    }
+   ],
+   "seen": "2 walls, photos 1381372129682623,734394108937481,662125263245808,c126024869",
+   "guessed": "yard walls"
+  },
+  "54149052": {
+   "name": "Gropiusstraße 1",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 2,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "cornice": {
+    "depth": 0.45,
+    "height": 0.4
+   },
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "WWWWWW",
+     "ground": "WWWWWW"
+    },
+    {
+     "walls": [
+      15
+     ],
+     "pattern": "WWWWWWW",
+     "ground": "WWWWWWW"
+    },
+    {
+     "walls": [
+      17
+     ],
+     "pattern": "WW",
+     "ground": "WW"
+    }
+   ],
+   "seen": "3 walls, photos 848012122728224,827037325718987",
+   "guessed": "yard walls"
+  },
+  "55995387": {
+   "name": "Coudraystraße 4",
+   "levels": 4,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      2
+     ],
+     "pattern": "PPPPPPPPPPPPPPPP",
+     "ground": "SSSSSSSSESSSSSSS"
+    }
+   ],
+   "seen": "1 walls, photos 940596536482358,1039785969887363",
+   "guessed": "yard walls"
+  },
+  "60818720": {
+   "name": "Hoffmann-von-Fallersleben-Straße 1",
+   "levels": 1,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      2
+     ],
+     "pattern": "PPPPPPPPP",
+     "ground": "BBBBBBBBB"
+    },
+    {
+     "walls": [
+      6
+     ],
+     "pattern": "PPP",
+     "ground": "BBB"
+    }
+   ],
+   "seen": "2 walls, photos 2934748860147435,967886263956795",
+   "guessed": "yard walls"
+  },
+  "60818728": {
+   "name": "Wielandstraße 5",
+   "levels": 2,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "WWWW",
+     "ground": "SSWW"
+    },
+    {
+     "walls": [
+      1
+     ],
+     "pattern": "WWW",
+     "ground": "SSS"
+    },
+    {
+     "walls": [
+      2
+     ],
+     "pattern": "WWWWWW",
+     "ground": "SSESSS"
+    }
+   ],
+   "seen": "3 walls, photos 2114196915750431,2048960302251036,c35685778",
+   "guessed": "yard walls"
+  },
+  "89116672": {
+   "name": "Steubenstraße 34",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 2,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      2
+     ],
+     "pattern": "WW",
+     "ground": "WW"
+    },
+    {
+     "walls": [
+      4
+     ],
+     "pattern": "WW",
+     "ground": "WW"
+    }
+   ],
+   "seen": "2 walls, photos 1554936368042753,469769577429030",
+   "guessed": "yard walls"
+  },
+  "89164459": {
+   "levels": 1,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "WWWW",
+     "ground": "WDDW"
+    },
+    {
+     "walls": [
+      1
+     ],
+     "pattern": "WW",
+     "ground": "WB"
+    }
+   ],
+   "seen": "2 walls, photos 181450053856830,967886263956795,2934748860147435",
+   "guessed": "yard walls"
+  },
+  "89164467": {
+   "levels": 4,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 2,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 3,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "cornice": {
+    "depth": 0.45,
+    "height": 0.4
+   },
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      1
+     ],
+     "pattern": "WWWWW",
+     "ground": "SSSSE"
+    }
+   ],
+   "seen": "1 walls, photos 319743547184822,994916755122029",
+   "guessed": "yard walls"
+  },
+  "89164477": {
+   "name": "Erfurter Straße 6",
+   "levels": 3,
+   "levelsNote": "map: OSM building:levels",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "89164478": {
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 2,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "cornice": {
+    "depth": 0.45,
+    "height": 0.4
+   },
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "WWWWW",
+     "ground": "SWWWB"
+    },
+    {
+     "walls": [
+      3
+     ],
+     "pattern": "WW",
+     "ground": "BB"
+    }
+   ],
+   "seen": "2 walls, photos 498643244621226,2899137597009611,153182940098766",
+   "guessed": "yard walls"
+  },
+  "89166142": {
+   "name": "Coudraystraße 6",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "cornice": {
+    "depth": 0.45,
+    "height": 0.4
+   },
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "WWWWWWW",
+     "ground": "WWWWDWW"
+    }
+   ],
+   "seen": "1 walls, photos 543181663516993,325380282280606",
+   "guessed": "yard walls"
+  },
+  "89166145": {
+   "name": "Gerhart-Hauptmann-Straße 6",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 2,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      1
+     ],
+     "pattern": "WWWWW",
+     "ground": "WWWWW"
+    },
+    {
+     "walls": [
+      3
+     ],
+     "pattern": "WWWWW",
+     "ground": "WWDWW"
+    }
+   ],
+   "seen": "2 walls, photos 4511759875520089,1641481439378525",
+   "guessed": "yard walls"
+  },
+  "89166146": {
+   "name": "Gerhart-Hauptmann-Straße 1",
+   "levels": 2,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "PPPP",
+     "ground": "BWWB"
+    }
+   ],
+   "seen": "1 walls, photos 378557466844077,187206786593333",
+   "guessed": "yard walls"
+  },
+  "89166169": {
+   "name": "Gerhart-Hauptmann-Straße 3",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "PPPP",
+     "ground": "DWWW"
+    },
+    {
+     "walls": [
+      3
+     ],
+     "pattern": "PPP",
+     "ground": "WWW"
+    }
+   ],
+   "seen": "2 walls, photos 1444417452574600,507950616887880,1184173672033107",
+   "guessed": "yard walls"
+  },
+  "89166176": {
+   "name": "Gerhart-Hauptmann-Straße 7",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "WWWW",
+     "ground": "WDWB"
+    },
+    {
+     "walls": [
+      5
+     ],
+     "pattern": "WWWW",
+     "ground": "WWWW"
+    }
+   ],
+   "seen": "2 walls, photos 784612602184258,808535909788806,770424853616276",
+   "guessed": "yard walls"
+  },
+  "89956961": {
+   "name": "Rittergasse 9",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "WWWWW",
+     "ground": "WWDWW"
+    }
+   ],
+   "seen": "1 walls, photos 222862965931702,520093142687112",
+   "guessed": "yard walls"
+  },
+  "90637072": {
+   "name": "Gerhart-Hauptmann-Straße 5",
+   "levels": 2,
+   "levelsNote": "map: OSM building:levels",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "91253281": {
+   "name": "Coudraystraße 5",
+   "levels": 1,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "W",
+     "ground": "B"
+    },
+    {
+     "walls": [
+      1
+     ],
+     "pattern": "WWW",
+     "ground": "BDB"
+    }
+   ],
+   "seen": "2 walls, photos 776091143096104,757382004957036,1039785969887363",
+   "guessed": "yard walls"
+  },
+  "98414740": {
+   "name": "Coudraystraße 7",
+   "levels": 5,
+   "levelsNote": "map: OSM building:levels",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "110312546": {
+   "name": "Neugasse 2",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "0 walls, photos c125202991",
+   "guessed": "yard walls"
+  },
+  "110312548": {
+   "name": "Schillers Wohnhaus",
+   "levels": 2,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      3
+     ],
+     "pattern": "WWWWWWWW",
+     "ground": "WWWDWWWW"
+    }
+   ],
+   "seen": "1 walls, photos c94581369,c35606836,c202220600",
+   "guessed": "yard walls"
+  },
+  "169345344": {
+   "name": "Schillerstraße 7",
+   "levels": 4,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      4
+     ],
+     "pattern": "PPPPPP",
+     "ground": "SSESSS"
+    }
+   ],
+   "seen": "1 walls, photos 685584075733767,206272974471011",
+   "guessed": "yard walls"
+  },
+  "170928611": {
+   "name": "Goetheplatz 2",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "cornice": {
+    "depth": 0.45,
+    "height": 0.4
+   },
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "WWWWWWWWWWW",
+     "ground": "WWWWWDWWWWW"
+    }
+   ],
+   "seen": "1 walls, photos c51948249",
+   "guessed": "yard walls"
+  },
+  "176150303": {
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      3
+     ],
+     "pattern": "PPPPPPPPPPPPPPPPPP",
+     "ground": "WWDDDDDSDGWWWWWWWW"
+    }
+   ],
+   "seen": "1 walls, photos 1485000049550816,1216810533280442",
+   "guessed": "yard walls"
+  },
+  "183865488": {
+   "name": "Coudraystraße 9",
+   "levels": 4,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "0 walls, photos 919059018873005,225891325579606,281085360389084,520199092677857,940596536482358",
+   "guessed": "yard walls"
+  },
+  "194232119": {
+   "name": "Schützengasse 8",
+   "levels": 3,
+   "levelsNote": "map: OSM building:levels",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "194232127": {
+   "levels": 5,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "194232133": {
+   "levels": 5,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "194232138": {
+   "levels": 3,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "194232142": {
+   "name": "Hummelstraße 1",
+   "levels": 5,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      6
+     ],
+     "pattern": "WWWW",
+     "ground": "SEWW"
+    }
+   ],
+   "seen": "1 walls, photos 541260956864111,c68141721",
+   "guessed": "yard walls"
+  },
+  "194232143": {
+   "name": "Hegelstraße 3",
+   "levels": 3,
+   "levelsNote": "map: OSM building:levels",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "194232148": {
+   "name": "Hummelstraße 3",
+   "levels": 4,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 2,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 3,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "cornice": {
+    "depth": 0.45,
+    "height": 0.4
+   },
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      5
+     ],
+     "pattern": "WWWWW",
+     "ground": "WWDWW"
+    },
+    {
+     "walls": [
+      7
+     ],
+     "pattern": "WWWW",
+     "ground": "WWWW"
+    }
+   ],
+   "seen": "2 walls, photos 580534249545056,336030744528909",
+   "guessed": "yard walls"
+  },
+  "194233469": {
+   "name": "Gropiusstraße 8",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      3
+     ],
+     "pattern": "WW",
+     "ground": "WW"
+    },
+    {
+     "walls": [
+      5
+     ],
+     "pattern": "WW",
+     "ground": "WW"
+    }
+   ],
+   "seen": "2 walls, photos 4087982297919201,150092777090844",
+   "guessed": "yard walls, axes"
+  },
+  "194233471": {
+   "name": "Gropiusstraße 6",
+   "levels": 2,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      2
+     ],
+     "pattern": "WWWW",
+     "ground": "WWWW"
+    }
+   ],
+   "seen": "1 walls, photos 215713656776260",
+   "guessed": "yard walls"
+  },
+  "194233472": {
+   "name": "Gropiusstraße 2",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "0 walls, photos 6751274024934262,219790644077343",
+   "guessed": "yard walls, axes"
+  },
+  "194233473": {
+   "name": "Gropiusstraße 6a",
+   "levels": 2,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "WW",
+     "ground": "WW"
+    }
+   ],
+   "seen": "1 walls, photos 215713656776260",
+   "guessed": "yard walls, axes"
+  },
+  "194233474": {
+   "name": "Hegelstraße 6",
+   "levels": 3,
+   "levelsNote": "map: OSM building:levels",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "194233475": {
+   "name": "Hegelstraße 4",
+   "levels": 3,
+   "levelsNote": "map: OSM building:levels",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "194233476": {
+   "name": "Hegelstraße 2a",
+   "levels": 4,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "cornice": {
+    "depth": 0.45,
+    "height": 0.4
+   },
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "WWWWWW",
+     "ground": "WWWWWW"
+    },
+    {
+     "walls": [
+      6
+     ],
+     "pattern": "WWWWWWW",
+     "ground": "DWWWWBW"
+    }
+   ],
+   "seen": "2 walls, photos 1171141773347962,950443955782508,6583037921786943,959740358175768",
+   "guessed": "yard walls"
+  },
+  "194233477": {
+   "name": "Steubenstraße 32",
+   "levels": 4,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "0 walls, photos 828197831382589,839059723314826",
+   "guessed": "yard walls"
+  },
+  "194599375": {
+   "name": "Dingelstedtstraße 2",
+   "levels": 4,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 2,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 3,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "cornice": {
+    "depth": 0.45,
+    "height": 0.4
+   },
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      2
+     ],
+     "pattern": "W",
+     "ground": "W"
+    },
+    {
+     "walls": [
+      8
+     ],
+     "pattern": "WWWWWW",
+     "ground": "DWWWWW"
+    }
+   ],
+   "seen": "2 walls, photos 841398200107964,487579149023260,c72059173,c76177489",
+   "guessed": "yard walls"
+  },
+  "194599376": {
+   "name": "Hummelstraße 2A",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "WWWWWWW",
+     "ground": "SBSSBSD"
+    },
+    {
+     "walls": [
+      4
+     ],
+     "pattern": "W",
+     "ground": "B"
+    }
+   ],
+   "seen": "2 walls, photos c142994325,336030744528909,919507175539342",
+   "guessed": "yard walls"
+  },
+  "194599377": {
+   "name": "Dingelstedtstraße 1",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "cornice": {
+    "depth": 0.45,
+    "height": 0.4
+   },
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      4
+     ],
+     "pattern": "W",
+     "ground": "W"
+    },
+    {
+     "walls": [
+      6
+     ],
+     "pattern": "W",
+     "ground": "D"
+    }
+   ],
+   "seen": "2 walls, photos 1463299761136624,959740358175768,6583037921786943",
+   "guessed": "yard walls, axes"
+  },
+  "194599378": {
+   "name": "Hummelstraße 4",
+   "levels": 1,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      3
+     ],
+     "pattern": "WW",
+     "ground": "WW"
+    }
+   ],
+   "seen": "1 walls, photos 950443955782508,1171141773347962",
+   "guessed": "yard walls, axes"
+  },
+  "194599379": {
+   "name": "Dingelstedtstraße 1b",
+   "levels": 1,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      2
+     ],
+     "pattern": "PPPPPPP",
+     "ground": "WWWWWDW"
+    }
+   ],
+   "seen": "1 walls, photos 381044143051195",
+   "guessed": "yard walls, axes"
+  },
+  "194599382": {
+   "levels": 4,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "WWWW",
+     "ground": "SSES"
+    },
+    {
+     "walls": [
+      6
+     ],
+     "pattern": "WWWWW",
+     "ground": "SSSSS"
+    }
+   ],
+   "seen": "2 walls, photos 919507175539342,580534249545056,336030744528909,c142994325",
+   "guessed": "yard walls"
+  },
+  "194599385": {
+   "name": "Hummelstraße 4",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "cornice": {
+    "depth": 0.45,
+    "height": 0.4
+   },
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      2
+     ],
+     "pattern": "WWW",
+     "ground": "WWW"
+    },
+    {
+     "walls": [
+      3
+     ],
+     "pattern": "WWWWW",
+     "ground": "WWWWW"
+    }
+   ],
+   "seen": "2 walls, photos 4306094049403085,2837998576418534,950443955782508,c76195604",
+   "guessed": "yard walls"
+  },
+  "194599386": {
+   "name": "Theaterplatz 1",
+   "levels": 1,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "PPP",
+     "ground": "SSS"
+    },
+    {
+     "walls": [
+      1
+     ],
+     "pattern": "PPPP",
+     "ground": "SSSE"
+    },
+    {
+     "walls": [
+      9
+     ],
+     "pattern": "PPP",
+     "ground": "SSS"
+    }
+   ],
+   "seen": "3 walls, photos 474584887151495,572693866969446",
+   "guessed": "yard walls"
+  },
+  "198204182": {
+   "name": "Hegelstraße 7",
+   "levels": 3,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "0 walls, photos none",
+   "guessed": "yard walls, axes"
+  },
+  "198204184": {
+   "levels": 3,
+   "levelsNote": "map: OSM building:levels",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "198204185": {
+   "name": "Hegelstraße 8",
+   "levels": 4,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 2,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 3,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      2
+     ],
+     "pattern": "WW",
+     "ground": "BB"
+    },
+    {
+     "walls": [
+      6
+     ],
+     "pattern": "WW",
+     "ground": "WW"
+    }
+   ],
+   "seen": "2 walls, photos 3025419864450498,467770871179316,3987982164619749",
+   "guessed": "yard walls, axes"
+  },
+  "198204186": {
+   "name": "Schützengasse 12",
+   "levels": 3,
+   "levelsNote": "map: OSM building:levels",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "198207873": {
+   "name": "Hegelstraße 1",
+   "levels": 4,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "W",
+     "ground": "W"
+    },
+    {
+     "walls": [
+      1
+     ],
+     "pattern": "WWWW",
+     "ground": "WWWW"
+    },
+    {
+     "walls": [
+      6
+     ],
+     "pattern": "WW",
+     "ground": "WW"
+    }
+   ],
+   "seen": "3 walls, photos 4306094049403085,813443349575312",
+   "guessed": "yard walls"
+  },
+  "198207883": {
+   "name": "Hegelstraße 2",
+   "levels": 4,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "198207884": {
+   "name": "Hegelstraße 5",
+   "levels": 3,
+   "levelsNote": "map: OSM building:levels",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "198207887": {
+   "name": "Schützengasse 6",
+   "levels": 3,
+   "levelsNote": "map: OSM building:levels",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "198207889": {
+   "name": "Hummelstraße 5",
+   "levels": 4,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      1
+     ],
+     "pattern": "WWW",
+     "ground": "WWW"
+    },
+    {
+     "walls": [
+      3
+     ],
+     "pattern": "WWW",
+     "ground": "WDW"
+    }
+   ],
+   "seen": "2 walls, photos 813443349575312,336030744528909,453558372406584,580534249545056",
+   "guessed": "yard walls"
+  },
+  "198265035": {
+   "name": "Am Palais 4",
+   "levels": 4,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      2
+     ],
+     "pattern": "W",
+     "ground": "W"
+    },
+    {
+     "walls": [
+      3
+     ],
+     "pattern": "WWWWWWWWWW",
+     "ground": "DWWWWWWWGW"
+    },
+    {
+     "walls": [
+      4
+     ],
+     "pattern": "WWWWWWW",
+     "ground": "WWWWBWW"
+    },
+    {
+     "walls": [
+      5
+     ],
+     "pattern": "WWWW",
+     "ground": "BWWB"
+    }
+   ],
+   "seen": "4 walls, photos 1118702251968521,368673737911389,541991615648408,2520927768259879",
+   "guessed": "yard walls"
+  },
+  "198568947": {
+   "name": "Heinrich-Heine-Straße 3",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 2,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      2
+     ],
+     "pattern": "WWWW",
+     "ground": "WWWW"
+    },
+    {
+     "walls": [
+      5
+     ],
+     "pattern": "WWW",
+     "ground": "WWW"
+    }
+   ],
+   "seen": "2 walls, photos 1675833532805363",
+   "guessed": "yard walls, axes"
+  },
+  "198568950": {
+   "name": "Heinrich-Heine-Straße 9",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "WWWWWW",
+     "ground": "WWWDWW"
+    },
+    {
+     "walls": [
+      4
+     ],
+     "pattern": "WWWW",
+     "ground": "WWWW"
+    }
+   ],
+   "seen": "2 walls, photos 3570208473275406,1427092088317280",
+   "guessed": "yard walls, axes"
+  },
+  "198568952": {
+   "name": "Wielandstraße 3",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 2,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "WWWW",
+     "ground": "SSES"
+    }
+   ],
+   "seen": "1 walls, photos 326183192245482,2048960302251036",
+   "guessed": "yard walls"
+  },
+  "198568954": {
+   "name": "Heinrich-Heine-Straße 7",
+   "levels": 2,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      16
+     ],
+     "pattern": "WWWWWW",
+     "ground": "BBSWDW"
+    }
+   ],
+   "seen": "1 walls, photos 931157510981055,1200927941776704",
+   "guessed": "yard walls"
+  },
+  "198571426": {
+   "name": "Marktstraße 22",
+   "levels": 4,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 2,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 3,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      1
+     ],
+     "pattern": "PPPP",
+     "ground": "SSES"
+    },
+    {
+     "walls": [
+      2
+     ],
+     "pattern": "PP",
+     "ground": "SS"
+    },
+    {
+     "walls": [
+      4
+     ],
+     "pattern": "PPPPPP",
+     "ground": "SSESSG"
+    }
+   ],
+   "seen": "3 walls, photos 1254689892661433,703448872232707,3897477026988405,215564896692302",
+   "guessed": "yard walls"
+  },
+  "198571428": {
+   "name": "Eisfeld 6",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 2,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      1
+     ],
+     "pattern": "WWWWW",
+     "ground": "DSSSG"
+    }
+   ],
+   "seen": "1 walls, photos 498740671149066,290326186098688,636971867699413",
+   "guessed": "yard walls"
+  },
+  "198571431": {
+   "name": "Eisfeld 10",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "PPPPPP",
+     "ground": "WWWWWW"
+    }
+   ],
+   "seen": "1 walls, photos 622282203603828",
+   "guessed": "yard walls"
+  },
+  "198571432": {
+   "name": "Eisfeld 8",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "PPPPPP",
+     "ground": "WWWWWW"
+    }
+   ],
+   "seen": "1 walls, photos 622282203603828,700926065722229",
+   "guessed": "yard walls"
+  },
+  "198571433": {
+   "name": "Geleitstraße 27",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 2,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "WWWW",
+     "ground": "SDSS"
+    }
+   ],
+   "seen": "1 walls, photos 1048117793939071",
+   "guessed": "yard walls"
+  },
+  "198571434": {
+   "name": "Rittergasse 4",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      3
+     ],
+     "pattern": "WWW",
+     "ground": "WDW"
+    }
+   ],
+   "seen": "1 walls, photos 520093142687112,529978858354901",
+   "guessed": "yard walls, axes"
+  },
+  "198571436": {
+   "name": "Karlstraße 5",
+   "levels": 3,
+   "levelsNote": "map: OSM building:levels",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "198571438": {
+   "levels": 4,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      4
+     ],
+     "pattern": "WW",
+     "ground": "WD"
+    }
+   ],
+   "seen": "1 walls, photos 317203093188245,222862965931702",
+   "guessed": "yard walls"
+  },
+  "198571444": {
+   "name": "Rittergasse 6",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 2,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      3
+     ],
+     "pattern": "WWWW",
+     "ground": "SESS"
+    }
+   ],
+   "seen": "1 walls, photos 222862965931702,520093142687112",
+   "guessed": "yard walls"
+  },
+  "198571447": {
+   "name": "Eisfeld 12",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      6
+     ],
+     "pattern": "PP",
+     "ground": "DW"
+    }
+   ],
+   "seen": "1 walls, photos 133793632130921",
+   "guessed": "yard walls, axes"
+  },
+  "198571448": {
+   "name": "Eisfeld 6a",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      2
+     ],
+     "pattern": "PPP",
+     "ground": "BGS"
+    }
+   ],
+   "seen": "1 walls, photos 290326186098688,498740671149066",
+   "guessed": "yard walls, axes"
+  },
+  "198571451": {
+   "levels": 3,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "0 walls, photos none",
+   "guessed": "yard walls, axes"
+  },
+  "198571452": {
+   "name": "Geleitstraße 10",
+   "levels": 4,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 2,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 3,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      1
+     ],
+     "pattern": "WWWWW",
+     "ground": "DSSSE"
+    }
+   ],
+   "seen": "1 walls, photos 173010664729378,1133914333776595",
+   "guessed": "yard walls"
+  },
+  "198571453": {
+   "name": "Rittergasse 21",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "WWWWWWW",
+     "ground": "SESSSSD"
+    },
+    {
+     "walls": [
+      5
+     ],
+     "pattern": "WW",
+     "ground": "WW"
+    }
+   ],
+   "seen": "2 walls, photos 317203093188245,171876988155797,215564896692302",
+   "guessed": "yard walls, axes"
+  },
+  "198571454": {
+   "name": "Eisfeld 4",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      1
+     ],
+     "pattern": "WWW",
+     "ground": "WSD"
+    }
+   ],
+   "seen": "1 walls, photos 636971867699413,1903660496464775",
+   "guessed": "yard walls"
+  },
+  "198571457": {
+   "name": "Wielandstraße 4",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      3
+     ],
+     "pattern": "PPPPPPPPP",
+     "ground": "SSSSESSSS"
+    },
+    {
+     "walls": [
+      4
+     ],
+     "pattern": "PPPP",
+     "ground": "SSSS"
+    }
+   ],
+   "seen": "2 walls, photos 326183192245482,299581855158975",
+   "guessed": "yard walls, axes"
+  },
+  "198571460": {
+   "name": "Böttchergasse 9",
+   "levels": 4,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "198571461": {
+   "name": "Geleitstraße 8",
+   "levels": 4,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 2,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 3,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "WWWW",
+     "ground": "BBBB"
+    },
+    {
+     "walls": [
+      1
+     ],
+     "pattern": "WWWW",
+     "ground": "BBBB"
+    }
+   ],
+   "seen": "2 walls, photos 1883279335755647,1133914333776595",
+   "guessed": "yard walls"
+  },
+  "198571463": {
+   "name": "Eisfeld 2",
+   "levels": 2,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "WWW",
+     "ground": "WDW"
+    },
+    {
+     "walls": [
+      6
+     ],
+     "pattern": "WWW",
+     "ground": "WWW"
+    },
+    {
+     "walls": [
+      7
+     ],
+     "pattern": "WW",
+     "ground": "WW"
+    }
+   ],
+   "seen": "3 walls, photos 1366885321298898,4112026492373596",
+   "guessed": "yard walls"
+  },
+  "198571464": {
+   "name": "Geleitstraße 25",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 2,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "WWWWW",
+     "ground": "SSSSG"
+    },
+    {
+     "walls": [
+      1
+     ],
+     "pattern": "WWWW",
+     "ground": "SSSS"
+    }
+   ],
+   "seen": "2 walls, photos 2066591567183698,524156927442018,994351729551196",
+   "guessed": "yard walls"
+  },
+  "198571465": {
+   "name": "Geleitstraße 12",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "WWWWW",
+     "ground": "WWWWW"
+    }
+   ],
+   "seen": "1 walls, photos 524156927442018,687152707380570,2066591567183698",
+   "guessed": "yard walls"
+  },
+  "198571467": {
+   "name": "Rittergasse 12",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 2,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      6
+     ],
+     "pattern": "WWW",
+     "ground": "WDW"
+    },
+    {
+     "walls": [
+      8
+     ],
+     "pattern": "WW",
+     "ground": "WW"
+    }
+   ],
+   "seen": "2 walls, photos 661990013660241,174874851206323,c202258421",
+   "guessed": "yard walls"
+  },
+  "198590682": {
+   "levels": 2,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "198590683": {
+   "levels": 3,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "198590684": {
+   "name": "Heinrich-Heine-Straße 8",
+   "levels": 2,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      2
+     ],
+     "pattern": "WWWWW",
+     "ground": "SDSSS"
+    }
+   ],
+   "seen": "1 walls, photos 1008239791415389,797897181162813",
+   "guessed": "yard walls"
+  },
+  "198590685": {
+   "name": "Heinrich-Heine-Straße 2",
+   "levels": 2,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "cornice": {
+    "depth": 0.45,
+    "height": 0.4
+   },
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "WWWWW",
+     "ground": "WWWWW"
+    },
+    {
+     "walls": [
+      5
+     ],
+     "pattern": "W",
+     "ground": "B"
+    }
+   ],
+   "seen": "2 walls, photos 1034272828677854,657694257263960,304342571409395",
+   "guessed": "yard walls"
+  },
+  "198590686": {
+   "name": "Coudraystraße 2",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      8
+     ],
+     "pattern": "WWW",
+     "ground": "DDW"
+    }
+   ],
+   "seen": "1 walls, photos 924203018421837,937589340336571",
+   "guessed": "yard walls"
+  },
+  "198590687": {
+   "name": "Coudraystraße 2a",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      3
+     ],
+     "pattern": "PPPPP",
+     "ground": "WDDSB"
+    }
+   ],
+   "seen": "1 walls, photos 937589340336571,139318574794706",
+   "guessed": "yard walls"
+  },
+  "198590689": {
+   "name": "Heinrich-Heine-Straße 18",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 2,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "WWWWW",
+     "ground": "SSDSS"
+    }
+   ],
+   "seen": "1 walls, photos 1391075622134027",
+   "guessed": "yard walls"
+  },
+  "198590690": {
+   "levels": 2,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      2
+     ],
+     "pattern": "WWWWW",
+     "ground": "DSDSS"
+    }
+   ],
+   "seen": "1 walls, photos 797897181162813,1422739312058145",
+   "guessed": "yard walls"
+  },
+  "198590691": {
+   "name": "Heinrich-Heine-Straße 22",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      2
+     ],
+     "pattern": "WWW",
+     "ground": "SSS"
+    },
+    {
+     "walls": [
+      4
+     ],
+     "pattern": "WWW",
+     "ground": "WDW"
+    }
+   ],
+   "seen": "2 walls, photos 1873998912767583,601957504095394",
+   "guessed": "yard walls"
+  },
+  "198590692": {
+   "name": "Heinrich-Heine-Straße 6",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 2,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      6
+     ],
+     "pattern": "WWWWWWW",
+     "ground": "WWDWWWW"
+    }
+   ],
+   "seen": "1 walls, photos 797897181162813,1008239791415389,1034272828677854",
+   "guessed": "yard walls"
+  },
+  "198590693": {
+   "name": "Heinrich-Heine-Straße 4",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 2,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      7
+     ],
+     "pattern": "WWWW",
+     "ground": "SDSS"
+    }
+   ],
+   "seen": "1 walls, photos 1008239791415389,570365833978265",
+   "guessed": "yard walls, axes"
+  },
+  "198590694": {
+   "name": "Heinrich-Heine-Straße 14",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 2,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "cornice": {
+    "depth": 0.45,
+    "height": 0.4
+   },
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      3
+     ],
+     "pattern": "WWWWWW",
+     "ground": "GDWWSS"
+    }
+   ],
+   "seen": "1 walls, photos 9706097412771299,3955778338019991",
+   "guessed": "yard walls"
+  },
+  "198631019": {
+   "levels": 1,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "198631020": {
+   "name": "Goetheplatz 1",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      7
+     ],
+     "pattern": "WWWWWWWWW",
+     "ground": "SSESSSSSS"
+    }
+   ],
+   "seen": "1 walls, photos 1034272828677854,304342571409395",
+   "guessed": "yard walls"
+  },
+  "198672036": {
+   "levels": 4,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      5
+     ],
+     "pattern": "PPPPPPPPP",
+     "ground": "SSESSWWDW"
+    },
+    {
+     "walls": [
+      11
+     ],
+     "pattern": "PPP",
+     "ground": "SES"
+    }
+   ],
+   "seen": "2 walls, photos 220597906183846",
+   "guessed": "yard walls"
+  },
+  "198672044": {
+   "levels": 4,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      1
+     ],
+     "pattern": "WWW",
+     "ground": "SES"
+    }
+   ],
+   "seen": "1 walls, photos 1001869642133180",
+   "guessed": "yard walls, axes"
+  },
+  "198672045": {
+   "levels": 4,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      1
+     ],
+     "pattern": "PPPPPP",
+     "ground": "SSSESS"
+    },
+    {
+     "walls": [
+      2
+     ],
+     "pattern": "PPP",
+     "ground": "SSE"
+    }
+   ],
+   "seen": "2 walls, photos 29507732622205060,1033202538755864",
+   "guessed": "yard walls"
+  },
+  "198672050": {
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      1
+     ],
+     "pattern": "WWWWWW",
+     "ground": "WWWGWW"
+    }
+   ],
+   "seen": "1 walls, photos 1031631218929833,703448872232707",
+   "guessed": "yard walls"
+  },
+  "198719708": {
+   "name": "Brauhausgasse 10",
+   "levels": 3,
+   "levelsNote": "map: OSM building:levels",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "0 walls, photos 124224500282567,476901867776843",
+   "guessed": "yard walls, axes"
+  },
+  "198719709": {
+   "name": "Schillerstraße 9",
+   "levels": 4,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      2
+     ],
+     "pattern": "WWW",
+     "ground": "WBW"
+    },
+    {
+     "walls": [
+      3
+     ],
+     "pattern": "WWWWW",
+     "ground": "SSESS"
+    }
+   ],
+   "seen": "2 walls, photos 153726756717101,803309223642147",
+   "guessed": "yard walls"
+  },
+  "198749033": {
+   "name": "Schützengasse 5",
+   "levels": 4,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      7
+     ],
+     "pattern": "WWWWWW",
+     "ground": "SDSSES"
+    }
+   ],
+   "seen": "1 walls, photos 1762925827397588,644324930488960",
+   "guessed": "yard walls, axes"
+  },
+  "198749034": {
+   "levels": 3,
+   "levelsNote": "map: OSM building:levels",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "198749035": {
+   "name": "Schillerstraße 9a",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      27
+     ],
+     "pattern": "PP",
+     "ground": "SS"
+    },
+    {
+     "walls": [
+      28
+     ],
+     "pattern": "P",
+     "ground": "S"
+    },
+    {
+     "walls": [
+      29
+     ],
+     "pattern": "PP",
+     "ground": "SS"
+    },
+    {
+     "walls": [
+      30
+     ],
+     "pattern": "PP",
+     "ground": "SE"
+    },
+    {
+     "walls": [
+      31
+     ],
+     "pattern": "PP",
+     "ground": "SS"
+    },
+    {
+     "walls": [
+      32
+     ],
+     "pattern": "PPPP",
+     "ground": "SSSS"
+    }
+   ],
+   "seen": "6 walls, photos 580534249545056,336030744528909,328590895295719,c145514429",
+   "guessed": "yard walls"
+  },
+  "198749036": {
+   "name": "Windischenstraße 12",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 2,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      4
+     ],
+     "pattern": "WWWWWW",
+     "ground": "SESSWD"
+    }
+   ],
+   "seen": "1 walls, photos 1204049293382048,804458700176575",
+   "guessed": "yard walls"
+  },
+  "198749038": {
+   "name": "Brauhausgasse 16",
+   "levels": 2,
+   "levelsNote": "map: OSM building:levels",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "198749039": {
+   "name": "Schillerstraße 20",
+   "levels": 4,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      7
+     ],
+     "pattern": "WWWW",
+     "ground": "SSSS"
+    }
+   ],
+   "seen": "1 walls, photos 494326812013248,363214448452957",
+   "guessed": "yard walls"
+  },
+  "198749041": {
+   "name": "Schillerstraße 16",
+   "levels": 4,
+   "levelsNote": "photo",
+   "belts": [],
+   "cornice": {
+    "depth": 0.45,
+    "height": 0.4
+   },
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      5
+     ],
+     "pattern": "WWWWW",
+     "ground": "SSBDS"
+    }
+   ],
+   "seen": "1 walls, photos 3064411843836503,276910837291402,1852891041545699",
+   "guessed": "yard walls"
+  },
+  "198749044": {
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      4
+     ],
+     "pattern": "WWWWWW",
+     "ground": "WWWDWW"
+    }
+   ],
+   "seen": "1 walls, photos 395492974772911,212891273763777",
+   "guessed": "yard walls"
+  },
+  "198749045": {
+   "levels": 4,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "198749046": {
+   "name": "Schillerstraße 14",
+   "levels": 4,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      7
+     ],
+     "pattern": "WWWW",
+     "ground": "SSSS"
+    },
+    {
+     "walls": [
+      9
+     ],
+     "pattern": "WWW",
+     "ground": "SES"
+    }
+   ],
+   "seen": "2 walls, photos 313207150429975,153726756717101",
+   "guessed": "yard walls, axes"
+  },
+  "198749047": {
+   "name": "Windischenstraße 16",
+   "levels": 4,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "198749048": {
+   "name": "Brauhausgasse 18",
+   "levels": 2,
+   "levelsNote": "map: OSM building:levels",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "198749049": {
+   "name": "Schillerstraße 14",
+   "levels": 4,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 2,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 3,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "cornice": {
+    "depth": 0.45,
+    "height": 0.4
+   },
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      9
+     ],
+     "pattern": "WW",
+     "ground": "SD"
+    },
+    {
+     "walls": [
+      11
+     ],
+     "pattern": "WWWW",
+     "ground": "SSBS"
+    }
+   ],
+   "seen": "2 walls, photos 276910837291402,153726756717101",
+   "guessed": "yard walls"
+  },
+  "198749050": {
+   "name": "Schillerstraße 18",
+   "levels": 4,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      8
+     ],
+     "pattern": "PPPPP",
+     "ground": "SSESS"
+    }
+   ],
+   "seen": "1 walls, photos 1852891041545699,3064411843836503",
+   "guessed": "yard walls"
+  },
+  "198749051": {
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      1
+     ],
+     "pattern": "W",
+     "ground": "B"
+    },
+    {
+     "walls": [
+      4
+     ],
+     "pattern": "WWWWW",
+     "ground": "WWGWW"
+    }
+   ],
+   "seen": "2 walls, photos 212891273763777",
+   "guessed": "yard walls"
+  },
+  "199025001": {
+   "levels": 3,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "199025007": {
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      1
+     ],
+     "pattern": "PPPP",
+     "ground": "SSED"
+    }
+   ],
+   "seen": "1 walls, photos 315751766614358",
+   "guessed": "yard walls, axes"
+  },
+  "199025009": {
+   "name": "Neugasse 1",
+   "levels": 3,
+   "levelsNote": "map: OSM building:levels",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "199025011": {
+   "name": "Windischenstraße 13",
+   "levels": 2,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "PPPP",
+     "ground": "SSSG"
+    }
+   ],
+   "seen": "1 walls, photos 395492974772911,212891273763777",
+   "guessed": "yard walls"
+  },
+  "199025012": {
+   "name": "Schillerstraße 10",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 2,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "cornice": {
+    "depth": 0.45,
+    "height": 0.4
+   },
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      4
+     ],
+     "pattern": "WWWWWWWWW",
+     "ground": "SSESSSESS"
+    },
+    {
+     "walls": [
+      5
+     ],
+     "pattern": "WWW",
+     "ground": "SSD"
+    }
+   ],
+   "seen": "2 walls, photos 454075309003487,538593920469833,284850699922633,c58053924",
+   "guessed": "yard walls"
+  },
+  "199025016": {
+   "name": "Schillerstraße 8",
+   "levels": 4,
+   "levelsNote": "map: OSM building:levels",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      2
+     ],
+     "pattern": "WWWWWWWW",
+     "ground": "SSSDSSSS"
+    }
+   ],
+   "seen": "1 walls, photos 949200579245995",
+   "guessed": "yard walls, axes"
+  },
+  "199025027": {
+   "name": "Windischenstraße 15",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 2,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      2
+     ],
+     "pattern": "WWW",
+     "ground": "SES"
+    }
+   ],
+   "seen": "1 walls, photos 804458700176575",
+   "guessed": "yard walls"
+  },
+  "199170993": {
+   "levels": 4,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      4
+     ],
+     "pattern": "WWW",
+     "ground": "SDS"
+    }
+   ],
+   "seen": "1 walls, photos 703448872232707,1031631218929833,687865381067490",
+   "guessed": "yard walls, axes"
+  },
+  "199170995": {
+   "levels": 3,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "199170996": {
+   "name": "Windischenstraße 24",
+   "levels": 4,
+   "levelsNote": "map: OSM building:levels",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "199170997": {
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      5
+     ],
+     "pattern": "WWWW",
+     "ground": "SSED"
+    }
+   ],
+   "seen": "1 walls, photos 29507732622205060,1033202538755864",
+   "guessed": "yard walls, axes"
+  },
+  "199170999": {
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      4
+     ],
+     "pattern": "WWWWW",
+     "ground": "SSSSD"
+    }
+   ],
+   "seen": "1 walls, photos 1254689892661433",
+   "guessed": "yard walls"
+  },
+  "199171000": {
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "PPPP",
+     "ground": "WWDW"
+    },
+    {
+     "walls": [
+      2
+     ],
+     "pattern": "PPPP",
+     "ground": "SDSS"
+    }
+   ],
+   "seen": "2 walls, photos 687865381067490,29507732622205060",
+   "guessed": "yard walls, axes"
+  },
+  "199171003": {
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "WWWW",
+     "ground": "SSES"
+    },
+    {
+     "walls": [
+      4
+     ],
+     "pattern": "WWW",
+     "ground": "SES"
+    }
+   ],
+   "seen": "2 walls, photos 3897477026988405,703448872232707,1031631218929833",
+   "guessed": "yard walls, axes"
+  },
+  "199171004": {
+   "levels": 3,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "199171006": {
+   "name": "Windischenstraße 18",
+   "levels": 3,
+   "levelsNote": "map: OSM building:levels",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "199171009": {
+   "levels": 3,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "199171012": {
+   "levels": 3,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "199171014": {
+   "name": "Windischenstraße 22",
+   "levels": 3,
+   "levelsNote": "map: OSM building:levels",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "199171015": {
+   "levels": 4,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 2,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 3,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      7
+     ],
+     "pattern": "WWWW",
+     "ground": "SSES"
+    }
+   ],
+   "seen": "1 walls, photos 1033202538755864,1254689892661433",
+   "guessed": "yard walls"
+  },
+  "199171017": {
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      6
+     ],
+     "pattern": "PPP",
+     "ground": "SDS"
+    }
+   ],
+   "seen": "1 walls, photos 1033202538755864,29507732622205060",
+   "guessed": "yard walls, axes"
+  },
+  "199360449": {
+   "name": "Geleitstraße 4",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      4
+     ],
+     "pattern": "WW",
+     "ground": "WW"
+    },
+    {
+     "walls": [
+      10
+     ],
+     "pattern": "WWW",
+     "ground": "BWB"
+    },
+    {
+     "walls": [
+      13
+     ],
+     "pattern": "WWWWWW",
+     "ground": "WWDWWW"
+    }
+   ],
+   "seen": "3 walls, photos 174874851206323,10083246415041668,570826349380513",
+   "guessed": "yard walls"
+  },
+  "199383620": {
+   "name": "Schillerstraße 22",
+   "levels": 2,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "cornice": {
+    "depth": 0.45,
+    "height": 0.4
+   },
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      2
+     ],
+     "pattern": "WW",
+     "ground": "SS"
+    }
+   ],
+   "seen": "1 walls, photos 363214448452957,494326812013248",
+   "guessed": "yard walls"
+  },
+  "199383621": {
+   "name": "Am Palais 2",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "0 walls, photos 246140223967366,291270812548885",
+   "guessed": "yard walls, axes"
+  },
+  "199383622": {
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "WW",
+     "ground": "BG"
+    }
+   ],
+   "seen": "1 walls, photos 246140223967366,291270812548885",
+   "guessed": "yard walls, axes"
+  },
+  "200395467": {
+   "name": "Teichgasse 4",
+   "levels": 3,
+   "levelsNote": "map: OSM building:levels",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "0 walls, photos 704689818757320",
+   "guessed": "yard walls, axes"
+  },
+  "200395468": {
+   "levels": 5,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "200395470": {
+   "name": "Am Palais 1",
+   "levels": 2,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      4
+     ],
+     "pattern": "WW",
+     "ground": "WW"
+    }
+   ],
+   "seen": "1 walls, photos 246140223967366",
+   "guessed": "yard walls, axes"
+  },
+  "200395471": {
+   "name": "Herderplatz 7",
+   "levels": 2,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "0 walls, photos 1362805181499501,996970862552948",
+   "guessed": "yard walls"
+  },
+  "200395473": {
+   "name": "Am Palais 1",
+   "levels": 2,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      2
+     ],
+     "pattern": "WWWWW",
+     "ground": "BSBSS"
+    },
+    {
+     "walls": [
+      3
+     ],
+     "pattern": "WWW",
+     "ground": "SDS"
+    }
+   ],
+   "seen": "2 walls, photos 974351790002345,2520927768259879,29469416686006811",
+   "guessed": "yard walls"
+  },
+  "200395476": {
+   "levels": 3,
+   "levelsNote": "map: OSM building:levels",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "200395479": {
+   "name": "Windischenstraße 33",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 2,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "cornice": {
+    "depth": 0.45,
+    "height": 0.4
+   },
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      2
+     ],
+     "pattern": "PPPP",
+     "ground": "SDSS"
+    }
+   ],
+   "seen": "1 walls, photos 707602735070742,29469416686006811",
+   "guessed": "yard walls"
+  },
+  "200395481": {
+   "name": "Windischenstraße 27",
+   "levels": 2,
+   "levelsNote": "map: OSM building:levels",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "200395482": {
+   "name": "Windischenstraße 2",
+   "levels": 3,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "200395483": {
+   "name": "Am Palais 1a",
+   "levels": 4,
+   "levelsNote": "map: OSM building:levels",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "200395484": {
+   "name": "Windischenstraße 31",
+   "levels": 2,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      6
+     ],
+     "pattern": "PPP",
+     "ground": "SSD"
+    }
+   ],
+   "seen": "1 walls, photos 29469416686006811,1254689892661433",
+   "guessed": "yard walls"
+  },
+  "275974291": {
+   "name": "Herderplatz 6",
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      1
+     ],
+     "pattern": "PPPP",
+     "ground": "SSSW"
+    }
+   ],
+   "seen": "1 walls, photos 9658467177554775,704689818757320,1362805181499501,471089080822801",
+   "guessed": "yard walls"
+  },
+  "200395488": {
+   "name": "Windischenstraße 29",
+   "levels": 3,
+   "levelsNote": "map: OSM building:levels",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "200395489": {
+   "levels": 3,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "203149359": {
+   "name": "Brauhausgasse 14",
+   "levels": 2,
+   "levelsNote": "map: OSM building:levels",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "223404229": {
+   "name": "Scherfgasse 5",
+   "levels": 2,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      4
+     ],
+     "pattern": "PPP",
+     "ground": "WWG"
+    }
+   ],
+   "seen": "1 walls, photos 1218924966553523",
+   "guessed": "yard walls"
+  },
+  "223404232": {
+   "name": "Scherfgasse 2",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 2,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "cornice": {
+    "depth": 0.45,
+    "height": 0.4
+   },
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      9
+     ],
+     "pattern": "WWWWWWWWW",
+     "ground": "WSESWWDSS"
+    }
+   ],
+   "seen": "1 walls, photos 1366885321298898,4112026492373596",
+   "guessed": "yard walls"
+  },
+  "223404233": {
+   "name": "Karlstraße 3",
+   "levels": 4,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "223404234": {
+   "name": "Scherfgasse 3",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "PPPPPP",
+     "ground": "WWWWDD"
+    }
+   ],
+   "seen": "1 walls, photos 1323122435454135",
+   "guessed": "yard walls"
+  },
+  "223404235": {
+   "name": "Scherfgasse 4",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      1
+     ],
+     "pattern": "WWWW",
+     "ground": "WWWW"
+    },
+    {
+     "walls": [
+      3
+     ],
+     "pattern": "WWWWW",
+     "ground": "WWWWW"
+    },
+    {
+     "walls": [
+      6
+     ],
+     "pattern": "WWWWWWW",
+     "ground": "WWDWWWW"
+    }
+   ],
+   "seen": "3 walls, photos 2239950116421222,698502672542397,695257689758863",
+   "guessed": "yard walls"
+  },
+  "223404236": {
+   "name": "Karlstraße 7",
+   "levels": 3,
+   "levelsNote": "map: OSM building:levels",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "0 walls, photos 695257689758863",
+   "guessed": "yard walls, axes"
+  },
+  "223404238": {
+   "name": "Eisfeld 1a",
+   "levels": 4,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "PPPPPP",
+     "ground": "SGSSES"
+    }
+   ],
+   "seen": "1 walls, photos 636971867699413",
+   "guessed": "yard walls"
+  },
+  "229149502": {
+   "levels": 2,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "229149505": {
+   "name": "Brauhausgasse 20",
+   "levels": 2,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "0 walls, photos 695029055038054",
+   "guessed": "yard walls, axes"
+  },
+  "229149506": {
+   "name": "Brauhausgasse 22",
+   "levels": 4,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      5
+     ],
+     "pattern": "WW",
+     "ground": "DS"
+    },
+    {
+     "walls": [
+      7
+     ],
+     "pattern": "WWW",
+     "ground": "SDS"
+    }
+   ],
+   "seen": "2 walls, photos 695029055038054,1762925827397588",
+   "guessed": "yard walls, axes"
+  },
+  "229149507": {
+   "name": "Schillerstraße 3",
+   "levels": 4,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      6
+     ],
+     "pattern": "WWWWWW",
+     "ground": "SSGSES"
+    }
+   ],
+   "seen": "1 walls, photos 301216511568148,949200579245995",
+   "guessed": "yard walls"
+  },
+  "229149508": {
+   "name": "Brauhausgasse 4",
+   "levels": 3,
+   "levelsNote": "map: OSM building:levels",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "229149509": {
+   "name": "Schillerstraße 5",
+   "levels": 4,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      5
+     ],
+     "pattern": "WWWWWW",
+     "ground": "SSSSDS"
+    }
+   ],
+   "seen": "1 walls, photos 949200579245995,1596585493873469",
+   "guessed": "yard walls"
+  },
+  "229149510": {
+   "name": "Schillerstraße 5a",
+   "levels": 4,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 2,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 3,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "cornice": {
+    "depth": 0.45,
+    "height": 0.4
+   },
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "PPPPPP",
+     "ground": "BBBBBB"
+    },
+    {
+     "walls": [
+      1
+     ],
+     "pattern": "PPPPP",
+     "ground": "SSESS"
+    }
+   ],
+   "seen": "2 walls, photos 1131343800701528,685584075733767,1596585493873469",
+   "guessed": "yard walls"
+  },
+  "229149511": {
+   "name": "Brauhausgasse 6",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "0 walls, photos 505227824182831",
+   "guessed": "yard walls, axes"
+  },
+  "229149512": {
+   "name": "Brauhausgasse 8",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "0 walls, photos 505227824182831",
+   "guessed": "yard walls, axes"
+  },
+  "230122151": {
+   "name": "Karlstraße 8",
+   "levels": 4,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      2
+     ],
+     "pattern": "WWW",
+     "ground": "BBB"
+    },
+    {
+     "walls": [
+      3
+     ],
+     "pattern": "WWWW",
+     "ground": "DSSD"
+    }
+   ],
+   "seen": "2 walls, photos 289536236243900,937053357148735,4074412792647617",
+   "guessed": "yard walls"
+  },
+  "230122154": {
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "0 walls, photos 704689818757320,996970862552948",
+   "guessed": "yard walls, axes"
+  },
+  "230122156": {
+   "levels": 3,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "230122164": {
+   "name": "Teichgasse 10",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "WWWW",
+     "ground": "DSSE"
+    }
+   ],
+   "seen": "1 walls, photos 1216810533280442,688172307135448",
+   "guessed": "yard walls"
+  },
+  "230122166": {
+   "name": "Karlstraße 12",
+   "levels": 3,
+   "levelsNote": "map: OSM building:levels",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "230122167": {
+   "name": "Teichgasse 12",
+   "levels": 4,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 2,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 3,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "cornice": {
+    "depth": 0.45,
+    "height": 0.4
+   },
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "PPPP",
+     "ground": "SSSS"
+    }
+   ],
+   "seen": "1 walls, photos 1345457733182445,1216810533280442",
+   "guessed": "yard walls"
+  },
+  "230122168": {
+   "name": "Teichgasse 12a",
+   "levels": 4,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 2,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 3,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "cornice": {
+    "depth": 0.45,
+    "height": 0.4
+   },
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "WWWWWW",
+     "ground": "WDWWSS"
+    },
+    {
+     "walls": [
+      1
+     ],
+     "pattern": "WWW",
+     "ground": "WSE"
+    }
+   ],
+   "seen": "2 walls, photos 1345457733182445,1191268552692125,1485000049550816",
+   "guessed": "yard walls"
+  },
+  "230122171": {
+   "name": "Teichgasse 14",
+   "levels": 2,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "0 walls, photos 1191268552692125",
+   "guessed": "yard walls, axes"
+  },
+  "230122176": {
+   "name": "Rittergasse 2",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "WWWWW",
+     "ground": "WWDWW"
+    },
+    {
+     "walls": [
+      1
+     ],
+     "pattern": "W",
+     "ground": "B"
+    }
+   ],
+   "seen": "2 walls, photos 506694047110545,928930824594741",
+   "guessed": "yard walls"
+  },
+  "230122177": {
+   "name": "Eisfeld 3",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      4
+     ],
+     "pattern": "PP",
+     "ground": "WW"
+    }
+   ],
+   "seen": "1 walls, photos 901192030731415,471089080822801",
+   "guessed": "yard walls, axes"
+  },
+  "230122179": {
+   "name": "Rittergasse 3",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "0 walls, photos 220597906183846",
+   "guessed": "yard walls, axes"
+  },
+  "230122180": {
+   "name": "Karlstraße 4",
+   "levels": 4,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "PPP",
+     "ground": "SES"
+    }
+   ],
+   "seen": "1 walls, photos 476422550305469,307568067659613",
+   "guessed": "yard walls"
+  },
+  "230122182": {
+   "name": "Karlstraße 6",
+   "levels": 4,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "PPPP",
+     "ground": "DSSS"
+    }
+   ],
+   "seen": "1 walls, photos 307568067659613,937053357148735,289536236243900",
+   "guessed": "yard walls"
+  },
+  "230122183": {
+   "name": "Teichgasse 6",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      1
+     ],
+     "pattern": "WW",
+     "ground": "DS"
+    }
+   ],
+   "seen": "1 walls, photos 688172307135448,1216810533280442",
+   "guessed": "yard walls"
+  },
+  "230122186": {
+   "name": "Teichgasse 8",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "WWW",
+     "ground": "SSE"
+    }
+   ],
+   "seen": "1 walls, photos 1216810533280442,688172307135448",
+   "guessed": "yard walls"
+  },
+  "230122198": {
+   "name": "Rosmariengasse",
+   "levels": 3,
+   "levelsNote": "map: OSM building:levels",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "230123925": {
+   "levels": 1,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      7
+     ],
+     "pattern": "WW",
+     "ground": "WD"
+    }
+   ],
+   "seen": "1 walls, photos 4112026492373596,1761277388604082",
+   "guessed": "yard walls"
+  },
+  "230346424": {
+   "name": "Heinrich-Heine-Straße 1",
+   "levels": 4,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      5
+     ],
+     "pattern": "WWW",
+     "ground": "WBG"
+    },
+    {
+     "walls": [
+      6
+     ],
+     "pattern": "WWWWWW",
+     "ground": "WWWWWW"
+    }
+   ],
+   "seen": "2 walls, photos 159999246073897,1731475980378084",
+   "guessed": "yard walls"
+  },
+  "230346425": {
+   "name": "Wielandstraße 1a",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 2,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      10
+     ],
+     "pattern": "WW",
+     "ground": "SE"
+    }
+   ],
+   "seen": "1 walls, photos 326183192245482,2048960302251036",
+   "guessed": "yard walls, axes"
+  },
+  "230346426": {
+   "name": "Heinrich-Heine-Straße 5",
+   "levels": 4,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      1
+     ],
+     "pattern": "WWWWW",
+     "ground": "WWWWW"
+    },
+    {
+     "walls": [
+      2
+     ],
+     "pattern": "WW",
+     "ground": "BD"
+    }
+   ],
+   "seen": "2 walls, photos 1675833532805363",
+   "guessed": "yard walls"
+  },
+  "230346439": {
+   "name": "Wielandstraße 1",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 2,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      3
+     ],
+     "pattern": "WWWW",
+     "ground": "SSES"
+    },
+    {
+     "walls": [
+      4
+     ],
+     "pattern": "WWW",
+     "ground": "SSE"
+    }
+   ],
+   "seen": "2 walls, photos 502837737740000,326160988945767",
+   "guessed": "yard walls"
+  },
+  "230852051": {
+   "levels": 1,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "230852052": {
+   "levels": 4,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "230852053": {
+   "levels": 3,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "230852054": {
+   "levels": 1,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "230852055": {
+   "levels": 1,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "230852056": {
+   "levels": 3,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "230852057": {
+   "levels": 3,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "230852058": {
+   "levels": 1,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "230852059": {
+   "levels": 3,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "230852060": {
+   "levels": 3,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "230852061": {
+   "name": "25",
+   "levels": 3,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "230852062": {
+   "levels": 2,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "230852063": {
+   "name": "Böttchergasse 10",
+   "levels": 4,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "230852064": {
+   "name": "Geleitstraße 11",
+   "levels": 3,
+   "levelsNote": "map: OSM building:levels",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "230852065": {
+   "name": "Geleitstraße 13",
+   "levels": 4,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "230852066": {
+   "name": "Geleitstraße 15",
+   "levels": 2,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "WWW",
+     "ground": "DSS"
+    }
+   ],
+   "seen": "1 walls, photos 4014269485300884",
+   "guessed": "yard walls"
+  },
+  "230852067": {
+   "name": "Geleitstraße 19",
+   "levels": 2,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "WWW",
+     "ground": "SDS"
+    }
+   ],
+   "seen": "1 walls, photos 853786395346212",
+   "guessed": "yard walls"
+  },
+  "198571456": {
+   "name": "Wielandstraße 2",
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      4
+     ],
+     "pattern": "WWWWW",
+     "ground": "SSESS"
+    },
+    {
+     "walls": [
+      5
+     ],
+     "pattern": "WWW",
+     "ground": "SSS"
+    }
+   ],
+   "seen": "2 walls, photos 485220752682314,299581855158975,c72059937",
+   "guessed": "yard walls"
+  },
+  "656794998": {
+   "name": "Wielandstraße 2",
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "WWWWW",
+     "ground": "SSSES"
+    }
+   ],
+   "seen": "1 walls, photos 485220752682314,299581855158975,c72059937",
+   "guessed": "yard walls"
+  },
+  "656794997": {
+   "name": "Wielandstraße 2",
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      3
+     ],
+     "pattern": "WWWW",
+     "ground": "SSES"
+    }
+   ],
+   "seen": "1 walls, photos 485220752682314,299581855158975,c72059937",
+   "guessed": "yard walls"
+  },
+  "230852069": {
+   "name": "Geleitstraße 21",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 2,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "cornice": {
+    "depth": 0.45,
+    "height": 0.4
+   },
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "WWWW",
+     "ground": "SDSS"
+    }
+   ],
+   "seen": "1 walls, photos 687152707380570,524156927442018",
+   "guessed": "yard walls"
+  },
+  "230852070": {
+   "name": "Geleitstraße 23",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "PPPPP",
+     "ground": "SDSSS"
+    },
+    {
+     "walls": [
+      9
+     ],
+     "pattern": "PPPPP",
+     "ground": "SSWWB"
+    }
+   ],
+   "seen": "2 walls, photos 687152707380570,524156927442018,939400140194622",
+   "guessed": "yard walls"
+  },
+  "230852071": {
+   "name": "Geleitstraße 3a",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 2,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      3
+     ],
+     "pattern": "WWW",
+     "ground": "SSB"
+    },
+    {
+     "walls": [
+      4
+     ],
+     "pattern": "WWWWWWWW",
+     "ground": "WWWWWWWD"
+    }
+   ],
+   "seen": "2 walls, photos 10083246415041668,735866465769638",
+   "guessed": "yard walls"
+  },
+  "230852072": {
+   "name": "Geleitstraße 5",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      2
+     ],
+     "pattern": "WWW",
+     "ground": "SSS"
+    }
+   ],
+   "seen": "1 walls, photos 4112026492373596,827533218172184",
+   "guessed": "yard walls, axes"
+  },
+  "230852073": {
+   "name": "Geleitstraße 7",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "PP",
+     "ground": "SD"
+    },
+    {
+     "walls": [
+      1
+     ],
+     "pattern": "PP",
+     "ground": "WS"
+    },
+    {
+     "walls": [
+      2
+     ],
+     "pattern": "PPP",
+     "ground": "WWD"
+    }
+   ],
+   "seen": "3 walls, photos 827533218172184,498740671149066",
+   "guessed": "yard walls"
+  },
+  "230852074": {
+   "name": "Geleitstraße 9",
+   "levels": 3,
+   "levelsNote": "map: OSM building:levels",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "230852077": {
+   "name": "Geleitstraße 17",
+   "levels": 2,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      1
+     ],
+     "pattern": "PPP",
+     "ground": "WSW"
+    }
+   ],
+   "seen": "1 walls, photos 853786395346212,173010664729378",
+   "guessed": "yard walls"
+  },
+  "230856933": {
+   "levels": 1,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "231798191": {
+   "levels": 2,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "0 walls, photos 200127381744155",
+   "guessed": "yard walls, axes"
+  },
+  "231798192": {
+   "levels": 1,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "0 walls, photos 1408241200525049,734394108937481",
+   "guessed": "yard walls"
+  },
+  "232001500": {
+   "levels": 1,
+   "levelsNote": "map: OSM building:levels",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "232001502": {
+   "levels": 1,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "233480407": {
+   "levels": 1,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "233480409": {
+   "name": "Rittergasse 11",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "WWWWW",
+     "ground": "WWDWW"
+    }
+   ],
+   "seen": "1 walls, photos 222862965931702",
+   "guessed": "yard walls, axes"
+  },
+  "233480411": {
+   "levels": 1,
+   "levelsNote": "map: OSM building:levels",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "234103163": {
+   "levels": 1,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "234103165": {
+   "levels": 2,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "WWWW",
+     "ground": "SSSS"
+    },
+    {
+     "walls": [
+      3
+     ],
+     "pattern": "WW",
+     "ground": "SS"
+    }
+   ],
+   "seen": "2 walls, photos 494326812013248,572693866969446",
+   "guessed": "yard walls"
+  },
+  "234103167": {
+   "levels": 6,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "234103170": {
+   "name": "Schillerstraße 17",
+   "levels": 5,
+   "levelsNote": "map: OSM building:levels",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      4
+     ],
+     "pattern": "PPPPPPP",
+     "ground": "SSESSSS"
+    }
+   ],
+   "seen": "1 walls, photos 140830954735831",
+   "guessed": "yard walls, axes"
+  },
+  "235144705": {
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      2
+     ],
+     "pattern": "W",
+     "ground": "W"
+    }
+   ],
+   "seen": "1 walls, photos 845292623484980",
+   "guessed": "yard walls, axes"
+  },
+  "235144706": {
+   "levels": 1,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "235144707": {
+   "levels": 1,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "235144708": {
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      1
+     ],
+     "pattern": "WWWWWW",
+     "ground": "WWWWWW"
+    },
+    {
+     "walls": [
+      2
+     ],
+     "pattern": "WW",
+     "ground": "BB"
+    }
+   ],
+   "seen": "2 walls, photos 3987982164619749,2307888292677570",
+   "guessed": "yard walls, axes"
+  },
+  "235147701": {
+   "levels": 2,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      10
+     ],
+     "pattern": "WWWW",
+     "ground": "BDBB"
+    }
+   ],
+   "seen": "1 walls, photos 474584887151495",
+   "guessed": "yard walls"
+  },
+  "235147703": {
+   "levels": 1,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "235147705": {
+   "name": "Theaterplatz 1a",
+   "levels": 1,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      4
+     ],
+     "pattern": "PP",
+     "ground": "SS"
+    },
+    {
+     "walls": [
+      5
+     ],
+     "pattern": "PPPP",
+     "ground": "SSSE"
+    }
+   ],
+   "seen": "2 walls, photos 461174281635542",
+   "guessed": "yard walls, axes"
+  },
+  "235147707": {
+   "name": "Theaterplatz 1a",
+   "levels": 2,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "0 walls, photos 474584887151495,c72059738",
+   "guessed": "yard walls"
+  },
+  "235147709": {
+   "name": "Schützengasse 2",
+   "levels": 4,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "235147711": {
+   "name": "Hummelstraße 6",
+   "levels": 4,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 2,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 3,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "cornice": {
+    "depth": 0.45,
+    "height": 0.4
+   },
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      7
+     ],
+     "pattern": "WWWWWW",
+     "ground": "WWWWWW"
+    },
+    {
+     "walls": [
+      11
+     ],
+     "pattern": "WWWW",
+     "ground": "WDDW"
+    }
+   ],
+   "seen": "2 walls, photos 267887072682569,1463299761136624,487579149023260,c76177489,c76177491",
+   "guessed": "yard walls"
+  },
+  "235261849": {
+   "levels": 2,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "235261851": {
+   "levels": 1,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "W",
+     "ground": "B"
+    }
+   ],
+   "seen": "1 walls, photos 467770871179316",
+   "guessed": "yard walls, axes"
+  },
+  "235261852": {
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "0 walls, photos 2307888292677570,3025419864450498",
+   "guessed": "yard walls, axes"
+  },
+  "235261853": {
+   "name": "Schützengasse 1",
+   "levels": 1,
+   "levelsNote": "map: OSM building:levels",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "235315614": {
+   "levels": 1,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "0 walls, photos 967886263956795",
+   "guessed": "yard walls, axes"
+  },
+  "235315621": {
+   "name": "Innenstadtsporthalle Staatliche Gemeinschaftsschule (Jenaplan)",
+   "levels": 1,
+   "levelsNote": "map: OSM building:levels",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "0 walls, photos 225893245584381",
+   "guessed": "yard walls, axes"
+  },
+  "235315652": {
+   "name": "Staatliche Gemeinschaftsschule Weimar",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      2
+     ],
+     "pattern": "PPPP",
+     "ground": "WBBW"
+    }
+   ],
+   "seen": "1 walls, photos 826733861261274,848012122728224",
+   "guessed": "yard walls"
+  },
+  "235446997": {
+   "levels": 1,
+   "levelsNote": "map: OSM building:levels",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "235446998": {
+   "levels": 1,
+   "levelsNote": "map: OSM building:levels",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "235453459": {
+   "levels": 3,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "235453460": {
+   "levels": 2,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "235453461": {
+   "levels": 1,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "235453462": {
+   "levels": 2,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "235453463": {
+   "levels": 2,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "235453464": {
+   "levels": 1,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "235453465": {
+   "levels": 2,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "235453467": {
+   "levels": 2,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "235453469": {
+   "name": "Windischenstraße 19;21;23",
+   "levels": 3,
+   "levelsNote": "map: OSM building:levels",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "235472323": {
+   "levels": 1,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "235472325": {
+   "levels": 2,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "235472327": {
+   "levels": 4,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "235472333": {
+   "levels": 1,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "235472336": {
+   "levels": 2,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "235472338": {
+   "levels": 1,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "235472341": {
+   "levels": 2,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "235472344": {
+   "levels": 1,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "235472346": {
+   "levels": 1,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "235472348": {
+   "levels": 3,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "235472350": {
+   "name": "Windischenstraße 14",
+   "levels": 4,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "PP",
+     "ground": "SS"
+    }
+   ],
+   "seen": "1 walls, photos 1204049293382048",
+   "guessed": "yard walls"
+  },
+  "235472353": {
+   "name": "Windischenstraße 20",
+   "levels": 3,
+   "levelsNote": "map: OSM building:levels",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "235315632": {
+   "name": "Sophienstiftsplatz 1",
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 2,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "cornice": {
+    "depth": 0.45,
+    "height": 0.4
+   },
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "0 walls, photos 943678217725014,998551125724065,1235121775069288,215713656776260",
+   "guessed": "yard walls"
+  },
+  "228605130": {
+   "name": "Sophienstiftsplatz 1",
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 2,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "cornice": {
+    "depth": 0.45,
+    "height": 0.4
+   },
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      8
+     ],
+     "pattern": "PPPPP",
+     "ground": "WWWWW"
+    }
+   ],
+   "seen": "1 walls, photos 943678217725014,998551125724065,1235121775069288,215713656776260",
+   "guessed": "yard walls"
+  },
+  "228605128": {
+   "name": "Sophienstiftsplatz 1",
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 2,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "cornice": {
+    "depth": 0.45,
+    "height": 0.4
+   },
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      10
+     ],
+     "pattern": "PPP",
+     "ground": "WWW"
+    }
+   ],
+   "seen": "1 walls, photos 943678217725014,998551125724065,1235121775069288,215713656776260",
+   "guessed": "yard walls"
+  },
+  "236237143": {
+   "name": "Sophienstiftsplatz 1",
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 2,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "cornice": {
+    "depth": 0.45,
+    "height": 0.4
+   },
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "0 walls, photos 943678217725014,998551125724065,1235121775069288,215713656776260",
+   "guessed": "yard walls"
+  },
+  "236237142": {
+   "name": "Sophienstiftsplatz 1",
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 2,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "cornice": {
+    "depth": 0.45,
+    "height": 0.4
+   },
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "0 walls, photos 943678217725014,998551125724065,1235121775069288,215713656776260",
+   "guessed": "yard walls"
+  },
+  "235315651": {
+   "name": "Sophienstiftsplatz 1",
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 2,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "cornice": {
+    "depth": 0.45,
+    "height": 0.4
+   },
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "0 walls, photos 943678217725014,998551125724065,1235121775069288,215713656776260",
+   "guessed": "yard walls"
+  },
+  "235710674": {
+   "name": "Sophienstiftsplatz 1",
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 2,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "cornice": {
+    "depth": 0.45,
+    "height": 0.4
+   },
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "0 walls, photos 943678217725014,998551125724065,1235121775069288,215713656776260",
+   "guessed": "yard walls"
+  },
+  "236237141": {
+   "name": "Sophienstiftsplatz 1",
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 2,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "cornice": {
+    "depth": 0.45,
+    "height": 0.4
+   },
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "0 walls, photos 943678217725014,998551125724065,1235121775069288,215713656776260",
+   "guessed": "yard walls"
+  },
+  "236253932": {
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      3
+     ],
+     "pattern": "WWWW",
+     "ground": "SESS"
+    }
+   ],
+   "seen": "1 walls, photos 1980326392105829",
+   "guessed": "yard walls, axes"
+  },
+  "236253933": {
+   "levels": 1,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "236253934": {
+   "name": "Geleitstraße 12a",
+   "levels": 1,
+   "levelsNote": "photo",
+   "belts": [],
+   "cornice": {
+    "depth": 0.45,
+    "height": 0.4
+   },
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "WWWWWWW",
+     "ground": "WWWWWWW"
+    },
+    {
+     "walls": [
+      1
+     ],
+     "pattern": "WWW",
+     "ground": "DSB"
+    }
+   ],
+   "seen": "2 walls, photos 524156927442018,687152707380570,2066591567183698",
+   "guessed": "yard walls"
+  },
+  "242960408": {
+   "levels": 3,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "242960409": {
+   "levels": 2,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "242960411": {
+   "name": "Heinrich-Heine-Straße 14",
+   "levels": 1,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      7
+     ],
+     "pattern": "PP",
+     "ground": "WD"
+    }
+   ],
+   "seen": "1 walls, photos 2571054059867689",
+   "guessed": "yard walls, axes"
+  },
+  "242960413": {
+   "name": "Heinrich-Heine-Straße 12",
+   "levels": 3,
+   "levelsNote": "map: OSM building:levels",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "242960414": {
+   "levels": 1,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      1
+     ],
+     "pattern": "WW",
+     "ground": "GB"
+    }
+   ],
+   "seen": "1 walls, photos 489941378936239,233878758490387",
+   "guessed": "yard walls, axes"
+  },
+  "242960417": {
+   "levels": 1,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "242960418": {
+   "levels": 1,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "242960419": {
+   "levels": 1,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "242960420": {
+   "levels": 1,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "242960422": {
+   "name": "Heinrich-Heine-Straße 16",
+   "levels": 2,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      7
+     ],
+     "pattern": "WWWWW",
+     "ground": "WWDWW"
+    }
+   ],
+   "seen": "1 walls, photos 937589340336571,757382004957036",
+   "guessed": "yard walls"
+  },
+  "242960424": {
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 2,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "cornice": {
+    "depth": 0.45,
+    "height": 0.4
+   },
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      7
+     ],
+     "pattern": "WWWWWWW",
+     "ground": "WWDWWWS"
+    }
+   ],
+   "seen": "1 walls, photos 1422739312058145,3570208473275406",
+   "guessed": "yard walls"
+  },
+  "242960425": {
+   "name": "Heinrich-Heine-Straße 16",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 2,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      6
+     ],
+     "pattern": "WWWWWW",
+     "ground": "SDSSSE"
+    }
+   ],
+   "seen": "1 walls, photos 3955778338019991,1391075622134027",
+   "guessed": "yard walls"
+  },
+  "242960426": {
+   "name": "Heinrich-Heine-Straße 20",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      5
+     ],
+     "pattern": "WWWWWWW",
+     "ground": "SDSWGSS"
+    }
+   ],
+   "seen": "1 walls, photos 997429872602207,313961180272015",
+   "guessed": "yard walls"
+  },
+  "245769250": {
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "W",
+     "ground": "W"
+    },
+    {
+     "walls": [
+      2
+     ],
+     "pattern": "W",
+     "ground": "W"
+    }
+   ],
+   "seen": "2 walls, photos 4054325498173634,136982778484593,153182940098766",
+   "guessed": "yard walls, axes"
+  },
+  "246773186": {
+   "name": "Hoffmann-von-Fallersleben-Straße",
+   "levels": 1,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "0 walls, photos 301138154842266",
+   "guessed": "yard walls"
+  },
+  "255665318": {
+   "levels": 2,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "255665337": {
+   "name": "Coudraystraße 1",
+   "levels": 1,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "WWWW",
+     "ground": "BGBD"
+    }
+   ],
+   "seen": "1 walls, photos 937589340336571,484598486297704",
+   "guessed": "yard walls"
+  },
+  "255665339": {
+   "name": "Coudraystraße 3",
+   "levels": 1,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "WWWW",
+     "ground": "GBDB"
+    }
+   ],
+   "seen": "1 walls, photos 239856537897862,757382004957036",
+   "guessed": "yard walls"
+  },
+  "262265938": {
+   "levels": 1,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "0 walls, photos 695257689758863",
+   "guessed": "yard walls"
+  },
+  "262265939": {
+   "levels": 4,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "280718664": {
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      2
+     ],
+     "pattern": "WW",
+     "ground": "DW"
+    }
+   ],
+   "seen": "1 walls, photos c72059173,959740358175768,841398200107964",
+   "guessed": "yard walls, axes"
+  },
+  "307487294": {
+   "name": "Schillerstraße 11a",
+   "levels": 3,
+   "levelsNote": "map: OSM building:levels",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "307494509": {
+   "name": "Brauhausgasse 12",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "0 walls, photos 124224500282567",
+   "guessed": "yard walls, axes"
+  },
+  "307533096": {
+   "levels": 4,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "307533098": {
+   "levels": 2,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "307533100": {
+   "levels": 2,
+   "levelsNote": "map: OSM building:levels",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "307533101": {
+   "levels": 1,
+   "levelsNote": "map: OSM building:levels",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "316799999": {
+   "levels": 1,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "0 walls, photos 1362805181499501",
+   "guessed": "yard walls, axes"
+  },
+  "316800000": {
+   "name": "Rosmariengasse",
+   "levels": 3,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "316800001": {
+   "name": "Eisfeld 1",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      1
+     ],
+     "pattern": "PP",
+     "ground": "SS"
+    },
+    {
+     "walls": [
+      2
+     ],
+     "pattern": "PPPP",
+     "ground": "ESDS"
+    }
+   ],
+   "seen": "2 walls, photos 636971867699413,1903660496464775,476422550305469",
+   "guessed": "yard walls"
+  },
+  "316800002": {
+   "name": "Karlstraße 2",
+   "levels": 4,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      7
+     ],
+     "pattern": "WWW",
+     "ground": "SDS"
+    }
+   ],
+   "seen": "1 walls, photos 476422550305469,307568067659613,636971867699413",
+   "guessed": "yard walls"
+  },
+  "170928610": {
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      2
+     ],
+     "pattern": "PPPPP",
+     "ground": "WWWWW"
+    }
+   ],
+   "seen": "1 walls, photos 902499663813794,584063399145686,1183137378806258",
+   "guessed": "yard walls"
+  },
+  "463233928": {
+   "levels": 4,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      3
+     ],
+     "pattern": "PPPPP",
+     "ground": "WWSSS"
+    }
+   ],
+   "seen": "1 walls, photos 902499663813794,584063399145686,1183137378806258",
+   "guessed": "yard walls"
+  },
+  "667907145": {
+   "name": "Rittergasse 5",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "WWWWWW",
+     "ground": "WWDWWW"
+    }
+   ],
+   "seen": "1 walls, photos 133793632130921",
+   "guessed": "yard walls"
+  },
+  "667907146": {
+   "name": "Rittergasse 7",
+   "levels": 3,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "WWWWWWW",
+     "ground": "WWWDWWW"
+    }
+   ],
+   "seen": "1 walls, photos 928930824594741,520093142687112",
+   "guessed": "yard walls"
+  },
+  "675610408": {
+   "name": "Heinrich-Heine-Straße 4",
+   "levels": 1,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      3
+     ],
+     "pattern": "PP",
+     "ground": "SS"
+    }
+   ],
+   "seen": "1 walls, photos 159999246073897,24092139790392897",
+   "guessed": "yard walls"
+  },
+  "754217451": {
+   "name": "Coudraystraße 9a",
+   "levels": 2,
+   "levelsNote": "map: OSM building:levels",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "995563317": {
+   "levels": 1,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "1029642056": {
+   "levels": 2,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "1029642057": {
+   "levels": 3,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "1029642058": {
+   "name": "Heinrich-Heine-Straße 10",
+   "levels": 1,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "1038337469": {
+   "levels": 4,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 2,
+     "height": 0.2,
+     "depth": 0.08
+    },
+    {
+     "level": 3,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "cornice": {
+    "depth": 0.45,
+    "height": 0.4
+   },
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      2
+     ],
+     "pattern": "WWWWWWWWW",
+     "ground": "SSSSESSSS"
+    }
+   ],
+   "seen": "1 walls, photos c82602878,c82602888,140830954735831",
+   "guessed": "yard walls, axes"
+  },
+  "1419101768": {
+   "levels": 4,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "1499608252": {
+   "levels": 2,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "1499608253": {
+   "levels": 2,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "1499608254": {
+   "levels": 2,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "0 walls, photos none",
+   "guessed": "yard walls, axes"
+  },
+  "1499608255": {
+   "levels": 3,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "1499608256": {
+   "levels": 3,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "1499608257": {
+   "name": "Scherfgasse 1",
+   "levels": 2,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "WWW",
+     "ground": "BDW"
+    },
+    {
+     "walls": [
+      1
+     ],
+     "pattern": "WWWWWWW",
+     "ground": "DWWWWWW"
+    }
+   ],
+   "seen": "2 walls, photos 2239950116421222,1883279335755647,800597623771714,200127381744155",
+   "guessed": "yard walls"
+  },
+  "1499608258": {
+   "levels": 2,
+   "levelsNote": "photo",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      1
+     ],
+     "pattern": "PPPPPPPP",
+     "ground": "DWWWWWWW"
+    }
+   ],
+   "seen": "1 walls, photos 2239950116421222,698502672542397",
+   "guessed": "yard walls"
+  },
+  "1499608259": {
+   "levels": 2,
+   "levelsNote": "photo",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.2,
+     "depth": 0.08
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    },
+    {
+     "walls": [
+      1
+     ],
+     "pattern": "WWWWW",
+     "ground": "WWWWW"
+    }
+   ],
+   "seen": "1 walls, photos 1133914333776595",
+   "guessed": "yard walls"
+  },
+  "1499608260": {
+   "levels": 3,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  },
+  "1499608261": {
+   "levels": 3,
+   "levelsNote": "eaves height / 3.1 m",
+   "belts": [],
+   "sides": [
+    {
+     "walls": [
+      "yard"
+     ],
+     "pattern": "W",
+     "isGuess": true
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "yard walls, everything but levels and roof"
+  }
+ }
+}

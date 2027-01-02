@@ -1,0 +1,114 @@
+{
+  "about": "Geometry sources of experiment v2. used: what the prepared files take from the source. Maps give the massing only; photos decide surfaces, materials, details and functions.",
+  "accessed": "2026-12-27",
+  "sources": [
+    {
+      "id": "openstreetmap",
+      "name": "OpenStreetMap",
+      "release": "extract with data up to 2026-12-27T13:18:18Z",
+      "licence": "ODbL 1.0",
+      "licenceUrl": "https://www.openstreetmap.org/copyright",
+      "url": "https://www.openstreetmap.org",
+      "attribution": "© OpenStreetMap contributors",
+      "conditions": "Name the ODbL; share a published derived database under ODbL.",
+      "usable": true,
+      "used": "footprints, building parts, floor counts, road and path layout, masks for the trees",
+      "files": [
+        "data/raw/osm-pad.json"
+      ]
+    },
+    {
+      "id": "overture",
+      "name": "Overture Maps, buildings and building parts",
+      "release": "2026-12-16.0",
+      "licence": "ODbL 1.0 (stated on all 165 records)",
+      "licenceUrl": "https://docs.overturemaps.org/attribution/",
+      "url": "https://overturemaps.org",
+      "attribution": "© OpenStreetMap contributors, Overture Maps Foundation. Global ML Building Footprints by Microsoft. Available under the Open Database License.",
+      "attributionNote": "Our wording, put together from the credits on the licence page, which gives no single required text.",
+      "recordSources": {
+        "openStreetMap": 120,
+        "microsoftMlBuildings": 45
+      },
+      "conditions": "As for OpenStreetMap.",
+      "usable": true,
+      "used": "comparison only; the 45 machine-learning footprints are listed as hints (extraFootprints), not for the bake",
+      "files": [
+        "data/raw/overture-building.json",
+        "data/raw/overture-building_part.json"
+      ]
+    },
+    {
+      "id": "canopy-height-v2",
+      "name": "High Resolution Canopy Height Maps v2 (CHMv2), Meta and World Resources Institute",
+      "release": "2026; satellite image of this area from 2019-06-04",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://registry.opendata.aws/dataforgood-fb-forestsv2/",
+      "url": "https://registry.opendata.aws/dataforgood-fb-forestsv2/",
+      "attribution": "Meta and World Resources Institute (WRI) - 2026. Version 2 High Resolution Canopy Height Maps (CHMv2). Source imagery for CHM © 2016 Vantor. Accessed 27 December 2026. CC BY 4.0, modified.",
+      "usable": true,
+      "openQuestion": "The paper (https://arxiv.org/abs/2603.06382, section 3) says the same data is released under the DINOv3 licence, while the provider's AWS registry page says CC BY 4.0. Both allow this use; the DINOv3 terms would add conditions for passing the data on. Not settled.",
+      "used": "tree positions, heights and crown radii",
+      "files": [
+        "data/raw/canopy-v2.tif",
+        "data/raw/canopy-v2-images.json"
+      ]
+    },
+    {
+      "id": "copernicus-glo-30",
+      "name": "Copernicus DEM GLO-30",
+      "release": "2021 release",
+      "licence": "Copernicus DEM licence: free of charge, worldwide, credit required",
+      "licenceUrl": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+      "url": "https://registry.opendata.aws/copernicus-dem/",
+      "attribution": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved",
+      "usable": true,
+      "openQuestion": "The full licence PDF was not read, only the summary and the required notices.",
+      "used": "terrain",
+      "files": [
+        "data/raw/terrain.tif"
+      ]
+    },
+    {
+      "id": "gedtm30",
+      "name": "Global Ensemble Digital Terrain Model 30 m (GEDTM30), OpenLandMap / OpenGeoHub",
+      "release": "v1.2.0",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://doi.org/10.5281/zenodo.18887460",
+      "attribution": "GEDTM30 v1.2.0, OpenLandMap / OpenGeoHub, CC BY 4.0, https://doi.org/10.5281/zenodo.18887460",
+      "usable": true,
+      "used": "comparison only: checks the ground heights",
+      "files": [
+        "data/raw/gedtm30-v1.2.tif"
+      ]
+    }
+  ],
+  "prepared": [
+    {
+      "file": "data/reference/building-heights.json",
+      "sources": [
+        "openstreetmap",
+        "overture"
+      ],
+      "alsoFrom": "floor counts from data/reference/facades.json",
+      "licence": "ODbL 1.0 as a derived database"
+    },
+    {
+      "file": "data/reference/tree-candidates.json",
+      "sources": [
+        "canopy-height-v2",
+        "openstreetmap"
+      ],
+      "licence": "treated as an ODbL 1.0 derived database, with the CC BY 4.0 credit"
+    },
+    {
+      "file": "data/reference/terrain.json",
+      "sources": [
+        "copernicus-glo-30",
+        "canopy-height-v2"
+      ],
+      "licence": "as the sources; optional, not recommended for the bake"
+    }
+  ]
+}

@@ -1,0 +1,853 @@
+{
+  "about": "Photos behind the solved cameras of shops and adverts, written by scripts/fetch-sign-photos.mjs. For looking only, never as textures.",
+  "photos": [
+    {
+      "source": "mapillary",
+      "id": "785246215473050",
+      "lon": 37.5024374754,
+      "lat": 55.816607224782,
+      "heading": 248.36460362096,
+      "width": 3840,
+      "height": 2160,
+      "date": "2021-05-19",
+      "author": "phoneuploader",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://www.mapillary.com/app/?pKey=785246215473050",
+      "camera": {
+        "type": "perspective",
+        "parameters": [
+          0.88202397654273,
+          0,
+          0
+        ],
+        "rotation": [
+          1.0066620092461,
+          1.4819376949923,
+          -1.4815944341384
+        ]
+      }
+    },
+    {
+      "source": "mapillary",
+      "id": "254169676487018",
+      "lon": 37.499021834733,
+      "lat": 55.820480504893,
+      "heading": 65.185416114856,
+      "width": 3840,
+      "height": 2160,
+      "date": "2020-11-30",
+      "author": "phoneuploader",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://www.mapillary.com/app/?pKey=254169676487018",
+      "camera": {
+        "type": "perspective",
+        "parameters": [
+          0.7187941410454,
+          0.0066115983909553,
+          0.0024820904493269
+        ],
+        "rotation": [
+          1.3810664660617,
+          -0.8900718204997,
+          0.87840200832026
+        ]
+      }
+    },
+    {
+      "source": "mapillary",
+      "id": "1102282593592840",
+      "lon": 37.499355771972,
+      "lat": 55.816380284842,
+      "heading": 343.09772681381,
+      "width": 3840,
+      "height": 2160,
+      "date": "2021-05-19",
+      "author": "phoneuploader",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://www.mapillary.com/app/?pKey=1102282593592840",
+      "camera": {
+        "type": "perspective",
+        "parameters": [
+          0.79804990334834,
+          -0.0031598517529434,
+          0.0035044579282692
+        ],
+        "rotation": [
+          1.630743008502,
+          0.21519960966659,
+          -0.25052447977825
+        ]
+      }
+    },
+    {
+      "source": "mapillary",
+      "id": "488633075544346",
+      "lon": 37.499318308388,
+      "lat": 55.816438593556,
+      "heading": 337.81344816944,
+      "width": 3840,
+      "height": 2160,
+      "date": "2021-06-07",
+      "author": "phoneuploader",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://www.mapillary.com/app/?pKey=488633075544346",
+      "camera": {
+        "type": "perspective",
+        "parameters": [
+          0.78484196045417,
+          0.0016393252322638,
+          0.00063382956633597
+        ],
+        "rotation": [
+          1.5865899264378,
+          0.38843565202643,
+          -0.22597664008366
+        ]
+      }
+    },
+    {
+      "source": "mapillary",
+      "id": "129816875895994",
+      "lon": 37.49852742,
+      "lat": 55.81727032,
+      "heading": 155.60778808594,
+      "width": 3840,
+      "height": 2160,
+      "date": "2021-06-21",
+      "author": "phoneuploader",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://www.mapillary.com/app/?pKey=129816875895994",
+      "camera": {
+        "parameters": [
+          0.8,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "source": "mapillary",
+      "id": "392243625536627",
+      "lon": 37.49786615,
+      "lat": 55.81869632,
+      "heading": 156.04925537109,
+      "width": 3840,
+      "height": 2160,
+      "date": "2021-06-21",
+      "author": "phoneuploader",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://www.mapillary.com/app/?pKey=392243625536627",
+      "camera": {
+        "parameters": [
+          0.8,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "source": "mapillary",
+      "id": "393952998666521",
+      "lon": 37.497334413817,
+      "lat": 55.819331270508,
+      "heading": 161.82792568977,
+      "width": 3000,
+      "height": 3000,
+      "date": "2021-06-21",
+      "author": "phoneuploader",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://www.mapillary.com/app/?pKey=393952998666521",
+      "camera": {
+        "type": "perspective",
+        "parameters": [
+          1.049235228402,
+          0.0013581576218304,
+          0.00024139053387267
+        ],
+        "rotation": [
+          0.30254327385332,
+          -2.0010754493705,
+          2.0785194165606
+        ]
+      }
+    },
+    {
+      "source": "mapillary",
+      "id": "1457837371244452",
+      "lon": 37.497869373214,
+      "lat": 55.818662725047,
+      "heading": 162.15798109046,
+      "width": 3000,
+      "height": 3000,
+      "date": "2021-06-21",
+      "author": "phoneuploader",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://www.mapillary.com/app/?pKey=1457837371244452",
+      "camera": {
+        "type": "perspective",
+        "parameters": [
+          1.049235228402,
+          0.0013581576218304,
+          0.00024139053387267
+        ],
+        "rotation": [
+          0.30544573431346,
+          -2.0052752085928,
+          2.0876341458886
+        ]
+      }
+    },
+    {
+      "source": "mapillary",
+      "id": "2002525327070674",
+      "lon": 37.497354019657,
+      "lat": 55.820039166859,
+      "heading": 338.50945935231,
+      "width": 4032,
+      "height": 3024,
+      "date": "2026-07-19",
+      "author": "kirikset",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://www.mapillary.com/app/?pKey=2002525327070674",
+      "camera": {
+        "type": "perspective",
+        "parameters": [
+          0.79875269262611,
+          0.0033727098556586,
+          -0.00074578353690221
+        ],
+        "rotation": [
+          1.5242755305728,
+          0.31562214399452,
+          -0.27019889548922
+        ]
+      }
+    },
+    {
+      "source": "mapillary",
+      "id": "267575158492654-65",
+      "lon": 37.499598257392,
+      "lat": 55.817112965888,
+      "heading": 65,
+      "width": 2048,
+      "height": 2048,
+      "date": "2020-09-27",
+      "author": "vovenarg",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://www.mapillary.com/app/?pKey=267575158492654",
+      "camera": {
+        "type": "perspective",
+        "parameters": [
+          0.5000000000000001,
+          0,
+          0
+        ],
+        "rotation": null
+      }
+    },
+    {
+      "source": "mapillary",
+      "id": "2961039667500395-65",
+      "lon": 37.499818268019,
+      "lat": 55.816852529561,
+      "heading": 65,
+      "width": 2048,
+      "height": 2048,
+      "date": "2020-09-27",
+      "author": "vovenarg",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://www.mapillary.com/app/?pKey=2961039667500395",
+      "camera": {
+        "type": "perspective",
+        "parameters": [
+          0.5000000000000001,
+          0,
+          0
+        ],
+        "rotation": null
+      }
+    },
+    {
+      "source": "mapillary",
+      "id": "5657607124314440-65",
+      "lon": 37.499652025263,
+      "lat": 55.817452380003,
+      "heading": 65,
+      "width": 2048,
+      "height": 2048,
+      "date": "2020-09-27",
+      "author": "vovenarg",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://www.mapillary.com/app/?pKey=5657607124314440",
+      "camera": {
+        "type": "perspective",
+        "parameters": [
+          0.5000000000000001,
+          0,
+          0
+        ],
+        "rotation": null
+      }
+    },
+    {
+      "source": "mapillary",
+      "id": "1807465222789304-65",
+      "lon": 37.500022161051,
+      "lat": 55.816589143039,
+      "heading": 65,
+      "width": 2048,
+      "height": 2048,
+      "date": "2020-09-27",
+      "author": "vovenarg",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://www.mapillary.com/app/?pKey=1807465222789304",
+      "camera": {
+        "type": "perspective",
+        "parameters": [
+          0.5000000000000001,
+          0,
+          0
+        ],
+        "rotation": null
+      }
+    },
+    {
+      "source": "mapillary",
+      "id": "390457869077091",
+      "lon": 37.499573359855,
+      "lat": 55.81772811348,
+      "heading": 155.9662231702,
+      "width": 6912,
+      "height": 3456,
+      "date": "2020-09-27",
+      "author": "vovenarg",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://www.mapillary.com/app/?pKey=390457869077091",
+      "camera": {
+        "type": "equirectangular",
+        "parameters": [
+          0.85,
+          0,
+          0
+        ],
+        "rotation": [
+          0.37084153441001,
+          -2.2743364321601,
+          1.6538923072457
+        ]
+      }
+    },
+    {
+      "source": "mapillary",
+      "id": "194632699227084",
+      "lon": 37.499777554932,
+      "lat": 55.817478108823,
+      "heading": 264.33213426599,
+      "width": 6912,
+      "height": 3456,
+      "date": "2020-09-27",
+      "author": "vovenarg",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://www.mapillary.com/app/?pKey=194632699227084",
+      "camera": {
+        "type": "equirectangular",
+        "parameters": [
+          0.85,
+          0,
+          0
+        ],
+        "rotation": [
+          1.3858776945036,
+          1.3965853715262,
+          -1.2257620914459
+        ]
+      }
+    },
+    {
+      "source": "mapillary",
+      "id": "344568747059688",
+      "lon": 37.499789034687,
+      "lat": 55.817484298294,
+      "heading": 146.16262075539,
+      "width": 6912,
+      "height": 3456,
+      "date": "2020-09-27",
+      "author": "vovenarg",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://www.mapillary.com/app/?pKey=344568747059688",
+      "camera": {
+        "type": "equirectangular",
+        "parameters": [
+          0.85,
+          0,
+          0
+        ],
+        "rotation": [
+          0.61018620820877,
+          -2.2048651835713,
+          1.5637943657274
+        ]
+      }
+    },
+    {
+      "source": "mapillary",
+      "id": "1023994788431949",
+      "lon": 37.49852054767,
+      "lat": 55.820412384904,
+      "heading": 149.03440625251,
+      "width": 6912,
+      "height": 3456,
+      "date": "2020-09-27",
+      "author": "vovenarg",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://www.mapillary.com/app/?pKey=1023994788431949",
+      "camera": {
+        "type": "equirectangular",
+        "parameters": [
+          0.85,
+          0,
+          0
+        ],
+        "rotation": [
+          0.50155852063319,
+          -2.278153005885,
+          1.5129481728949
+        ]
+      }
+    },
+    {
+      "source": "mapillary",
+      "id": "165551258902635",
+      "lon": 37.49853753527,
+      "lat": 55.820368207673,
+      "heading": 173.20765900186,
+      "width": 6912,
+      "height": 3456,
+      "date": "2020-09-27",
+      "author": "vovenarg",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://www.mapillary.com/app/?pKey=165551258902635",
+      "camera": {
+        "type": "equirectangular",
+        "parameters": [
+          0.85,
+          0,
+          0
+        ],
+        "rotation": [
+          -0.025191247212863,
+          -2.4517685290227,
+          1.7169131305593
+        ]
+      }
+    },
+    {
+      "source": "mapillary",
+      "id": "819723708979261",
+      "lon": 37.499056250772,
+      "lat": 55.818481280999,
+      "heading": 160.05189688931,
+      "width": 6912,
+      "height": 3456,
+      "date": "2020-09-27",
+      "author": "vovenarg",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://www.mapillary.com/app/?pKey=819723708979261",
+      "camera": {
+        "type": "equirectangular",
+        "parameters": [
+          0.85,
+          0,
+          0
+        ],
+        "rotation": [
+          0.3759842462295,
+          -2.1834257123374,
+          1.8864290959939
+        ]
+      }
+    },
+    {
+      "source": "mapillary",
+      "id": "304783617953452",
+      "lon": 37.498806591115,
+      "lat": 55.818839059663,
+      "heading": 146.70552349929,
+      "width": 6912,
+      "height": 3456,
+      "date": "2020-09-27",
+      "author": "vovenarg",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://www.mapillary.com/app/?pKey=304783617953452",
+      "camera": {
+        "type": "equirectangular",
+        "parameters": [
+          0.85,
+          0,
+          0
+        ],
+        "rotation": [
+          0.5451914194168,
+          -1.885067009343,
+          1.8837640621524
+        ]
+      }
+    },
+    {
+      "source": "mapillary",
+      "id": "590087439061284",
+      "lon": 37.500443787941,
+      "lat": 55.816074260615,
+      "heading": 145.39241062549,
+      "width": 6912,
+      "height": 3456,
+      "date": "2020-09-27",
+      "author": "vovenarg",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://www.mapillary.com/app/?pKey=590087439061284",
+      "camera": {
+        "type": "equirectangular",
+        "parameters": [
+          0.85,
+          0,
+          0
+        ],
+        "rotation": [
+          0.55477911613913,
+          -2.207116841906,
+          1.5137911724901
+        ]
+      }
+    },
+    {
+      "source": "mapillary",
+      "id": "497061368281801-65",
+      "lon": 37.500239658281,
+      "lat": 55.816327917167,
+      "heading": 65,
+      "width": 2048,
+      "height": 2048,
+      "date": "2020-09-27",
+      "author": "vovenarg",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://www.mapillary.com/app/?pKey=497061368281801",
+      "camera": {
+        "type": "perspective",
+        "parameters": [
+          0.5000000000000001,
+          0,
+          0
+        ],
+        "rotation": null
+      }
+    },
+    {
+      "source": "mapillary",
+      "id": "718908735469599-65",
+      "lon": 37.499521000729,
+      "lat": 55.817478968668,
+      "heading": 65,
+      "width": 2048,
+      "height": 2048,
+      "date": "2020-09-27",
+      "author": "vovenarg",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://www.mapillary.com/app/?pKey=718908735469599",
+      "camera": {
+        "type": "perspective",
+        "parameters": [
+          0.5000000000000001,
+          0,
+          0
+        ],
+        "rotation": null
+      }
+    },
+    {
+      "source": "mapillary",
+      "id": "980377726083508-65",
+      "lon": 37.4994243395,
+      "lat": 55.817596303996,
+      "heading": 65,
+      "width": 2048,
+      "height": 2048,
+      "date": "2020-09-27",
+      "author": "vovenarg",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://www.mapillary.com/app/?pKey=980377726083508",
+      "camera": {
+        "type": "perspective",
+        "parameters": [
+          0.5000000000000001,
+          0,
+          0
+        ],
+        "rotation": null
+      }
+    },
+    {
+      "source": "mapillary",
+      "id": "455812255488308",
+      "lon": 37.49837539,
+      "lat": 55.82037066,
+      "heading": 63.549713134766,
+      "width": 3840,
+      "height": 2160,
+      "date": "2021-06-21",
+      "hour": 16.82,
+      "author": "phoneuploader",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://www.mapillary.com/app/?pKey=455812255488308",
+      "camera": {
+        "parameters": [
+          0.8,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "source": "mapillary",
+      "id": "397340648285171",
+      "lon": 37.49879359,
+      "lat": 55.82048779,
+      "heading": 63.652099609375,
+      "width": 3840,
+      "height": 2160,
+      "date": "2021-06-21",
+      "hour": 16.82,
+      "author": "phoneuploader",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://www.mapillary.com/app/?pKey=397340648285171",
+      "camera": {
+        "parameters": [
+          0.8,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "source": "mapillary",
+      "id": "497061368281801",
+      "lon": 37.500239658281,
+      "lat": 55.816327917167,
+      "heading": 147.94631544745,
+      "width": 6912,
+      "height": 3456,
+      "date": "2020-09-27",
+      "hour": 18.73,
+      "author": "vovenarg",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://www.mapillary.com/app/?pKey=497061368281801",
+      "camera": {
+        "type": "equirectangular",
+        "parameters": [
+          0.85,
+          0,
+          0
+        ],
+        "rotation": [
+          0.53510002394613,
+          -2.2172269061276,
+          1.5671532630703
+        ]
+      }
+    },
+    {
+      "source": "mapillary",
+      "id": "1807465222789304",
+      "lon": 37.500022161051,
+      "lat": 55.816589143039,
+      "heading": 148.64060732362,
+      "width": 6912,
+      "height": 3456,
+      "date": "2020-09-27",
+      "hour": 18.73,
+      "author": "vovenarg",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://www.mapillary.com/app/?pKey=1807465222789304",
+      "camera": {
+        "type": "equirectangular",
+        "parameters": [
+          0.85,
+          0,
+          0
+        ],
+        "rotation": [
+          0.54236957792438,
+          -2.2433000552796,
+          1.5610795937098
+        ]
+      }
+    },
+    {
+      "source": "mapillary",
+      "id": "2961039667500395",
+      "lon": 37.499818268019,
+      "lat": 55.816852529561,
+      "heading": 149.23999887171,
+      "width": 6912,
+      "height": 3456,
+      "date": "2020-09-27",
+      "hour": 18.74,
+      "author": "vovenarg",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://www.mapillary.com/app/?pKey=2961039667500395",
+      "camera": {
+        "type": "equirectangular",
+        "parameters": [
+          0.85,
+          0,
+          0
+        ],
+        "rotation": [
+          0.48022402177051,
+          -2.275643201823,
+          1.511608593698
+        ]
+      }
+    },
+    {
+      "source": "mapillary",
+      "id": "267575158492654",
+      "lon": 37.499598257392,
+      "lat": 55.817112965888,
+      "heading": 147.16880128694,
+      "width": 6912,
+      "height": 3456,
+      "date": "2020-09-27",
+      "hour": 18.74,
+      "author": "vovenarg",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://www.mapillary.com/app/?pKey=267575158492654",
+      "camera": {
+        "type": "equirectangular",
+        "parameters": [
+          0.85,
+          0,
+          0
+        ],
+        "rotation": [
+          0.53207404627053,
+          -2.2651217803577,
+          1.4885220315877
+        ]
+      }
+    },
+    {
+      "source": "mapillary",
+      "id": "5657607124314440",
+      "lon": 37.499652025263,
+      "lat": 55.817452380003,
+      "heading": 218.66890905706,
+      "width": 6912,
+      "height": 3456,
+      "date": "2020-09-27",
+      "hour": 18.75,
+      "author": "vovenarg",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://www.mapillary.com/app/?pKey=5657607124314440",
+      "camera": {
+        "type": "equirectangular",
+        "parameters": [
+          0.85,
+          0,
+          0
+        ],
+        "rotation": [
+          0.8837906101126,
+          2.1670656018819,
+          -1.5652570054747
+        ]
+      }
+    },
+    {
+      "source": "mapillary",
+      "id": "718908735469599",
+      "lon": 37.499521000729,
+      "lat": 55.817478968668,
+      "heading": 327.70941959995,
+      "width": 6912,
+      "height": 3456,
+      "date": "2020-09-27",
+      "hour": 18.75,
+      "author": "vovenarg",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://www.mapillary.com/app/?pKey=718908735469599",
+      "camera": {
+        "type": "equirectangular",
+        "parameters": [
+          0.85,
+          0,
+          0
+        ],
+        "rotation": [
+          1.8420799200525,
+          0.51955634062058,
+          -0.39180061938727
+        ]
+      }
+    },
+    {
+      "source": "mapillary",
+      "id": "980377726083508",
+      "lon": 37.4994243395,
+      "lat": 55.817596303996,
+      "heading": 325.99363331801,
+      "width": 6912,
+      "height": 3456,
+      "date": "2020-09-27",
+      "hour": 18.74,
+      "author": "vovenarg",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page": "https://www.mapillary.com/app/?pKey=980377726083508",
+      "camera": {
+        "type": "equirectangular",
+        "parameters": [
+          0.85,
+          0,
+          0
+        ],
+        "rotation": [
+          1.9063362106313,
+          0.34455483096276,
+          -0.55974103223133
+        ]
+      }
+    }
+  ]
+}

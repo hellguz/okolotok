@@ -1,0 +1,197 @@
+{
+ "about": "Houses whose fronts are not plaster; every other house is limePlaster. skin names of kit-materials; glass is not a skin yet.",
+ "buildings": [
+  {
+   "ids": [
+    194232148
+   ],
+   "finish": {
+    "skin": "redBrick"
+   },
+   "shows": "Red brick with grey stone bands and frames, corner turret with a small slate roof",
+   "photos": [
+    "580534249545056",
+    "336030744528909"
+   ]
+  },
+  {
+   "ids": [
+    194233472
+   ],
+   "finish": {
+    "skin": "redBrick"
+   },
+   "shows": "Red house with light stone frames and a stepped gable behind trees",
+   "photos": [
+    "6751274024934262",
+    "219790644077343"
+   ]
+  },
+  {
+   "ids": [
+    255665337
+   ],
+   "finish": {
+    "skin": "redBrick"
+   },
+   "shows": "Barn of worn brick and rubble stone with dark timber gates",
+   "photos": [
+    "937589340336571",
+    "484598486297704"
+   ]
+  },
+  {
+   "ids": [
+    55995387
+   ],
+   "finish": {
+    "skin": "glass"
+   },
+   "shows": "Glass front with a fine white grid, bright red entrance box, row of ginkgo trees in front",
+   "photos": [
+    "940596536482358",
+    "1039785969887363"
+   ]
+  },
+  {
+   "ids": [
+    198749035
+   ],
+   "finish": {
+    "skin": "glass"
+   },
+   "shows": "Schillerkaufhaus: curved front of pale green glass panels, one row of narrow upright slots of different width with orange-brown side pieces, glazed ground floor, upper car park",
+   "photos": [
+    "580534249545056",
+    "336030744528909",
+    "328590895295719",
+    "commons-145514429"
+   ]
+  },
+  {
+   "ids": [
+    41897796
+   ],
+   "finish": {
+    "skin": "sandstone"
+   },
+   "shows": "Goethekaufhaus: light stone slabs, square windows with turquoise blinds, top storey set back with a ribbon of windows, rounded corner over a recessed entrance with a smooth cream panel and script name, turquoise awnings and a thin metal canopy over the shops; wall to the north-west white plaster with narrow turquoise blinds",
+   "photos": [
+    "295329565484266",
+    "843503509884047",
+    "commons-82538492"
+   ]
+  },
+  {
+   "ids": [
+    91253281
+   ],
+   "finish": {
+    "skin": "sandstone"
+   },
+   "shows": "Old barn of rough yellow-grey rubble stone, grey plank door, red tiles",
+   "photos": [
+    "776091143096104",
+    "757382004957036",
+    "1039785969887363"
+   ]
+  },
+  {
+   "ids": [
+    194599385
+   ],
+   "finish": {
+    "skin": "sandstone"
+   },
+   "shows": "Travertine slabs, three axes with rich cream window frames (segment and triangle heads with consoles), triple window with columns in the middle, small mezzanine windows, very wide dark eaves on brackets; the garden side is partly cream plaster with a bay",
+   "photos": [
+    "4306094049403085",
+    "2837998576418534",
+    "950443955782508",
+    "commons-76195604"
+   ]
+  },
+  {
+   "ids": [
+    231798192
+   ],
+   "finish": {
+    "skin": "sandstone"
+   },
+   "shows": "Open colonnade of square red-brown pillars with a flat grey roof with grass; arched gate to the cinema",
+   "photos": [
+    "1408241200525049",
+    "734394108937481"
+   ]
+  },
+  {
+   "ids": [
+    236237136
+   ],
+   "finish": {
+    "skin": "sandstone"
+   },
+   "shows": "Large school in salmon-red banded stonework, round-arched windows, small arches under the eaves, light stone plinth, lower gym part; metal fence and playground in front",
+   "photos": [
+    "943678217725014",
+    "998551125724065",
+    "1235121775069288",
+    "215713656776260"
+   ]
+  },
+  {
+   "ids": [
+    255665339
+   ],
+   "finish": {
+    "skin": "sandstone"
+   },
+   "shows": "Rubble stone barn with a dark timber gate",
+   "photos": [
+    "239856537897862",
+    "757382004957036"
+   ]
+  },
+  {
+   "ids": [
+    1038337469
+   ],
+   "finish": {
+    "skin": "sandstone"
+   },
+   "shows": "Schillerstraße 13-15: old neo-baroque front kept (columns, balustrades, garlands) with a new house behind; photos show it held by steel frames in 2019, so colours after the repair are a guess",
+   "photos": [
+    "commons-82602878",
+    "commons-82602888",
+    "140830954735831"
+   ]
+  },
+  {
+   "ids": [
+    223404235
+   ],
+   "finish": {
+    "skin": "timber"
+   },
+   "shows": "Rich timber-framed gable house: black beams with small crosses and diamonds, white fields, golden yellow windows in rows, white plastered ground floor, terrace with parasols and tubs in front",
+   "photos": [
+    "2239950116421222",
+    "698502672542397",
+    "695257689758863"
+   ]
+  },
+  {
+   "ids": [
+    235147701
+   ],
+   "finish": {
+    "skin": "timber"
+   },
+   "shows": "Low annexe with dark timber framing filled with pinkish-brown render on the upper storey, green render below, brick chimney behind",
+   "photos": [
+    "474584887151495"
+   ]
+  }
+ ],
+ "paintedYards": []
+}

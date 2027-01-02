@@ -1,0 +1,2 @@
+/** What the snow needs to know of a trunk or post: where it leaves the ground, its radius there and higher up, how fast its foot narrows in metres, and metres that it leans per metre of height */
+export interface Trunk { x: number; z: number; foot: number; radius: number; narrows: number; leanX: number; leanZ: number; /** Ridges of its roots: the radius that places them, how far the tree is turned, and how much it is stretched */ roots?: { radius: number; turn: number; tall: number } }

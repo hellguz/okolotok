@@ -1,0 +1,5024 @@
+{
+ "about": "Metres above the lowest ground at the walls. levels is the value to use; height only multiplies it by an assumed storey height, so bake-area.py should keep its own. Every candidate keeps its source, and photos win over the map. mapFallback is only for buildings that no photo shows.",
+ "attribution": [
+  "© OpenStreetMap contributors, ODbL",
+  "Overture Maps Foundation, ODbL",
+  "Microsoft Global ML Building Footprints, ODbL",
+  "floor counts seen in photos: Mapillary contributors, CC BY-SA 4.0"
+ ],
+ "buildings": {
+  "4479727548": {
+   "type": "node",
+   "address": "",
+   "use": "kiosk",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 0.0,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 1.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": null,
+   "mapFallback": null
+  },
+  "4479727549": {
+   "type": "node",
+   "address": "",
+   "use": "kiosk",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 0.0,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 1.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": null,
+   "mapFallback": null
+  },
+  "4846565492": {
+   "type": "node",
+   "address": "",
+   "use": "kiosk",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 0.0,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "low"
+   },
+   "levels": {
+    "value": 1,
+    "source": "guess from the building type",
+    "confidence": "low"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": null,
+   "mapFallback": null
+  },
+  "4957431923": {
+   "type": "node",
+   "address": "",
+   "use": "kiosk",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 0.0,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 1.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": null,
+   "mapFallback": null
+  },
+  "5846279429": {
+   "type": "node",
+   "address": "",
+   "use": "kiosk",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 0.0,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 1.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": null,
+   "mapFallback": null
+  },
+  "5899946161": {
+   "type": "node",
+   "address": "",
+   "use": "yes",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 0.0,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 1.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": null,
+   "mapFallback": null
+  },
+  "5899946162": {
+   "type": "node",
+   "address": "",
+   "use": "yes",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 0.0,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 1.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": null,
+   "mapFallback": null
+  },
+  "7724658801": {
+   "type": "node",
+   "address": "",
+   "use": "yes",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 0.0,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 1.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": null,
+   "mapFallback": null
+  },
+  "28161731": {
+   "type": "way",
+   "address": "улица Зои и Александра Космодемьянских 7 к1",
+   "use": "apartments",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 448.6,
+   "height": {
+    "value": 43.0,
+    "source": "14 levels x 3.0 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 14.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "0a2e8ffb-beaa-44fb-b8a1-68ad38924331",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "wallColour": "grey;green"
+   }
+  },
+  "28161732": {
+   "type": "way",
+   "address": "улица Зои и Александра Космодемьянских 7 к2",
+   "use": "apartments",
+   "partOf": null,
+   "insideModel": false,
+   "footprint": 429.3,
+   "height": {
+    "value": 43.0,
+    "source": "14 levels x 3.0 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 14.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "9677fa46-a842-4b3d-99dd-6d9d3d53de6c",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "wallColour": "grey;green"
+   }
+  },
+  "28161735": {
+   "type": "way",
+   "address": "улица Зои и Александра Космодемьянских 10",
+   "use": "apartments",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 2360.9,
+   "height": {
+    "value": 31.0,
+    "source": "10 levels x 3.0 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 10.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "4b4f5dee-9de3-41d9-a1cb-58bf18306c33",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "wallColour": "beige;brown;grey"
+   }
+  },
+  "28161739": {
+   "type": "way",
+   "address": "2-й Новоподмосковный переулок 8",
+   "use": "apartments",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 1583.6,
+   "height": {
+    "value": 28.0,
+    "source": "9 levels x 3.0 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 9.0,
+    "source": "photo: 9 floors, agrees with the map",
+    "confidence": "high"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [
+    {
+     "value": 9.0,
+     "source": "map: OSM building:levels",
+     "confidence": "medium"
+    }
+   ],
+   "overtureId": "de10f76c-11c3-4b6a-b57f-fbe9afc05fce",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "wallColour": "grey;brown",
+    "roofShape": "flat"
+   }
+  },
+  "28171585": {
+   "type": "way",
+   "address": "улица Космонавта Волкова 5 к1",
+   "use": "apartments",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 2037.2,
+   "height": {
+    "value": 43.9,
+    "source": "13 levels x 3.3 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 13,
+    "source": "photos looked at again: map 13 kept for the middle, which no photo shows whole; the west end has 10 rows counted, the east end is drawn alike and is guessed",
+    "confidence": "medium"
+   },
+   "parts": [
+    {
+     "name": "west end",
+     "levels": 10,
+     "note": "7 light rows and 3 brown ones counted (517697502819751, 932496267607679)"
+    },
+    {
+     "name": "east end",
+     "levels": 10,
+     "note": "guessed like the west end"
+    }
+   ],
+   "otherHeights": [],
+   "otherLevels": [
+    {
+     "value": 10,
+     "source": "photo: 10 floors",
+     "confidence": "high"
+    },
+    {
+     "value": 13.0,
+     "source": "map: OSM building:levels",
+     "confidence": "medium"
+    }
+   ],
+   "overtureId": "dde21df4-c290-478e-89b9-7458a032925d",
+   "mapFallback": null
+  },
+  "28171586": {
+   "type": "way",
+   "address": "улица Космонавта Волкова 7",
+   "use": "apartments",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 2877.0,
+   "height": {
+    "value": 30.7,
+    "source": "9 levels x 3.3 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 9.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "14b57054-760f-4421-bb80-a24b6f585623",
+   "mapFallback": null
+  },
+  "28171587": {
+   "type": "way",
+   "address": "улица Космонавта Волкова 3",
+   "use": "apartments",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 2271.3,
+   "height": {
+    "value": 30.7,
+    "source": "9 levels x 3.3 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 9.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "7a4883ab-94b6-4709-8dcd-ad2cd09d3515",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "material": "cement_block",
+    "wallColour": "red;beige",
+    "roofShape": "hipped",
+    "roofColour": "lightgrey",
+    "roofMaterial": "metal",
+    "roofAngle": "30"
+   }
+  },
+  "28171588": {
+   "type": "way",
+   "address": "2-й Новоподмосковный переулок 3А",
+   "use": "apartments",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 1176.2,
+   "height": {
+    "value": 25.0,
+    "source": "8 levels x 3.0 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 8.0,
+    "source": "photo: 8 floors, agrees with the map",
+    "confidence": "high"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [
+    {
+     "value": 8.0,
+     "source": "map: OSM building:levels",
+     "confidence": "medium"
+    }
+   ],
+   "overtureId": "7dd95c5c-27d9-4652-b105-4ae604ed535f",
+   "mapFallback": null
+  },
+  "28609004": {
+   "type": "way",
+   "address": "площадь Ганецкого 1",
+   "use": "public",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 3500.6,
+   "height": {
+    "value": 11.2,
+    "source": "3 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 3.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "b8c6d719-e6b9-4453-a6ec-d8e9242a7570",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "material": "porcelain_stoneware",
+    "wallColour": "beige;grey",
+    "roofShape": "flat",
+    "roofColour": "grey",
+    "roofMaterial": "tar_paper"
+   }
+  },
+  "30790554": {
+   "type": "way",
+   "address": "",
+   "use": "part",
+   "partOf": 1190127791,
+   "insideModel": true,
+   "footprint": 1009.3,
+   "height": {
+    "value": 13.0,
+    "source": "4 levels x 3.0 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 4.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "318e48f7-6cad-31bf-86d2-6e2c4ad9daba",
+   "mapFallback": null
+  },
+  "30790581": {
+   "type": "way",
+   "address": "улица Зои и Александра Космодемьянских 3/2",
+   "use": "university",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 1970.9,
+   "height": {
+    "value": 11.2,
+    "source": "3 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 3,
+    "source": "photos looked at again: 3 rows and a blank band (commons-174988859)",
+    "confidence": "high"
+   },
+   "parts": [
+    {
+     "name": "middle and south end",
+     "levels": 3,
+     "note": ""
+    }
+   ],
+   "otherHeights": [],
+   "otherLevels": [
+    {
+     "value": 3.0,
+     "source": "photo: 3 floors, agrees with the map",
+     "confidence": "high"
+    },
+    {
+     "value": 3.0,
+     "source": "map: OSM building:levels",
+     "confidence": "medium"
+    }
+   ],
+   "overtureId": "09ba6ec4-6bfa-4dec-887d-71e0d228cc1b",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "material": "plaster",
+    "wallColour": "beige",
+    "roofShape": "flat",
+    "roofColour": "grey",
+    "roofMaterial": "tar_paper"
+   }
+  },
+  "36814761": {
+   "type": "way",
+   "address": "Ленинградское шоссе 8 к3",
+   "use": "apartments",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 1923.4,
+   "height": {
+    "value": 27.4,
+    "source": "8 levels x 3.3 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 8.0,
+    "source": "photo: 8 floors, agrees with the map",
+    "confidence": "high"
+   },
+   "parts": [
+    {
+     "name": "corner tower",
+     "levels": 9,
+     "note": "one raised level with a balustrade, seen from 130 m (261750362107198)"
+    }
+   ],
+   "otherHeights": [],
+   "otherLevels": [
+    {
+     "value": 8.0,
+     "source": "map: OSM building:levels",
+     "confidence": "medium"
+    }
+   ],
+   "overtureId": "d2b17b1a-5b0d-445c-8395-3ebc7bb4983e",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "material": "plaster",
+    "wallColour": "beige;white;grey",
+    "roofShape": "flat",
+    "roofColour": "grey",
+    "roofMaterial": "tar_paper"
+   }
+  },
+  "36814762": {
+   "type": "way",
+   "address": "1-й Новоподмосковный переулок 2/1",
+   "use": "apartments",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 2677.2,
+   "height": {
+    "value": 27.4,
+    "source": "8 levels x 3.3 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 8,
+    "source": "photos looked at again: wings end 3 rows below the main block (commons-113601549), lowest rows hidden",
+    "confidence": "medium"
+   },
+   "parts": [
+    {
+     "name": "main block",
+     "levels": 11,
+     "note": "9 rows visible above the trees, so 10-11 (commons-113601549)"
+    },
+    {
+     "name": "north corner bay",
+     "levels": 8,
+     "note": ""
+    },
+    {
+     "name": "south corner bay",
+     "levels": 8,
+     "note": ""
+    }
+   ],
+   "otherHeights": [],
+   "otherLevels": [
+    {
+     "value": 9.0,
+     "source": "map: OSM building:levels",
+     "confidence": "medium"
+    }
+   ],
+   "overtureId": "81fd91ea-2979-4b18-aaba-d96ae2a744cf",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "material": "cement_block",
+    "wallColour": "beige;white",
+    "roofShape": "hipped",
+    "roofColour": "lightgrey",
+    "roofMaterial": "metal",
+    "roofAngle": "30"
+   }
+  },
+  "36814764": {
+   "type": "way",
+   "address": "Ленинградское шоссе 10",
+   "use": "public",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 810.3,
+   "height": {
+    "value": 11.2,
+    "source": "3 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 3,
+    "source": "photos looked at again: counted",
+    "confidence": "high"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [
+    {
+     "value": 3.0,
+     "source": "photo: 3 floors, agrees with the map",
+     "confidence": "high"
+    },
+    {
+     "value": 3.0,
+     "source": "map: OSM building:levels",
+     "confidence": "medium"
+    }
+   ],
+   "overtureId": "442aac72-bcdb-4e2d-82d7-e009c7c3a57c",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "material": "plaster",
+    "wallColour": "blue;white",
+    "roofShape": "gabled",
+    "roofColour": "grey",
+    "roofMaterial": "metal",
+    "roofAngle": "30"
+   }
+  },
+  "36814766": {
+   "type": "way",
+   "address": "улица Зои и Александра Космодемьянских 4 к3",
+   "use": "apartments",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 1724.5,
+   "height": {
+    "value": 25.0,
+    "source": "8 levels x 3.0 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 8.0,
+    "source": "photo: 8 floors, agrees with the map",
+    "confidence": "high"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [
+    {
+     "value": 8.0,
+     "source": "map: OSM building:levels",
+     "confidence": "medium"
+    }
+   ],
+   "overtureId": "8ebd9983-6da2-4472-a3d6-004395cbbb4c",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "wallColour": "grey;white"
+   }
+  },
+  "36814767": {
+   "type": "way",
+   "address": "улица Зои и Александра Космодемьянских 4А",
+   "use": "school",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 741.8,
+   "height": {
+    "value": 18.0,
+    "source": "5 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 5.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "4f968f17-8a7f-4208-94f1-4030177a2361",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "material": "brick",
+    "wallColour": "grey;white",
+    "roofShape": "flat",
+    "roofColour": "grey",
+    "roofMaterial": "metal",
+    "roofAngle": "30"
+   }
+  },
+  "36814768": {
+   "type": "way",
+   "address": "улица Зои и Александра Космодемьянских 6А",
+   "use": "school",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 888.7,
+   "height": {
+    "value": 18.0,
+    "source": "5 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 5.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "e963862e-27ef-412f-9786-39a5e15b1d24",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "material": "brick",
+    "wallColour": "yellow;white;grey",
+    "roofShape": "hipped",
+    "roofColour": "grey",
+    "roofMaterial": "metal",
+    "roofAngle": "30"
+   }
+  },
+  "36814769": {
+   "type": "way",
+   "address": "1-й Новоподмосковный переулок 4",
+   "use": "apartments",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 1556.3,
+   "height": {
+    "value": 30.7,
+    "source": "9 levels x 3.3 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 9.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "4ea3a638-3add-46c1-93a6-ed07a78e7680",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "material": "plaster",
+    "wallColour": "beige;brown",
+    "roofShape": "hipped",
+    "roofColour": "lightgrey",
+    "roofMaterial": "metal",
+    "roofAngle": "30"
+   }
+  },
+  "36814770": {
+   "type": "way",
+   "address": "улица Зои и Александра Космодемьянских 6",
+   "use": "apartments",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 2612.5,
+   "height": {
+    "value": 34.0,
+    "source": "11 levels x 3.0 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 11.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "84a976a0-525c-4b05-a236-6a7930ce8710",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "material": "brick",
+    "wallColour": "grey;brown",
+    "roofShape": "hipped",
+    "roofColour": "grey",
+    "roofMaterial": "metal",
+    "roofAngle": "30"
+   }
+  },
+  "38749491": {
+   "type": "way",
+   "address": "2-й Новоподмосковный переулок 5",
+   "use": "apartments",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 1285.7,
+   "height": {
+    "value": 22.0,
+    "source": "7 levels x 3.0 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 7.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "1932aedd-b623-4cd7-92f5-2efef74d3514",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "material": "brick",
+    "wallColour": "grey;brown",
+    "roofShape": "hipped",
+    "roofColour": "grey",
+    "roofMaterial": "metal",
+    "roofAngle": "30"
+   }
+  },
+  "38749492": {
+   "type": "way",
+   "address": "2-й Новоподмосковный переулок 3",
+   "use": "apartments",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 2191.3,
+   "height": {
+    "value": 28.0,
+    "source": "9 levels x 3.0 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 9.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "72e092c3-d314-4137-acc2-e5734fee2f81",
+   "mapFallback": null
+  },
+  "38749493": {
+   "type": "way",
+   "address": "улица Космонавта Волкова 5 к2",
+   "use": "apartments",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 622.9,
+   "height": {
+    "value": 43.0,
+    "source": "14 levels x 3.0 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 14.0,
+    "source": "photo: 14 floors, agrees with the map",
+    "confidence": "high"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [
+    {
+     "value": 14.0,
+     "source": "map: OSM building:levels",
+     "confidence": "medium"
+    }
+   ],
+   "overtureId": "cd7e39db-1905-423a-a193-3939b5da03d5",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "material": "brick"
+   }
+  },
+  "38749494": {
+   "type": "way",
+   "address": "улица Космонавта Волкова 5А",
+   "use": "kindergarten",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 323.4,
+   "height": {
+    "value": 7.1,
+    "source": "2 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 2,
+    "source": "photo: 2 floors",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "decda771-c9fa-4cb3-86cc-8c42722f4e1c",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "roofShape": "hipped"
+   }
+  },
+  "38749495": {
+   "type": "way",
+   "address": "Ленинградское шоссе 9 к1",
+   "use": "apartments",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 2599.4,
+   "height": {
+    "value": 28.0,
+    "source": "9 levels x 3.0 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 9.0,
+    "source": "photo: 9 floors, agrees with the map",
+    "confidence": "high"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [
+    {
+     "value": 9.0,
+     "source": "map: OSM building:levels",
+     "confidence": "medium"
+    }
+   ],
+   "overtureId": "e4512e42-7704-4081-babe-2844cab3ab3d",
+   "mapFallback": null
+  },
+  "38749496": {
+   "type": "way",
+   "address": "Ленинградское шоссе 9 к3",
+   "use": "apartments",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 1075.3,
+   "height": {
+    "value": 28.0,
+    "source": "9 levels x 3.0 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 9.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "1b6396aa-315c-4b49-b890-9b5c660ed197",
+   "mapFallback": null
+  },
+  "38749497": {
+   "type": "way",
+   "address": "Ленинградское шоссе 9 к2",
+   "use": "apartments",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 1018.5,
+   "height": {
+    "value": 28.0,
+    "source": "9 levels x 3.0 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 9.0,
+    "source": "photo: 9 floors, agrees with the map",
+    "confidence": "high"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [
+    {
+     "value": 9.0,
+     "source": "map: OSM building:levels",
+     "confidence": "medium"
+    }
+   ],
+   "overtureId": "424aa85e-5b94-4ceb-950d-22a901add6bc",
+   "mapFallback": null
+  },
+  "38749498": {
+   "type": "way",
+   "address": "",
+   "use": "part",
+   "partOf": 312131702,
+   "insideModel": true,
+   "footprint": 1005.4,
+   "height": {
+    "value": 25.0,
+    "source": "8 levels x 3.0 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 8,
+    "source": "photos looked at again: 7 ribbon rows over a glazed base; 8 windows in the west end wall",
+    "confidence": "high"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [
+    {
+     "value": 8,
+     "source": "photo: 8 floors",
+     "confidence": "high"
+    },
+    {
+     "value": 9.0,
+     "source": "map: OSM building:levels",
+     "confidence": "medium"
+    }
+   ],
+   "overtureId": "31906a5a-e9b4-3cc1-97a4-7f35114b6222",
+   "mapFallback": null
+  },
+  "38749499": {
+   "type": "way",
+   "address": "1-й Войковский проезд 4 к1",
+   "use": "apartments",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 738.2,
+   "height": {
+    "value": 16.0,
+    "source": "5 levels x 3.0 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 5.0,
+    "source": "photo: 5 floors, agrees with the map",
+    "confidence": "high"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [
+    {
+     "value": 5.0,
+     "source": "map: OSM building:levels",
+     "confidence": "medium"
+    }
+   ],
+   "overtureId": "58fee14b-c48d-4a36-966a-4af9ff99731e",
+   "mapFallback": null
+  },
+  "38749500": {
+   "type": "way",
+   "address": "2-й Войковский проезд 1",
+   "use": "apartments",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 712.2,
+   "height": {
+    "value": 16.0,
+    "source": "5 levels x 3.0 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 5.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "8a388d0e-3eb6-4702-b037-040f6de11e78",
+   "mapFallback": null
+  },
+  "38749501": {
+   "type": "way",
+   "address": "2-й Войковский проезд 3",
+   "use": "apartments",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 694.7,
+   "height": {
+    "value": 16.0,
+    "source": "5 levels x 3.0 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 5.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "e681fe60-4654-43ab-bedb-a987029dcd6e",
+   "mapFallback": null
+  },
+  "38749507": {
+   "type": "way",
+   "address": "2-й Войковский проезд 2/11",
+   "use": "apartments",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 1112.4,
+   "height": {
+    "value": 19.0,
+    "source": "6 levels x 3.0 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 6.0,
+    "source": "photo: 6 floors, agrees with the map",
+    "confidence": "high"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [
+    {
+     "value": 6.0,
+     "source": "map: OSM building:levels",
+     "confidence": "medium"
+    }
+   ],
+   "overtureId": "cd1a6662-9a84-40b1-9e3e-e96f9be32c82",
+   "mapFallback": null
+  },
+  "38749508": {
+   "type": "way",
+   "address": "Ленинградское шоссе 13 к1",
+   "use": "apartments",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 3201.1,
+   "height": {
+    "value": 34.0,
+    "source": "10 levels x 3.3 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 10,
+    "source": "photos looked at again: towers 13 as mapped with flat tops (46816555, 2016), the middle about 9-10 (tower-13k1, avenue-9k1-panel)",
+    "confidence": "medium"
+   },
+   "parts": [
+    {
+     "name": "north tower",
+     "levels": 13,
+     "note": ""
+    },
+    {
+     "name": "south tower",
+     "levels": 13,
+     "note": ""
+    }
+   ],
+   "otherHeights": [],
+   "otherLevels": [
+    {
+     "value": 13.0,
+     "source": "map: OSM building:levels",
+     "confidence": "medium"
+    }
+   ],
+   "overtureId": "3f1975ce-9cf7-4ae2-9272-faae1bbac573",
+   "mapFallback": null
+  },
+  "38749525": {
+   "type": "way",
+   "address": "Ленинградское шоссе 15",
+   "use": "apartments",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 3708.1,
+   "height": {
+    "value": 30.7,
+    "source": "9 levels x 3.3 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 9.0,
+    "source": "photo: 9 floors, agrees with the map",
+    "confidence": "high"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [
+    {
+     "value": 9.0,
+     "source": "map: OSM building:levels",
+     "confidence": "medium"
+    }
+   ],
+   "overtureId": "cfe559cb-a4a3-4456-98eb-7a1b9bd21342",
+   "mapFallback": null
+  },
+  "38749526": {
+   "type": "way",
+   "address": "Ленинградское шоссе 17/1",
+   "use": "apartments",
+   "partOf": null,
+   "insideModel": false,
+   "footprint": 1599.9,
+   "height": {
+    "value": 20.8,
+    "source": "6 levels x 3.3 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 6.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "f77e2171-ba8f-42d0-b223-eeeff783487d",
+   "mapFallback": null
+  },
+  "38749540": {
+   "type": "way",
+   "address": "2-й Новоподмосковный переулок 10 к1",
+   "use": "apartments",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 480.5,
+   "height": {
+    "value": 16.0,
+    "source": "5 levels x 3.0 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 5.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "cc378323-bcfb-472f-a97c-e07b22efbc1c",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "material": "brick",
+    "wallColour": "grey;brown"
+   }
+  },
+  "45741435": {
+   "type": "way",
+   "address": "Ленинградское шоссе 5А",
+   "use": "university",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 7397.3,
+   "height": {
+    "value": 24.8,
+    "source": "7 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 7.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "8f32ec28-113f-4683-9bdd-f8649641dbec",
+   "mapFallback": null
+  },
+  "48263171": {
+   "type": "way",
+   "address": "Ленинградское шоссе 14 с1",
+   "use": "retail",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 482.2,
+   "height": {
+    "value": 7.1,
+    "source": "2 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 2.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "b40fa0b1-bfa3-457c-99c6-568882ab29ab",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "material": "metal_plates",
+    "wallColour": "grey;brown",
+    "roofShape": "flat",
+    "roofColour": "grey",
+    "roofMaterial": "tar_paper"
+   }
+  },
+  "52098974": {
+   "type": "way",
+   "address": "1-й Войковский проезд 4 к2",
+   "use": "kindergarten",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 576.2,
+   "height": {
+    "value": 7.1,
+    "source": "2 levels x 3.4 m + roof edge",
+    "confidence": "low"
+   },
+   "levels": {
+    "value": 2,
+    "source": "guess from the building type",
+    "confidence": "low"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "e888f7c8-2b43-4f07-8cb4-7da10bb00aeb",
+   "mapFallback": null
+  },
+  "52657948": {
+   "type": "way",
+   "address": "улица Зои и Александра Космодемьянских 5",
+   "use": "part",
+   "partOf": 1190127791,
+   "insideModel": true,
+   "footprint": 1702.1,
+   "height": {
+    "value": 22.0,
+    "source": "7 levels x 3.0 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 7,
+    "source": "photos looked at again: 7 rows plus a low attic",
+    "confidence": "high"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [
+    {
+     "value": 7.0,
+     "source": "photo: 7 floors, agrees with the map",
+     "confidence": "high"
+    },
+    {
+     "value": 7.0,
+     "source": "map: OSM building:levels",
+     "confidence": "medium"
+    }
+   ],
+   "overtureId": "3fe419b9-2486-388f-963e-13847f19c669",
+   "mapFallback": null
+  },
+  "55806443": {
+   "type": "way",
+   "address": "",
+   "use": "garages",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 2179.3,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 1.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "25e81ed4-483f-4bf6-96d4-8909d9e1e759",
+   "mapFallback": null
+  },
+  "100651937": {
+   "type": "way",
+   "address": "",
+   "use": "transportation",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 102.1,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 1.0,
+    "source": "photo: 1 floors, agrees with the map",
+    "confidence": "high"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [
+    {
+     "value": 1.0,
+     "source": "map: OSM building:levels",
+     "confidence": "medium"
+    }
+   ],
+   "overtureId": "d774aa72-fa53-4410-85da-85655ce40782",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "roofShape": "flat"
+   }
+  },
+  "100655968": {
+   "type": "way",
+   "address": "",
+   "use": "part",
+   "partOf": 1190127791,
+   "insideModel": true,
+   "footprint": 425.7,
+   "height": {
+    "value": 10.0,
+    "source": "3 levels x 3.0 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 3.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "a77bfa5c-2403-311f-a25c-cb7cfdabf3e4",
+   "mapFallback": null
+  },
+  "110086651": {
+   "type": "way",
+   "address": "",
+   "use": "university",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 2837.0,
+   "height": {
+    "value": 24.8,
+    "source": "7 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 7.0,
+    "source": "photo: 6-7 floors, agrees with the map",
+    "confidence": "high"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [
+    {
+     "value": 7.0,
+     "source": "map: OSM building:levels",
+     "confidence": "medium"
+    }
+   ],
+   "overtureId": "e6f3260c-3894-4508-a9cd-20e718a1e9de",
+   "mapFallback": null
+  },
+  "128272807": {
+   "type": "way",
+   "address": "улица Космонавта Волкова 5 с3",
+   "use": "service",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 166.6,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 1,
+    "source": "photo: 1 floors",
+    "confidence": "high"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "6168fde7-68ab-422f-9b8d-0ea58a64b6a2",
+   "mapFallback": null
+  },
+  "129435118": {
+   "type": "way",
+   "address": "Ленинградское шоссе 6 с6",
+   "use": "yes",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 1473.7,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "low"
+   },
+   "levels": {
+    "value": 1,
+    "source": "guess from the building type",
+    "confidence": "low"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "c9711732-2877-4c73-af51-26774a4fc38d",
+   "mapFallback": null
+  },
+  "129435136": {
+   "type": "way",
+   "address": "",
+   "use": "yes",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 1009.3,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "low"
+   },
+   "levels": {
+    "value": 1,
+    "source": "guess from the building type",
+    "confidence": "low"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "559a3465-af9d-4f3d-bbb3-07cc47355ff4",
+   "mapFallback": null
+  },
+  "129435144": {
+   "type": "way",
+   "address": "",
+   "use": "yes",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 805.0,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "low"
+   },
+   "levels": {
+    "value": 1,
+    "source": "guess from the building type",
+    "confidence": "low"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "ee847742-6c75-4633-8ed8-2dbbd1b998f7",
+   "mapFallback": null
+  },
+  "129435145": {
+   "type": "way",
+   "address": "",
+   "use": "yes",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 950.3,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "low"
+   },
+   "levels": {
+    "value": 1,
+    "source": "guess from the building type",
+    "confidence": "low"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "0976a1e1-5603-43b6-a705-3677cad38284",
+   "mapFallback": null
+  },
+  "160905859": {
+   "type": "way",
+   "address": "Старопетровский проезд 2 с3",
+   "use": "retail",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 174.7,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 1.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "c5e39ce8-4f60-42cb-bf4a-c64daca33dd9",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "material": "porcelain_stoneware",
+    "wallColour": "brown;white",
+    "roofShape": "flat",
+    "roofColour": "grey",
+    "roofMaterial": "tar_paper"
+   }
+  },
+  "161025435": {
+   "type": "way",
+   "address": "улица Зои и Александра Космодемьянских 3 c2",
+   "use": "industrial",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 45.9,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 1.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "2bede029-fc1f-48bd-a93d-d4a8cd3362b4",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "material": "plaster",
+    "wallColour": "white;grey",
+    "roofShape": "gabled",
+    "roofColour": "grey",
+    "roofMaterial": "tar_paper",
+    "roofAngle": "10"
+   }
+  },
+  "161413533": {
+   "type": "way",
+   "address": "",
+   "use": "part",
+   "partOf": 312131702,
+   "insideModel": true,
+   "footprint": 426.8,
+   "height": {
+    "value": 7.1,
+    "source": "2 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 2.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "8b6ad707-5c67-34c2-9e5b-ecd9bcf8dedc",
+   "mapFallback": null
+  },
+  "161938725": {
+   "type": "way",
+   "address": "1-й Войковский проезд 4 к2",
+   "use": "apartments",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 588.8,
+   "height": {
+    "value": 37.0,
+    "source": "12 levels x 3.0 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 12.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "708bfa89-0b20-4427-960f-7d333e5c1615",
+   "mapFallback": null
+  },
+  "161938734": {
+   "type": "way",
+   "address": "Старопетровский проезд 2 с1",
+   "use": "office",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 160.6,
+   "height": {
+    "value": 7.1,
+    "source": "2 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 2.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "e1416bcb-fbe0-488a-901a-bfea3c81aaf0",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "material": "brick",
+    "wallColour": "white;grey",
+    "roofShape": "hipped",
+    "roofColour": "green",
+    "roofMaterial": "metal",
+    "roofAngle": "30"
+   }
+  },
+  "178941680": {
+   "type": "way",
+   "address": "",
+   "use": "transportation",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 54.1,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 1.0,
+    "source": "photo: 1 floors, agrees with the map",
+    "confidence": "high"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [
+    {
+     "value": 1.0,
+     "source": "map: OSM building:levels",
+     "confidence": "medium"
+    }
+   ],
+   "overtureId": "da1df70c-a1d8-468e-87e7-65fd791ee886",
+   "mapFallback": null
+  },
+  "178941681": {
+   "type": "way",
+   "address": "",
+   "use": "transportation",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 106.5,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 1.0,
+    "source": "photo: 1 floors, agrees with the map",
+    "confidence": "high"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [
+    {
+     "value": 1.0,
+     "source": "map: OSM building:levels",
+     "confidence": "medium"
+    }
+   ],
+   "overtureId": "7b1bd6dc-4080-4be8-a82a-3ea51930a243",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "material": "glass",
+    "wallColour": "grey",
+    "roofShape": "flat",
+    "roofColour": "grey",
+    "roofMaterial": "tar_paper"
+   }
+  },
+  "283113697": {
+   "type": "way",
+   "address": "площадь Ганецкого 1Б",
+   "use": "retail",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 283.1,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 1.0,
+    "source": "photo: 1 floors, agrees with the map",
+    "confidence": "high"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [
+    {
+     "value": 1.0,
+     "source": "map: OSM building:levels",
+     "confidence": "medium"
+    }
+   ],
+   "overtureId": "bdcdffa3-44a4-4ff3-bdc4-ebdf5c49ab44",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "material": "porcelain_stoneware",
+    "wallColour": "grey;brown",
+    "roofShape": "flat",
+    "roofColour": "grey",
+    "roofMaterial": "tar_paper"
+   }
+  },
+  "312131696": {
+   "type": "way",
+   "address": "",
+   "use": "part",
+   "partOf": 312131702,
+   "insideModel": true,
+   "footprint": 600.1,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 1.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "f71c0001-3b04-3635-94a5-1d7b46cf3064",
+   "mapFallback": null
+  },
+  "312131697": {
+   "type": "way",
+   "address": "",
+   "use": "kiosk",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 8.0,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 1.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "37f04362-640c-43d4-b66f-7559fa51ce81",
+   "mapFallback": null
+  },
+  "312131702": {
+   "type": "way",
+   "address": "Ленинградское шоссе 7",
+   "use": "office",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 2032.3,
+   "height": {
+    "value": 7.1,
+    "source": "2 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 2,
+    "source": "photos looked at again: 217475016959941 and 260732312240237 show a low brick annex here; the tall ribbon-window block is way 38749498",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [
+    {
+     "value": 2,
+     "source": "photo: 2 floors",
+     "confidence": "medium"
+    },
+    {
+     "value": 9.0,
+     "source": "map: OSM building:levels",
+     "confidence": "medium"
+    }
+   ],
+   "overtureId": "8d3e4661-da16-4684-b5f8-8fc83f4f1605",
+   "mapFallback": null
+  },
+  "329430995": {
+   "type": "way",
+   "address": "",
+   "use": "garages",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 1739.8,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "low"
+   },
+   "levels": {
+    "value": 1,
+    "source": "guess from the building type",
+    "confidence": "low"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "b747b200-d9c0-4dda-aca5-aa8a1b6a16b9",
+   "mapFallback": null
+  },
+  "329430998": {
+   "type": "way",
+   "address": "",
+   "use": "garages",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 1740.5,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 1,
+    "source": "photo: 1 floors",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "ab447b93-7366-435c-842e-01190c4fc582",
+   "mapFallback": null
+  },
+  "329430999": {
+   "type": "way",
+   "address": "",
+   "use": "garages",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 823.7,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 1,
+    "source": "photo: 1 floors",
+    "confidence": "high"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "2d48403f-c110-47fe-ac86-dd3073382c23",
+   "mapFallback": null
+  },
+  "332943138": {
+   "type": "way",
+   "address": "2-й Войковский проезд 1 с2",
+   "use": "service",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 43.1,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 1.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "9126314c-bc8b-4681-91c1-011c9ba88bb9",
+   "mapFallback": null
+  },
+  "336741937": {
+   "type": "way",
+   "address": "",
+   "use": "industrial",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 1827.3,
+   "height": {
+    "value": 16.0,
+    "source": "5 levels x 3.0 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 5.0,
+    "source": "photo: 5 floors, agrees with the map",
+    "confidence": "high"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [
+    {
+     "value": 5.0,
+     "source": "map: OSM building:levels",
+     "confidence": "medium"
+    }
+   ],
+   "overtureId": "55ffc4c4-cca9-4694-a85e-29a42339f7b7",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "material": "concrete",
+    "wallColour": "grey",
+    "roofShape": "flat",
+    "roofColour": "grey",
+    "roofMaterial": "tar_paper"
+   }
+  },
+  "336745370": {
+   "type": "way",
+   "address": "Ленинградское шоссе 6",
+   "use": "office",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 795.5,
+   "height": {
+    "value": 48.6,
+    "source": "14 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 14,
+    "source": "photos looked at again: 12 rows visible above the trees in commons-70317338, so 13-14",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [
+    {
+     "value": 15.0,
+     "source": "map: OSM building:levels",
+     "confidence": "medium"
+    },
+    {
+     "value": 14,
+     "source": "photo: about 14 floors",
+     "confidence": "medium"
+    }
+   ],
+   "overtureId": "6d192acf-bd1b-4ff6-b168-98423994105c",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "material": "concrete",
+    "wallColour": "grey",
+    "roofShape": "flat",
+    "roofColour": "grey",
+    "roofMaterial": "tar_paper"
+   }
+  },
+  "358536193": {
+   "type": "way",
+   "address": "улица Зои и Александра Космодемьянских 4 с2",
+   "use": "retail",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 838.1,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 1.0,
+    "source": "photo: 1 floors, agrees with the map",
+    "confidence": "high"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [
+    {
+     "value": 1.0,
+     "source": "map: OSM building:levels",
+     "confidence": "medium"
+    }
+   ],
+   "overtureId": "03661bd5-179d-42d7-a41a-ba4759140496",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "material": "brick",
+    "wallColour": "beige;brown",
+    "roofShape": "flat",
+    "roofColour": "grey",
+    "roofMaterial": "tar_paper"
+   }
+  },
+  "377298916": {
+   "type": "way",
+   "address": "",
+   "use": "service",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 48.0,
+   "height": {
+    "value": 7.0,
+    "source": "map: OSM height",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 1.0,
+    "source": "photo: 1-2 floors, agrees with the map",
+    "confidence": "high"
+   },
+   "parts": [],
+   "otherHeights": [
+    {
+     "value": 3.7,
+     "source": "1 levels x 3.4 m + roof edge",
+     "confidence": "medium"
+    }
+   ],
+   "otherLevels": [
+    {
+     "value": 1.0,
+     "source": "map: OSM building:levels",
+     "confidence": "medium"
+    }
+   ],
+   "overtureId": "7a44711d-7855-4cae-82f3-d37767474985",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "material": "brick",
+    "roofShape": "hipped"
+   }
+  },
+  "386148491": {
+   "type": "way",
+   "address": "1-й Новоподмосковный переулок 4 с8",
+   "use": "service",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 39.9,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 1.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "b7bb036c-862e-440c-81f1-6a922a19ae9c",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "material": "plaster",
+    "wallColour": "white;blue",
+    "roofShape": "gabled",
+    "roofColour": "grey",
+    "roofMaterial": "metal",
+    "roofAngle": "30"
+   }
+  },
+  "386148492": {
+   "type": "way",
+   "address": "1-й Войковский проезд 4 соор1",
+   "use": "yes",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 53.0,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 1.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "202e3b06-923b-4cdb-888f-9881e988ea2e",
+   "mapFallback": null
+  },
+  "386148493": {
+   "type": "way",
+   "address": "Ленинградское шоссе 8 с2",
+   "use": "industrial",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 66.6,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 1.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "d4912f06-a812-4c29-b2aa-36090e70431b",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "material": "brick",
+    "wallColour": "white",
+    "roofShape": "pyramidal",
+    "roofColour": "grey",
+    "roofMaterial": "metal",
+    "roofAngle": "20"
+   }
+  },
+  "386148495": {
+   "type": "way",
+   "address": "Ленинградское шоссе 8 с3",
+   "use": "industrial",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 173.2,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 1.0,
+    "source": "photo: 1 floors, agrees with the map",
+    "confidence": "high"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [
+    {
+     "value": 1.0,
+     "source": "map: OSM building:levels",
+     "confidence": "medium"
+    }
+   ],
+   "overtureId": "dbd3fe3e-731d-48c4-942a-feb2c8c23298",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "material": "brick",
+    "wallColour": "grey",
+    "roofShape": "gabled",
+    "roofColour": "grey",
+    "roofMaterial": "metal",
+    "roofAngle": "30"
+   }
+  },
+  "386148496": {
+   "type": "way",
+   "address": "1-й Новоподмосковный переулок вл4 с3Б/Н",
+   "use": "service",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 126.6,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 1.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "68596ac1-b9f3-4e9e-a87d-7ef67bde77f9",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "material": "plaster",
+    "wallColour": "beige;grey",
+    "roofShape": "flat",
+    "roofColour": "grey",
+    "roofMaterial": "tar_paper"
+   }
+  },
+  "391198583": {
+   "type": "way",
+   "address": "",
+   "use": "industrial",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 14.0,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 1.0,
+    "source": "photo: 1 floors, agrees with the map",
+    "confidence": "high"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [
+    {
+     "value": 1.0,
+     "source": "map: OSM building:levels",
+     "confidence": "medium"
+    }
+   ],
+   "overtureId": "bf2afb11-228b-4b42-98f4-c2c55df35e91",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "material": "plaster",
+    "wallColour": "grey",
+    "roofShape": "flat",
+    "roofColour": "grey",
+    "roofMaterial": "tar_paper"
+   }
+  },
+  "395498495": {
+   "type": "way",
+   "address": "улица Зои и Александра Космодемьянских 8А с1",
+   "use": "retail",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 254.1,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 1.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "184869e3-9688-44dc-9b51-cddea5c0968d",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "material": "metal",
+    "wallColour": "brown",
+    "roofShape": "flat",
+    "roofColour": "grey",
+    "roofMaterial": "tar_paper"
+   }
+  },
+  "396795660": {
+   "type": "way",
+   "address": "Ленинградское шоссе 8 к1",
+   "use": "apartments",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 2369.7,
+   "height": {
+    "value": 30.7,
+    "source": "9 levels x 3.3 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 9,
+    "source": "photos looked at again: 9 counted in photos",
+    "confidence": "high"
+   },
+   "parts": [
+    {
+     "name": "north corner tower",
+     "levels": 10,
+     "note": "one raised level with a balustrade and finials (261750362107198)"
+    }
+   ],
+   "otherHeights": [],
+   "otherLevels": [
+    {
+     "value": 9.0,
+     "source": "photo: 9 floors, agrees with the map",
+     "confidence": "high"
+    },
+    {
+     "value": 9.0,
+     "source": "map: OSM building:levels",
+     "confidence": "medium"
+    }
+   ],
+   "overtureId": "e5906459-148d-48c7-8cc4-2815f03a80a0",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "material": "plaster",
+    "wallColour": "beige;white;grey",
+    "roofShape": "flat",
+    "roofColour": "grey"
+   }
+  },
+  "396795661": {
+   "type": "way",
+   "address": "Ленинградское шоссе 8 к2",
+   "use": "apartments",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 3574.2,
+   "height": {
+    "value": 24.1,
+    "source": "7 levels x 3.3 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 7,
+    "source": "photos looked at again: 7 window levels with the shops, then a low attic; the end block by 8 к1 shows at least 8 window rows, about 9 with the base",
+    "confidence": "high"
+   },
+   "parts": [
+    {
+     "name": "end block",
+     "levels": 9,
+     "note": "8 or more rows counted in facade-8k2, the hidden base is estimated"
+    }
+   ],
+   "otherHeights": [],
+   "otherLevels": [
+    {
+     "value": 8.0,
+     "source": "photo: 8 floors, agrees with the map",
+     "confidence": "high"
+    },
+    {
+     "value": 8.0,
+     "source": "map: OSM building:levels",
+     "confidence": "medium"
+    }
+   ],
+   "overtureId": "936f0d37-eea3-42f8-9be4-c6008a08bca3",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "material": "plaster",
+    "wallColour": "beige;grey",
+    "roofShape": "flat",
+    "roofColour": "grey",
+    "roofMaterial": "tar_paper"
+   }
+  },
+  "399621628": {
+   "type": "way",
+   "address": "",
+   "use": "transportation",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 48.3,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 1.0,
+    "source": "photo: 1 floors, agrees with the map",
+    "confidence": "high"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [
+    {
+     "value": 1.0,
+     "source": "map: OSM building:levels",
+     "confidence": "medium"
+    }
+   ],
+   "overtureId": "d4ee0f61-59b1-4b9a-a20c-f89cd53329f8",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "roofShape": "flat"
+   }
+  },
+  "399621630": {
+   "type": "way",
+   "address": "",
+   "use": "transportation",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 57.8,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 1.0,
+    "source": "photo: 1 floors, agrees with the map",
+    "confidence": "high"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [
+    {
+     "value": 1.0,
+     "source": "map: OSM building:levels",
+     "confidence": "medium"
+    }
+   ],
+   "overtureId": "ae5b6b88-9682-4911-8450-42bc61f81c3e",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "roofShape": "flat"
+   }
+  },
+  "451113092": {
+   "type": "way",
+   "address": "",
+   "use": "retail",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 75.5,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "low"
+   },
+   "levels": {
+    "value": 1.0,
+    "source": "photo: 1 floors, agrees with the map",
+    "confidence": "low"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [
+    {
+     "value": 1.0,
+     "source": "map: OSM building:levels",
+     "confidence": "medium"
+    }
+   ],
+   "overtureId": "ba26f6f8-cd59-4954-9a61-0df5b8e81ee1",
+   "mapFallback": null
+  },
+  "451114831": {
+   "type": "way",
+   "address": "",
+   "use": "service",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 48.9,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 1.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "e1bec4d0-002d-4c06-a44b-bfb415f485b8",
+   "mapFallback": null
+  },
+  "452465865": {
+   "type": "way",
+   "address": "",
+   "use": "garages",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 664.0,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 1.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "5c9c7ea9-cdee-42e8-a620-a236aa7213f6",
+   "mapFallback": null
+  },
+  "452465874": {
+   "type": "way",
+   "address": "",
+   "use": "garages",
+   "partOf": null,
+   "insideModel": false,
+   "footprint": 346.5,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 1.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "060afdf1-c45b-4ead-95d5-867a87afbf4b",
+   "mapFallback": null
+  },
+  "483081943": {
+   "type": "way",
+   "address": "",
+   "use": "service",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 16.2,
+   "height": {
+    "value": 7.0,
+    "source": "map: OSM height",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 1.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [
+    {
+     "value": 3.7,
+     "source": "1 levels x 3.4 m + roof edge",
+     "confidence": "medium"
+    }
+   ],
+   "otherLevels": [],
+   "overtureId": "4d86cc86-4f58-466b-b8b7-e42650a42f90",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "material": "brick",
+    "roofShape": "hipped"
+   }
+  },
+  "483081944": {
+   "type": "way",
+   "address": "",
+   "use": "service",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 16.2,
+   "height": {
+    "value": 7.0,
+    "source": "map: OSM height",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 1.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [
+    {
+     "value": 3.7,
+     "source": "1 levels x 3.4 m + roof edge",
+     "confidence": "medium"
+    }
+   ],
+   "otherLevels": [],
+   "overtureId": "a471e12f-221c-430b-babb-8891d7385e53",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "material": "brick",
+    "roofShape": "hipped"
+   }
+  },
+  "488482920": {
+   "type": "way",
+   "address": "",
+   "use": "yes",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 44.1,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "low"
+   },
+   "levels": {
+    "value": 1,
+    "source": "guess from the building type",
+    "confidence": "low"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "7e711d9e-3733-4de0-9f92-9ebeef8b0338",
+   "mapFallback": null
+  },
+  "488482933": {
+   "type": "way",
+   "address": "Ленинградское шоссе 13 с1",
+   "use": "service",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 30.9,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 1.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "dcdd7877-71c0-4556-bca0-c7237f50e4c7",
+   "mapFallback": null
+  },
+  "515697455": {
+   "type": "way",
+   "address": "",
+   "use": "yes",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 157.2,
+   "height": {
+    "value": 7.1,
+    "source": "2 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 2.0,
+    "source": "photo: 2 floors, agrees with the map",
+    "confidence": "high"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [
+    {
+     "value": 2.0,
+     "source": "map: OSM building:levels",
+     "confidence": "medium"
+    }
+   ],
+   "overtureId": "30b3f9a6-b820-477b-a442-2f529f8c5e09",
+   "mapFallback": null
+  },
+  "515847482": {
+   "type": "way",
+   "address": "",
+   "use": "service",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 17.2,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 1.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "fdc01bb0-c95a-4f09-a097-05f78ac7a74f",
+   "mapFallback": null
+  },
+  "521825668": {
+   "type": "way",
+   "address": "Ленинградское шоссе 9 к1 с3",
+   "use": "service",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 143.6,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 1.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "79460b40-5b19-4060-afbf-983de4acb345",
+   "mapFallback": null
+  },
+  "531822851": {
+   "type": "way",
+   "address": "",
+   "use": "kiosk",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 8.1,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 1.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "4ffad044-698e-4d1f-a631-80ecde8d528e",
+   "mapFallback": null
+  },
+  "540213613": {
+   "type": "way",
+   "address": "",
+   "use": "service",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 59.2,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 1.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "e82429b8-f7d1-4c27-a137-4d27c3574ecf",
+   "mapFallback": null
+  },
+  "577853454": {
+   "type": "way",
+   "address": "улица Зои и Александра Космодемьянских 4 к2",
+   "use": "apartments",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 1278.2,
+   "height": {
+    "value": 31.0,
+    "source": "10 levels x 3.0 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 10.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "0430a2e5-e93d-41ea-9224-cbcd26f6e761",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "wallColour": "grey;white"
+   }
+  },
+  "577853458": {
+   "type": "way",
+   "address": "улица Зои и Александра Космодемьянских 4 к1",
+   "use": "apartments",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 1750.5,
+   "height": {
+    "value": 28.0,
+    "source": "9 levels x 3.0 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 9.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "534efe95-a903-4293-bf88-ba75f17f1721",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "wallColour": "grey;white"
+   }
+  },
+  "691524456": {
+   "type": "way",
+   "address": "улица Космонавта Волкова 7 с2",
+   "use": "service",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 61.4,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 1,
+    "source": "photo: 1 floors",
+    "confidence": "high"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "84b36132-337c-492a-a4cd-001cac4810a4",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "roofShape": "gabled"
+   }
+  },
+  "714385844": {
+   "type": "way",
+   "address": "улица Космонавта Волкова 5 к1 с23",
+   "use": "service",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 46.6,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 1.0,
+    "source": "photo: 1 floors, agrees with the map",
+    "confidence": "high"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [
+    {
+     "value": 1.0,
+     "source": "map: OSM building:levels",
+     "confidence": "medium"
+    }
+   ],
+   "overtureId": "be76d5fd-97db-4deb-9f7f-1cb18c9a84a5",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "roofShape": "gabled"
+   }
+  },
+  "733117111": {
+   "type": "way",
+   "address": "улица Космонавта Волкова 3 с3",
+   "use": "yes",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 166.0,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "low"
+   },
+   "levels": {
+    "value": 1,
+    "source": "guess from the building type",
+    "confidence": "low"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "c8396b70-e4ea-4928-be89-6305d2fbf042",
+   "mapFallback": null
+  },
+  "771253523": {
+   "type": "way",
+   "address": "",
+   "use": "transportation",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 55.8,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 1.0,
+    "source": "photo: 1 floors, agrees with the map",
+    "confidence": "high"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [
+    {
+     "value": 1.0,
+     "source": "map: OSM building:levels",
+     "confidence": "medium"
+    }
+   ],
+   "overtureId": "817fa77a-6c21-4b52-8ec7-00b783fcaa7e",
+   "mapFallback": null
+  },
+  "904962397": {
+   "type": "way",
+   "address": "",
+   "use": "yes",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 105.0,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "low"
+   },
+   "levels": {
+    "value": 1,
+    "source": "guess from the building type",
+    "confidence": "low"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "23a211e4-7a8d-403e-9b2a-a15829783a7e",
+   "mapFallback": null
+  },
+  "904962398": {
+   "type": "way",
+   "address": "",
+   "use": "yes",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 151.8,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "low"
+   },
+   "levels": {
+    "value": 1,
+    "source": "guess from the building type",
+    "confidence": "low"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "118d2ac7-bae6-48c2-8c35-2701dbe7b238",
+   "mapFallback": null
+  },
+  "904962399": {
+   "type": "way",
+   "address": "",
+   "use": "yes",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 384.6,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "low"
+   },
+   "levels": {
+    "value": 1,
+    "source": "photo: 1 floors",
+    "confidence": "low"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "56a6d479-f556-40a4-a89e-bbbbf600ebdc",
+   "mapFallback": null
+  },
+  "907395826": {
+   "type": "way",
+   "address": "",
+   "use": "yes",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 928.0,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "low"
+   },
+   "levels": {
+    "value": 1,
+    "source": "guess from the building type",
+    "confidence": "low"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "4f859a13-8a14-4cb2-b361-dd59a182c765",
+   "mapFallback": null
+  },
+  "907395827": {
+   "type": "way",
+   "address": "Ленинградское шоссе 6 с11",
+   "use": "yes",
+   "partOf": null,
+   "insideModel": false,
+   "footprint": 974.3,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "low"
+   },
+   "levels": {
+    "value": 1,
+    "source": "guess from the building type",
+    "confidence": "low"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "0fe96d6a-5af9-44e7-838e-d85d51bad515",
+   "mapFallback": null
+  },
+  "1092721250": {
+   "type": "way",
+   "address": "улица Зои и Александра Космодемьянских 8 с3",
+   "use": "service",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 36.7,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 1.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "25904122-3997-40e4-b1c4-52af7ae190fd",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "material": "plaster",
+    "wallColour": "beige;brown",
+    "roofShape": "flat",
+    "roofColour": "grey",
+    "roofMaterial": "tar_paper"
+   }
+  },
+  "1092721251": {
+   "type": "way",
+   "address": "улица Зои и Александра Космодемьянских 8 с5",
+   "use": "guardhouse",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 47.4,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "low"
+   },
+   "levels": {
+    "value": 1.0,
+    "source": "photo: 1 floors, agrees with the map",
+    "confidence": "low"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [
+    {
+     "value": 1.0,
+     "source": "map: OSM building:levels",
+     "confidence": "medium"
+    }
+   ],
+   "overtureId": "fb99a697-c0c4-4c79-bf80-1ac973e8b720",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "material": "brick",
+    "wallColour": "beige",
+    "roofShape": "hipped",
+    "roofColour": "grey",
+    "roofMaterial": "metal",
+    "roofAngle": "30"
+   }
+  },
+  "1092721252": {
+   "type": "way",
+   "address": "",
+   "use": "yes",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 71.8,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "low"
+   },
+   "levels": {
+    "value": 1,
+    "source": "guess from the building type",
+    "confidence": "low"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "88d43193-3eaa-4d65-b282-4f9b10612aba",
+   "mapFallback": null
+  },
+  "1092721253": {
+   "type": "way",
+   "address": "",
+   "use": "yes",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 34.4,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "low"
+   },
+   "levels": {
+    "value": 1,
+    "source": "photo: 1 floors",
+    "confidence": "low"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "420eabf5-362a-4bd3-9125-d0f88cc0fed1",
+   "mapFallback": null
+  },
+  "1189340161": {
+   "type": "way",
+   "address": "улица Зои и Александра Космодемьянских 8 k3",
+   "use": "university",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 1637.2,
+   "height": {
+    "value": 28.2,
+    "source": "8 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 8.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "3d67f73c-844f-4756-94f4-f798ca2bed35",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "material": "brick",
+    "wallColour": "beige;brown",
+    "roofShape": "hipped",
+    "roofColour": "grey",
+    "roofMaterial": "metal",
+    "roofAngle": "30"
+   }
+  },
+  "1189351060": {
+   "type": "way",
+   "address": "улица Зои и Александра Космодемьянских 8 к1",
+   "use": "university",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 3164.2,
+   "height": {
+    "value": 24.8,
+    "source": "7 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 7,
+    "source": "photos looked at again: 7 rows counted (commons-39884051)",
+    "confidence": "high"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [
+    {
+     "value": 7.0,
+     "source": "photo: 7 floors, agrees with the map",
+     "confidence": "high"
+    },
+    {
+     "value": 7.0,
+     "source": "map: OSM building:levels",
+     "confidence": "medium"
+    }
+   ],
+   "overtureId": "4a51f112-1b4a-43bc-9ee6-f663b947935f",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "material": "brick",
+    "wallColour": "beige;brown",
+    "roofShape": "hipped",
+    "roofColour": "grey",
+    "roofMaterial": "metal",
+    "roofAngle": "30"
+   }
+  },
+  "1189351061": {
+   "type": "way",
+   "address": "улица Зои и Александра Космодемьянских 8 к2",
+   "use": "university",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 1512.3,
+   "height": {
+    "value": 28.2,
+    "source": "8 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 8.0,
+    "source": "photo: 7-8 floors, agrees with the map",
+    "confidence": "high"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [
+    {
+     "value": 8.0,
+     "source": "map: OSM building:levels",
+     "confidence": "medium"
+    }
+   ],
+   "overtureId": "d53e1f60-b372-40cd-bc80-597d381f6b76",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "material": "brick",
+    "wallColour": "beige;brown",
+    "roofShape": "hipped",
+    "roofColour": "grey",
+    "roofMaterial": "metal",
+    "roofAngle": "30"
+   }
+  },
+  "1190127791": {
+   "type": "way",
+   "address": "улица Зои и Александра Космодемьянских 5",
+   "use": "public",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 3137.2,
+   "height": {
+    "value": 24.8,
+    "source": "7 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 7.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "312e4f2b-14e0-4a9f-aa81-529a4d7cb24b",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "material": "brick",
+    "wallColour": "grey;brown",
+    "roofShape": "flat",
+    "roofColour": "grey",
+    "roofMaterial": "tar_paper"
+   }
+  },
+  "1448584847": {
+   "type": "way",
+   "address": "",
+   "use": "yes",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 59.6,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "low"
+   },
+   "levels": {
+    "value": 1,
+    "source": "guess from the building type",
+    "confidence": "low"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "050a3901-9093-4a97-8967-b4a9af5651a1",
+   "mapFallback": null
+  },
+  "1528479072": {
+   "type": "way",
+   "address": "улица Космонавта Волкова 2Г с1",
+   "use": "yes",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 159.8,
+   "height": {
+    "value": 3.7,
+    "source": "1 levels x 3.4 m + roof edge",
+    "confidence": "low"
+   },
+   "levels": {
+    "value": 1,
+    "source": "guess from the building type",
+    "confidence": "low"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "95b036d1-14bf-4cdc-b581-9776b35f4bd9",
+   "mapFallback": null
+  },
+  "2814223": {
+   "type": "relation",
+   "address": "улица Зои и Александра Космодемьянских 8 к1",
+   "use": "university",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 6316.0,
+   "height": {
+    "value": 24.8,
+    "source": "7 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 7.0,
+    "source": "photo: 7 floors, agrees with the map",
+    "confidence": "high"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [
+    {
+     "value": 7.0,
+     "source": "map: OSM building:levels",
+     "confidence": "medium"
+    }
+   ],
+   "overtureId": "d3ada49d-8fdb-4f49-94ce-c9157e96a6a1",
+   "mapFallback": null
+  },
+  "7173367": {
+   "type": "relation",
+   "address": "Ленинградское шоссе 13 к2",
+   "use": "apartments",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 1036.4,
+   "height": {
+    "value": 16.0,
+    "source": "5 levels x 3.0 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 5.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "34cb0b7b-5817-443e-8dfe-0bc504550820",
+   "mapFallback": null
+  },
+  "7173369": {
+   "type": "relation",
+   "address": "Ленинградское шоссе 13А",
+   "use": "university",
+   "partOf": null,
+   "insideModel": true,
+   "footprint": 1535.5,
+   "height": {
+    "value": 14.6,
+    "source": "4 levels x 3.4 m + roof edge",
+    "confidence": "medium"
+   },
+   "levels": {
+    "value": 4.0,
+    "source": "map: OSM building:levels",
+    "confidence": "medium"
+   },
+   "parts": [],
+   "otherHeights": [],
+   "otherLevels": [],
+   "overtureId": "6b388993-38ae-42f5-9de6-c6e42e230944",
+   "mapFallback": {
+    "source": "map",
+    "confidence": "low",
+    "roofShape": "hipped"
+   }
+  }
+ },
+ "extraFootprints": [
+  {
+   "overtureId": "92b764ef-aefa-47e4-8049-044b98275ae4",
+   "source": "Microsoft ML Buildings",
+   "confidence": "low",
+   "footprint": 29.2,
+   "insideModel": true,
+   "onRoads": 0.0,
+   "onMappedBuildings": 0.0,
+   "onDemolished": 0.0,
+   "underCanopy": 1.0,
+   "points": [
+    [
+     -421.42,
+     -206.02
+    ],
+    [
+     -418.86,
+     -201.4
+    ],
+    [
+     -414.03,
+     -204.08
+    ],
+    [
+     -416.59,
+     -208.7
+    ]
+   ]
+  },
+  {
+   "overtureId": "8643f6bd-ce6e-4479-8664-80ece573df1b",
+   "source": "Microsoft ML Buildings",
+   "confidence": "low",
+   "footprint": 11.6,
+   "insideModel": true,
+   "onRoads": 0.0,
+   "onMappedBuildings": 0.0,
+   "onDemolished": 0.0,
+   "underCanopy": 0.48,
+   "points": [
+    [
+     400.01,
+     -64.33
+    ],
+    [
+     401.23,
+     -62.16
+    ],
+    [
+     405.31,
+     -64.45
+    ],
+    [
+     404.09,
+     -66.61
+    ]
+   ]
+  },
+  {
+   "overtureId": "f8a2183f-a27a-4c15-b964-fa132582434d",
+   "source": "Microsoft ML Buildings",
+   "confidence": "low",
+   "footprint": 41.5,
+   "insideModel": true,
+   "onRoads": 0.0,
+   "onMappedBuildings": 0.0,
+   "onDemolished": 0.0,
+   "underCanopy": 0.0,
+   "points": [
+    [
+     391.26,
+     -225.79
+    ],
+    [
+     392.99,
+     -220.04
+    ],
+    [
+     399.6,
+     -222.03
+    ],
+    [
+     397.87,
+     -227.78
+    ]
+   ]
+  },
+  {
+   "overtureId": "ce67e20b-c5b8-4639-8b8d-4f88b1b952ba",
+   "source": "Microsoft ML Buildings",
+   "confidence": "low",
+   "footprint": 141.9,
+   "insideModel": false,
+   "onRoads": 0.0,
+   "onMappedBuildings": 0.0,
+   "onDemolished": 0.0,
+   "underCanopy": 0.0,
+   "points": [
+    [
+     208.16,
+     -390.01
+    ],
+    [
+     209.13,
+     -389.99
+    ],
+    [
+     201.28,
+     -386.64
+    ],
+    [
+     203.67,
+     -381.05
+    ],
+    [
+     205.52,
+     -381.84
+    ],
+    [
+     206.5,
+     -381.82
+    ],
+    [
+     210.83,
+     -383.66
+    ],
+    [
+     210.87,
+     -385.76
+    ],
+    [
+     215.67,
+     -385.67
+    ],
+    [
+     219.96,
+     -387.49
+    ],
+    [
+     220.01,
+     -390.38
+    ],
+    [
+     223.4,
+     -391.81
+    ],
+    [
+     224.04,
+     -390.31
+    ],
+    [
+     224.15,
+     -396.23
+    ],
+    [
+     222.81,
+     -396.27
+    ]
+   ]
+  },
+  {
+   "overtureId": "42ad786c-4c07-4d7c-866d-08594c0ee99b",
+   "source": "Microsoft ML Buildings",
+   "confidence": "low",
+   "footprint": 15.2,
+   "insideModel": true,
+   "onRoads": 0.0,
+   "onMappedBuildings": 0.0,
+   "onDemolished": 0.0,
+   "underCanopy": 0.0,
+   "points": [
+    [
+     -246.62,
+     -346.06
+    ],
+    [
+     -247.6,
+     -348.83
+    ],
+    [
+     -252.46,
+     -347.12
+    ],
+    [
+     -251.49,
+     -344.35
+    ]
+   ]
+  },
+  {
+   "overtureId": "890a8c08-4113-4144-87dd-ab0ec0c60280",
+   "source": "Microsoft ML Buildings",
+   "confidence": "low",
+   "footprint": 18.6,
+   "insideModel": true,
+   "onRoads": 0.0,
+   "onMappedBuildings": 0.0,
+   "onDemolished": 0.0,
+   "underCanopy": 0.0,
+   "points": [
+    [
+     -271.02,
+     -264.0
+    ],
+    [
+     -269.47,
+     -260.82
+    ],
+    [
+     -264.73,
+     -263.14
+    ],
+    [
+     -266.27,
+     -266.31
+    ]
+   ]
+  },
+  {
+   "overtureId": "d981cfb3-eec8-45cd-b58c-8ab90861ce27",
+   "source": "Microsoft ML Buildings",
+   "confidence": "low",
+   "footprint": 18.0,
+   "insideModel": true,
+   "onRoads": 0.0,
+   "onMappedBuildings": 0.0,
+   "onDemolished": 0.0,
+   "underCanopy": 0.0,
+   "points": [
+    [
+     -279.99,
+     -293.63
+    ],
+    [
+     -284.11,
+     -292.34
+    ],
+    [
+     -282.86,
+     -288.36
+    ],
+    [
+     -278.74,
+     -289.65
+    ]
+   ]
+  },
+  {
+   "overtureId": "60bbc1da-e0a4-445a-b487-8d8a65ed4117",
+   "source": "Microsoft ML Buildings",
+   "confidence": "low",
+   "footprint": 21.5,
+   "insideModel": true,
+   "onRoads": 0.0,
+   "onMappedBuildings": 0.0,
+   "onDemolished": 0.0,
+   "underCanopy": 0.6,
+   "points": [
+    [
+     -85.96,
+     -188.02
+    ],
+    [
+     -85.89,
+     -192.38
+    ],
+    [
+     -90.82,
+     -192.46
+    ],
+    [
+     -90.89,
+     -188.1
+    ]
+   ]
+  },
+  {
+   "overtureId": "5b668b1c-48e8-402b-ab3c-8a7971d726fc",
+   "source": "Microsoft ML Buildings",
+   "confidence": "low",
+   "footprint": 13.9,
+   "insideModel": true,
+   "onRoads": 0.0,
+   "onMappedBuildings": 0.0,
+   "onDemolished": 0.0,
+   "underCanopy": 1.0,
+   "points": [
+    [
+     -64.94,
+     -21.21
+    ],
+    [
+     -65.69,
+     -23.09
+    ],
+    [
+     -72.06,
+     -20.55
+    ],
+    [
+     -71.31,
+     -18.67
+    ]
+   ]
+  },
+  {
+   "overtureId": "8bd4cda9-cde4-4555-96fb-4f616f2669e7",
+   "source": "Microsoft ML Buildings",
+   "confidence": "low",
+   "footprint": 11.9,
+   "insideModel": true,
+   "onRoads": 0.0,
+   "onMappedBuildings": 0.0,
+   "onDemolished": 0.0,
+   "underCanopy": 0.83,
+   "points": [
+    [
+     -87.24,
+     11.11
+    ],
+    [
+     -88.0,
+     8.66
+    ],
+    [
+     -92.44,
+     10.03
+    ],
+    [
+     -91.69,
+     12.48
+    ]
+   ]
+  },
+  {
+   "overtureId": "bbaf55f6-33a0-43bd-91d5-c0689dc2e93a",
+   "source": "Microsoft ML Buildings",
+   "confidence": "low",
+   "footprint": 37.4,
+   "insideModel": true,
+   "onRoads": 0.0,
+   "onMappedBuildings": 0.0,
+   "onDemolished": 0.0,
+   "underCanopy": 1.0,
+   "points": [
+    [
+     -299.57,
+     -17.66
+    ],
+    [
+     -293.7,
+     -17.9
+    ],
+    [
+     -293.96,
+     -24.26
+    ],
+    [
+     -299.83,
+     -24.01
+    ]
+   ]
+  },
+  {
+   "overtureId": "9b5d4978-c799-4657-b867-60a847c02786",
+   "source": "Microsoft ML Buildings",
+   "confidence": "low",
+   "footprint": 15.1,
+   "insideModel": true,
+   "onRoads": 0.0,
+   "onMappedBuildings": 0.0,
+   "onDemolished": 0.0,
+   "underCanopy": 0.0,
+   "points": [
+    [
+     -245.13,
+     258.54
+    ],
+    [
+     -244.98,
+     262.29
+    ],
+    [
+     -240.96,
+     262.14
+    ],
+    [
+     -241.11,
+     258.37
+    ]
+   ]
+  },
+  {
+   "overtureId": "4ac770e0-e7e5-425c-9829-ee1a15151a40",
+   "source": "Microsoft ML Buildings",
+   "confidence": "low",
+   "footprint": 25.0,
+   "insideModel": true,
+   "onRoads": 0.0,
+   "onMappedBuildings": 0.0,
+   "onDemolished": 0.0,
+   "underCanopy": 1.0,
+   "points": [
+    [
+     141.46,
+     174.39
+    ],
+    [
+     134.97,
+     175.99
+    ],
+    [
+     135.87,
+     179.63
+    ],
+    [
+     142.35,
+     178.03
+    ]
+   ]
+  },
+  {
+   "overtureId": "3857bf1d-5653-4d25-8720-2896181adcf5",
+   "source": "Microsoft ML Buildings",
+   "confidence": "low",
+   "footprint": 47.2,
+   "insideModel": true,
+   "onRoads": 0.0,
+   "onMappedBuildings": 0.0,
+   "onDemolished": 0.0,
+   "underCanopy": 0.03,
+   "points": [
+    [
+     116.64,
+     -114.03
+    ],
+    [
+     113.47,
+     -123.26
+    ],
+    [
+     108.91,
+     -121.7
+    ],
+    [
+     112.08,
+     -112.46
+    ]
+   ]
+  },
+  {
+   "overtureId": "620b75db-b9d0-4acc-b3b9-533098429d3f",
+   "source": "Microsoft ML Buildings",
+   "confidence": "low",
+   "footprint": 47.1,
+   "insideModel": true,
+   "onRoads": 0.0,
+   "onMappedBuildings": 0.0,
+   "onDemolished": 0.0,
+   "underCanopy": 0.45,
+   "points": [
+    [
+     128.11,
+     -129.34
+    ],
+    [
+     122.67,
+     -127.45
+    ],
+    [
+     125.35,
+     -119.74
+    ],
+    [
+     130.8,
+     -121.63
+    ]
+   ]
+  },
+  {
+   "overtureId": "6cc3b2ec-8207-4d5e-a4a1-1b8710ea5a81",
+   "source": "Microsoft ML Buildings",
+   "confidence": "low",
+   "footprint": 17.2,
+   "insideModel": true,
+   "onRoads": 0.0,
+   "onMappedBuildings": 0.0,
+   "onDemolished": 0.0,
+   "underCanopy": 0.41,
+   "points": [
+    [
+     177.67,
+     -50.68
+    ],
+    [
+     178.65,
+     -47.91
+    ],
+    [
+     184.17,
+     -49.86
+    ],
+    [
+     183.19,
+     -52.63
+    ]
+   ]
+  },
+  {
+   "overtureId": "465ad7ee-69d8-411b-83c6-323aaef549bc",
+   "source": "Microsoft ML Buildings",
+   "confidence": "low",
+   "footprint": 36.4,
+   "insideModel": true,
+   "onRoads": 0.0,
+   "onMappedBuildings": 0.0,
+   "onDemolished": 0.0,
+   "underCanopy": 1.0,
+   "points": [
+    [
+     191.1,
+     -53.41
+    ],
+    [
+     189.62,
+     -58.03
+    ],
+    [
+     182.47,
+     -55.73
+    ],
+    [
+     183.96,
+     -51.11
+    ]
+   ]
+  },
+  {
+   "overtureId": "38b3416d-5593-4fab-8d08-24e06f72ff96",
+   "source": "Microsoft ML Buildings",
+   "confidence": "low",
+   "footprint": 18.7,
+   "insideModel": true,
+   "onRoads": 0.0,
+   "onMappedBuildings": 0.0,
+   "onDemolished": 0.0,
+   "underCanopy": 0.0,
+   "points": [
+    [
+     341.7,
+     -59.46
+    ],
+    [
+     339.47,
+     -64.3
+    ],
+    [
+     336.28,
+     -62.84
+    ],
+    [
+     338.51,
+     -57.99
+    ]
+   ]
+  },
+  {
+   "overtureId": "66ad358b-a01d-443b-8546-3778a95ceb3e",
+   "source": "Microsoft ML Buildings",
+   "confidence": "low",
+   "footprint": 18.3,
+   "insideModel": true,
+   "onRoads": 0.0,
+   "onMappedBuildings": 0.0,
+   "onDemolished": 0.0,
+   "underCanopy": 0.0,
+   "points": [
+    [
+     212.94,
+     76.27
+    ],
+    [
+     214.25,
+     79.53
+    ],
+    [
+     219.09,
+     77.58
+    ],
+    [
+     217.77,
+     74.32
+    ]
+   ]
+  },
+  {
+   "overtureId": "abf624fc-a7cd-49b2-b89b-431e42a5a303",
+   "source": "Microsoft ML Buildings",
+   "confidence": "low",
+   "footprint": 30.5,
+   "insideModel": true,
+   "onRoads": 0.0,
+   "onMappedBuildings": 0.0,
+   "onDemolished": 0.79,
+   "underCanopy": 0.2,
+   "points": [
+    [
+     223.77,
+     260.61
+    ],
+    [
+     229.63,
+     260.91
+    ],
+    [
+     229.89,
+     255.72
+    ],
+    [
+     224.03,
+     255.42
+    ]
+   ]
+  },
+  {
+   "overtureId": "26ec5b50-d824-4ae4-8ff9-4a1f0efa1268",
+   "source": "Microsoft ML Buildings",
+   "confidence": "low",
+   "footprint": 36.6,
+   "insideModel": true,
+   "onRoads": 0.0,
+   "onMappedBuildings": 0.0,
+   "onDemolished": 0.43,
+   "underCanopy": 0.13,
+   "points": [
+    [
+     232.11,
+     255.25
+    ],
+    [
+     238.72,
+     255.05
+    ],
+    [
+     238.55,
+     249.51
+    ],
+    [
+     231.95,
+     249.71
+    ]
+   ]
+  },
+  {
+   "overtureId": "05f424f5-bb0e-4ac6-ba10-b292d37e6bf1",
+   "source": "Microsoft ML Buildings",
+   "confidence": "low",
+   "footprint": 161.5,
+   "insideModel": true,
+   "onRoads": 0.0,
+   "onMappedBuildings": 0.0,
+   "onDemolished": 0.05,
+   "underCanopy": 0.14,
+   "points": [
+    [
+     257.37,
+     250.2
+    ],
+    [
+     257.28,
+     241.64
+    ],
+    [
+     244.36,
+     241.8
+    ],
+    [
+     244.55,
+     257.96
+    ],
+    [
+     251.25,
+     257.88
+    ],
+    [
+     251.17,
+     250.27
+    ]
+   ]
+  },
+  {
+   "overtureId": "da324258-d1ac-44fb-a445-5ce700a9cf2a",
+   "source": "Microsoft ML Buildings",
+   "confidence": "low",
+   "footprint": 81.1,
+   "insideModel": true,
+   "onRoads": 0.0,
+   "onMappedBuildings": 0.0,
+   "onDemolished": 0.01,
+   "underCanopy": 0.09,
+   "points": [
+    [
+     269.94,
+     247.21
+    ],
+    [
+     270.47,
+     260.27
+    ],
+    [
+     276.67,
+     260.02
+    ],
+    [
+     276.14,
+     246.95
+    ]
+   ]
+  },
+  {
+   "overtureId": "59315043-ae33-442f-ad44-8abdb5dff0ed",
+   "source": "Microsoft ML Buildings",
+   "confidence": "low",
+   "footprint": 50.6,
+   "insideModel": true,
+   "onRoads": 0.0,
+   "onMappedBuildings": 0.0,
+   "onDemolished": 0.04,
+   "underCanopy": 0.0,
+   "points": [
+    [
+     287.47,
+     252.92
+    ],
+    [
+     283.45,
+     252.84
+    ],
+    [
+     283.18,
+     265.41
+    ],
+    [
+     287.2,
+     265.5
+    ]
+   ]
+  },
+  {
+   "overtureId": "a003e44e-4f5d-4fe6-aa1f-4829330ce90b",
+   "source": "Microsoft ML Buildings",
+   "confidence": "low",
+   "footprint": 36.0,
+   "insideModel": true,
+   "onRoads": 0.0,
+   "onMappedBuildings": 0.0,
+   "onDemolished": 1.0,
+   "underCanopy": 0.0,
+   "points": [
+    [
+     305.32,
+     245.98
+    ],
+    [
+     298.69,
+     246.12
+    ],
+    [
+     298.8,
+     251.54
+    ],
+    [
+     305.44,
+     251.42
+    ]
+   ]
+  },
+  {
+   "overtureId": "4fed1723-9aa9-41c3-aaef-11ab7804f610",
+   "source": "Microsoft ML Buildings",
+   "confidence": "low",
+   "footprint": 52.0,
+   "insideModel": true,
+   "onRoads": 0.0,
+   "onMappedBuildings": 0.0,
+   "onDemolished": 0.82,
+   "underCanopy": 0.0,
+   "points": [
+    [
+     298.2,
+     245.4
+    ],
+    [
+     305.24,
+     245.3
+    ],
+    [
+     305.14,
+     237.92
+    ],
+    [
+     298.09,
+     238.02
+    ]
+   ]
+  },
+  {
+   "overtureId": "b1e5ba8f-d1bf-42cc-af69-e9b15925a832",
+   "source": "Microsoft ML Buildings",
+   "confidence": "low",
+   "footprint": 29.8,
+   "insideModel": true,
+   "onRoads": 0.39,
+   "onMappedBuildings": 0.0,
+   "onDemolished": 0.0,
+   "underCanopy": 0.0,
+   "points": [
+    [
+     316.47,
+     329.46
+    ],
+    [
+     316.61,
+     335.26
+    ],
+    [
+     321.74,
+     335.15
+    ],
+    [
+     321.61,
+     329.34
+    ]
+   ]
+  },
+  {
+   "overtureId": "c09fb011-e270-4e16-89ea-a96683f2a30c",
+   "source": "Microsoft ML Buildings",
+   "confidence": "low",
+   "footprint": 35.5,
+   "insideModel": true,
+   "onRoads": 0.0,
+   "onMappedBuildings": 0.0,
+   "onDemolished": 0.98,
+   "underCanopy": 0.0,
+   "points": [
+    [
+     303.25,
+     284.98
+    ],
+    [
+     303.43,
+     278.95
+    ],
+    [
+     297.56,
+     278.77
+    ],
+    [
+     297.39,
+     284.81
+    ]
+   ]
+  },
+  {
+   "overtureId": "a283a7cd-5f4f-4ce2-8429-6aad02e821ee",
+   "source": "Microsoft ML Buildings",
+   "confidence": "low",
+   "footprint": 47.2,
+   "insideModel": true,
+   "onRoads": 0.0,
+   "onMappedBuildings": 0.0,
+   "onDemolished": 0.96,
+   "underCanopy": 0.0,
+   "points": [
+    [
+     301.67,
+     278.02
+    ],
+    [
+     308.37,
+     277.87
+    ],
+    [
+     308.21,
+     270.83
+    ],
+    [
+     301.5,
+     270.99
+    ]
+   ]
+  },
+  {
+   "overtureId": "f5556ae6-f1ed-482c-8dd2-d5a58661a3a9",
+   "source": "Microsoft ML Buildings",
+   "confidence": "low",
+   "footprint": 65.8,
+   "insideModel": true,
+   "onRoads": 0.0,
+   "onMappedBuildings": 0.0,
+   "onDemolished": 1.0,
+   "underCanopy": 0.0,
+   "points": [
+    [
+     306.86,
+     257.69
+    ],
+    [
+     300.32,
+     257.74
+    ],
+    [
+     300.38,
+     267.8
+    ],
+    [
+     306.92,
+     267.76
+    ]
+   ]
+  },
+  {
+   "overtureId": "9b1924cf-599e-43b0-864b-bffc9cd664ca",
+   "source": "Microsoft ML Buildings",
+   "confidence": "low",
+   "footprint": 23.9,
+   "insideModel": true,
+   "onRoads": 0.0,
+   "onMappedBuildings": 0.0,
+   "onDemolished": 0.0,
+   "underCanopy": 0.0,
+   "points": [
+    [
+     288.79,
+     271.68
+    ],
+    [
+     284.93,
+     271.8
+    ],
+    [
+     285.12,
+     278.0
+    ],
+    [
+     288.98,
+     277.88
+    ]
+   ]
+  },
+  {
+   "overtureId": "6a53bf7a-25bc-4cad-a46c-dd3fe3b27641",
+   "source": "Microsoft ML Buildings",
+   "confidence": "low",
+   "footprint": 20.6,
+   "insideModel": true,
+   "onRoads": 0.0,
+   "onMappedBuildings": 0.0,
+   "onDemolished": 0.99,
+   "underCanopy": 0.0,
+   "points": [
+    [
+     276.62,
+     273.05
+    ],
+    [
+     271.3,
+     273.55
+    ],
+    [
+     271.66,
+     277.38
+    ],
+    [
+     276.98,
+     276.88
+    ]
+   ]
+  },
+  {
+   "overtureId": "25007932-20e1-4342-958d-7622e5ef2ff9",
+   "source": "Microsoft ML Buildings",
+   "confidence": "low",
+   "footprint": 29.6,
+   "insideModel": true,
+   "onRoads": 0.0,
+   "onMappedBuildings": 0.0,
+   "onDemolished": 0.05,
+   "underCanopy": 0.02,
+   "points": [
+    [
+     259.72,
+     273.65
+    ],
+    [
+     259.65,
+     269.28
+    ],
+    [
+     252.87,
+     269.38
+    ],
+    [
+     252.94,
+     273.75
+    ]
+   ]
+  },
+  {
+   "overtureId": "e17f96ce-1f59-45ef-b569-31ce18599dac",
+   "source": "Microsoft ML Buildings",
+   "confidence": "low",
+   "footprint": 20.6,
+   "insideModel": true,
+   "onRoads": 0.0,
+   "onMappedBuildings": 0.0,
+   "onDemolished": 0.0,
+   "underCanopy": 0.0,
+   "points": [
+    [
+     251.7,
+     264.8
+    ],
+    [
+     251.64,
+     261.45
+    ],
+    [
+     245.51,
+     261.57
+    ],
+    [
+     245.57,
+     264.92
+    ]
+   ]
+  },
+  {
+   "overtureId": "89950bd6-5607-475b-afce-81c4a388d360",
+   "source": "Microsoft ML Buildings",
+   "confidence": "low",
+   "footprint": 121.4,
+   "insideModel": true,
+   "onRoads": 0.0,
+   "onMappedBuildings": 0.0,
+   "onDemolished": 0.0,
+   "underCanopy": 0.0,
+   "points": [
+    [
+     252.03,
+     265.4
+    ],
+    [
+     245.84,
+     265.77
+    ],
+    [
+     247.02,
+     285.32
+    ],
+    [
+     253.21,
+     284.96
+    ]
+   ]
+  },
+  {
+   "overtureId": "8a66d9aa-d542-4383-a0ca-7334ee838eee",
+   "source": "Microsoft ML Buildings",
+   "confidence": "low",
+   "footprint": 30.3,
+   "insideModel": true,
+   "onRoads": 0.0,
+   "onMappedBuildings": 0.0,
+   "onDemolished": 0.0,
+   "underCanopy": 0.0,
+   "points": [
+    [
+     239.38,
+     283.33
+    ],
+    [
+     245.48,
+     283.62
+    ],
+    [
+     245.71,
+     278.66
+    ],
+    [
+     239.61,
+     278.38
+    ]
+   ]
+  },
+  {
+   "overtureId": "70ee818f-207b-456e-aa7a-18bf266654ca",
+   "source": "Microsoft ML Buildings",
+   "confidence": "low",
+   "footprint": 398.6,
+   "insideModel": true,
+   "onRoads": 0.0,
+   "onMappedBuildings": 0.0,
+   "onDemolished": 0.52,
+   "underCanopy": 0.05,
+   "points": [
+    [
+     228.85,
+     274.86
+    ],
+    [
+     239.08,
+     274.86
+    ],
+    [
+     239.09,
+     267.31
+    ],
+    [
+     208.06,
+     267.3
+    ],
+    [
+     208.05,
+     273.67
+    ],
+    [
+     205.03,
+     273.67
+    ],
+    [
+     205.03,
+     280.72
+    ],
+    [
+     225.49,
+     280.73
+    ],
+    [
+     225.49,
+     283.08
+    ],
+    [
+     231.53,
+     283.08
+    ],
+    [
+     231.53,
+     278.21
+    ],
+    [
+     228.85,
+     278.21
+    ]
+   ]
+  },
+  {
+   "overtureId": "2d35dbfd-df17-481b-9e56-9c6e85796027",
+   "source": "Microsoft ML Buildings",
+   "confidence": "low",
+   "footprint": 51.2,
+   "insideModel": true,
+   "onRoads": 0.0,
+   "onMappedBuildings": 0.0,
+   "onDemolished": 0.04,
+   "underCanopy": 0.0,
+   "points": [
+    [
+     195.98,
+     279.36
+    ],
+    [
+     204.7,
+     279.54
+    ],
+    [
+     204.82,
+     273.67
+    ],
+    [
+     196.1,
+     273.49
+    ]
+   ]
+  },
+  {
+   "overtureId": "7ccbe949-1501-446f-abe2-9dddad57c21e",
+   "source": "Microsoft ML Buildings",
+   "confidence": "low",
+   "footprint": 497.0,
+   "insideModel": true,
+   "onRoads": 0.0,
+   "onMappedBuildings": 0.0,
+   "onDemolished": 0.49,
+   "underCanopy": 0.0,
+   "points": [
+    [
+     195.7,
+     273.15
+    ],
+    [
+     207.61,
+     273.39
+    ],
+    [
+     207.74,
+     266.74
+    ],
+    [
+     169.08,
+     265.97
+    ],
+    [
+     169.0,
+     269.82
+    ],
+    [
+     164.81,
+     269.73
+    ],
+    [
+     164.59,
+     279.89
+    ],
+    [
+     195.55,
+     280.53
+    ]
+   ]
+  },
+  {
+   "overtureId": "199ec8aa-a7f4-4e77-a4ee-a81fd4475e7a",
+   "source": "Microsoft ML Buildings",
+   "confidence": "low",
+   "footprint": 12.7,
+   "insideModel": true,
+   "onRoads": 0.0,
+   "onMappedBuildings": 0.0,
+   "onDemolished": 0.0,
+   "underCanopy": 0.0,
+   "points": [
+    [
+     150.72,
+     275.96
+    ],
+    [
+     146.53,
+     275.78
+    ],
+    [
+     146.4,
+     278.8
+    ],
+    [
+     150.59,
+     278.98
+    ]
+   ]
+  },
+  {
+   "overtureId": "5039a4e6-12da-45f7-a7ae-d4e1d7b49fc1",
+   "source": "Microsoft ML Buildings",
+   "confidence": "low",
+   "footprint": 51.0,
+   "insideModel": true,
+   "onRoads": 1.0,
+   "onMappedBuildings": 0.0,
+   "onDemolished": 0.0,
+   "underCanopy": 0.0,
+   "points": [
+    [
+     70.08,
+     365.82
+    ],
+    [
+     63.88,
+     368.18
+    ],
+    [
+     66.61,
+     375.36
+    ],
+    [
+     72.82,
+     373.0
+    ]
+   ]
+  },
+  {
+   "overtureId": "912892e7-de32-49ed-b99c-f8eed15b0851",
+   "source": "Microsoft ML Buildings",
+   "confidence": "low",
+   "footprint": 36.9,
+   "insideModel": true,
+   "onRoads": 0.0,
+   "onMappedBuildings": 0.0,
+   "onDemolished": 0.0,
+   "underCanopy": 0.0,
+   "points": [
+    [
+     -250.16,
+     257.24
+    ],
+    [
+     -253.94,
+     257.29
+    ],
+    [
+     -253.81,
+     267.02
+    ],
+    [
+     -250.02,
+     266.97
+    ]
+   ]
+  },
+  {
+   "overtureId": "1811c95c-b545-4820-9c58-d0ba2c7dfd61",
+   "source": "Microsoft ML Buildings",
+   "confidence": "low",
+   "footprint": 672.8,
+   "insideModel": true,
+   "onRoads": 0.0,
+   "onMappedBuildings": 0.0,
+   "onDemolished": 0.0,
+   "underCanopy": 0.0,
+   "points": [
+    [
+     -254.08,
+     257.1
+    ],
+    [
+     -261.89,
+     256.86
+    ],
+    [
+     -261.8,
+     254.08
+    ],
+    [
+     -293.64,
+     253.06
+    ],
+    [
+     -293.71,
+     255.25
+    ],
+    [
+     -301.59,
+     255.0
+    ],
+    [
+     -301.9,
+     264.82
+    ],
+    [
+     -294.09,
+     265.06
+    ],
+    [
+     -294.22,
+     269.15
+    ],
+    [
+     -260.97,
+     270.21
+    ],
+    [
+     -260.86,
+     266.86
+    ],
+    [
+     -254.4,
+     267.07
+    ]
+   ]
+  },
+  {
+   "overtureId": "af0faeec-40e7-44a4-b49c-0ffeea37f2ca",
+   "source": "Microsoft ML Buildings",
+   "confidence": "low",
+   "footprint": 14.4,
+   "insideModel": true,
+   "onRoads": 0.0,
+   "onMappedBuildings": 0.0,
+   "onDemolished": 0.0,
+   "underCanopy": 0.08,
+   "points": [
+    [
+     383.32,
+     282.66
+    ],
+    [
+     383.14,
+     286.24
+    ],
+    [
+     387.16,
+     286.44
+    ],
+    [
+     387.34,
+     282.85
+    ]
+   ]
+  },
+  {
+   "overtureId": "89516123-26ee-4679-8932-eb5d3bf865e3",
+   "source": "Microsoft ML Buildings",
+   "confidence": "low",
+   "footprint": 70.9,
+   "insideModel": true,
+   "onRoads": 0.0,
+   "onMappedBuildings": 0.0,
+   "onDemolished": 0.0,
+   "underCanopy": 0.0,
+   "points": [
+    [
+     420.42,
+     289.58
+    ],
+    [
+     420.29,
+     283.54
+    ],
+    [
+     408.55,
+     283.8
+    ],
+    [
+     408.68,
+     289.83
+    ]
+   ]
+  }
+ ]
+}

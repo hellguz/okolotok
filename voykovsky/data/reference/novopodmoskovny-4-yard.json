@@ -1,0 +1,1121 @@
+{
+  "about": "Parking and garden in front of 1-й Новоподмосковный переулок 4 (OSM way 36814769), checked against open photos. Plan only: nothing in the model was changed. x is metres east, z metres south of the model centre. Certainty: seen = visible in the photo; estimated = size or place measured roughly from the photo; guessed = no photo shows it.",
+  "accuracy": "Outlines come from OSM (about 1 m). Objects placed by line of sight are good to about 3 m, playground items to about 6 m, because the photo positions are 3 to 10 m off. Heights are good to about 20 %.",
+  "newest": {
+    "site": "2021-05-19, yard side only",
+    "parking": "2021-04-30",
+    "gardenSouth": "2021-04-30",
+    "playground": "2021-04-11",
+    "gardenWest": "2021-04-28",
+    "gardenNorth": "2020-11-21",
+    "checked": "Mapillary (nothing newer near the site); Commons (202384523 of 2026-10-24 shows house 2 from the highway, 141771914 of 2023-12-03 another courtyard). KartaView did not answer, so it is not checked."
+  },
+  "whichGarden": {
+    "chosen": "OSM way 451109842, the fenced square between the parking and the tram street",
+    "why": "It lies directly in front of the house, its parking row stands against it, it is fenced, and OSM names it 'Сквер на первом Новоподмосковном переулке,4'.",
+    "others": [
+      {
+        "name": "strip along the front wall",
+        "result": "does not exist: photos show asphalt up to the wall",
+        "certainty": "seen",
+        "photos": [
+          {
+            "id": "1190077938160343",
+            "date": "2021-04-30"
+          }
+        ]
+      },
+      {
+        "name": "yard lawn east of the house, between lane 450366855 and school fence 450366849",
+        "result": "possible second meaning; no photo shows it well",
+        "certainty": "guessed"
+      },
+      {
+        "name": "kindergarten plot 450362997 at (122,-87) to (198,-122)",
+        "result": "not beside the house",
+        "certainty": "seen in OSM"
+      },
+      {
+        "name": "fenced wood 733117110 at (86..110, 85..117)",
+        "result": "belongs to house 2/1",
+        "certainty": "seen in OSM"
+      }
+    ]
+  },
+  "parking": {
+    "axes": "s runs along the garden edge from (9.9,-23.4) to (46.5,62.4), 93.3 m; t is the distance from that edge towards the house",
+    "outline": {
+      "points": [
+        [
+          10.3,
+          -22.5
+        ],
+        [
+          15.3,
+          -24.6
+        ],
+        [
+          50.2,
+          57.3
+        ],
+        [
+          45.2,
+          59.4
+        ]
+      ],
+      "length": 89,
+      "depth": 5.4,
+      "certainty": "estimated",
+      "note": "long side from OSM garden edge; depth is one car length; both ends within about 3 m"
+    },
+    "asphalt": {
+      "points": [
+        [
+          10.3,
+          -22.5
+        ],
+        [
+          21.2,
+          -27.1
+        ],
+        [
+          58.2,
+          53.8
+        ],
+        [
+          45.2,
+          59.4
+        ]
+      ],
+      "certainty": "estimated",
+      "note": "asphalt from the garden to the wall, 12 to 14 m wide, so about 7 to 8.5 m stay free for driving"
+    },
+    "surface": {
+      "what": "flat grey asphalt without a level change from the cars to the wall; one long crack along the middle; patched strip along the wall; one small dark cover near the row",
+      "certainty": "seen",
+      "photos": [
+        {
+          "id": "1190077938160343",
+          "date": "2021-04-30"
+        },
+        {
+          "id": "469404777681148",
+          "date": "2020-03-08"
+        }
+      ]
+    },
+    "kerbs": {
+      "what": "no kerb along the wall and no clear kerb between cars and garden; no painted kerbs. Bare soil and thin grass start behind the cars",
+      "certainty": "seen",
+      "photos": [
+        {
+          "id": "491065528610118",
+          "date": "2020-03-08"
+        },
+        {
+          "id": "1190077938160343",
+          "date": "2021-04-30"
+        }
+      ]
+    },
+    "markings": {
+      "what": "no bay lines, arrows or other paint",
+      "certainty": "seen",
+      "photos": [
+        {
+          "id": "1190077938160343",
+          "date": "2021-04-30"
+        },
+        {
+          "id": "554604015578855",
+          "date": "2021-04-30"
+        }
+      ]
+    },
+    "entrance": {
+      "what": "only from the south, from living street 28455258 at (53.3,65.4); raised asphalt footway with a grey kerb beside it",
+      "certainty": "seen",
+      "photos": [
+        {
+          "id": "310574784014823",
+          "date": "2020-03-08"
+        },
+        {
+          "id": "658125242237916",
+          "date": "2021-04-30"
+        }
+      ]
+    },
+    "northEnd": {
+      "what": "closed to cars. OSM maps a block at (13.2,-27.9); the photo shows a dark-green painted block of about 1.2 x 0.6 x 0.6 m at the end of the row, probably the same",
+      "x": 13.2,
+      "z": -27.9,
+      "certainty": "estimated",
+      "photos": [
+        {
+          "id": "1190077938160343",
+          "date": "2021-04-30"
+        }
+      ]
+    },
+    "bays": {
+      "count": "30 to 34 places",
+      "pitch": 2.6,
+      "depth": 5.4,
+      "direction": "perpendicular to the lane, one row against the garden",
+      "certainty": "direction seen; count estimated from length and pitch",
+      "photos": [
+        {
+          "id": "1190077938160343",
+          "date": "2021-04-30"
+        },
+        {
+          "id": "491065528610118",
+          "date": "2020-03-08"
+        }
+      ]
+    },
+    "cars": {
+      "what": "about half nose-in and half nose-out. 2021: Honda CR-V, red Mazda CX-5, Nissan Teana, white BMW, silver minivan, white and red Kia Soul, dark saloon, white Mercedes CLS, white Ford van. Dark, white and silver dominate",
+      "fullness": {
+        "spring2021": 0.9,
+        "march2020": 0.75
+      },
+      "certainty": "seen",
+      "photos": [
+        {
+          "id": "1190077938160343",
+          "date": "2021-04-30"
+        },
+        {
+          "id": "469404777681148",
+          "date": "2020-03-08"
+        },
+        {
+          "id": "491065528610118",
+          "date": "2020-03-08"
+        }
+      ]
+    },
+    "signs": {
+      "what": "speed-bump warning triangle beside the entrance, on the garden side; the bump itself is not visible",
+      "x": 52,
+      "z": 66.5,
+      "certainty": "seen",
+      "photos": [
+        {
+          "id": "658125242237916",
+          "date": "2021-04-30"
+        },
+        {
+          "id": "293391908936329",
+          "date": "2020-03-08"
+        }
+      ]
+    },
+    "drains": "none seen",
+    "barriers": {
+      "what": "no lift gate, chain or bollards at the south entrance",
+      "certainty": "seen",
+      "photos": [
+        {
+          "id": "658125242237916",
+          "date": "2021-04-30"
+        },
+        {
+          "id": "310574784014823",
+          "date": "2020-03-08"
+        }
+      ]
+    },
+    "wallSide": [
+      {
+        "what": "3 or 4 concrete half-spheres, about 0.4 m, by the step of the furniture shop",
+        "x": 45.5,
+        "z": 24.5,
+        "certainty": "estimated",
+        "photos": [
+          {
+            "id": "1190077938160343",
+            "date": "2021-04-30"
+          }
+        ]
+      },
+      {
+        "what": "3 polished red-brown granite spheres of about 0.6 m on square plinths beside the step of the hardware shop",
+        "x": 54.5,
+        "z": 43,
+        "certainty": "estimated",
+        "photos": [
+          {
+            "id": "469404777681148",
+            "date": "2020-03-08"
+          }
+        ]
+      },
+      {
+        "what": "2 green swing bins on black hoops by the shop doors",
+        "places": [
+          [
+            47,
+            25.5
+          ],
+          [
+            40,
+            10
+          ]
+        ],
+        "certainty": "estimated",
+        "photos": [
+          {
+            "id": "1190077938160343",
+            "date": "2021-04-30"
+          }
+        ]
+      },
+      {
+        "what": "covered scooter by the wall; temporary, leave it out",
+        "certainty": "seen",
+        "photos": [
+          {
+            "id": "1190077938160343",
+            "date": "2021-04-30"
+          }
+        ]
+      }
+    ],
+    "paths": "no separate path: people walk over the asphalt to the shop doors. The staircase entrances are all on the yard side (OSM)."
+  },
+  "garden": {
+    "outline": {
+      "points": [
+        [
+          -21.6,
+          -9.1
+        ],
+        [
+          9.9,
+          -23.4
+        ],
+        [
+          46.5,
+          62.4
+        ],
+        [
+          15.8,
+          76.1
+        ],
+        [
+          10.6,
+          64.2
+        ]
+      ],
+      "source": "OSM way 451109842",
+      "certainty": "seen in OSM, agrees with photos"
+    },
+    "fences": [
+      {
+        "what": "tall metal fence on the west, south and north: square posts of about 8 cm every 2.5 m, one top and one bottom rail, plain vertical bars about 10 cm above the top rail",
+        "certainty": "seen",
+        "photos": [
+          {
+            "id": "293391908936329",
+            "date": "2020-03-08"
+          },
+          {
+            "id": "658125242237916",
+            "date": "2021-04-30"
+          },
+          {
+            "id": "261750362107198",
+            "date": "2021-04-11"
+          },
+          {
+            "id": "846948195901188",
+            "date": "2020-11-21"
+          }
+        ],
+        "height": 1.7,
+        "heightRange": [
+          1.4,
+          1.9
+        ],
+        "colour": "#3f474b",
+        "line": "OSM way 451109840"
+      },
+      {
+        "what": "no fence on the parking side",
+        "certainty": "seen",
+        "photos": [
+          {
+            "id": "491065528610118",
+            "date": "2020-03-08"
+          }
+        ],
+        "line": [
+          [
+            9.9,
+            -23.4
+          ],
+          [
+            46.5,
+            62.4
+          ]
+        ]
+      },
+      {
+        "what": "second, lower railing along the northern alley: plain vertical bars under a flat top rail, posts about 2 m apart, on a small kerb",
+        "certainty": "seen",
+        "photos": [
+          {
+            "id": "846948195901188",
+            "date": "2020-11-21"
+          }
+        ],
+        "height": 1.1,
+        "colour": "#25282a",
+        "line": [
+          [
+            8.8,
+            -25.8
+          ],
+          [
+            -22.7,
+            -11.5
+          ]
+        ],
+        "lineCertainty": "estimated"
+      }
+    ],
+    "gate": {
+      "x": 10.6,
+      "z": 64.2,
+      "source": "OSM node 4479727552",
+      "certainty": "mapped; no photo shows its leaf"
+    },
+    "ground": [
+      {
+        "what": "mown lawn in the south, inside and outside the fence",
+        "certainty": "seen",
+        "photos": [
+          {
+            "id": "658125242237916",
+            "date": "2021-04-30"
+          },
+          {
+            "id": "293391908936329",
+            "date": "2020-03-08"
+          }
+        ]
+      },
+      {
+        "what": "bare dark soil with patchy grass behind the cars and under the dense trees",
+        "certainty": "seen",
+        "photos": [
+          {
+            "id": "491065528610118",
+            "date": "2020-03-08"
+          },
+          {
+            "id": "261750362107198",
+            "date": "2021-04-11"
+          }
+        ]
+      }
+    ],
+    "beds": "no flower bed identified",
+    "southStrip": {
+      "what": "from the road: grey kerb, asphalt footway of 1.5 to 2 m with two round covers side by side, second grey kerb, lawn of 1.5 to 4 m, fence",
+      "covers": [
+        [
+          27,
+          75.3
+        ],
+        [
+          28.1,
+          74.8
+        ]
+      ],
+      "coversCertainty": "estimated",
+      "certainty": "seen",
+      "photos": [
+        {
+          "id": "293391908936329",
+          "date": "2020-03-08"
+        },
+        {
+          "id": "658125242237916",
+          "date": "2021-04-30"
+        }
+      ]
+    },
+    "paths": [
+      {
+        "what": "light strip, probably a path, along the south inside the fence",
+        "line": [
+          [
+            16.6,
+            67
+          ],
+          [
+            38,
+            56
+          ]
+        ],
+        "lineCertainty": "estimated; may be the unfinished continuation of OSM way 451109845",
+        "certainty": "seen",
+        "photos": [
+          {
+            "id": "293391908936329",
+            "date": "2020-03-08"
+          },
+          {
+            "id": "658125242237916",
+            "date": "2021-04-30"
+          }
+        ]
+      },
+      {
+        "what": "paving-stone path (7.4,71.1) to (10.6,64.2) to (16.6,48.8), lit",
+        "source": "OSM way 451109845, marked as incomplete",
+        "certainty": "mapped, not seen"
+      }
+    ],
+    "trees": [
+      {
+        "what": "group of 7 to 9 tall dark straight trunks at the south-east corner, probably lindens",
+        "height": 17,
+        "trunk": [
+          0.35,
+          0.5
+        ],
+        "places": [
+          [
+            35.8,
+            67.1
+          ],
+          [
+            38.3,
+            66
+          ],
+          [
+            40.7,
+            64
+          ],
+          [
+            42,
+            62.5
+          ],
+          [
+            43.2,
+            63.8
+          ],
+          [
+            44.5,
+            61
+          ],
+          [
+            46.6,
+            63.5
+          ]
+        ],
+        "certainty": "seen; places and kind estimated",
+        "photos": [
+          {
+            "id": "293391908936329",
+            "date": "2020-03-08"
+          },
+          {
+            "id": "658125242237916",
+            "date": "2021-04-30"
+          },
+          {
+            "id": "310574784014823",
+            "date": "2020-03-08"
+          }
+        ]
+      },
+      {
+        "what": "leaning tree at the corner by the parking entrance",
+        "height": 14,
+        "trunk": 0.35,
+        "places": [
+          [
+            51,
+            63
+          ]
+        ],
+        "certainty": "seen; place estimated",
+        "photos": [
+          {
+            "id": "293391908936329",
+            "date": "2020-03-08"
+          },
+          {
+            "id": "658125242237916",
+            "date": "2021-04-30"
+          }
+        ]
+      },
+      {
+        "what": "2 young spruces near the southern end of the car row",
+        "height": 2.5,
+        "places": [
+          [
+            40.5,
+            55.5
+          ],
+          [
+            41.5,
+            52.5
+          ]
+        ],
+        "certainty": "seen; places estimated",
+        "photos": [
+          {
+            "id": "293391908936329",
+            "date": "2020-03-08"
+          },
+          {
+            "id": "658125242237916",
+            "date": "2021-04-30"
+          },
+          {
+            "id": "491065528610118",
+            "date": "2020-03-08"
+          }
+        ]
+      },
+      {
+        "what": "3 young birches with grey wrapped trunk feet on the lawn outside the south fence, leaning",
+        "height": 7,
+        "trunk": 0.08,
+        "places": [
+          [
+            25.6,
+            72.9
+          ],
+          [
+            28.5,
+            71.5
+          ],
+          [
+            30.7,
+            70.4
+          ]
+        ],
+        "certainty": "seen; places estimated",
+        "photos": [
+          {
+            "id": "293391908936329",
+            "date": "2020-03-08"
+          },
+          {
+            "id": "658125242237916",
+            "date": "2021-04-30"
+          }
+        ]
+      },
+      {
+        "what": "tree with several stems beside the vent column",
+        "height": 9,
+        "trunk": 0.25,
+        "places": [
+          [
+            25,
+            73.6
+          ]
+        ],
+        "certainty": "seen; place estimated",
+        "photos": [
+          {
+            "id": "658125242237916",
+            "date": "2021-04-30"
+          }
+        ]
+      },
+      {
+        "what": "large tree with thick furrowed trunk outside the fence near the south-west corner, and a darker one inside; fine drooping twigs, kind uncertain, perhaps larch",
+        "height": 18,
+        "trunk": 0.5,
+        "places": [
+          [
+            18.2,
+            75.4
+          ],
+          [
+            15.7,
+            65.3
+          ]
+        ],
+        "certainty": "seen; places estimated",
+        "photos": [
+          {
+            "id": "261750362107198",
+            "date": "2021-04-11"
+          }
+        ]
+      },
+      {
+        "what": "white birch inside the south-west corner; more birches along the west fence",
+        "height": 15,
+        "places": [
+          [
+            14.8,
+            69.6
+          ]
+        ],
+        "certainty": "seen; place estimated",
+        "photos": [
+          {
+            "id": "261750362107198",
+            "date": "2021-04-11"
+          },
+          {
+            "id": "344152970529698",
+            "date": "2021-04-28"
+          }
+        ]
+      },
+      {
+        "what": "thick dark trunk right behind the cars, and a leaning tree whose long bent branch reaches over them",
+        "trunk": 0.5,
+        "places": [
+          [
+            35.5,
+            41
+          ],
+          [
+            33,
+            33
+          ]
+        ],
+        "certainty": "seen; places estimated",
+        "photos": [
+          {
+            "id": "491065528610118",
+            "date": "2020-03-08"
+          }
+        ]
+      },
+      {
+        "what": "the middle and north are dense with slim ash, maple and birch; single trunks cannot be counted",
+        "certainty": "seen",
+        "photos": [
+          {
+            "id": "1190077938160343",
+            "date": "2021-04-30"
+          },
+          {
+            "id": "3816277178495596",
+            "date": "2020-11-21"
+          },
+          {
+            "id": "213330627055321",
+            "date": "2020-07-11"
+          }
+        ]
+      }
+    ],
+    "shrubs": [
+      {
+        "what": "dense shrubs without leaves in March, 2.5 to 4 m high, behind the middle of the car row",
+        "line": [
+          [
+            28.2,
+            29.7
+          ],
+          [
+            35.3,
+            46.2
+          ]
+        ],
+        "certainty": "seen; line estimated",
+        "photos": [
+          {
+            "id": "491065528610118",
+            "date": "2020-03-08"
+          }
+        ]
+      },
+      {
+        "what": "one multi-stem shrub outside the south fence",
+        "places": [
+          [
+            26.8,
+            72.2
+          ]
+        ],
+        "certainty": "estimated",
+        "photos": [
+          {
+            "id": "658125242237916",
+            "date": "2021-04-30"
+          }
+        ]
+      }
+    ],
+    "furniture": [
+      {
+        "what": "white slatted bench beside a lamp, inside the south fence",
+        "x": 35.8,
+        "z": 55.1,
+        "certainty": "seen; place estimated",
+        "photos": [
+          {
+            "id": "293391908936329",
+            "date": "2020-03-08"
+          }
+        ]
+      },
+      {
+        "what": "dark bin near the bench",
+        "x": 32.5,
+        "z": 58,
+        "certainty": "seen; place estimated",
+        "photos": [
+          {
+            "id": "293391908936329",
+            "date": "2020-03-08"
+          },
+          {
+            "id": "658125242237916",
+            "date": "2021-04-30"
+          }
+        ]
+      },
+      {
+        "what": "slim grey lamps, 4.5 to 5 m, with one flat round tilted head; at least 4",
+        "places": [
+          [
+            36.6,
+            56.6
+          ],
+          [
+            13.3,
+            68
+          ],
+          [
+            23.4,
+            68.7
+          ]
+        ],
+        "note": "the fourth stands further north behind the cars; place unknown",
+        "certainty": "seen; places estimated",
+        "photos": [
+          {
+            "id": "293391908936329",
+            "date": "2020-03-08"
+          },
+          {
+            "id": "658125242237916",
+            "date": "2021-04-30"
+          },
+          {
+            "id": "261750362107198",
+            "date": "2021-04-11"
+          },
+          {
+            "id": "491065528610118",
+            "date": "2020-03-08"
+          }
+        ]
+      },
+      {
+        "what": "dark-green cast vent column with slots in its head and a square foot, 0.5 m wide, outside the south fence",
+        "x": 23.3,
+        "z": 73.7,
+        "height": 1.4,
+        "certainty": "seen; place estimated",
+        "photos": [
+          {
+            "id": "658125242237916",
+            "date": "2021-04-30"
+          },
+          {
+            "id": "261750362107198",
+            "date": "2021-04-11"
+          }
+        ]
+      },
+      {
+        "what": "yellow notice of about 0.25 x 0.6 m on a post of the south fence; text not readable",
+        "x": 21.8,
+        "z": 73.4,
+        "certainty": "seen; place estimated",
+        "photos": [
+          {
+            "id": "261750362107198",
+            "date": "2021-04-11"
+          }
+        ]
+      }
+    ],
+    "playground": {
+      "area": "OSM way 358536188: (-6.3,12.8) (6.6,41.3) (23.7,33.6) (10.9,5.1)",
+      "note": "seen only through the fence from about 45 m, so forms are rough",
+      "items": [
+        {
+          "what": "yellow spring rocker with blue and red parts",
+          "x": 20.5,
+          "z": 36,
+          "certainty": "seen; place estimated",
+          "photos": [
+            {
+              "id": "261750362107198",
+              "date": "2021-04-11"
+            }
+          ]
+        },
+        {
+          "what": "small red and yellow play house with a grey-white pointed panel, about 2 m",
+          "x": 22.5,
+          "z": 34,
+          "certainty": "seen; place estimated",
+          "photos": [
+            {
+              "id": "261750362107198",
+              "date": "2021-04-11"
+            },
+            {
+              "id": "658125242237916",
+              "date": "2021-04-30"
+            }
+          ]
+        },
+        {
+          "what": "2 turquoise columns with slotted heads, about 1.6 m; purpose unknown",
+          "places": [
+            [
+              17.3,
+              38
+            ],
+            [
+              14.8,
+              39
+            ]
+          ],
+          "certainty": "seen; places estimated",
+          "photos": [
+            {
+              "id": "261750362107198",
+              "date": "2021-04-11"
+            }
+          ]
+        },
+        {
+          "what": "round sandbox or bed edged with upright logs, about 0.35 m high",
+          "x": 18.5,
+          "z": 33,
+          "radius": 3,
+          "certainty": "seen; place and use estimated",
+          "photos": [
+            {
+              "id": "261750362107198",
+              "date": "2021-04-11"
+            }
+          ]
+        },
+        {
+          "what": "low edging in yellow, blue, red and pink",
+          "line": [
+            [
+              13,
+              37
+            ],
+            [
+              19,
+              34
+            ]
+          ],
+          "certainty": "seen; place estimated",
+          "photos": [
+            {
+              "id": "261750362107198",
+              "date": "2021-04-11"
+            }
+          ]
+        },
+        {
+          "what": "item with blue roof and slanted light wooden posts, perhaps a swing or shelter",
+          "x": 23,
+          "z": 31,
+          "certainty": "estimated",
+          "photos": [
+            {
+              "id": "261750362107198",
+              "date": "2021-04-11"
+            }
+          ]
+        },
+        {
+          "what": "several rounded grey concrete blocks",
+          "certainty": "estimated",
+          "photos": [
+            {
+              "id": "261750362107198",
+              "date": "2021-04-11"
+            }
+          ]
+        }
+      ]
+    },
+    "homemade": "no painted tyres or ornaments identified",
+    "around": [
+      {
+        "what": "zebra south-west of the garden has white and yellow bars; kerbs plain grey",
+        "certainty": "seen",
+        "photos": [
+          {
+            "id": "261750362107198",
+            "date": "2021-04-11"
+          }
+        ]
+      },
+      {
+        "what": "blue 'end of living zone' sign on a pole at the north-west corner",
+        "x": -25,
+        "z": -10,
+        "certainty": "seen; place estimated",
+        "photos": [
+          {
+            "id": "846948195901188",
+            "date": "2020-11-21"
+          }
+        ]
+      },
+      {
+        "what": "cars parked parallel along the tram street beside the west fence",
+        "certainty": "seen",
+        "photos": [
+          {
+            "id": "344152970529698",
+            "date": "2021-04-28"
+          },
+          {
+            "id": "373056524176954",
+            "date": "2021-04-28"
+          }
+        ]
+      }
+    ]
+  },
+  "older": "Photos of 2015-03-30 (890736641473543, 204551824599450) show yellow and green kerbs and a white zebra. The 2020 and 2021 photos replace them.",
+  "modelNow": [
+    "public/data/area.json and parked-cars.json: a 4.2 m lane without a parking area; 9 cars stand parallel to it, scattered.",
+    "Lawn lies under the place of the car row and, for most of the length, between the lane and the wall (surfaces.png); kerbs run along both sides of the lane.",
+    "street.barriers: a 'pavement' railing with crossed bars (1.12 m) follows the whole garden outline, also on the open parking side. On the other sides it doubles the tall fence.",
+    "The tall fence 'bars' (1.75 m) is right in form and height; its colour #2b3032 is slightly too dark and its posts (7 cm) slightly thin.",
+    "The low plain railing on the north side is missing; the crossed bars stand on the garden outline instead.",
+    "Playground holds a guessed carousel (8.73,23.2), toy train (7.04,17.97), bars (13.51,25.92), slide (3.37,24.42) and swing (11.86,18.67); none of these is confirmed.",
+    "About 60 trees, but no spruce, no trunk group at the south-east corner and no young wrapped birches. 6 trees stand inside the parking outline.",
+    "One slim lamp at (13.98,60.79); no bench, bin, vent column, notice or shrubs.",
+    "The concrete block at (13.16,-27.85) is there, but grey and 1.8 m wide instead of dark green and about 1.2 m."
+  ],
+  "changes": [
+    {
+      "rank": 1,
+      "change": "Asphalt from garden to wall and one row of perpendicular cars",
+      "files": [
+        "scripts/added_asphalt.py",
+        "scripts/bake-parked-cars.py"
+      ],
+      "generator": "existing",
+      "how": "Add novopodmoskovny_4_forecourt (parking.asphalt.points) and novopodmoskovny_4_parking (parking.outline.points) to added_asphalt. In bake-parked-cars.py append the parking to lots with orientation 'perpendicular' and add the forecourt to drive. fill_lot then makes one row; the wider asphalt should also stop fill_curb from adding parallel cars (read from the code, not run)."
+    },
+    {
+      "rank": 2,
+      "change": "Remove the wrong fence and the kerb on the parking side",
+      "files": [
+        "scripts/street_objects.py",
+        "scripts/bake-area.py"
+      ],
+      "generator": "existing",
+      "how": "Move 451109842 from barrier_kinds to not_barriers; way 451109840 already draws the tall fence. Add the garden edge (9.9,-23.4) to (46.5,62.4) to gaps in bake-area.py, otherwise the new asphalt gets a kerb there."
+    },
+    {
+      "rank": 3,
+      "change": "Trees and shrubs of garden.trees and garden.shrubs",
+      "files": [
+        "scripts/bake-area.py",
+        "data/reference/street-objects.json"
+      ],
+      "generator": "existing",
+      "how": "Place the corner group, 2 spruces, 3 birches and the two large trees by hand, as is done for the spruces by 8 к2. Trees inside the new asphalt are kept out by 'blocked'. Shrubs: kind 'shrub' in the tree list; the hedge generator is too low for them."
+    },
+    {
+      "rank": 4,
+      "change": "Low plain-bar railing along the northern alley",
+      "files": [
+        "src/world/street/add-barriers.ts",
+        "scripts/bake-area.py"
+      ],
+      "generator": "small extension",
+      "how": "New look 'low-bars': 1.1 m, plain bars, flat top rail, posts every 2 m. Needs a way to list hand-placed barrier lines; reusable for other railings."
+    },
+    {
+      "rank": 5,
+      "change": "Playground as seen",
+      "files": [
+        "scripts/street_objects.py",
+        "src/world/street/add-playground-item.ts",
+        "data/reference/street-objects.json"
+      ],
+      "generator": "new kinds",
+      "how": "Skip the guessed set for 358536188. New reusable kinds: spring-rocker, play-house, sandbox with log edge, coloured edging, slotted column. Place them through street-objects.json."
+    },
+    {
+      "rank": 6,
+      "change": "Bench, bin and lamps",
+      "files": [
+        "scripts/bake-area.py",
+        "scripts/street_objects.py",
+        "data/reference/street-objects.json"
+      ],
+      "generator": "existing, with hand-placed entries",
+      "how": "Lamp kind 'slim' and object 'park-bin' fit. The bench generator needs a white colour option."
+    },
+    {
+      "rank": 7,
+      "change": "Vent column, green block, spheres, notice, bins by the doors",
+      "files": [
+        "src/world/street/add-street-object.ts",
+        "src/world/street/add-street-detail.ts",
+        "scripts/street_objects.py",
+        "data/reference/street-objects.json"
+      ],
+      "generator": "new small kinds: vent-column, stone-sphere, half-sphere; colour option for block",
+      "how": "Bins by the doors use kind 'bin'."
+    },
+    {
+      "rank": 8,
+      "change": "Fuller row with half of the cars nose-out",
+      "files": [
+        "scripts/bake-parked-cars.py"
+      ],
+      "generator": "small extension",
+      "how": "fill_lot fills 68 to 90 % and turns 22 % of the cars; read optional 'busy' (.9) and 'reversed' (.5) from the lot tags."
+    },
+    {
+      "rank": 9,
+      "change": "Yellow and white zebra, two covers, speed-bump sign, fence colour",
+      "files": [
+        "scripts/bake-area.py",
+        "scripts/street_details.py",
+        "src/world/street/add-barriers.ts"
+      ],
+      "generator": "mostly existing",
+      "how": "bake-area.py already has yellow zebra bars; check first whether this crossing uses them, and whether a speed-bump sign exists. A fence colour change affects every 'bars' fence in the model."
+    }
+  ],
+  "notShown": [
+    "anything after May 2021",
+    "the garden from inside, and its northern half",
+    "the gate",
+    "exact number of parking places",
+    "the exact playground equipment",
+    "the yard lawn behind the house",
+    "whether kerb stones hide behind the car wheels"
+  ],
+  "pictures": "pictures/reference/novopodmoskovny-4/ (see sources.json there)"
+}

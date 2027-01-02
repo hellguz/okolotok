@@ -1,0 +1,153 @@
+{
+ "about": "Pedestrian finger posts read from street photos. toward = compass degrees, plates from the top down, service = orange stripe. Left out: a plate BAUHAUS-... on Theaterplatz whose rest no photo shows, and the post on Goetheplatz whose words are not readable. The order of the eastern arm on Theaterplatz and WITTUMSPALAIS at Zeughof are not sure.",
+ "posts": [
+  {
+   "id": "finger-theaterplatz",
+   "x": 30.1,
+   "z": 0.75,
+   "arms": [
+    {
+     "toward": 138,
+     "plates": [
+      {
+       "lines": [
+        "PARK AN DER ILM"
+       ],
+       "english": "Park on the river Ilm",
+       "metres": 550
+      },
+      {
+       "lines": [
+        "GOETHES WOHNHAUS"
+       ],
+       "english": "Goethe's Home",
+       "metres": 400
+      },
+      {
+       "lines": [
+        "MARKT / RATHAUS"
+       ],
+       "english": "Market / Town Hall",
+       "metres": 350,
+       "service": true,
+       "symbols": 1
+      },
+      {
+       "lines": [
+        "SCHILLERS",
+        "WOHNHAUS"
+       ],
+       "english": "Schiller's Home",
+       "metres": 200,
+       "symbols": 2
+      }
+     ]
+    },
+    {
+     "toward": 60,
+     "plates": [
+      {
+       "lines": [
+        "STADTSCHLOSS MIT",
+        "SCHLOSSMUSEUM"
+       ],
+       "english": "City Palace with Palace Museum",
+       "metres": 500,
+       "symbols": 2
+      },
+      {
+       "lines": [
+        "STADTKIRCHE",
+        "ST. PETER UND PAUL"
+       ],
+       "english": "Herderstätten",
+       "metres": 250,
+       "symbols": 3
+      },
+      {
+       "lines": [
+        "WITTUMSPALAIS"
+       ],
+       "symbols": 3
+      }
+     ]
+    },
+    {
+     "toward": 318,
+     "plates": [
+      {
+       "lines": [
+        "GOETHEPLATZ"
+       ],
+       "metres": 150,
+       "service": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "finger-zeughof",
+   "x": 138.7,
+   "z": -57.9,
+   "arms": [
+    {
+     "toward": 255,
+     "plates": [
+      {
+       "lines": [
+        "WITTUMSPALAIS"
+       ]
+      },
+      {
+       "lines": [
+        "HAUS DER WEIMARER",
+        "REPUBLIK"
+       ],
+       "service": true
+      },
+      {
+       "lines": [
+        "DEUTSCHES",
+        "NATIONALTHEATER"
+       ],
+       "service": true
+      }
+     ]
+    },
+    {
+     "toward": 76,
+     "plates": [
+      {
+       "lines": [
+        "STADTSCHLOSS MIT",
+        "SCHLOSSMUSEUM"
+       ],
+       "english": "City Palace with Palace Museum",
+       "symbols": 2
+      },
+      {
+       "lines": [
+        "STADTKIRCHE",
+        "ST. PETER UND PAUL"
+       ],
+       "english": "Herderstätten",
+       "symbols": 3
+      }
+     ]
+    },
+    {
+     "toward": 180,
+     "plates": [
+      {
+       "lines": [
+        "MARKT / RATHAUS"
+       ],
+       "service": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

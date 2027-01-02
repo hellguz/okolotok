@@ -1,0 +1,1616 @@
+{
+ "attribution": "Mapillary contributors, CC BY-SA 4.0. Name the author of each photo used and say it was changed.",
+ "about": "Photos good enough to cut facade textures from. Each entry was cut out and checked by eye.",
+ "howToUse": "corners are pixels in the saved file, in the order top left, top right, bottom right, bottom left, matching the wall start and end as seen from outside. fromM and toM are metres along the wall from its left end; start and end are local x (east) and z (south) in metres. exclude boxes are fractions of the straightened patch (left, top, right, bottom): cover them or do not use them. Faces and plates must stay unreadable: hasPeople or hasCars means mask first. topM and bottomM are metres on the scale of the camera position, so match rows of windows, not metres.",
+ "shareAlike": "A texture made from these photos must be published under CC BY-SA 4.0.",
+ "patches": [
+  {
+   "building": "38749525",
+   "edge": 41,
+   "side": "NE",
+   "photo": "530051394713725",
+   "source": "mapillary",
+   "page": "https://www.mapillary.com/app/?pKey=530051394713725",
+   "author": "phoneuploader",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2021-04-12",
+   "file": "data/raw/street/mapillary/530051394713725.jpg",
+   "imageSize": [
+    2048,
+    2048
+   ],
+   "corners": [
+    [
+     1058.4,
+     406.7
+    ],
+    [
+     1544.5,
+     508.5
+    ],
+    [
+     1544.5,
+     981.5
+    ],
+    [
+     1050.9,
+     949.5
+    ]
+   ],
+   "wall": {
+    "fromM": 19,
+    "toM": 47,
+    "widthM": 28,
+    "bottomM": 10,
+    "topM": 34,
+    "wallLengthM": 50.3,
+    "start": [
+     -406.4,
+     -310.3
+    ],
+    "end": [
+     -418.2,
+     -335.7
+    ],
+    "startLatLon": [
+     55.820253,
+     37.49613
+    ],
+    "endLatLon": [
+     55.820481,
+     37.495943
+    ],
+    "positionKnown": true,
+    "positionErrorM": 3
+   },
+   "pixelsPerMetre": 18,
+   "quality": "best",
+   "blockedBy": "lamp head",
+   "exclude": [
+    {
+     "what": "lamp",
+     "box": [
+      0.13,
+      0.66,
+      0.25,
+      1
+     ]
+    }
+   ],
+   "hasPeople": false,
+   "hasCars": false,
+   "seen": "upper floors only, tile joints readable, arched niche with small balcony",
+   "cornersMethod": "projected"
+  },
+  {
+   "building": "396795661",
+   "edge": 1,
+   "side": "SW",
+   "photo": "250306066880587",
+   "source": "mapillary",
+   "page": "https://www.mapillary.com/app/?pKey=250306066880587",
+   "author": "argz",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2018-06-16",
+   "file": "data/raw/street/mapillary/250306066880587.jpg",
+   "imageSize": [
+    2048,
+    1536
+   ],
+   "corners": [
+    [
+     310.7,
+     135.5
+    ],
+    [
+     1621.3,
+     135.8
+    ],
+    [
+     1652.3,
+     931.9
+    ],
+    [
+     210.6,
+     858.9
+    ]
+   ],
+   "wall": {
+    "fromM": 87,
+    "toM": 139,
+    "widthM": 52,
+    "bottomM": -1.5,
+    "topM": 28,
+    "wallLengthM": 176.7,
+    "start": [
+     -148.3,
+     46.4
+    ],
+    "end": [
+     -126.4,
+     93.5
+    ],
+    "startLatLon": [
+     55.817049,
+     37.500257
+    ],
+    "endLatLon": [
+     55.816625,
+     37.500608
+    ],
+    "positionKnown": true,
+    "positionErrorM": 3
+   },
+   "pixelsPerMetre": 26,
+   "quality": "best",
+   "blockedBy": "one young red-leaved tree",
+   "exclude": [
+    {
+     "what": "tree",
+     "box": [
+      0.71,
+      0.43,
+      0.83,
+      0.92
+     ]
+    }
+   ],
+   "hasPeople": false,
+   "hasCars": false,
+   "seen": "full height, sharpest patch, ends at the arch",
+   "cornersMethod": "projected"
+  },
+  {
+   "building": "52657948",
+   "edge": 6,
+   "side": "SE",
+   "photo": "869612503769905",
+   "source": "mapillary",
+   "page": "https://www.mapillary.com/app/?pKey=869612503769905",
+   "author": "wowik",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2018-05-08",
+   "file": "data/raw/street/mapillary/869612503769905.jpg",
+   "imageSize": [
+    2048,
+    1536
+   ],
+   "corners": [
+    [
+     1048.9,
+     0.0
+    ],
+    [
+     1448.2,
+     0.0
+    ],
+    [
+     1448.2,
+     607.1
+    ],
+    [
+     1048.9,
+     607.1
+    ]
+   ],
+   "wall": {
+    "fromM": null,
+    "toM": null,
+    "widthM": 11,
+    "bottomM": 0,
+    "topM": 16.5,
+    "wallLengthM": 112.0,
+    "start": [
+     225.9,
+     -321.5
+    ],
+    "end": [
+     327.8,
+     -368.0
+    ],
+    "startLatLon": [
+     55.820353,
+     37.506241
+    ],
+    "endLatLon": [
+     55.820771,
+     37.50787
+    ],
+    "positionKnown": false,
+    "positionErrorM": null
+   },
+   "pixelsPerMetre": 36,
+   "quality": "best",
+   "blockedBy": "leaves at the bottom right",
+   "exclude": [
+    {
+     "what": "leaves",
+     "box": [
+      0.4,
+      0.87,
+      1,
+      1
+     ]
+    }
+   ],
+   "hasPeople": false,
+   "hasCars": false,
+   "seen": "two repeating window bays, 5 floors, good for tiling. Warm evening sun; position along the wall is not known",
+   "cornersMethod": "by eye"
+  },
+  {
+   "building": "28161735",
+   "edge": "7 to 21, stepped wall",
+   "side": "NW",
+   "photo": "1454921434873724",
+   "source": "mapillary",
+   "page": "https://www.mapillary.com/app/?pKey=1454921434873724",
+   "author": "phoneuploader",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2021-01-25",
+   "file": "data/raw/street/mapillary/1454921434873724.jpg",
+   "imageSize": [
+    2048,
+    1152
+   ],
+   "corners": [
+    [
+     55.6,
+     0.0
+    ],
+    [
+     1572.6,
+     0.0
+    ],
+    [
+     1572.6,
+     471.0
+    ],
+    [
+     55.6,
+     471.0
+    ]
+   ],
+   "wall": {
+    "fromM": null,
+    "toM": null,
+    "widthM": 30.5,
+    "bottomM": 0,
+    "topM": 9.3,
+    "wallLengthM": 10.7,
+    "start": [
+     400.3,
+     -305.5
+    ],
+    "end": [
+     372.4,
+     -293.0
+    ],
+    "startLatLon": [
+     55.820209,
+     37.509028
+    ],
+    "endLatLon": [
+     55.820097,
+     37.508583
+    ],
+    "positionKnown": true,
+    "positionErrorM": 3
+   },
+   "pixelsPerMetre": 50,
+   "quality": "good",
+   "blockedBy": "two people, thin trees, gas pipe",
+   "exclude": [
+    {
+     "what": "person",
+     "box": [
+      0.21,
+      0.7,
+      0.28,
+      1
+     ]
+    },
+    {
+     "what": "person",
+     "box": [
+      0.52,
+      0.7,
+      0.59,
+      1
+     ]
+    }
+   ],
+   "hasPeople": true,
+   "hasCars": false,
+   "seen": "lowest three floors: striped cream and purple-brown tile, entrance, address plate. The wall steps back and forth a little",
+   "cornersMethod": "by eye"
+  },
+  {
+   "building": "28171585",
+   "edge": 3,
+   "side": "N",
+   "photo": "517697502819751",
+   "source": "mapillary",
+   "page": "https://www.mapillary.com/app/?pKey=517697502819751",
+   "author": "phoneuploader",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2021-02-24",
+   "file": "data/raw/street/mapillary/517697502819751.jpg",
+   "imageSize": [
+    2048,
+    2048
+   ],
+   "corners": [
+    [
+     1177.3,
+     68.1
+    ],
+    [
+     1787.4,
+     55.0
+    ],
+    [
+     1710.2,
+     949.3
+    ],
+    [
+     1116.7,
+     911.0
+    ]
+   ],
+   "wall": {
+    "fromM": 108,
+    "toM": 134,
+    "widthM": 26,
+    "bottomM": 4,
+    "topM": 42,
+    "wallLengthM": 134.0,
+    "start": [
+     271.2,
+     116.9
+    ],
+    "end": [
+     245.2,
+     118.4
+    ],
+    "startLatLon": [
+     55.816416,
+     37.506964
+    ],
+    "endLatLon": [
+     55.816402,
+     37.506549
+    ],
+    "positionKnown": true,
+    "positionErrorM": 3
+   },
+   "pixelsPerMetre": 23,
+   "quality": "good",
+   "blockedBy": "cars hide the ground floor",
+   "exclude": [
+    {
+     "what": "car roofs",
+     "box": [
+      0.3,
+      0.97,
+      0.6,
+      1
+     ]
+    }
+   ],
+   "hasPeople": false,
+   "hasCars": true,
+   "seen": "end block with fire ladder, light upper and brown lower floors",
+   "cornersMethod": "projected"
+  },
+  {
+   "building": "312131702",
+   "edge": 5,
+   "side": "SE",
+   "photo": "375466690972292",
+   "source": "mapillary",
+   "page": "https://www.mapillary.com/app/?pKey=375466690972292",
+   "author": "phoneuploader",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2021-03-28",
+   "file": "data/raw/street/mapillary/375466690972292.jpg",
+   "imageSize": [
+    2048,
+    2048
+   ],
+   "corners": [
+    [
+     68.8,
+     634.7
+    ],
+    [
+     794.4,
+     491.2
+    ],
+    [
+     803.8,
+     996.5
+    ],
+    [
+     56.7,
+     1066.2
+    ]
+   ],
+   "wall": {
+    "fromM": 8,
+    "toM": 29.2,
+    "widthM": 21.2,
+    "bottomM": 8,
+    "topM": 19.2,
+    "wallLengthM": 29.3,
+    "start": [
+     -211.8,
+     223.9
+    ],
+    "end": [
+     -192.5,
+     215.1
+    ],
+    "startLatLon": [
+     55.815454,
+     37.499242
+    ],
+    "endLatLon": [
+     55.815533,
+     37.499551
+    ],
+    "positionKnown": true,
+    "positionErrorM": 3
+   },
+   "pixelsPerMetre": 35,
+   "quality": "good",
+   "blockedBy": "twigs in the lower half",
+   "exclude": [
+    {
+     "what": "twigs",
+     "box": [
+      0,
+      0.5,
+      1,
+      1
+     ]
+    }
+   ],
+   "hasPeople": false,
+   "hasCars": false,
+   "seen": "ribbon windows between brown bands, air conditioners. Height scale is uncertain: the map height does not fit the photo",
+   "cornersMethod": "projected"
+  },
+  {
+   "building": "38749493",
+   "edge": 2,
+   "side": "SE",
+   "photo": "413305606784348",
+   "source": "mapillary",
+   "page": "https://www.mapillary.com/app/?pKey=413305606784348",
+   "author": "phoneuploader",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2021-02-24",
+   "file": "data/raw/street/mapillary/413305606784348.jpg",
+   "imageSize": [
+    2048,
+    2048
+   ],
+   "corners": [
+    [
+     868.4,
+     145.2
+    ],
+    [
+     1195.2,
+     238.5
+    ],
+    [
+     1184.6,
+     997.4
+    ],
+    [
+     853.9,
+     985.3
+    ]
+   ],
+   "wall": {
+    "fromM": 0.0,
+    "toM": 18.0,
+    "widthM": 18.0,
+    "bottomM": 5,
+    "topM": 43,
+    "wallLengthM": 17.9,
+    "start": [
+     231.8,
+     48.1
+    ],
+    "end": [
+     248.0,
+     40.3
+    ],
+    "startLatLon": [
+     55.817033,
+     37.506335
+    ],
+    "endLatLon": [
+     55.817104,
+     37.506594
+    ],
+    "positionKnown": true,
+    "positionErrorM": 3
+   },
+   "pixelsPerMetre": 19,
+   "quality": "good",
+   "blockedBy": "leafless birch and lamp pole",
+   "exclude": [
+    {
+     "what": "birch",
+     "box": [
+      0,
+      0.55,
+      0.3,
+      1
+     ]
+    },
+    {
+     "what": "lamp pole",
+     "box": [
+      0.54,
+      0.4,
+      0.68,
+      1
+     ]
+    }
+   ],
+   "hasPeople": false,
+   "hasCars": false,
+   "seen": "brick with a stack of white loggias",
+   "cornersMethod": "projected"
+  },
+  {
+   "building": "38749507",
+   "edge": 1,
+   "side": "NW",
+   "photo": "962427324527825",
+   "source": "mapillary",
+   "page": "https://www.mapillary.com/app/?pKey=962427324527825",
+   "author": "wowik",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2016-07-27",
+   "file": "data/raw/street/mapillary/962427324527825.jpg",
+   "imageSize": [
+    2048,
+    1536
+   ],
+   "corners": [
+    [
+     350.1,
+     20.9
+    ],
+    [
+     1876.0,
+     286.1
+    ],
+    [
+     1851.3,
+     766.9
+    ],
+    [
+     283.4,
+     589.7
+    ]
+   ],
+   "wall": {
+    "fromM": 0.5,
+    "toM": 23,
+    "widthM": 22.5,
+    "bottomM": 5,
+    "topM": 12.5,
+    "wallLengthM": 75.2,
+    "start": [
+     -332.3,
+     -41.7
+    ],
+    "end": [
+     -352.8,
+     -32.3
+    ],
+    "startLatLon": [
+     55.81784,
+     37.497315
+    ],
+    "endLatLon": [
+     55.817756,
+     37.496988
+    ],
+    "positionKnown": true,
+    "positionErrorM": 3
+   },
+   "pixelsPerMetre": 69,
+   "quality": "good",
+   "blockedBy": "leaves at the left edge",
+   "exclude": [],
+   "hasPeople": false,
+   "hasCars": false,
+   "seen": "one floor of brick-shaped tile above a cream ground floor; lines slope slightly",
+   "cornersMethod": "projected"
+  },
+  {
+   "building": "38749507",
+   "edge": 1,
+   "side": "NW",
+   "photo": "912136206305317",
+   "source": "mapillary",
+   "page": "https://www.mapillary.com/app/?pKey=912136206305317",
+   "author": "wowik",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2016-07-27",
+   "file": "data/raw/street/mapillary/912136206305317.jpg",
+   "imageSize": [
+    2048,
+    1536
+   ],
+   "corners": [
+    [
+     185.6,
+     98.8
+    ],
+    [
+     1302.0,
+     401.1
+    ],
+    [
+     1255.6,
+     1089.5
+    ],
+    [
+     58.9,
+     1049.7
+    ]
+   ],
+   "wall": {
+    "fromM": 7.5,
+    "toM": 21.5,
+    "widthM": 14.0,
+    "bottomM": 0,
+    "topM": 9.5,
+    "wallLengthM": 75.2,
+    "start": [
+     -338.7,
+     -38.8
+    ],
+    "end": [
+     -351.4,
+     -33.0
+    ],
+    "startLatLon": [
+     55.817814,
+     37.497214
+    ],
+    "endLatLon": [
+     55.817762,
+     37.49701
+    ],
+    "positionKnown": true,
+    "positionErrorM": 3
+   },
+   "pixelsPerMetre": 84,
+   "quality": "good",
+   "blockedBy": "car",
+   "exclude": [
+    {
+     "what": "car (plate possible)",
+     "box": [
+      0.44,
+      0.7,
+      0.92,
+      1
+     ]
+    }
+   ],
+   "hasPeople": false,
+   "hasCars": true,
+   "seen": "ground floor with red door, notice boards, barred window; lines slope slightly",
+   "cornersMethod": "projected"
+  },
+  {
+   "building": "38749525",
+   "edge": 41,
+   "side": "NE",
+   "photo": "530051394713725",
+   "source": "mapillary",
+   "page": "https://www.mapillary.com/app/?pKey=530051394713725",
+   "author": "phoneuploader",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2021-04-12",
+   "file": "data/raw/street/mapillary/530051394713725.jpg",
+   "imageSize": [
+    2048,
+    2048
+   ],
+   "corners": [
+    [
+     636.5,
+     317.4
+    ],
+    [
+     1058.4,
+     406.7
+    ],
+    [
+     1047.8,
+     1180.6
+    ],
+    [
+     614.3,
+     1179.2
+    ]
+   ],
+   "wall": {
+    "fromM": 0,
+    "toM": 19,
+    "widthM": 19,
+    "bottomM": 0,
+    "topM": 34,
+    "wallLengthM": 50.3,
+    "start": [
+     -398.5,
+     -293.0
+    ],
+    "end": [
+     -406.4,
+     -310.3
+    ],
+    "startLatLon": [
+     55.820098,
+     37.496257
+    ],
+    "endLatLon": [
+     55.820253,
+     37.49613
+    ],
+    "positionKnown": true,
+    "positionErrorM": 3
+   },
+   "pixelsPerMetre": 23,
+   "quality": "good",
+   "blockedBy": "cars at the bottom, lamp pole",
+   "exclude": [
+    {
+     "what": "cars (plates possible)",
+     "box": [
+      0,
+      0.85,
+      1,
+      1
+     ]
+    },
+    {
+     "what": "lamp pole",
+     "box": [
+      0.17,
+      0.47,
+      0.25,
+      0.92
+     ]
+    }
+   ],
+   "hasPeople": false,
+   "hasCars": true,
+   "seen": "full height with a bank branch on the ground floor",
+   "cornersMethod": "projected"
+  },
+  {
+   "building": "396795661",
+   "edge": 1,
+   "side": "SW",
+   "photo": "505834967226869",
+   "source": "mapillary",
+   "page": "https://www.mapillary.com/app/?pKey=505834967226869",
+   "author": "argz",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2018-06-16",
+   "file": "data/raw/street/mapillary/505834967226869.jpg",
+   "imageSize": [
+    2048,
+    1536
+   ],
+   "corners": [
+    [
+     127.1,
+     154.2
+    ],
+    [
+     899.3,
+     47.5
+    ],
+    [
+     853.2,
+     868.5
+    ],
+    [
+     42.8,
+     817.2
+    ]
+   ],
+   "wall": {
+    "fromM": 16,
+    "toM": 51,
+    "widthM": 35,
+    "bottomM": -1,
+    "topM": 28,
+    "wallLengthM": 176.7,
+    "start": [
+     -178.2,
+     -18.0
+    ],
+    "end": [
+     -163.5,
+     13.7
+    ],
+    "startLatLon": [
+     55.817627,
+     37.499779
+    ],
+    "endLatLon": [
+     55.817342,
+     37.500015
+    ],
+    "positionKnown": true,
+    "positionErrorM": 3
+   },
+   "pixelsPerMetre": 23,
+   "quality": "good",
+   "blockedBy": "young tree left and right, lamp",
+   "exclude": [
+    {
+     "what": "tree",
+     "box": [
+      0.06,
+      0.5,
+      0.21,
+      1
+     ]
+    },
+    {
+     "what": "tree and lamp",
+     "box": [
+      0.7,
+      0.45,
+      0.94,
+      1
+     ]
+    }
+   ],
+   "hasPeople": false,
+   "hasCars": false,
+   "seen": "full height, sun from the side, soft balcony shadows",
+   "cornersMethod": "projected"
+  },
+  {
+   "building": "396795661",
+   "edge": 1,
+   "side": "SW",
+   "photo": "505834967226869",
+   "source": "mapillary",
+   "page": "https://www.mapillary.com/app/?pKey=505834967226869",
+   "author": "argz",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2018-06-16",
+   "file": "data/raw/street/mapillary/505834967226869.jpg",
+   "imageSize": [
+    2048,
+    1536
+   ],
+   "corners": [
+    [
+     1039.1,
+     44.8
+    ],
+    [
+     1949.5,
+     149.7
+    ],
+    [
+     1997.0,
+     894.9
+    ],
+    [
+     1008.6,
+     875.1
+    ]
+   ],
+   "wall": {
+    "fromM": 56,
+    "toM": 92,
+    "widthM": 36,
+    "bottomM": -1,
+    "topM": 28,
+    "wallLengthM": 176.7,
+    "start": [
+     -161.4,
+     18.2
+    ],
+    "end": [
+     -146.2,
+     50.9
+    ],
+    "startLatLon": [
+     55.817302,
+     37.500048
+    ],
+    "endLatLon": [
+     55.817008,
+     37.500291
+    ],
+    "positionKnown": true,
+    "positionErrorM": 3
+   },
+   "pixelsPerMetre": 26,
+   "quality": "good",
+   "blockedBy": "bus shelter roof bottom right",
+   "exclude": [
+    {
+     "what": "shelter",
+     "box": [
+      0.74,
+      0.93,
+      1,
+      1
+     ]
+    }
+   ],
+   "hasPeople": false,
+   "hasCars": false,
+   "seen": "full height, wine supermarket, pharmacy and bank units",
+   "cornersMethod": "projected"
+  },
+  {
+   "building": "396795661",
+   "edge": 1,
+   "side": "SW",
+   "photo": "234558201802954",
+   "source": "mapillary",
+   "page": "https://www.mapillary.com/app/?pKey=234558201802954",
+   "author": "argz",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2018-06-16",
+   "file": "data/raw/street/mapillary/234558201802954.jpg",
+   "imageSize": [
+    2048,
+    1536
+   ],
+   "corners": [
+    [
+     668.6,
+     21.5
+    ],
+    [
+     1505.4,
+     43.0
+    ],
+    [
+     1535.3,
+     950.3
+    ],
+    [
+     567.2,
+     903.2
+    ]
+   ],
+   "wall": {
+    "fromM": 137,
+    "toM": 170,
+    "widthM": 33,
+    "bottomM": -1.5,
+    "topM": 33,
+    "wallLengthM": 176.7,
+    "start": [
+     -127.2,
+     91.7
+    ],
+    "end": [
+     -113.3,
+     121.6
+    ],
+    "startLatLon": [
+     55.816642,
+     37.500594
+    ],
+    "endLatLon": [
+     55.816373,
+     37.500816
+    ],
+    "positionKnown": true,
+    "positionErrorM": 3
+   },
+   "pixelsPerMetre": 27,
+   "quality": "good",
+   "blockedBy": "billboard at the left edge, one young tree",
+   "exclude": [
+    {
+     "what": "billboard",
+     "box": [
+      0,
+      0.13,
+      0.11,
+      0.65
+     ]
+    },
+    {
+     "what": "tree",
+     "box": [
+      0.27,
+      0.7,
+      0.41,
+      1
+     ]
+    }
+   ],
+   "hasPeople": false,
+   "hasCars": false,
+   "seen": "arch with iron gate, taller end section, striped awnings",
+   "cornersMethod": "projected"
+  },
+  {
+   "building": "36814761",
+   "edge": 0,
+   "side": "NW",
+   "photo": "166541125371048",
+   "source": "mapillary",
+   "page": "https://www.mapillary.com/app/?pKey=166541125371048",
+   "author": "trolleway",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2017-08-12",
+   "file": "data/raw/street/mapillary/166541125371048.jpg",
+   "imageSize": [
+    2048,
+    1536
+   ],
+   "corners": [
+    [
+     443.2,
+     0.0
+    ],
+    [
+     1945.6,
+     159.5
+    ],
+    [
+     1945.6,
+     885.0
+    ],
+    [
+     456.4,
+     936.2
+    ]
+   ],
+   "wall": {
+    "fromM": 0,
+    "toM": 19,
+    "widthM": 19,
+    "bottomM": 0,
+    "topM": 9.9,
+    "wallLengthM": 64.4,
+    "start": [
+     -90.5,
+     -89.5
+    ],
+    "end": [
+     -107.7,
+     -81.5
+    ],
+    "startLatLon": [
+     55.818269,
+     37.501181
+    ],
+    "endLatLon": [
+     55.818197,
+     37.500906
+    ],
+    "positionKnown": true,
+    "positionErrorM": 3
+   },
+   "pixelsPerMetre": 79,
+   "quality": "medium",
+   "blockedBy": "pole, four pedestrians (faces blurred)",
+   "exclude": [
+    {
+     "what": "people",
+     "box": [
+      0.52,
+      0.8,
+      0.64,
+      1
+     ]
+    },
+    {
+     "what": "person",
+     "box": [
+      0.84,
+      0.8,
+      0.93,
+      1
+     ]
+    },
+    {
+     "what": "pole",
+     "box": [
+      0.05,
+      0,
+      0.11,
+      1
+     ]
+    }
+   ],
+   "hasPeople": true,
+   "hasCars": false,
+   "seen": "book shop: teal canopy, rusticated tile blocks, stone portal",
+   "cornersMethod": "by eye"
+  },
+  {
+   "building": "36814762",
+   "edge": 15,
+   "side": "SW",
+   "photo": "853797538872335",
+   "source": "mapillary",
+   "page": "https://www.mapillary.com/app/?pKey=853797538872335",
+   "author": "city_admin",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2020-01-21",
+   "file": "data/raw/street/mapillary/853797538872335.jpg",
+   "imageSize": [
+    2048,
+    1152
+   ],
+   "corners": [
+    [
+     1409.4,
+     0.7
+    ],
+    [
+     1521.7,
+     33.1
+    ],
+    [
+     1585.4,
+     699.9
+    ],
+    [
+     1458.6,
+     699.8
+    ]
+   ],
+   "wall": {
+    "fromM": 4.8,
+    "toM": 11.2,
+    "widthM": 6.4,
+    "bottomM": 0,
+    "topM": 32,
+    "wallLengthM": 11.4,
+    "start": [
+     37.2,
+     92.1
+    ],
+    "end": [
+     39.9,
+     97.9
+    ],
+    "startLatLon": [
+     55.816638,
+     37.503224
+    ],
+    "endLatLon": [
+     55.816586,
+     37.503267
+    ],
+    "positionKnown": true,
+    "positionErrorM": 3
+   },
+   "pixelsPerMetre": 19,
+   "quality": "medium",
+   "blockedBy": "none",
+   "exclude": [],
+   "hasPeople": false,
+   "hasCars": false,
+   "seen": "narrow face of the corner tower, green pharmacy sign",
+   "cornersMethod": "projected"
+  },
+  {
+   "building": "36814762",
+   "edge": 9,
+   "side": "SW",
+   "photo": "1053915925143073",
+   "source": "mapillary",
+   "page": "https://www.mapillary.com/app/?pKey=1053915925143073",
+   "author": "city_admin",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2020-01-21",
+   "file": "data/raw/street/mapillary/1053915925143073.jpg",
+   "imageSize": [
+    1024,
+    576
+   ],
+   "corners": [
+    [
+     512.7,
+     19.8
+    ],
+    [
+     738.8,
+     17.7
+    ],
+    [
+     760.3,
+     350.1
+    ],
+    [
+     496.0,
+     337.0
+    ]
+   ],
+   "wall": {
+    "fromM": 27.5,
+    "toM": 39.5,
+    "widthM": 12.0,
+    "bottomM": 0,
+    "topM": 16.5,
+    "wallLengthM": 40.1,
+    "start": [
+     83.6,
+     164.3
+    ],
+    "end": [
+     88.6,
+     175.2
+    ],
+    "startLatLon": [
+     55.81599,
+     37.503965
+    ],
+    "endLatLon": [
+     55.815892,
+     37.504045
+    ],
+    "positionKnown": true,
+    "positionErrorM": 3
+   },
+   "pixelsPerMetre": 20,
+   "quality": "medium",
+   "blockedBy": "cars",
+   "exclude": [
+    {
+     "what": "cars (plates possible)",
+     "box": [
+      0,
+      0.84,
+      1,
+      1
+     ]
+    }
+   ],
+   "hasPeople": false,
+   "hasCars": true,
+   "seen": "beauty salon with tall arched windows, balustrade balconies above",
+   "cornersMethod": "projected"
+  },
+  {
+   "building": "38749499",
+   "edge": 2,
+   "side": "S",
+   "photo": "196348362335516",
+   "source": "mapillary",
+   "page": "https://www.mapillary.com/app/?pKey=196348362335516",
+   "author": "trolleway",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2019-11-23",
+   "file": "data/raw/street/mapillary/196348362335516.jpg",
+   "imageSize": [
+    2048,
+    1152
+   ],
+   "corners": [
+    [
+     91.7,
+     11.4
+    ],
+    [
+     1541.9,
+     87.1
+    ],
+    [
+     1540.6,
+     544.4
+    ],
+    [
+     120.8,
+     583.5
+    ]
+   ],
+   "wall": {
+    "fromM": 12.7,
+    "toM": 54.0,
+    "widthM": 41.3,
+    "bottomM": 0,
+    "topM": 14.6,
+    "wallLengthM": 54.0,
+    "start": [
+     -367.5,
+     218.8
+    ],
+    "end": [
+     -326.3,
+     220.9
+    ],
+    "startLatLon": [
+     55.8155,
+     37.496752
+    ],
+    "endLatLon": [
+     55.815481,
+     37.497412
+    ],
+    "positionKnown": true,
+    "positionErrorM": 3
+   },
+   "pixelsPerMetre": 35,
+   "quality": "medium",
+   "blockedBy": "leafless trees in front of the whole wall",
+   "exclude": [
+    {
+     "what": "people (tiny)",
+     "box": [
+      0,
+      0.8,
+      0.12,
+      1
+     ]
+    }
+   ],
+   "hasPeople": true,
+   "hasCars": false,
+   "seen": "full height, slightly soft",
+   "cornersMethod": "projected"
+  },
+  {
+   "building": "396795661",
+   "edge": 1,
+   "side": "SW",
+   "photo": "195665798915831",
+   "source": "mapillary",
+   "page": "https://www.mapillary.com/app/?pKey=195665798915831",
+   "author": "dimasl",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2016-10-07",
+   "file": "data/raw/street/mapillary/195665798915831.jpg",
+   "imageSize": [
+    2048,
+    1536
+   ],
+   "corners": [
+    [
+     578.5,
+     242.1
+    ],
+    [
+     1148.3,
+     231.4
+    ],
+    [
+     1088.0,
+     867.1
+    ],
+    [
+     476.8,
+     792.4
+    ]
+   ],
+   "wall": {
+    "fromM": 0,
+    "toM": 29.5,
+    "widthM": 29.5,
+    "bottomM": 0,
+    "topM": 29,
+    "wallLengthM": 176.7,
+    "start": [
+     -185.0,
+     -32.5
+    ],
+    "end": [
+     -172.5,
+     -5.8
+    ],
+    "startLatLon": [
+     55.817758,
+     37.499671
+    ],
+    "endLatLon": [
+     55.817517,
+     37.49987
+    ],
+    "positionKnown": true,
+    "positionErrorM": 3
+   },
+   "pixelsPerMetre": 20,
+   "quality": "medium",
+   "blockedBy": "lamp pole, kiosk and car at the bottom",
+   "exclude": [
+    {
+     "what": "car (plate possible)",
+     "box": [
+      0.55,
+      0.95,
+      0.74,
+      1
+     ]
+    },
+    {
+     "what": "kiosk",
+     "box": [
+      0,
+      0.88,
+      0.2,
+      1
+     ]
+    },
+    {
+     "what": "lamp pole",
+     "box": [
+      0.5,
+      0.17,
+      0.55,
+      1
+     ]
+    }
+   ],
+   "hasPeople": false,
+   "hasCars": true,
+   "seen": "full height, overcast, even light",
+   "cornersMethod": "projected"
+  },
+  {
+   "building": "28171588",
+   "edge": 3,
+   "side": "W",
+   "photo": "670631330519914",
+   "source": "mapillary",
+   "page": "https://www.mapillary.com/app/?pKey=670631330519914",
+   "author": "phoneuploader",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "date": "2021-02-24",
+   "file": "data/raw/street/mapillary/670631330519914.jpg",
+   "imageSize": [
+    2048,
+    2048
+   ],
+   "corners": [
+    [
+     619.1,
+     236.8
+    ],
+    [
+     1234.0,
+     249.7
+    ],
+    [
+     1228.7,
+     941.3
+    ],
+    [
+     629.0,
+     942.1
+    ]
+   ],
+   "wall": {
+    "fromM": 45,
+    "toM": 67,
+    "widthM": 22,
+    "bottomM": 0,
+    "topM": 25,
+    "wallLengthM": 86.1,
+    "start": [
+     417.9,
+     68.0
+    ],
+    "end": [
+     424.3,
+     89.0
+    ],
+    "startLatLon": [
+     55.816855,
+     37.509311
+    ],
+    "endLatLon": [
+     55.816666,
+     37.509413
+    ],
+    "positionKnown": true,
+    "positionErrorM": 8
+   },
+   "pixelsPerMetre": 28,
+   "quality": "low",
+   "blockedBy": "trees in front",
+   "exclude": [],
+   "hasPeople": false,
+   "hasCars": false,
+   "seen": "for look and colour only, position uncertain",
+   "cornersMethod": "projected"
+  }
+ ],
+ "rejected": [
+  {
+   "building": "28161739",
+   "side": "W/N street sides",
+   "why": "only seen at a steep angle",
+   "photo": "335526354931433"
+  },
+  {
+   "building": "36814762",
+   "side": "e3",
+   "why": "2015 photo against the light",
+   "photo": null
+  },
+  {
+   "building": "396795660",
+   "side": "all",
+   "why": "trees in front or steep angle",
+   "photo": "261750362107198"
+  },
+  {
+   "building": "577853458",
+   "side": "street side",
+   "why": "frontal photo is blurry; use for look only",
+   "photo": "460502505025194"
+  },
+  {
+   "building": "45741435",
+   "side": "all",
+   "why": "steep angle; blank grey walls need no photo",
+   "photo": "1820322598149456"
+  },
+  {
+   "building": "36814766",
+   "side": "all",
+   "why": "steep angle and snow scenes",
+   "photo": "1172047213218367"
+  },
+  {
+   "building": "396795661",
+   "side": "e4 NW",
+   "why": "only a 2020 panorama at about 6 px per metre",
+   "photo": "4855537284462256"
+  },
+  {
+   "building": "1189351060",
+   "side": "NW street side",
+   "why": "spruces in front and steep angle",
+   "photo": "371499644545292"
+  },
+  {
+   "building": "38749495",
+   "side": "street side",
+   "why": "steep angle and trees; use for look",
+   "photo": "927287604849279"
+  }
+ ]
+}

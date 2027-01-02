@@ -1,0 +1,52 @@
+{
+  "about": "Houses, ground and trees beyond the edge, by the language of the place; a place may change keys under far in its own rules.json. Colours and shares are guesses by the look of such towns",
+  "common": {
+    "reach": 1500, "plainFrom": 270, "smallest": [[330, 14], [700, 60], [3000, 110]],
+    "hallFrom": 900, "shedUpTo": 32, "usual": "small",
+    "groups": {
+      "shed": ["garage", "garages", "shed", "greenhouse", "carport", "service", "hut", "transformer_tower"],
+      "hall": ["industrial", "warehouse", "retail", "supermarket", "manufacture", "train_station", "sports_hall"],
+      "block": ["apartments", "dormitory", "hospital", "hotel", "office", "public", "school", "kindergarten", "university", "civic", "government", "commercial"],
+      "small": ["house", "detached", "allotment_house", "bungalow", "residential", "semidetached_house", "farm", "terrace"]
+    },
+    "all": { "storey": 3, "foot": 0.6, "levels": 2, "hasWindows": true, "pitchedUpTo": 4, "pitchedLargest": 700, "forms": ["gabled"], "pitches": { "gabled": 35, "hipped": 30, "pyramidal": 35, "skillion": 10, "gambrel": 60, "upper": 26 }, "slates": ["#5a5f66"] },
+    "closeTrees": 100, "trees": { "bands": [[100, 9, 0.6], [330, 11, 0.7], [700, 16, 0.8], [1150, 22, 0.9], [1750, 34, 1]], "lowest": 4, "wood": [13, 21], "loose": [6, 14], "looseShare": 0.05, "farWoods": 0.35 },
+    "yards": { "around": 9, "smallest": 1500 }
+  },
+  "de": {
+    "lawnReach": 0, "crowns": ["#5a7038", "#647a3e", "#55692f", "#6b7d42"],
+    "all": { "levels": 3, "storey": 3.1, "pitchedLargest": 1200, "roofs": ["#8f5644", "#7f4b3d", "#9a5f4b", "#8a5240", "#74503f", "#5d5a5b"], "slates": ["#5a5f66", "#666a70", "#53575d"], "flatRoofs": ["#80817f", "#74767a", "#8c8a84"], "walls": ["#d8cfb8", "#e0d9c8", "#cfc3a4", "#d9c9a0", "#c9c6bb", "#d3b9a0", "#b9c0b0", "#dcd6cc"], "pitches": { "gabled": 44, "hipped": 40, "pyramidal": 40, "mansard": 64, "skillion": 12, "gambrel": 62, "upper": 26 } },
+    "usual": "small",
+    "looks": {
+      "small": { "forms": ["gabled", "gabled", "hipped"] },
+      "block": { "pitchedUpTo": 4 },
+      "hall": { "levels": 1, "storey": 6, "hasWindows": false, "pitchedUpTo": 0, "walls": ["#c4c2ba", "#b5b2a8", "#cdc7b8"] },
+      "shed": { "levels": 1, "storey": 2.4, "hasWindows": false, "forms": ["flat", "gabled", "skillion"], "walls": ["#b8ae9c", "#a89a86", "#c7bfae"] }
+    },
+    "land": { "field": ["#8f8753", "#76803f", "#9a8a5c"], "meadow": ["#5d7038"], "wood": ["#333a20"], "yard": ["#77726a"], "garden": ["#56603a"], "hard": ["#6f6d69"], "water": ["#3b4a4c"], "track": ["#6a6259"] }
+  },
+  "fi": {
+    "crowns": ["#3c5232", "#46603a", "#587040", "#35492e", "#647a46"],
+    "all": { "levels": 4, "storey": 2.8, "pitchedLargest": 420, "roofs": ["#8d8f8b", "#4c3426", "#6d7478", "#7a2f2a", "#5d5f60"], "slates": ["#5a5f66", "#666a70", "#53575d"], "flatRoofs": ["#77797a", "#6b6c6d", "#8a8985"], "walls": ["#e2dfd6", "#d9d5ca", "#e6e4de", "#d8d2c4", "#c9b8a0", "#b98e6c"], "pitches": { "gabled": 28, "hipped": 24, "pyramidal": 30, "mansard": 60, "skillion": 10, "gambrel": 55, "upper": 24 } },
+    "usual": "block",
+    "looks": {
+      "small": { "levels": 1, "forms": ["gabled", "gabled", "hipped"], "walls": ["#d8d2c4", "#b4603f", "#c9b27c", "#8f9a8c", "#e2dfd6"] },
+      "block": { "pitchedUpTo": 2 },
+      "hall": { "levels": 1, "storey": 6, "hasWindows": false, "pitchedUpTo": 0, "walls": ["#c4c2ba", "#b5b2a8", "#cdc7b8"] },
+      "shed": { "levels": 1, "storey": 2.6, "hasWindows": false, "forms": ["flat", "gabled", "skillion"], "walls": ["#8a4a38", "#a89a86", "#6f6a60"] }
+    },
+    "land": { "field": ["#76803f", "#8f8753"], "meadow": ["#5d7038"], "wood": ["#2c3722"], "yard": ["#77726a"], "garden": ["#56603a"], "hard": ["#6a6967"], "water": ["#33434a"], "track": ["#6a6259"] }
+  },
+  "ru": {
+    "crowns": ["#5c7239", "#667c40", "#4b6634", "#3d5a35", "#6f8344"],
+    "all": { "levels": 1, "storey": 2.9, "roofs": ["#7a2f2a", "#2f5a40", "#8d8f8b", "#4c3426", "#6d7478", "#7a2f2a", "#5b3a2c", "#365a78", "#8d8f8b"], "flatRoofs": ["#77797a", "#6b6c6d"], "walls": ["#c9c5ba"], "pitches": { "gabled": 36, "hipped": 28, "pyramidal": 30, "skillion": 9, "gambrel": 60, "upper": 26 } },
+    "usual": "small",
+    "looks": {
+      "small": { "pitchedUpTo": 3, "forms": ["gabled", "gabled", "gabled", "hipped", "gambrel"], "walls": ["#8a6a3c", "#4f7d86", "#5d7a4a", "#c9c5ba", "#96583f", "#d9d2bd", "#b99a5e", "#7c5a3c", "#cfc3a0"] },
+      "block": { "levels": 5, "pitchedUpTo": 2, "walls": ["#c9c6bc", "#d3d0c6", "#c4c2ba", "#c7b79c", "#a9775c", "#d9d4c4"] },
+      "hall": { "levels": 1, "storey": 6, "hasWindows": false, "pitchedUpTo": 0, "walls": ["#b9b8b2", "#9fa8ad", "#c4bfae", "#a2694f"] },
+      "shed": { "levels": 1, "storey": 2.3, "foot": 0.2, "hasWindows": false, "forms": ["gabled", "skillion", "flat"], "walls": ["#8a7a62", "#75624a", "#9a9a94", "#a8a08e"] }
+    },
+    "land": { "field": ["#7d8048", "#8a8450"], "meadow": ["#66743c"], "wood": ["#2c3319"], "yard": ["#6a6b45"], "garden": ["#5f6b3a"], "hard": ["#74726c"], "water": ["#3f4c4b"], "track": ["#6e665b"] }
+  }
+}

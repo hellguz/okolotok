@@ -1,0 +1,874 @@
+{
+ "about": "Small service buildings that the photos or the map tell apart; scripts/outbuildings.py turns every entry into walls, doors and louvres. Edge numbers follow the footprint in public/data/area.json, at is a share of the wall from its left end seen from outside, heights are metres above the ground. seen lists the photos, guessed what no photo shows.",
+ "buildings": {
+  "691524456": {
+   "type": "transformer",
+   "height": 4.4,
+   "ridge": 1.4,
+   "wall": "#eceae4",
+   "eaves": "#f2f1ec",
+   "hasDentils": true,
+   "strip": "#2456a0",
+   "course": 2.95,
+   "roof": "#8b9092",
+   "seen": "377306677199169",
+   "foot": "#2456a0",
+   "footHeight": 0.4,
+   "guessed": "doors on the south side, number of doors",
+   "fittings": [
+    {
+     "kind": "door",
+     "edges": [
+      0,
+      2
+     ],
+     "at": [
+      0.27,
+      0.6
+     ],
+     "width": 1.5,
+     "to": 2.3,
+     "colours": [
+      "#2456a0"
+     ]
+    },
+    {
+     "kind": "louvre",
+     "edges": [
+      0,
+      2
+     ],
+     "at": [
+      0.27,
+      0.6
+     ],
+     "width": 1.2,
+     "from": 3.15,
+     "to": 3.65
+    }
+   ]
+  },
+  "714385844": {
+   "type": "transformer",
+   "height": 4.4,
+   "ridge": 1.4,
+   "wall": "#eceae4",
+   "eaves": "#f2f1ec",
+   "hasDentils": true,
+   "strip": "#2456a0",
+   "roof": "#8b9092",
+   "seen": "348168333635341, 2839876139675010",
+   "foot": "#3a3c3e",
+   "footHeight": 0.4,
+   "guessed": "which gable has the door; the south one is drawn alike",
+   "fittings": [
+    {
+     "kind": "door",
+     "edges": [
+      0,
+      2
+     ],
+     "at": [
+      0.5
+     ],
+     "width": 1.5,
+     "to": 2.3,
+     "colours": [
+      "#2456a0"
+     ]
+    },
+    {
+     "kind": "louvre",
+     "edges": [
+      0,
+      2
+     ],
+     "at": [
+      0.5
+     ],
+     "width": 1.2,
+     "from": 3.0,
+     "to": 3.5
+    }
+   ]
+  },
+  "733117111": {
+   "type": "transformer",
+   "height": 4.6,
+   "ridge": 1.3,
+   "wall": "#eceae4",
+   "eaves": "#f2f1ec",
+   "hasDentils": false,
+   "strip": "#2456a0",
+   "course": 2.7,
+   "roof": "#8b9092",
+   "seen": "367923244592177, 640275627372666, 1137181900027434",
+   "foot": "#3a3c3e",
+   "footHeight": 0.5,
+   "guessed": "the photos do not agree on the ridge, its place in the middle is a guess; doors on the yard side",
+   "fittings": [
+    {
+     "kind": "door",
+     "edges": [
+      1
+     ],
+     "at": [
+      0.72
+     ],
+     "width": 1.1,
+     "to": 2.1,
+     "colours": [
+      "#7d8284"
+     ]
+    },
+    {
+     "kind": "door",
+     "edges": [
+      0
+     ],
+     "at": [
+      0.3,
+      0.55
+     ],
+     "width": 1.5,
+     "to": 2.3,
+     "colours": [
+      "#2456a0"
+     ]
+    },
+    {
+     "kind": "louvre",
+     "edges": [
+      0
+     ],
+     "at": [
+      0.3,
+      0.55
+     ],
+     "width": 1.2,
+     "from": 3.1,
+     "to": 3.6
+    }
+   ]
+  },
+  "128272807": {
+   "type": "store",
+   "seen": "2845505189003555",
+   "guessed": "the other three walls; use unknown",
+   "height": 4.6,
+   "wall": "#e0cfc6",
+   "foot": "#25282c",
+   "footHeight": 0.45,
+   "roof": "#5a5c5e",
+   "eaves": "#2f5f9a",
+   "overhang": 0.15,
+   "fittings": [
+    {
+     "kind": "gate",
+     "edges": [
+      2
+     ],
+     "at": [
+      0.17
+     ],
+     "width": 2.4,
+     "to": 3,
+     "colours": [
+      "#33383b"
+     ]
+    }
+   ]
+  },
+  "332943138": {
+   "type": "transformer",
+   "height": 4.4,
+   "ridge": 1.4,
+   "wall": "#eceae4",
+   "eaves": "#f2f1ec",
+   "hasDentils": true,
+   "strip": "#2456a0",
+   "course": 2.95,
+   "roof": "#8b9092",
+   "seen": "",
+   "guessed": "looks: size like 691524456, drawn like the three photographed ones",
+   "foot": "#3a3c3e",
+   "fittings": [
+    {
+     "kind": "door",
+     "edges": [
+      2
+     ],
+     "at": [
+      0.3,
+      0.7
+     ],
+     "width": 1.5,
+     "to": 2.3,
+     "colours": [
+      "#2456a0"
+     ]
+    },
+    {
+     "kind": "louvre",
+     "edges": [
+      2
+     ],
+     "at": [
+      0.3,
+      0.7
+     ],
+     "width": 1.2,
+     "from": 3.15,
+     "to": 3.65
+    }
+   ]
+  },
+  "521825668": {
+   "type": "transformer",
+   "seen": "557071359031621 (far away, not certain)",
+   "guessed": "doors, colours",
+   "height": 4.2,
+   "wall": "#d8c89c",
+   "foot": "#6a5242",
+   "footHeight": 0.4,
+   "strip": "#7a5a44",
+   "stripWidth": 0.5,
+   "roof": "#6b6f70",
+   "eaves": "#7a5a44",
+   "fittings": [
+    {
+     "kind": "door",
+     "edges": [
+      0,
+      2
+     ],
+     "at": [
+      0.15,
+      0.38,
+      0.62,
+      0.85
+     ],
+     "width": 1.5,
+     "to": 2.3,
+     "colours": [
+      "#6f7678"
+     ]
+    },
+    {
+     "kind": "louvre",
+     "edges": [
+      0,
+      2
+     ],
+     "at": [
+      0.15,
+      0.38,
+      0.62,
+      0.85
+     ],
+     "width": 1.2,
+     "from": 2.7,
+     "to": 3.3
+    }
+   ]
+  },
+  "515847482": {
+   "type": "transformer cabinet",
+   "seen": "",
+   "guessed": "everything: too small for a masonry one",
+   "height": 2.8,
+   "wall": "#b9beb9",
+   "foot": "#7f807c",
+   "footHeight": 0.25,
+   "roof": "#6b7072",
+   "eaves": "#5f7a66",
+   "overhang": 0.15,
+   "fittings": [
+    {
+     "kind": "door",
+     "edges": [
+      0,
+      2
+     ],
+     "at": [
+      0.25,
+      0.75
+     ],
+     "width": 1.3,
+     "to": 2,
+     "colours": [
+      "#8f9995"
+     ]
+    },
+    {
+     "kind": "louvre",
+     "edges": [
+      1,
+      3
+     ],
+     "at": [
+      0.5
+     ],
+     "width": 1.2,
+     "from": 1.2,
+     "to": 2
+    }
+   ]
+  },
+  "55806443": {
+   "type": "garages",
+   "seen": "type guessed from the map outline: rows of car width; no photo",
+   "height": 2.7,
+   "wall": "#b3aca0",
+   "foot": "#8c8880",
+   "footHeight": 0.12,
+   "roof": "#5d5f60",
+   "eaves": "#8c8880",
+   "overhang": 0.12,
+   "fittings": [
+    {
+     "kind": "gate",
+     "edges": [
+      2,
+      3,
+      4
+     ],
+     "every": 3.2,
+     "width": 2.5,
+     "to": 2.2,
+     "colours": [
+      "#6d7f73",
+      "#8a8f8f",
+      "#7c4a3a",
+      "#5d6f82",
+      "#6b6f6c",
+      "#94795a"
+     ]
+    }
+   ]
+  },
+  "452465865": {
+   "type": "garages",
+   "seen": "type guessed from the map outline: rows of car width; no photo",
+   "height": 2.7,
+   "wall": "#b3aca0",
+   "foot": "#8c8880",
+   "footHeight": 0.12,
+   "roof": "#5d5f60",
+   "eaves": "#8c8880",
+   "overhang": 0.12,
+   "fittings": [
+    {
+     "kind": "gate",
+     "edges": [
+      1,
+      2,
+      3
+     ],
+     "every": 3.2,
+     "width": 2.5,
+     "to": 2.2,
+     "colours": [
+      "#6d7f73",
+      "#8a8f8f",
+      "#7c4a3a",
+      "#5d6f82",
+      "#6b6f6c",
+      "#94795a"
+     ]
+    }
+   ]
+  },
+  "329430995": {
+   "type": "garages",
+   "seen": "type guessed from the map outline: rows of car width; no photo",
+   "height": 2.7,
+   "wall": "#b3aca0",
+   "foot": "#8c8880",
+   "footHeight": 0.12,
+   "roof": "#5d5f60",
+   "eaves": "#8c8880",
+   "overhang": 0.12,
+   "fittings": [
+    {
+     "kind": "gate",
+     "edges": [
+      0,
+      2
+     ],
+     "every": 3.2,
+     "width": 2.5,
+     "to": 2.2,
+     "colours": [
+      "#6d7f73",
+      "#8a8f8f",
+      "#7c4a3a",
+      "#5d6f82",
+      "#6b6f6c",
+      "#94795a"
+     ]
+    }
+   ]
+  },
+  "329430998": {
+   "type": "garages",
+   "seen": "type guessed from the map outline: rows of car width; no photo",
+   "height": 2.7,
+   "wall": "#b3aca0",
+   "foot": "#8c8880",
+   "footHeight": 0.12,
+   "roof": "#5d5f60",
+   "eaves": "#8c8880",
+   "overhang": 0.12,
+   "fittings": [
+    {
+     "kind": "gate",
+     "edges": [
+      0,
+      2
+     ],
+     "every": 3.2,
+     "width": 2.5,
+     "to": 2.2,
+     "colours": [
+      "#6d7f73",
+      "#8a8f8f",
+      "#7c4a3a",
+      "#5d6f82",
+      "#6b6f6c",
+      "#94795a"
+     ]
+    }
+   ]
+  },
+  "329430999": {
+   "type": "garages",
+   "seen": "type guessed from the map outline: rows of car width; no photo",
+   "height": 2.7,
+   "wall": "#b3aca0",
+   "foot": "#8c8880",
+   "footHeight": 0.12,
+   "roof": "#5d5f60",
+   "eaves": "#8c8880",
+   "overhang": 0.12,
+   "fittings": [
+    {
+     "kind": "gate",
+     "edges": [
+      2
+     ],
+     "every": 3.2,
+     "width": 2.5,
+     "to": 2.2,
+     "colours": [
+      "#6d7f73",
+      "#8a8f8f",
+      "#7c4a3a",
+      "#5d6f82",
+      "#6b6f6c",
+      "#94795a"
+     ]
+    }
+   ]
+  },
+  "451114831": {
+   "type": "vent",
+   "seen": "",
+   "guessed": "looks",
+   "height": 3.4,
+   "wall": "#b9b4a8",
+   "foot": "#77756f",
+   "roof": "#63676a",
+   "eaves": "#8c8880",
+   "overhang": 0.15,
+   "fittings": [
+    {
+     "kind": "louvre",
+     "edges": [
+      1,
+      3
+     ],
+     "at": [
+      0.2,
+      0.5,
+      0.8
+     ],
+     "width": 1.6,
+     "from": 1.5,
+     "to": 2.7
+    },
+    {
+     "kind": "door",
+     "edges": [
+      2
+     ],
+     "at": [
+      0.5
+     ],
+     "width": 0.9,
+     "to": 2.05,
+     "colours": [
+      "#5f6668"
+     ]
+    }
+   ]
+  },
+  "540213613": {
+   "type": "vent",
+   "seen": "",
+   "guessed": "looks",
+   "height": 3.4,
+   "wall": "#b9b4a8",
+   "foot": "#77756f",
+   "roof": "#63676a",
+   "eaves": "#8c8880",
+   "overhang": 0.15,
+   "fittings": [
+    {
+     "kind": "louvre",
+     "edges": [
+      0,
+      2
+     ],
+     "at": [
+      0.2,
+      0.5,
+      0.8
+     ],
+     "width": 1.6,
+     "from": 1.5,
+     "to": 2.7
+    },
+    {
+     "kind": "door",
+     "edges": [
+      1
+     ],
+     "at": [
+      0.5
+     ],
+     "width": 0.9,
+     "to": 2.05,
+     "colours": [
+      "#5f6668"
+     ]
+    }
+   ]
+  },
+  "488482933": {
+   "type": "store",
+   "seen": "",
+   "guessed": "looks",
+   "height": 3.2,
+   "wall": "#cdbb9d",
+   "foot": "#7a6450",
+   "roof": "#63676a",
+   "eaves": "#7a6450",
+   "overhang": 0.2,
+   "fittings": [
+    {
+     "kind": "door",
+     "edges": [
+      1
+     ],
+     "at": [
+      0.3
+     ],
+     "width": 1,
+     "to": 2.05,
+     "colours": [
+      "#5d6a62"
+     ]
+    },
+    {
+     "kind": "louvre",
+     "edges": [
+      1,
+      3
+     ],
+     "at": [
+      0.72
+     ],
+     "width": 0.8,
+     "from": 1.7,
+     "to": 2.3
+    }
+   ]
+  },
+  "1092721250": {
+   "type": "store",
+   "seen": "",
+   "guessed": "looks",
+   "height": 3.2,
+   "wall": "#cdbb9d",
+   "foot": "#7a6450",
+   "roof": "#63676a",
+   "eaves": "#7a6450",
+   "overhang": 0.2,
+   "fittings": [
+    {
+     "kind": "door",
+     "edges": [
+      2
+     ],
+     "at": [
+      0.25,
+      0.7
+     ],
+     "width": 1,
+     "to": 2.05,
+     "colours": [
+      "#6b4a38"
+     ]
+    },
+    {
+     "kind": "louvre",
+     "edges": [
+      2,
+      0
+     ],
+     "at": [
+      0.48
+     ],
+     "width": 0.8,
+     "from": 1.8,
+     "to": 2.4
+    }
+   ]
+  },
+  "1092721252": {
+   "type": "store",
+   "seen": "",
+   "guessed": "looks",
+   "height": 3.4,
+   "wall": "#c4bba8",
+   "foot": "#77756f",
+   "roof": "#63676a",
+   "eaves": "#8c8880",
+   "overhang": 0.2,
+   "fittings": [
+    {
+     "kind": "gate",
+     "edges": [
+      1
+     ],
+     "at": [
+      0.3
+     ],
+     "width": 2.4,
+     "to": 2.4,
+     "colours": [
+      "#5d6f82"
+     ]
+    },
+    {
+     "kind": "door",
+     "edges": [
+      1
+     ],
+     "at": [
+      0.7
+     ],
+     "width": 1,
+     "to": 2.05,
+     "colours": [
+      "#5d6f82"
+     ]
+    },
+    {
+     "kind": "louvre",
+     "edges": [
+      0,
+      2
+     ],
+     "at": [
+      0.5
+     ],
+     "width": 0.9,
+     "from": 2.1,
+     "to": 2.7
+    }
+   ]
+  },
+  "1092721251": {
+   "type": "guard house",
+   "seen": "",
+   "guessed": "door and windows",
+   "height": 3.2,
+   "isHipped": true,
+   "skin": "brick",
+   "wall": "#cdbb9d",
+   "foot": "#8c8880",
+   "roof": "#6b4a3c",
+   "eaves": "#ddd9cf",
+   "overhang": 0.45,
+   "walls": {
+    "0": {
+     "isPlain": false,
+     "pattern": "W",
+     "bay": 2.5
+    },
+    "2": {
+     "isPlain": false,
+     "pattern": "W.WW",
+     "bay": 2.5
+    }
+   },
+   "fittings": [
+    {
+     "kind": "door",
+     "edges": [
+      2
+     ],
+     "at": [
+      0.375
+     ],
+     "width": 0.95,
+     "to": 2.05,
+     "colours": [
+      "#5b4438"
+     ]
+    }
+   ]
+  },
+  "161025435": {
+   "type": "store",
+   "seen": "",
+   "guessed": "door and louvre",
+   "height": 3.2,
+   "ridge": 1.3,
+   "wall": "#dcd9d0",
+   "foot": "#77756f",
+   "roof": "#aaa79f",
+   "eaves": "#c9c6bd",
+   "overhang": 0.3,
+   "fittings": [
+    {
+     "kind": "door",
+     "edges": [
+      2
+     ],
+     "at": [
+      0.5
+     ],
+     "width": 1,
+     "to": 2.05,
+     "colours": [
+      "#6d7476"
+     ]
+    },
+    {
+     "kind": "louvre",
+     "edges": [
+      0
+     ],
+     "at": [
+      0.5
+     ],
+     "width": 0.8,
+     "from": 2.2,
+     "to": 2.8
+    }
+   ]
+  },
+  "386148493": {
+   "type": "round pavilion",
+   "seen": "",
+   "guessed": "door and openings",
+   "height": 3.4,
+   "isHipped": true,
+   "wall": "#dcd9d0",
+   "foot": "#77756f",
+   "roof": "#aaa79f",
+   "eaves": "#c9c6bd",
+   "overhang": 0.35,
+   "fittings": [
+    {
+     "kind": "door",
+     "edges": [
+      19
+     ],
+     "at": [
+      0.5
+     ],
+     "width": 1.1,
+     "to": 2.1,
+     "colours": [
+      "#6d7476"
+     ]
+    },
+    {
+     "kind": "louvre",
+     "edges": [
+      2,
+      5,
+      8,
+      11,
+      14,
+      16
+     ],
+     "at": [
+      0.5
+     ],
+     "width": 0.9,
+     "from": 1.3,
+     "to": 2.3
+    }
+   ]
+  },
+  "515697455": {
+   "type": "railway house",
+   "seen": "486292885944229",
+   "guessed": "the three sides away from the line",
+   "levels": 2,
+   "height": 7.1,
+   "isHipped": true,
+   "wall": "#c6c9c9",
+   "foot": "#8d9092",
+   "roof": "#4c5a68",
+   "eaves": "#aeb4b6",
+   "overhang": 0.45,
+   "walls": {
+    "0": {
+     "isPlain": false,
+     "pattern": "BWWW",
+     "bay": 3.6,
+     "darkFrames": 0.5,
+     "acs": 0.3
+    },
+    "2": {
+     "isPlain": false,
+     "pattern": "W",
+     "bay": 3.6,
+     "darkFrames": 0.5
+    },
+    "1": {
+     "isPlain": false,
+     "pattern": "W",
+     "bay": 4
+    },
+    "3": {
+     "isPlain": false,
+     "pattern": ".W",
+     "bay": 4
+    }
+   },
+   "fittings": [
+    {
+     "kind": "door",
+     "edges": [
+      2
+     ],
+     "at": [
+      0.5
+     ],
+     "width": 1.1,
+     "to": 2.1,
+     "colours": [
+      "#6a5648"
+     ]
+    }
+   ]
+  }
+ }
+}

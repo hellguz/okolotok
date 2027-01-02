@@ -1,0 +1,632 @@
+{
+ "about": "Parked cars that solved photos show. Random cars near a clear line go, the listed ones come instead: x, z, heading, body and paint as in parked-cars.json.",
+ "places": [
+  {
+   "name": "lane between 4 к3 and 1-й Новоподмосковный 4",
+   "photo": "820005512258651",
+   "clear": [
+    [
+     112.96,
+     -75.4
+    ],
+    [
+     47.04,
+     -46.39
+    ]
+   ],
+   "width": 5,
+   "cars": [
+    {
+     "seen": "dark red car on the left, dirty",
+     "car": [
+      115.02,
+      -74.04,
+      -2.706,
+      1,
+      10,
+      2.2
+     ]
+    },
+    {
+     "seen": "white SUV on the lane",
+     "car": [
+      72.0,
+      -55.7,
+      -2.706,
+      2,
+      0,
+      1.5
+     ]
+    },
+    {
+     "seen": "light car beyond it",
+     "car": [
+      59.18,
+      -49.94,
+      -2.706,
+      0,
+      2
+     ]
+    },
+    {
+     "seen": "car before it",
+     "car": [
+      45.82,
+      -45.71,
+      -2.706,
+      1,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "cars behind the lawn, side on to the lane",
+   "photo": "820005512258651",
+   "clear": [
+    [
+     71,
+     -48.5
+    ],
+    [
+     60,
+     -34.5
+    ]
+   ],
+   "width": 4,
+   "cars": [
+    {
+     "seen": "silver sedan",
+     "car": [
+      70.93,
+      -47.77,
+      0.44,
+      1,
+      2
+     ]
+    },
+    {
+     "seen": "grey car",
+     "car": [
+      71.29,
+      -43.37,
+      0.44,
+      0,
+      3
+     ]
+    },
+    {
+     "seen": "white car",
+     "car": [
+      60.6,
+      -35.2,
+      0.44,
+      1,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "beside the entrance of 4 к3",
+   "photo": "957172138452264",
+   "clear": [
+    [
+     112.43,
+     -84.98
+    ],
+    [
+     113.4,
+     -85.4
+    ]
+   ],
+   "width": 2,
+   "cars": []
+  },
+  {
+   "name": "2/1, road below the bank",
+   "photo": "412566006862378",
+   "clear": [
+    [
+     33,
+     113
+    ],
+    [
+     54.5,
+     151
+    ]
+   ],
+   "width": 7,
+   "cars": [
+    {
+     "seen": "silver SUV",
+     "car": [
+      48,
+      139.6,
+      2.049,
+      2,
+      2
+     ]
+    },
+    {
+     "seen": "dark SUV",
+     "car": [
+      44.9,
+      134.6,
+      2.049,
+      2,
+      3
+     ]
+    },
+    {
+     "seen": "dark blue car",
+     "car": [
+      40.6,
+      126.4,
+      2.153,
+      1,
+      5
+     ]
+    },
+    {
+     "seen": "white car",
+     "car": [
+      37.9,
+      121.6,
+      2.153,
+      0,
+      0
+     ]
+    },
+    {
+     "seen": "light car",
+     "car": [
+      35,
+      117.4,
+      2.153,
+      1,
+      2
+     ]
+    },
+    {
+     "seen": "dark red car",
+     "car": [
+      32.4,
+      113.2,
+      2.153,
+      0,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "2/1, no car on the bank",
+   "photo": "412566006862378",
+   "clear": [
+    [
+     36,
+     134
+    ],
+    [
+     41,
+     145
+    ]
+   ],
+   "width": 4,
+   "cars": []
+  },
+  {
+   "name": "2/1, before the beauty studio",
+   "photo": "2112136052261843",
+   "clear": [
+    [
+     73.5,
+     176
+    ],
+    [
+     85,
+     164
+    ]
+   ],
+   "width": 9,
+   "cars": [
+    {
+     "seen": "dark SUV on the left",
+     "car": [
+      77.44,
+      167.27,
+      0.431,
+      2,
+      4
+     ]
+    },
+    {
+     "seen": "small dark red car",
+     "car": [
+      81.1,
+      164.25,
+      0.431,
+      0,
+      10
+     ]
+    },
+    {
+     "seen": "grey car",
+     "car": [
+      82.25,
+      166.88,
+      0.431,
+      0,
+      3
+     ]
+    },
+    {
+     "seen": "light car",
+     "car": [
+      83.9,
+      168.55,
+      0.431,
+      1,
+      2
+     ]
+    },
+    {
+     "seen": "dark SUV",
+     "car": [
+      84.95,
+      171.0,
+      0.431,
+      2,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "2/1, bays beside the council porch",
+   "photo": "2965982580322340",
+   "clear": [
+    [
+     62.4,
+     179.8
+    ],
+    [
+     76,
+     192
+    ]
+   ],
+   "width": 6,
+   "cars": [
+    {
+     "seen": "yellow taxi, no yellow paint in the list, so white",
+     "car": [
+      68.54,
+      179.37,
+      -2.652,
+      1,
+      0
+     ]
+    },
+    {
+     "seen": "red car",
+     "car": [
+      69.81,
+      181.75,
+      -2.652,
+      1,
+      6
+     ]
+    },
+    {
+     "seen": "black car",
+     "car": [
+      71.08,
+      184.13,
+      -2.652,
+      1,
+      1
+     ]
+    },
+    {
+     "seen": "grey car",
+     "car": [
+      72.35,
+      186.51,
+      -2.652,
+      1,
+      3
+     ]
+    },
+    {
+     "seen": "silver car",
+     "car": [
+      73.62,
+      188.89,
+      -2.652,
+      1,
+      2
+     ]
+    },
+    {
+     "seen": "grey car",
+     "car": [
+      74.88,
+      191.27,
+      -2.652,
+      1,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "2/1, lane along the front",
+   "photo": "500830124389672",
+   "clear": [
+    [
+     53,
+     111
+    ],
+    [
+     72,
+     151
+    ]
+   ],
+   "width": 8,
+   "cars": [
+    {
+     "seen": "dark van",
+     "car": [
+      62.8,
+      139.8,
+      -1.082,
+      6,
+      4
+     ]
+    },
+    {
+     "seen": "dark car beyond it",
+     "car": [
+      65.5,
+      145.3,
+      -1.082,
+      1,
+      3
+     ]
+    },
+    {
+     "seen": "white SUV before the wall",
+     "car": [
+      70,
+      140.1,
+      -2.647,
+      2,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "2/1, dentist",
+   "photo": "953647948794289",
+   "clear": [
+    [
+     42,
+     110
+    ],
+    [
+     54,
+     104
+    ]
+   ],
+   "width": 7,
+   "cars": [
+    {
+     "seen": "white sedan",
+     "car": [
+      52.9,
+      102.7,
+      0.431,
+      1,
+      0
+     ]
+    },
+    {
+     "seen": "blue car",
+     "car": [
+      54.1,
+      105.3,
+      0.431,
+      0,
+      8
+     ]
+    },
+    {
+     "seen": "dark van",
+     "car": [
+      44.9,
+      109.65,
+      0.431,
+      6,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "2/1, lane north of the house",
+   "photo": "148098370563325",
+   "clear": [
+    [
+     53.1,
+     59.1
+    ],
+    [
+     53,
+     66
+    ],
+    [
+     36,
+     74
+    ]
+   ],
+   "width": 6,
+   "cars": [
+    {
+     "seen": "black sedan",
+     "car": [
+      53.7,
+      65.1,
+      2.763,
+      3,
+      1
+     ]
+    },
+    {
+     "seen": "dark SUV",
+     "car": [
+      45.6,
+      68.9,
+      -2.647,
+      2,
+      4
+     ]
+    },
+    {
+     "seen": "white SUV",
+     "car": [
+      40.6,
+      71.4,
+      -2.647,
+      2,
+      0
+     ]
+    },
+    {
+     "seen": "dark car",
+     "car": [
+      34.6,
+      74.7,
+      -2.647,
+      1,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "name": "2/1, before the pharmacy",
+   "photo": "546158166552733",
+   "clear": [],
+   "width": 0,
+   "cars": [
+    {
+     "seen": "white hatchback",
+     "car": [
+      27.0,
+      93.7,
+      5.099,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "lawn opposite the annex 4 с2",
+   "photo": "749826832351281",
+   "clear": [
+    [
+     19.02,
+     -32.99
+    ],
+    [
+     40.65,
+     -43.39
+    ]
+   ],
+   "width": 4,
+   "cars": [
+    {
+     "seen": "dark SUV",
+     "car": [
+      38.19,
+      -42.04,
+      0.4484,
+      2,
+      1
+     ]
+    },
+    {
+     "seen": "white SUV",
+     "car": [
+      33.32,
+      -39.7,
+      0.4484,
+      2,
+      0
+     ]
+    },
+    {
+     "seen": "white taxi",
+     "car": [
+      28.64,
+      -37.44,
+      0.4484,
+      1,
+      0
+     ]
+    },
+    {
+     "seen": "dark SUV",
+     "car": [
+      23.86,
+      -35.15,
+      -2.6932,
+      2,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "name": "east wall of 4 к1",
+   "photo": "1023330801532324",
+   "clear": [
+    [
+     6,
+     -46
+    ],
+    [
+     12,
+     -34
+    ]
+   ],
+   "width": 5,
+   "cars": [
+    {
+     "seen": "box truck, stands in as a white van: the model has no truck",
+     "car": [
+      10.9,
+      -36.75,
+      -2.705,
+      6,
+      0
+     ]
+    },
+    {
+     "seen": "yellow taxi",
+     "car": [
+      9.6,
+      -40.4,
+      0.4484,
+      1,
+      11
+     ]
+    }
+   ]
+  }
+
+ ]
+}

@@ -1,0 +1,11 @@
+duckdb==2.0.1
+fonttools==4.69.1
+matplotlib==3.11.2
+numpy==2.5.5
+pillow==13.0.0
+rasterio==1.5.2
+scikit-image==0.26.0
+scipy==1.18.1
+shapely==2.2.0
+skia-pathops==0.9.2
+uharfbuzz==0.57.0

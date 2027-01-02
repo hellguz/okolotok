@@ -1,0 +1,942 @@
+{
+ "about": "Differences between the baseline model (frozen copy of v1) and street photos. Views are in comparison-views.json. Heights and level counts marked estimated were judged by eye.",
+ "pictures": "pictures/003-baseline",
+ "pictureNote": "square-8k1: use pictures/012-baseline. tower-2-1: use pictures/014-baseline. The first folder has older, wrong cameras for these two.",
+ "differences": [
+  {
+   "id": "overpass",
+   "priority": "high",
+   "status": "open",
+   "certainty": "clear",
+   "place": "Avenue overpass at the south end",
+   "osm": [],
+   "views": [
+    "underpass",
+    "overpass-north",
+    "monument-overpass"
+   ],
+   "photo": "The avenue rises onto a white slab bridge with black railings, white abutments, a stone slab parapet and grass embankments; a road passes under it.",
+   "model": "A flat junction at street level. No bridge, railing or embankment.",
+   "cause": [
+    "geometry",
+    "data"
+   ],
+   "fix": "Raise the ground and road along the bridge approach, add deck, abutments, parapet and railing. Then set the camera height of overpass-north from 6.7 to about 1.4 m, and check underpass and monument-overpass.",
+   "files": [
+    "scripts/bake-area.py",
+    "src/world/create-ground.ts",
+    "src/world/ground-height.ts",
+    "src/world/create-street-furniture.ts"
+   ]
+  },
+  {
+   "id": "monument-pylons",
+   "priority": "high",
+   "status": "open",
+   "certainty": "clear",
+   "place": "Two statues by the overpass",
+   "osm": [],
+   "views": [
+    "overpass-north",
+    "monument-overpass"
+   ],
+   "photo": "A statue on a tall concrete pylon on each side of the avenue.",
+   "model": "Nothing.",
+   "cause": [
+    "missing object"
+   ],
+   "fix": "Add two pylons with simplified statues. Place them from overpass-north; monument-overpass is badly aligned.",
+   "files": [
+    "scripts/bake-area.py",
+    "src/world/create-street-furniture.ts"
+   ]
+  },
+  {
+   "id": "trees-shape",
+   "priority": "high",
+   "status": "open",
+   "certainty": "clear",
+   "place": "Street and yard trees everywhere",
+   "osm": [],
+   "views": [
+    "avenue-8k2-june",
+    "avenue-south-metro",
+    "facade-8k2",
+    "boulevard",
+    "park-and-metro",
+    "zoi-8k3-yard",
+    "square-8k1"
+   ],
+   "photo": "Street trees have tall bare trunks and higher, narrower crowns, so facades and shops show underneath. A row of topped poplars by Leningradskoe 8k1, blue spruces by 8k2.",
+   "model": "Low, wide, dense, bright crowns with large leaves, plus many shrubs. They hide facades and block street views.",
+   "cause": [
+    "tree"
+   ],
+   "fix": "Raise the first branches of street trees, narrow and thin the crowns, make leaves smaller and darker, cut the shrub count, and give the poplar row and spruces their own shapes.",
+   "files": [
+    "src/trees/tree-species.ts",
+    "src/trees/generate-tree.ts",
+    "src/trees/forest.ts",
+    "src/materials/create-leaf-material.ts",
+    "scripts/bake-area.py"
+   ]
+  },
+  {
+   "id": "balcony-pattern",
+   "priority": "high",
+   "status": "open",
+   "certainty": "clear",
+   "place": "Balconies on all housing",
+   "osm": [],
+   "views": [
+    "tower-5k2",
+    "facade-8k2",
+    "avenue-9k1-panel",
+    "square-8k1",
+    "tower-13k1"
+   ],
+   "photo": "Balconies form regular vertical stacks, the same on every level, usually in one colour per building.",
+   "model": "Balconies are scattered at random over the facade, with mixed colours and glazing.",
+   "cause": [
+    "geometry"
+   ],
+   "fix": "Drop the random 60% per level. Choose balcony columns per building from the photos and fill the whole stack; allow random glazing only.",
+   "files": [
+    "src/world/add-facade.ts",
+    "src/world/facade-styles.ts",
+    "data/reference/facades.json"
+   ]
+  },
+  {
+   "id": "shop-fronts",
+   "priority": "high",
+   "status": "open",
+   "certainty": "clear",
+   "place": "Ground floors on the avenue",
+   "osm": [],
+   "views": [
+    "leningradskoe-13k1",
+    "avenue-9k1-panel",
+    "facade-8k2",
+    "square-8k1",
+    "zoi-7k1-shops",
+    "boulevard",
+    "tower-2-1"
+   ],
+   "photo": "Continuous shop windows with sign bands along the whole street front, up to two levels tall at 13k1.",
+   "model": "One narrow shop bay per mapped shop, blank wall or ordinary windows between.",
+   "cause": [
+    "geometry",
+    "data"
+   ],
+   "fix": "Build a continuous shop front for street sides with shops=true, and use groundFloor in facades.json for order and signs.",
+   "files": [
+    "src/world/add-facade.ts",
+    "src/world/create-buildings.ts",
+    "data/reference/facades.json"
+   ]
+  },
+  {
+   "id": "road-asphalt",
+   "priority": "high",
+   "status": "open",
+   "certainty": "clear",
+   "place": "Road surfaces",
+   "osm": [],
+   "views": [
+    "avenue-north-2026",
+    "avenue-8k2-june",
+    "avenue-9k1-panel",
+    "volkova-street",
+    "novopodmoskovny-east"
+   ],
+   "photo": "Dark asphalt on the avenue, mid grey on side streets, with repairs, cracks and worn markings.",
+   "model": "Pale grey, close to concrete. One dark patch with a hard diagonal edge near no. 15.",
+   "cause": [
+    "material"
+   ],
+   "fix": "Darken asphalt, with separate tones for avenue and side streets, and soften patch edges. Wet-road photos do not count. The materials work already under way may cover this: re-run to check.",
+   "files": [
+    "src/materials/create-ground-material.ts",
+    "src/materials/sample-ground-layer.ts"
+   ]
+  },
+  {
+   "id": "ground-cover",
+   "priority": "high",
+   "status": "open",
+   "certainty": "clear",
+   "place": "Sidewalks and yards",
+   "osm": [],
+   "views": [
+    "volkova-3-shops",
+    "volkova-3-yard",
+    "yard-4-red-base",
+    "zoi-8k3-yard",
+    "leningradskoe-13k1",
+    "facade-8k2",
+    "tower-2-1"
+   ],
+   "photo": "Asphalt or paving from building to curb; yards are mostly asphalt with parking.",
+   "model": "Lawn in the same places.",
+   "cause": [
+    "data"
+   ],
+   "fix": "Treat unmapped ground between buildings and roads as paving, and paint lawn only where mapped or seen. Mark these yards by hand.",
+   "files": [
+    "scripts/bake-area.py"
+   ]
+  },
+  {
+   "id": "tram-tracks",
+   "priority": "high",
+   "status": "open",
+   "certainty": "clear",
+   "place": "Tram lines",
+   "osm": [],
+   "views": [
+    "tram-street-8k",
+    "tram-side-street",
+    "tower-2-1",
+    "tram-stop"
+   ],
+   "photo": "On the tram street, concrete slabs with grass in the joints; on the side street, rails set in asphalt shared with cars, and a low fence beside the road.",
+   "model": "A brown soil bed with lawn everywhere. The road layout in tram-side-street is wrong and the fence is missing.",
+   "cause": [
+    "data",
+    "material"
+   ],
+   "fix": "Split tram_bed into slab, asphalt and grass types per section, correct the shared street section, and add the low fence.",
+   "files": [
+    "scripts/bake-area.py",
+    "src/materials/create-ground-material.ts",
+    "src/world/create-street-furniture.ts"
+   ]
+  },
+  {
+   "id": "metro-pavilions",
+   "priority": "high",
+   "status": "open",
+   "certainty": "clear",
+   "place": "Voykovskaya metro entrances",
+   "osm": [
+    100651937,
+    399621628,
+    399621630
+   ],
+   "views": [
+    "park-and-metro",
+    "metro-pavilion-west",
+    "tram-stop",
+    "leningradskoe-13k1"
+   ],
+   "photo": "Glass boxes on a granite base with a thin light metal roof far over the entrance, glass doors, steps, lettering and a red M.",
+   "model": "Plain grey concrete boxes with no canopy, doors or sign.",
+   "cause": [
+    "geometry",
+    "missing object"
+   ],
+   "fix": "Give the three pavilions their own small model.",
+   "files": [
+    "src/world/create-buildings.ts",
+    "src/world/add-facade.ts"
+   ]
+  },
+  {
+   "id": "stop-shelters",
+   "priority": "high",
+   "status": "open",
+   "certainty": "clear",
+   "place": "Bus and tram stops",
+   "osm": [],
+   "views": [
+    "leningradskoe-13k1",
+    "avenue-north-2026",
+    "tram-stop"
+   ],
+   "photo": "Glass shelters with an arched roof, bench and panel.",
+   "model": "Only a sign post.",
+   "cause": [
+    "missing object"
+   ],
+   "fix": "Add a shelter model at each stop.",
+   "files": [
+    "src/world/create-street-furniture.ts",
+    "scripts/bake-area.py"
+   ]
+  },
+  {
+   "id": "street-lamps",
+   "priority": "high",
+   "status": "open",
+   "certainty": "clear",
+   "place": "Lamps",
+   "osm": [],
+   "views": [
+    "avenue-8k2-june",
+    "avenue-south-metro",
+    "overpass-north",
+    "volkova-west",
+    "boulevard",
+    "park-fence"
+   ],
+   "photo": "On the avenue tall tapered masts (about 12 m, estimated) with two or three arms; double arms on west Volkova; slim modern lamps on the boulevard.",
+   "model": "The same single-arm lamp everywhere, and black classic lanterns on ordinary paths and in yards.",
+   "cause": [
+    "missing object",
+    "data"
+   ],
+   "fix": "Add lamp type per road class: multi-arm mast, single arm, modern path lamp. Keep classic lanterns only where a photo shows them.",
+   "files": [
+    "scripts/bake-area.py",
+    "src/world/create-street-furniture.ts"
+   ]
+  },
+  {
+   "id": "building-8k2",
+   "priority": "high",
+   "status": "open",
+   "certainty": "clear",
+   "place": "Leningradskoe 8k2",
+   "osm": [
+    396795661
+   ],
+   "views": [
+    "facade-8k2",
+    "avenue-8k2-june",
+    "overpass-north",
+    "avenue-south-metro"
+   ],
+   "photo": "Cream to pale pink, giant pilasters with ochre capitals, belt course near level 5, small attic windows, small stacked balconies, an arch about 3 levels tall, shops along the whole front. The south-east corner block is clearly taller, with a heavy cornice.",
+   "model": "Grey-beige, one height (27.4 m), bulky random glazed balconies, two heavy stone levels, few shops, small arch, lawn in front.",
+   "cause": [
+    "geometry",
+    "data",
+    "material"
+   ],
+   "fix": "Split into main body and taller corner block (about 10-11 levels, estimated), add pilasters, belt course, attic and cornice, enlarge the arch, warm the wall colour.",
+   "files": [
+    "scripts/bake-area.py",
+    "src/world/create-buildings.ts",
+    "src/world/add-facade.ts",
+    "data/reference/facades.json"
+   ]
+  },
+  {
+   "id": "building-13k1",
+   "priority": "high",
+   "status": "open",
+   "certainty": "clear",
+   "place": "Leningradskoe 13k1",
+   "osm": [
+    38749508
+   ],
+   "views": [
+    "leningradskoe-13k1",
+    "tower-13k1",
+    "avenue-8k2-june",
+    "avenue-9k1-panel",
+    "avenue-south-metro"
+   ],
+   "photo": "Yellow tile. Towers of about 13 levels and a middle part of about 9-10, vertical strips and string courses.",
+   "model": "One even 13-level block in brown-grey stone.",
+   "cause": [
+    "data",
+    "geometry",
+    "material"
+   ],
+   "fix": "Split the footprint into towers and a lower middle, use the yellow wall colour, add strips and string courses.",
+   "files": [
+    "scripts/bake-area.py",
+    "src/world/create-buildings.ts",
+    "src/world/add-facade.ts",
+    "data/reference/facades.json"
+   ]
+  },
+  {
+   "id": "building-9k1",
+   "priority": "high",
+   "status": "open",
+   "certainty": "clear",
+   "place": "Leningradskoe 9k1",
+   "osm": [
+    38749495
+   ],
+   "views": [
+    "avenue-9k1-panel",
+    "avenue-8k2-june",
+    "overpass-north"
+   ],
+   "photo": "Yellow-beige brick, a few widely spaced balcony stacks two windows wide in light grey, white end gable, glazed shop gallery.",
+   "model": "Grey stone-like blocks, brown balconies in every third column, blank ground floor, blue plinth.",
+   "cause": [
+    "data",
+    "material",
+    "geometry"
+   ],
+   "fix": "Correct the balcony colour, use a brick surface, set the stacks by hand, whiten the gable, add the gallery.",
+   "files": [
+    "data/reference/facades.json",
+    "src/world/add-facade.ts",
+    "src/materials/create-wall-material.ts"
+   ]
+  },
+  {
+   "id": "buildings-zoi-8",
+   "priority": "high",
+   "status": "open",
+   "certainty": "clear",
+   "place": "Zoi i Aleksandra Kosmodemyanskikh 8k2 and 8k3",
+   "osm": [
+    1189351061,
+    1189340161
+   ],
+   "views": [
+    "zoi-8k2-street",
+    "novopodmoskovny-east",
+    "zoi-8k3-yard"
+   ],
+   "photo": "Pinkish-beige brick and stone, stone lower levels with tall barred windows, brown plinth, belt course and a big cornice.",
+   "model": "Dark grey blocks without a cornice.",
+   "cause": [
+    "material",
+    "geometry"
+   ],
+   "fix": "Warm and lighten the wall, add base, tall lower windows, belt course and cornice.",
+   "files": [
+    "src/world/facade-styles.ts",
+    "src/world/add-facade.ts",
+    "data/reference/facades.json"
+   ]
+  },
+  {
+   "id": "building-zoi-8k1",
+   "priority": "high",
+   "status": "open",
+   "certainty": "clear",
+   "place": "Zoi i Aleksandra Kosmodemyanskikh 8k1",
+   "osm": [
+    1189351060
+   ],
+   "views": [
+    "tram-street-8k"
+   ],
+   "photo": "Warm stone, giant pilasters, heavy cornice, tall arches, taller corner towers.",
+   "model": "A plain brown window grid of one height.",
+   "cause": [
+    "data",
+    "geometry"
+   ],
+   "fix": "The baseline had no look for this building; facades.json now has one (way 1189351060). Also add pilasters, arches, cornice and taller corners. The photo has golden evening light, so take the colour from facades.json.",
+   "files": [
+    "scripts/bake-area.py",
+    "src/world/create-buildings.ts",
+    "src/world/add-facade.ts"
+   ]
+  },
+  {
+   "id": "avenue-edges",
+   "priority": "medium",
+   "status": "open",
+   "certainty": "clear",
+   "place": "Edges of the avenue",
+   "osm": [],
+   "views": [
+    "avenue-north-2026",
+    "avenue-8k2-june"
+   ],
+   "photo": "A second guardrail and side carriageway on the right, low walls and shelters.",
+   "model": "One long pale concrete wall.",
+   "cause": [
+    "data"
+   ],
+   "fix": "Check the wall and barrier lines there and replace the long wall.",
+   "files": [
+    "scripts/bake-area.py",
+    "src/world/create-street-furniture.ts"
+   ]
+  },
+  {
+   "id": "building-7",
+   "priority": "medium",
+   "status": "open",
+   "certainty": "clear",
+   "place": "Leningradskoe 7",
+   "osm": [
+    38749498,
+    312131702
+   ],
+   "views": [
+    "volkova-west",
+    "square-8k1",
+    "overpass-north",
+    "underpass"
+   ],
+   "photo": "A narrow, flat, yellow-brown brick gable with one vertical strip of small windows; garages in front.",
+   "model": "A wide, bent, blank wall, about twice as wide in square-8k1.",
+   "cause": [
+    "data",
+    "geometry"
+   ],
+   "fix": "Check the two footprints against photos and aerial data, square off the end, add the window strip.",
+   "files": [
+    "scripts/bake-area.py",
+    "src/world/add-facade.ts"
+   ]
+  },
+  {
+   "id": "building-8k1",
+   "priority": "medium",
+   "status": "open",
+   "certainty": "clear",
+   "place": "Leningradskoe 8k1",
+   "osm": [
+    396795660
+   ],
+   "views": [
+    "square-8k1",
+    "overpass-north"
+   ],
+   "photo": "Warm cream, belt course below level 5 or 6, regular grey balcony columns, shops with red signs, a portal with columns.",
+   "model": "Cold grey, two heavy stone levels, dark plinth, one shop.",
+   "cause": [
+    "material",
+    "geometry"
+   ],
+   "fix": "Warm the colour, limit the stone base to the ground floor, add belt course, balcony columns, shops and portal.",
+   "files": [
+    "src/world/add-facade.ts",
+    "data/reference/facades.json"
+   ]
+  },
+  {
+   "id": "building-2-1",
+   "priority": "medium",
+   "status": "open",
+   "certainty": "clear",
+   "place": "1st Novopodmoskovny 2/1",
+   "osm": [
+    36814762
+   ],
+   "views": [
+    "tower-2-1",
+    "volkova-west"
+   ],
+   "photo": "Cream, corner bay, balustrade on the roof edge, belt cornices, tall arched shop windows.",
+   "model": "Grey-white and plain, with corner stones.",
+   "cause": [
+    "geometry",
+    "material"
+   ],
+   "fix": "Add corner bay, balustrade, belt cornices and arched shop windows; warm the colour.",
+   "files": [
+    "src/world/add-facade.ts",
+    "src/world/create-buildings.ts",
+    "data/reference/facades.json"
+   ]
+  },
+  {
+   "id": "building-4",
+   "priority": "medium",
+   "status": "open",
+   "certainty": "clear",
+   "place": "1st Novopodmoskovny 4",
+   "osm": [
+    36814769
+   ],
+   "views": [
+    "yard-4-red-base"
+   ],
+   "photo": "Rose-red rusticated ground floor with white window surrounds and tall windows.",
+   "model": "Dull brown-pink base, grey plinth.",
+   "cause": [
+    "data",
+    "material"
+   ],
+   "fix": "Set the base colour to about #a8504a and add white surrounds.",
+   "files": [
+    "data/reference/facades.json",
+    "src/world/add-facade.ts"
+   ]
+  },
+  {
+   "id": "building-volkova-3",
+   "priority": "medium",
+   "status": "open",
+   "certainty": "clear",
+   "place": "Kosmonavta Volkova 3",
+   "osm": [
+    28171587
+   ],
+   "views": [
+    "volkova-3-shops",
+    "volkova-3-yard"
+   ],
+   "photo": "Street side: orange-red blocks on two levels with shops, brackets, bays and a dark-red round-topped plinth. Yard side: cream plaster below, grey brick above, dark-red plinth, orange gas pipe, canopies and grilles.",
+   "model": "The same red, oversized block pattern on both sides, grey plinth, no shops; windows start too high.",
+   "cause": [
+    "data",
+    "geometry"
+   ],
+   "fix": "Give street and yard sides their own finish, scale the blocks down, lower the windows, add shops and bays.",
+   "files": [
+    "data/reference/facades.json",
+    "src/world/add-facade.ts",
+    "src/world/create-buildings.ts"
+   ]
+  },
+  {
+   "id": "building-volkova-7",
+   "priority": "medium",
+   "status": "open",
+   "certainty": "clear",
+   "place": "Kosmonavta Volkova 7",
+   "osm": [
+    28171586
+   ],
+   "views": [
+    "volkova-street"
+   ],
+   "photo": "Brown brick with dark, deep eaves; a utility building and fence at the right.",
+   "model": "Redder brick, white cornice and corner stones; no utility building or fence.",
+   "cause": [
+    "material",
+    "geometry",
+    "missing object"
+   ],
+   "fix": "Use browner brick and dark eaves on the yard and end sides, drop the corner stones, add the utility building and fence.",
+   "files": [
+    "data/reference/facades.json",
+    "src/world/add-facade.ts",
+    "scripts/bake-area.py"
+   ]
+  },
+  {
+   "id": "building-5k2",
+   "priority": "medium",
+   "status": "open",
+   "certainty": "clear",
+   "place": "Kosmonavta Volkova 5k2",
+   "osm": [
+    38749493
+   ],
+   "views": [
+    "tower-5k2"
+   ],
+   "photo": "Orange brick with two full-height corner stacks of white loggias; yard with a cream waste shelter and low green rail.",
+   "model": "Single random pinkish balconies; no shelter or rail.",
+   "cause": [
+    "geometry",
+    "missing object"
+   ],
+   "fix": "Set the two loggia stacks by hand, add shelter and rail.",
+   "files": [
+    "src/world/add-facade.ts",
+    "data/reference/facades.json",
+    "src/world/create-street-furniture.ts"
+   ]
+  },
+  {
+   "id": "building-zoi-10",
+   "priority": "medium",
+   "status": "open",
+   "certainty": "clear",
+   "place": "Zoi i Aleksandra Kosmodemyanskikh 10",
+   "osm": [
+    28161735
+   ],
+   "views": [
+    "zoi-10",
+    "novopodmoskovny-east"
+   ],
+   "photo": "Beige tile with mauve strips and frames, pale balconies.",
+   "model": "Whitish panels with brown piers.",
+   "cause": [
+    "material"
+   ],
+   "fix": "Replace piers with thin mauve strips and warm the wall.",
+   "files": [
+    "data/reference/facades.json",
+    "src/world/add-facade.ts"
+   ]
+  },
+  {
+   "id": "building-zoi-7k1",
+   "priority": "medium",
+   "status": "open",
+   "certainty": "clear",
+   "place": "Zoi i Aleksandra Kosmodemyanskikh 7k1",
+   "osm": [
+    28161731
+   ],
+   "views": [
+    "zoi-7k1-shops"
+   ],
+   "photo": "Dark stone-chip panels with white seams, a long red shop sign band.",
+   "model": "Smooth light grey panels, no sign band.",
+   "cause": [
+    "material",
+    "missing object"
+   ],
+   "fix": "Darken the panels, add white seams and the shop band.",
+   "files": [
+    "data/reference/facades.json",
+    "src/world/add-facade.ts"
+   ]
+  },
+  {
+   "id": "building-zoi-5",
+   "priority": "medium",
+   "status": "open",
+   "certainty": "uncertain",
+   "place": "Zoi i Aleksandra Kosmodemyanskikh 5",
+   "osm": [
+    52657948
+   ],
+   "views": [
+    "novopodmoskovny-east"
+   ],
+   "photo": "Yellow-peach with projecting vertical piers.",
+   "model": "A brown window grid.",
+   "cause": [
+    "data",
+    "geometry"
+   ],
+   "fix": "Apply the look now in facades.json, with projecting piers. It is far away in this view, so take details from that file.",
+   "files": [
+    "scripts/bake-area.py",
+    "src/world/add-facade.ts"
+   ]
+  },
+  {
+   "id": "boulevard",
+   "priority": "medium",
+   "status": "open",
+   "certainty": "clear",
+   "place": "Boulevard",
+   "osm": [],
+   "views": [
+    "boulevard"
+   ],
+   "photo": "Striped pavers, low hedges, modern lamps, a food shop with a glazed front and red plinth.",
+   "model": "Lawn at the camera, path further right, no hedges, a classic lantern.",
+   "cause": [
+    "data",
+    "missing object"
+   ],
+   "fix": "Move and widen the path, add paving pattern, hedges and shop front.",
+   "files": [
+    "scripts/bake-area.py",
+    "src/materials/create-ground-material.ts"
+   ]
+  },
+  {
+   "id": "fences-walls",
+   "priority": "medium",
+   "status": "open",
+   "certainty": "clear",
+   "place": "Park fence and Volkova balustrade",
+   "osm": [],
+   "views": [
+    "park-fence",
+    "tram-stop",
+    "volkova-balustrade"
+   ],
+   "photo": "White pillars with dark bars round the park; a balustrade wall with cream piers on Volkova.",
+   "model": "Neither is there.",
+   "cause": [
+    "missing object"
+   ],
+   "fix": "Add two fence types and place them from the photos.",
+   "files": [
+    "scripts/bake-area.py",
+    "src/world/create-street-furniture.ts"
+   ]
+  },
+  {
+   "id": "avenue-signs-wires",
+   "priority": "medium",
+   "status": "open",
+   "certainty": "uncertain",
+   "place": "Signs and wires over the avenue",
+   "osm": [],
+   "views": [
+    "avenue-8k2-june",
+    "avenue-south-metro",
+    "avenue-9k1-panel"
+   ],
+   "photo": "Overhead wires, road-sign gantries, billboards.",
+   "model": "None.",
+   "cause": [
+    "missing object"
+   ],
+   "fix": "Add gantries and billboards. Check the newest photos before adding trolleybus wires: they may have been removed since 2020.",
+   "files": [
+    "src/world/create-street-furniture.ts",
+    "scripts/bake-area.py"
+   ]
+  },
+  {
+   "id": "cars-in-lanes",
+   "priority": "medium",
+   "status": "open",
+   "certainty": "clear",
+   "place": "Parked cars",
+   "osm": [],
+   "views": [
+    "tower-2-1",
+    "volkova-street",
+    "metro-pavilion-west",
+    "square-8k1",
+    "avenue-9k1-panel",
+    "tower-5k2"
+   ],
+   "photo": "Cars stand along the curb or in bays.",
+   "model": "Some stand in driving lanes or on the camera position. Few car shapes.",
+   "cause": [
+    "data"
+   ],
+   "fix": "Move cars to the curb or drop those inside a driving lane.",
+   "files": [
+    "scripts/bake-parked-cars.py",
+    "src/world/create-parked-cars.ts"
+   ]
+  },
+  {
+   "id": "plinth-steps",
+   "priority": "medium",
+   "status": "open",
+   "certainty": "clear",
+   "place": "Plinths on slopes",
+   "osm": [],
+   "views": [
+    "zoi-8k3-yard",
+    "volkova-3-shops",
+    "leningradskoe-13k1"
+   ],
+   "photo": "The plinth has a level top edge.",
+   "model": "A jagged edge, stepping at every bay.",
+   "cause": [
+    "geometry"
+   ],
+   "fix": "Keep one top height per wall, and step only at large drops.",
+   "files": [
+    "src/world/add-facade.ts"
+   ]
+  },
+  {
+   "id": "road-marks",
+   "priority": "low",
+   "status": "open",
+   "certainty": "clear",
+   "place": "Lane markings",
+   "osm": [],
+   "views": [
+    "avenue-9k1-panel",
+    "novopodmoskovny-east"
+   ],
+   "photo": "Dashed centre lines, worn paint.",
+   "model": "Solid lines, fresh paint.",
+   "cause": [
+    "data",
+    "material"
+   ],
+   "fix": "Correct the line type at these two places and add wear.",
+   "files": [
+    "scripts/bake-area.py",
+    "src/materials/create-ground-material.ts"
+   ]
+  },
+  {
+   "id": "backdrop",
+   "priority": "low",
+   "status": "open",
+   "certainty": "clear",
+   "place": "Distance",
+   "osm": [],
+   "views": [
+    "avenue-north-2026",
+    "avenue-south-metro",
+    "overpass-north"
+   ],
+   "photo": "Glass offices and city blocks on the horizon.",
+   "model": "Lumpy green shapes.",
+   "cause": [
+    "missing object"
+   ],
+   "fix": "Add simple blocks for the tallest offices and flatten the green shapes.",
+   "files": [
+    "src/world/create-backdrop.ts",
+    "scripts/bake-area.py"
+   ]
+  },
+  {
+   "id": "embankment-tram",
+   "priority": "low",
+   "status": "open",
+   "certainty": "uncertain",
+   "place": "Grass slope by the tram line",
+   "osm": [],
+   "views": [
+    "tower-2-1",
+    "avenue-9k1-panel"
+   ],
+   "photo": "A grass bank with a green fence at the left (tower-2-1), a grass bank by the side road (avenue-9k1-panel).",
+   "model": "Flat ground.",
+   "cause": [
+    "data"
+   ],
+   "fix": "Check against terrain.json before changing anything.",
+   "files": [
+    "scripts/bake-area.py",
+    "data/reference/terrain.json"
+   ]
+  }
+ ],
+ "facadeCorrections": [
+  {
+   "osm": 38749495,
+   "field": "balcony",
+   "now": "#8a6f4e",
+   "suggested": "#b5b3ac",
+   "why": "The text in the same entry says grey parapets, and avenue-9k1-panel shows light grey."
+  },
+  {
+   "osm": 36814769,
+   "field": "base",
+   "now": "#a98d82",
+   "suggested": "#a8504a",
+   "why": "yard-4-red-base shows a rose-red ground floor."
+  },
+  {
+   "osm": 28171587,
+   "field": "base (yard side only)",
+   "now": "#7d4436 on all sides",
+   "suggested": "yard base #e6d6ac, yard wall #8d8278",
+   "why": "volkova-3-yard shows cream plaster below grey brick; red is on the street side only."
+  },
+  {
+   "osm": 396795660,
+   "field": "wall",
+   "now": "#dad7d0",
+   "suggested": "a warmer cream; take the value from an overcast photo",
+   "why": "square-8k1 shows warm cream, but in sunlight.",
+   "certainty": "uncertain"
+  }
+ ],
+ "ignored": [
+  "Leafless trees in the early 2021 views; winter in zoi-10, zoi-7k1-shops and tower-5k2.",
+  "Wet road in zoi-8k2-street and tram-side-street; golden light in tram-street-8k (2016).",
+  "Overexposed panoramas: wall colours in facade-8k2 and tower-13k1 are not reliable.",
+  "Construction hoardings of 2020-21 in tram-stop and novopodmoskovny-east.",
+  "Shop names, traffic and people. Most photos are from 2020-21, so shops may have changed."
+ ],
+ "goodMatches": [
+  "Position and main mass of most buildings",
+  "Median guardrail",
+  "Crossing signs and yellow-white zebras (a little too clean)",
+  "Spruce row",
+  "Dark-red plinth at Zoi 8k3",
+  "Far office tower"
+ ]
+}

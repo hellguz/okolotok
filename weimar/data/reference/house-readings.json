@@ -1,0 +1,6119 @@
+{
+ "about": "What was read of single houses, in the keys of houses in town-styles.json; merged over them by dress() of bake-place.py. Houses with about \"guess\" were not seen.",
+ "houses": {
+  "28743728": {
+   "style": "classicist",
+   "levels": 3,
+   "floors": [
+    5.73,
+    5.47,
+    5.47
+   ],
+   "wall": "#e6e6e2",
+   "trim": "#9c4a34",
+   "frame": "#4a3a32",
+   "panes": "cross",
+   "surround": "moulded",
+   "heads": "ledge",
+   "belts": "each",
+   "quoins": false,
+   "shutters": false,
+   "roof": "hipped",
+   "roofColour": "#8f9296",
+   "roofSkin": "slate",
+   "dormers": "none",
+   "ground": {
+    "9": "WWWW",
+    "11": "WWW",
+    "13": "WWWWD"
+   },
+   "about": "sure: White palace: two high storeys and a low third one with small paired windows, terracotta brackets under wide eaves, taller middle part with big pilasters, arched windows and a triangle gable; arched porch with red pillars at the right, tubs with small trees",
+   "source": "1255613158174727,311870490299979,1749006682703489,702439555772977"
+  },
+  "41897796": {
+   "style": "modern",
+   "levels": 4,
+   "floors": [
+    4.19,
+    3.81,
+    3.81,
+    3.81
+   ],
+   "wall": "#d9c9ab",
+   "frame": "#3e4346",
+   "skin": "sandstone",
+   "panes": "double",
+   "surround": "none",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "flat",
+   "roofColour": "#835d52",
+   "ground": {
+    "11": "SSSSS",
+    "12": "SSSSSSSE"
+   },
+   "about": "sure: Goethekaufhaus: light stone slabs, square windows with turquoise blinds, top storey set back with a ribbon of windows, rounded corner over a recessed entrance with a smooth cream panel and script name, turquoise awnings and a thin metal canopy over the shops; wall to the north-west white plaster with narrow turquoise blinds",
+   "source": "295329565484266,843503509884047,c82538492"
+  },
+  "41950597": {
+   "style": "classicist",
+   "levels": 3,
+   "wall": "#e3dac2",
+   "frame": "#4b4640",
+   "panes": "cross",
+   "surround": "flat",
+   "heads": "none",
+   "roof": "hipped",
+   "roofColour": "#70493b",
+   "dormers": "gable",
+   "ground": {
+    "0": "SSESS"
+   },
+   "about": "part: Cream-white plaster, narrow dark windows without heads, light belt with lettering over tall shop windows, tiled roof with dormers; seen from the side only, number of axes is a guess",
+   "window": [
+    1.0,
+    1.75,
+    0.8
+   ],
+   "belts": "first",
+   "base": false,
+   "quoins": false,
+   "shutters": false,
+   "gable": "none",
+   "source": "467143204597435"
+  },
+  "43933506": {
+   "style": "classicist",
+   "levels": 2,
+   "floors": [
+    5.66,
+    5.26
+   ],
+   "wall": "#b98a88",
+   "trim": "#ddd0a8",
+   "frame": "#4a4038",
+   "panes": "double",
+   "surround": "moulded",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roofColour": "#423230",
+   "ground": {
+    "0": "D",
+    "2": "WWWW"
+   },
+   "about": "sure: Dusky pink with cream trims, rusticated ground floor, loggia of four Ionic columns under a triangle gable, small round and slit openings",
+   "source": "1381372129682623,734394108937481,662125263245808,c126024869"
+  },
+  "54149052": {
+   "style": "gruenderzeit",
+   "levels": 3,
+   "floors": [
+    4.53,
+    4.23,
+    4.23
+   ],
+   "wall": "#d6c48f",
+   "trim": "#cdb47a",
+   "frame": "#5a5248",
+   "plinthColour": "#8f8672",
+   "panes": "transom",
+   "surround": "flat",
+   "heads": "ledge",
+   "belts": "each",
+   "quoins": true,
+   "shutters": false,
+   "roof": "hipped",
+   "roofColour": "#55565a",
+   "roofSkin": "slate",
+   "ground": {
+    "0": "WWWWWW",
+    "15": "WWWWWWW",
+    "17": "WW"
+   },
+   "about": "sure: School of about 1890: yellow plaster with ochre stone, round-arched ground-floor windows, corner blocks, wide middle part with pilasters",
+   "source": "848012122728224,827037325718987"
+  },
+  "55995387": {
+   "style": "modern",
+   "levels": 4,
+   "floors": [
+    4.56,
+    4.56,
+    4.56,
+    4.56
+   ],
+   "wall": "#aebcc6",
+   "frame": "#e6e8ea",
+   "panes": "wide",
+   "surround": "none",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "flat",
+   "roofColour": "#946657",
+   "dormers": "none",
+   "ground": {
+    "2": "SSSSSSSSESSSSSSS"
+   },
+   "about": "sure: Glass front with a fine white grid, bright red entrance box, row of ginkgo trees in front",
+   "source": "940596536482358,1039785969887363"
+  },
+  "60818720": {
+   "style": "outbuilding",
+   "levels": 1,
+   "floors": [
+    2.78
+   ],
+   "wall": "#e0d3a6",
+   "trim": "#e0d3a6",
+   "frame": "#4f5450",
+   "panes": "wide",
+   "surround": "none",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "hipped",
+   "roofColour": "#a4553f",
+   "dormers": "none",
+   "ground": {
+    "2": "BBBBBBBBB",
+    "6": "BBB"
+   },
+   "about": "sure: Low pale yellow pavilion with a row of small square windows high under the eaves, hipped orange-red tiled roof with small ridge vents",
+   "source": "2934748860147435,967886263956795"
+  },
+  "60818728": {
+   "style": "oldTown",
+   "levels": 2,
+   "floors": [
+    6.11,
+    4.7
+   ],
+   "wall": "#98a37f",
+   "trim": "#e3dfd2",
+   "frame": "#7d2d2e",
+   "panes": "cross",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "first",
+   "quoins": false,
+   "shutters": false,
+   "roof": "mansard",
+   "roofColour": "#6b4338",
+   "dormers": "gable",
+   "dormerRow": "every",
+   "ground": {
+    "0": "SSWW",
+    "1": "SSS",
+    "2": "SSESSS"
+   },
+   "about": "sure: Corner house, sage green with dark red windows, long mansard with nine small dormers (lower slope red-brown, upper slope grey), flat canopy over the shops",
+   "source": "2114196915750431,2048960302251036,c35685778"
+  },
+  "89116672": {
+   "style": "gruenderzeit",
+   "levels": 3,
+   "floors": [
+    3.99,
+    3.79,
+    3.79
+   ],
+   "wall": "#e3e8dd",
+   "trim": "#f0f0ea",
+   "frame": "#5a3a3a",
+   "panes": "transom",
+   "surround": "moulded",
+   "heads": "ledge",
+   "belts": "each",
+   "quoins": false,
+   "shutters": false,
+   "roofColour": "#5e4a48",
+   "dormers": "none",
+   "ground": {
+    "2": "WW",
+    "4": "WW"
+   },
+   "about": "sure: White to pale green, banded ground floor with arched windows, front hedge",
+   "source": "1554936368042753,469769577429030"
+  },
+  "89164459": {
+   "style": "classicist",
+   "levels": 1,
+   "floors": [
+    3.95
+   ],
+   "wall": "#e0d0b8",
+   "trim": "#e0d0b8",
+   "frame": "#8a6238",
+   "plinthColour": "#a8987c",
+   "panes": "cross",
+   "surround": "none",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "hipped",
+   "roofColour": "#6b4338",
+   "dormers": "none",
+   "ground": {
+    "0": "WDDW",
+    "1": "WB"
+   },
+   "about": "sure: Erfurter Tor gate house: banded cream plaster, recessed porch with two smooth Doric columns, wide cross gable with half-round window, two coats of arms and a helmet relief, brick chimney",
+   "source": "181450053856830,967886263956795,2934748860147435"
+  },
+  "89164467": {
+   "style": "classicist",
+   "levels": 4,
+   "floors": [
+    3.61,
+    3.04,
+    3.04,
+    3.04
+   ],
+   "wall": "#ead09a",
+   "trim": "#f0e6c8",
+   "frame": "#6f8290",
+   "panes": "cross",
+   "surround": "moulded",
+   "heads": "ledge",
+   "belts": "each",
+   "quoins": false,
+   "shutters": false,
+   "roof": "hipped",
+   "roofColour": "#7a5a4c",
+   "dormers": "none",
+   "ground": {
+    "1": "SSSSE"
+   },
+   "about": "sure: Straw yellow restaurant house: low top storey with a small middle triangle gable, awnings, terrace behind planters; restaurant name not readable",
+   "source": "319743547184822,994916755122029"
+  },
+  "89164477": {
+   "levels": 3,
+   "wall": "#e0d0b8",
+   "roofColour": "#5d4540",
+   "about": "guess: not seen, wall colour like 89164459, levels from map: OSM building:levels"
+  },
+  "89164478": {
+   "style": "gruenderzeit",
+   "levels": 3,
+   "floors": [
+    3.5,
+    3.18,
+    3.18
+   ],
+   "wall": "#e6e0cc",
+   "trim": "#d8c48e",
+   "frame": "#5a3636",
+   "plinthColour": "#76767c",
+   "panes": "transom",
+   "surround": "moulded",
+   "heads": "pediments",
+   "belts": "each",
+   "quoins": false,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#6d5247",
+   "ground": {
+    "0": "SWWWB",
+    "3": "BB"
+   },
+   "about": "sure: Cream-white with straw-yellow frames and belts, small pointed heads, corner shop under a curved ledge with a yellow awning, grey plinth; blank side wall",
+   "source": "498643244621226,2899137597009611,153182940098766"
+  },
+  "89166142": {
+   "style": "villa",
+   "levels": 3,
+   "floors": [
+    3.11,
+    3.02,
+    3.02
+   ],
+   "wall": "#e9dcab",
+   "trim": "#e0d0a0",
+   "frame": "#efeee8",
+   "plinthColour": "#b5ab96",
+   "door": "#8a5a34",
+   "panes": "cross",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "mansard",
+   "roofColour": "#a5433c",
+   "dormers": "eyebrow",
+   "dormerRow": "second",
+   "ground": {
+    "0": "WWWWDWW"
+   },
+   "about": "sure: Pale yellow, attic storey with dark green shutters, porch with a balcony, red tiled mansard with an eyebrow dormer",
+   "source": "543181663516993,325380282280606"
+  },
+  "89166145": {
+   "style": "classicist",
+   "levels": 3,
+   "floors": [
+    3.79,
+    3.31,
+    3.31
+   ],
+   "wall": "#d9cc9a",
+   "trim": "#8f7a6a",
+   "frame": "#efeee8",
+   "plinthColour": "#a39482",
+   "panes": "cross",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "each",
+   "quoins": false,
+   "shutters": "#7a7468",
+   "roof": "hipped",
+   "roofColour": "#8a5a4c",
+   "dormers": "none",
+   "ground": {
+    "1": "WWWWW",
+    "3": "WWDWW"
+   },
+   "about": "sure: Pale yellow with brown stone belts, round-arched ground windows with grey-brown shutters, stone portal, stone fence posts",
+   "source": "4511759875520089,1641481439378525"
+  },
+  "89166146": {
+   "style": "postwar",
+   "levels": 2,
+   "floors": [
+    3.9,
+    3.9
+   ],
+   "wall": "#cdbf86",
+   "frame": "#efeee8",
+   "panes": "wide",
+   "surround": "none",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#6d4a48",
+   "dormers": "none",
+   "ground": {
+    "0": "BWWB"
+   },
+   "about": "sure: Low pale yellow house with few windows",
+   "source": "378557466844077,187206786593333"
+  },
+  "89166169": {
+   "style": "postwar",
+   "levels": 3,
+   "floors": [
+    3.14,
+    2.93,
+    2.93
+   ],
+   "wall": "#dfe4d8",
+   "frame": "#5a3a3a",
+   "plinthColour": "#a59f92",
+   "panes": "double",
+   "surround": "none",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "hipped",
+   "roofColour": "#6d4a40",
+   "dormers": "none",
+   "ground": {
+    "0": "DWWW",
+    "3": "WWW"
+   },
+   "about": "sure: Pale green, dark red-brown windows, covered entrance, perforated metal gate at the side",
+   "source": "1444417452574600,507950616887880,1184173672033107"
+  },
+  "89166176": {
+   "style": "villa",
+   "levels": 3,
+   "floors": [
+    3.57,
+    3.17,
+    3.17
+   ],
+   "wall": "#b98840",
+   "trim": "#c9bfae",
+   "frame": "#efeee8",
+   "plinthColour": "#8f877a",
+   "panes": "cross",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#7a4a3f",
+   "dormers": "none",
+   "ground": {
+    "0": "WDWB",
+    "5": "WWWW"
+   },
+   "about": "sure: Dark ochre over a grey-beige stone ground floor with a deep rounded entrance; front garden with stone posts and iron fence at the side",
+   "source": "784612602184258,808535909788806,770424853616276"
+  },
+  "89956961": {
+   "style": "postwar",
+   "levels": 3,
+   "floors": [
+    3.22,
+    3.06,
+    3.06
+   ],
+   "wall": "#c5bcbc",
+   "trim": "#e4dcc4",
+   "frame": "#e4dcc4",
+   "plinthColour": "#8f8d8a",
+   "door": "#7a3f34",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roofColour": "#a05a46",
+   "ground": {
+    "0": "WWDWW"
+   },
+   "about": "sure: Grey-lilac, stair windows shifted by half a storey, flat canopy",
+   "source": "222862965931702,520093142687112"
+  },
+  "90637072": {
+   "levels": 2,
+   "wall": "#e9dcab",
+   "roofColour": "#a55e44",
+   "about": "guess: not seen, wall colour like 89166142, levels from map: OSM building:levels"
+  },
+  "91253281": {
+   "style": "outbuilding",
+   "levels": 1,
+   "floors": [
+    3.39
+   ],
+   "wall": "#ab9c7e",
+   "frame": "#6f6a60",
+   "skin": "sandstone",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#a4583f",
+   "dormers": "none",
+   "ground": {
+    "0": "B",
+    "1": "BDB"
+   },
+   "about": "sure: Old barn of rough yellow-grey rubble stone, grey plank door, red tiles",
+   "source": "776091143096104,757382004957036,1039785969887363"
+  },
+  "110312546": {
+   "style": "modern",
+   "levels": 3,
+   "floors": [
+    4.56,
+    4.34,
+    4.34
+   ],
+   "wall": "#e6e6e2",
+   "frame": "#6f7f8c",
+   "panes": "wide",
+   "surround": "none",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#4a4d52",
+   "roofSkin": "slate",
+   "dormers": "shed",
+   "dormerRow": "second",
+   "about": "sure: Museum of 1988: white plaster, dark slate roofs with dormers, blue-grey glazed corners",
+   "source": "c125202991"
+  },
+  "110312548": {
+   "style": "classicist",
+   "levels": 2,
+   "floors": [
+    4.56,
+    4.24
+   ],
+   "wall": "#e3c068",
+   "trim": "#8d9aa6",
+   "frame": "#6b2e2a",
+   "door": "#8d9aa6",
+   "panes": "cross",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": "#8d9aa6",
+   "roof": "mansard",
+   "roofColour": "#5b4a42",
+   "dormers": "gable",
+   "dormerRow": "second",
+   "ground": {
+    "3": "WWWDWWWW"
+   },
+   "about": "sure: Schiller's house: yellow, grey-blue frames and shutters, three-storey middle part with a triangle gable and an oval window, sandstone door frame",
+   "source": "c94581369,c35606836,c202220600"
+  },
+  "169345344": {
+   "style": "modern",
+   "levels": 4,
+   "floors": [
+    4.41,
+    3.84,
+    3.84,
+    3.84
+   ],
+   "wall": "#b9bf9f",
+   "trim": "#8c9689",
+   "frame": "#3f4543",
+   "panes": "double",
+   "surround": "none",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#6d5247",
+   "dormers": "shed",
+   "ground": {
+    "4": "SSESSS"
+   },
+   "about": "sure: Smooth grey-green plaster, tall floor-length windows with dark metal frames and low rails, metal canopy over the shops",
+   "source": "685584075733767,206272974471011"
+  },
+  "170928611": {
+   "style": "classicist",
+   "levels": 3,
+   "floors": [
+    5.49,
+    5.1,
+    5.1
+   ],
+   "wall": "#eceae4",
+   "trim": "#f2f0ea",
+   "frame": "#efeee8",
+   "panes": "cross",
+   "surround": "moulded",
+   "heads": "ledge",
+   "belts": "first",
+   "quoins": false,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#a04c3a",
+   "dormers": "gable",
+   "dormerRow": "second",
+   "ground": {
+    "0": "WWWWWDWWWWW"
+   },
+   "about": "sure: White hotel, middle triangle gable with a round window, green awnings and canopy",
+   "source": "c51948249"
+  },
+  "176150303": {
+   "style": "modern",
+   "levels": 3,
+   "floors": [
+    5.0,
+    4.76,
+    4.76
+   ],
+   "wall": "#ddd28e",
+   "frame": "#7a7f84",
+   "door": "#8c9096",
+   "panes": "double",
+   "surround": "none",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#5c6068",
+   "roofSkin": "slate",
+   "dormers": "window",
+   "dormerRow": "second",
+   "ground": {
+    "3": "WWDDDDDSDGWWWWWWWW"
+   },
+   "about": "sure: South half pale yellow with windows in groups of three, grey doors and gates below and a passage; north half white #e4e2de with loggias; the right half of the front is outside the photos",
+   "source": "1485000049550816,1216810533280442"
+  },
+  "194232119": {
+   "levels": 3,
+   "wall": "#a5493c",
+   "roofColour": "#a2624e",
+   "about": "guess: not seen, wall colour like 194232148, levels from map: OSM building:levels"
+  },
+  "194232127": {
+   "levels": 5,
+   "wall": "#d9cd93",
+   "roofColour": "#58413c",
+   "about": "guess: not seen, wall colour like 194232142, levels from eaves height / 3.1 m"
+  },
+  "194232133": {
+   "levels": 5,
+   "wall": "#e3d3b0",
+   "roofColour": "#372c2d",
+   "about": "guess: not seen, wall colour like 198207889, levels from eaves height / 3.1 m"
+  },
+  "194232138": {
+   "levels": 3,
+   "wall": "#d9cd93",
+   "roofColour": "#5d443d",
+   "about": "guess: not seen, wall colour like 194232142, levels from eaves height / 3.1 m"
+  },
+  "194232142": {
+   "style": "gruenderzeit",
+   "levels": 5,
+   "floors": [
+    3.72,
+    3.17,
+    3.17,
+    3.17,
+    3.17
+   ],
+   "wall": "#d9cd93",
+   "trim": "#e2ddc8",
+   "frame": "#e8e7e1",
+   "plinthColour": "#a0988a",
+   "panes": "cross",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "first",
+   "quoins": false,
+   "shutters": false,
+   "roof": "mansard",
+   "roofColour": "#6c4a3c",
+   "dormers": "shed",
+   "ground": {
+    "6": "SEWW"
+   },
+   "about": "sure: Pale yellow-green plaster, bevelled corner with a bay from the first floor up, stone-framed shop windows, entrance on the corner with steps",
+   "source": "541260956864111,c68141721"
+  },
+  "194232143": {
+   "levels": 4,
+   "style": "gruenderzeit",
+   "wall": "#e6daa2",
+   "trim": "#d5c78f",
+   "frame": "#6b5a4e",
+   "belts": "first",
+   "quoins": false,
+   "shutters": false,
+   "about": "part: Pale yellow plaster, dark roof, bays; seen from the side only, number of axes is a guess",
+   "source": "965390820873133,4329695903709944"
+  },
+  "194232148": {
+   "style": "gruenderzeit",
+   "levels": 4,
+   "floors": [
+    4.36,
+    4.15,
+    4.15,
+    4.15
+   ],
+   "wall": "#a5493c",
+   "trim": "#b9ad9c",
+   "frame": "#d9d5cb",
+   "plinthColour": "#9a8c78",
+   "skin": "redBrick",
+   "panes": "transom",
+   "surround": "moulded",
+   "heads": "pediments",
+   "belts": "each",
+   "quoins": true,
+   "shutters": false,
+   "roof": "mansard",
+   "roofColour": "#4a4d55",
+   "roofSkin": "slate",
+   "ground": {
+    "5": "WWDWW",
+    "7": "WWWW"
+   },
+   "about": "sure: Red brick with grey stone bands and frames, corner turret with a small slate roof",
+   "source": "580534249545056,336030744528909"
+  },
+  "194233469": {
+   "style": "gruenderzeit",
+   "levels": 3,
+   "floors": [
+    4.5,
+    4.5,
+    2.4
+   ],
+   "wall": "#d9cfb8",
+   "trim": "#c4a99c",
+   "frame": "#66748a",
+   "panes": "cross",
+   "surround": "flat",
+   "belts": "first",
+   "roof": "hipped",
+   "roofColour": "#77797b",
+   "dormers": "none",
+   "ground": {
+    "3": "WW",
+    "5": "WW"
+   },
+   "about": "sure: Free-standing villa of two tall storeys and a low one with small windows below a wide eaves, cream with pinkish stone bands, slate-blue frames, low grey hipped roof",
+   "source": "1005250453935273,4087982297919201,150092777090844",
+   "window": [
+    1.1,
+    2.3,
+    0.8
+   ],
+   "roofSlope": 22,
+   "roofSkin": "slate",
+   "quoins": false,
+   "gable": "none",
+   "base": true
+  },
+  "194233471": {
+   "style": "villa",
+   "levels": 2,
+   "floors": [
+    4.0,
+    3.7
+   ],
+   "wall": "#e6dfc8",
+   "trim": "#cfc5ae",
+   "frame": "#6a4a3c",
+   "panes": "transom",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "first",
+   "quoins": false,
+   "base": false,
+   "shutters": false,
+   "roof": "hipped",
+   "roofColour": "#5d5450",
+   "dormers": "gable",
+   "ground": {
+    "0": "SWWWW"
+   },
+   "about": "sure: Small cream house with brown windows, a shop window at the left, dark steep hipped roof with pointed dormers",
+   "source": "1005250453935273,215713656776260"
+  },
+  "194233472": {
+   "style": "gruenderzeit",
+   "levels": 2,
+   "floors": [
+    4.6,
+    4.4
+   ],
+   "wall": "#9d5046",
+   "trim": "#dcd8d0",
+   "frame": "#e6e4de",
+   "plinthColour": "#c9c2b2",
+   "panes": "transom",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "first",
+   "quoins": false,
+   "shutters": false,
+   "roof": "hipped",
+   "roofColour": "#a4553f",
+   "ground": {
+    "5": "WWDWW"
+   },
+   "about": "sure: Crimson-pink ground floor, orange-red upper storey with white framed fields, wide white frames, high stone plinth; the reading stood at Gropiusstraße 6 before, compass and position of the photo point here",
+   "source": "215713656776260",
+   "base": false,
+   "cladding": {
+    "5": {
+     "from": 0,
+     "to": 1,
+     "skin": "limePlaster",
+     "colour": "#84485a"
+    }
+   }
+  },
+  "194233473": {
+   "style": "gruenderzeit",
+   "levels": 2,
+   "floors": [
+    3.95,
+    3.67
+   ],
+   "wall": "#e0d8c2",
+   "trim": "#cfc5ae",
+   "frame": "#e6e4de",
+   "plinthColour": "#b0a48c",
+   "panes": "transom",
+   "surround": "flat",
+   "belts": "first",
+   "roof": "hipped",
+   "roofColour": "#a4553f",
+   "ground": {
+    "0": "WW"
+   },
+   "about": "guess: Not seen; cream like Gropiusstraße 6, windows from the scheme of the street"
+  },
+  "194233474": {
+   "style": "gruenderzeit",
+   "levels": 3,
+   "wall": "#e9dfa9",
+   "trim": "#a98a62",
+   "frame": "#5c3a34",
+   "panes": "transom",
+   "window": [
+    1.05,
+    2.0,
+    0.8
+   ],
+   "surround": "flat",
+   "heads": "ledge",
+   "belts": "each",
+   "quoins": false,
+   "shutters": false,
+   "base": false,
+   "plinthColour": "#b5aa98",
+   "roofColour": "#5a4a46",
+   "about": "sure: Pale yellow plaster, ochre-brown belts, sills and window heads, brown windows, stone plinth, three storeys",
+   "source": "3025419864450498,467770871179316"
+  },
+  "194233475": {
+   "style": "gruenderzeit",
+   "levels": 4,
+   "wall": "#d5d3cd",
+   "trim": "#aaa7a2",
+   "frame": "#5b5d5e",
+   "panes": "cross",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "first",
+   "quoins": false,
+   "shutters": false,
+   "base": true,
+   "plinthColour": "#a8957c",
+   "roofColour": "#5a5755",
+   "about": "sure: Grey-white plaster with a grooved ground floor, grey stone surrounds and belts, dark windows, four storeys",
+   "source": "298546191883605,467770871179316,3025419864450498"
+  },
+  "194233476": {
+   "style": "gruenderzeit",
+   "levels": 4,
+   "floors": [
+    4.73,
+    3.75,
+    3.75,
+    3.75
+   ],
+   "wall": "#d9d3c2",
+   "trim": "#8a7358",
+   "frame": "#e8e8e4",
+   "panes": "cross",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "first",
+   "quoins": false,
+   "shutters": false,
+   "roof": "mansard",
+   "roofColour": "#a2503c",
+   "dormers": "segment",
+   "dormerRow": "every",
+   "ground": {
+    "0": "WWWWWW",
+    "6": "DWWWWBW"
+   },
+   "about": "sure: VR Bank (bank palace of about 1910): banded brown sandstone ground floor with round-arched barred windows, sandstone bay with pilasters and garlands over three axes, cream plaster at the sides, triple windows, red tiled mansard with arched dormers",
+   "source": "1171141773347962,950443955782508,6583037921786943,959740358175768"
+  },
+  "194599375": {
+   "style": "gruenderzeit",
+   "levels": 4,
+   "floors": [
+    4.11,
+    3.82,
+    3.82,
+    3.82
+   ],
+   "wall": "#dacfae",
+   "trim": "#c9b286",
+   "frame": "#4a3f36",
+   "plinthColour": "#a7997e",
+   "panes": "transom",
+   "surround": "moulded",
+   "heads": "pediments",
+   "belts": "each",
+   "quoins": false,
+   "shutters": false,
+   "roof": "flat",
+   "roofColour": "#59433d",
+   "ground": {
+    "2": "W",
+    "8": "DWWWWW"
+   },
+   "about": "sure: VR Bank, right part: cream banded plaster with ochre stone, round-arched windows and doors, balcony with balustrade, flat hipped roof behind a bracket cornice",
+   "source": "841398200107964,487579149023260,c72059173,c76177489"
+  },
+  "194599376": {
+   "style": "villa",
+   "levels": 3,
+   "floors": [
+    5.04,
+    4.17,
+    4.17
+   ],
+   "wall": "#9dbfac",
+   "trim": "#a3563f",
+   "frame": "#efeee8",
+   "panes": "cross",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "first",
+   "quoins": false,
+   "shutters": false,
+   "roof": "flat",
+   "roofColour": "#4b4a4a",
+   "ground": {
+    "0": "SBSSBSD",
+    "4": "B"
+   },
+   "about": "sure: Former cinema: mint green with red-brown window frames, wide cream portal in the middle with a row of seven windows above it, dark flat eaves. 2019 Sport Schwarz, 2024 CUBE",
+   "source": "c142994325,336030744528909,919507175539342"
+  },
+  "194599377": {
+   "style": "gruenderzeit",
+   "levels": 3,
+   "floors": [
+    4.5,
+    4.39,
+    4.39
+   ],
+   "wall": "#ddd2b4",
+   "trim": "#cbb98f",
+   "frame": "#5a3a34",
+   "panes": "transom",
+   "surround": "moulded",
+   "heads": "pediments",
+   "roof": "flat",
+   "roofColour": "#624942",
+   "ground": {
+    "4": "W",
+    "6": "D"
+   },
+   "about": "part: Cream banded plaster, loggia with a round arch and iron balcony full of red flowers above it; chestnut tree in front",
+   "source": "1463299761136624,959740358175768,6583037921786943"
+  },
+  "194599378": {
+   "style": "villa",
+   "levels": 1,
+   "wall": "#cdb98e",
+   "frame": "#e2dfd6",
+   "panes": "cross",
+   "surround": "none",
+   "roof": "gabled",
+   "roofColour": "#8c3b33",
+   "dormers": "none",
+   "ground": {
+    "3": "WW"
+   },
+   "about": "part: Small garden house with a steep red tiled roof behind trees and a gate with stone ball posts",
+   "source": "950443955782508,1171141773347962"
+  },
+  "194599379": {
+   "style": "postwar",
+   "levels": 1,
+   "floors": [
+    4.04
+   ],
+   "wall": "#b9ab93",
+   "frame": "#55524c",
+   "panes": "wide",
+   "surround": "none",
+   "roof": "flat",
+   "roofColour": "#644940",
+   "ground": {
+    "2": "WWWWWDW"
+   },
+   "about": "part: Low flat building in front of high blank side walls (ochre and white painted brick)",
+   "source": "381044143051195"
+  },
+  "194599382": {
+   "style": "villa",
+   "levels": 4,
+   "floors": [
+    4.51,
+    3.43,
+    3.43,
+    3.43
+   ],
+   "wall": "#e2b764",
+   "trim": "#a55a41",
+   "frame": "#efe9dc",
+   "panes": "cross",
+   "surround": "flat",
+   "heads": "pediments",
+   "belts": "first",
+   "quoins": false,
+   "shutters": false,
+   "roof": "flat",
+   "roofColour": "#5a4a42",
+   "ground": {
+    "0": "SSES",
+    "6": "SSSSS"
+   },
+   "about": "sure: Curved corner house: yellow, orange ground floor with pilasters and arched shop windows, red-brown frames, small arched windows on top",
+   "source": "919507175539342,580534249545056,336030744528909,c142994325"
+  },
+  "194599385": {
+   "style": "gruenderzeit",
+   "levels": 3,
+   "floors": [
+    4.34,
+    4.24,
+    4.24
+   ],
+   "wall": "#d2cabb",
+   "trim": "#dccda5",
+   "frame": "#5a3a34",
+   "plinthColour": "#c4b9a3",
+   "skin": "sandstone",
+   "panes": "transom",
+   "surround": "moulded",
+   "heads": "pediments",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "flat",
+   "roofColour": "#744e45",
+   "ground": {
+    "2": "WWW",
+    "3": "WWWWW"
+   },
+   "about": "sure: Travertine slabs, three axes with rich cream window frames (segment and triangle heads with consoles), triple window with columns in the middle, small mezzanine windows, very wide dark eaves on brackets; the garden side is partly cream plaster with a bay",
+   "source": "4306094049403085,2837998576418534,950443955782508,c76195604"
+  },
+  "194599386": {
+   "style": "modern",
+   "levels": 1,
+   "floors": [
+    3.37
+   ],
+   "wall": "#93a184",
+   "trim": "#d9d6bd",
+   "frame": "#e0dcc9",
+   "panes": "wide",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "flat",
+   "roofColour": "#a57364",
+   "ground": {
+    "0": "SSS",
+    "1": "SSSE",
+    "9": "SSS"
+   },
+   "about": "sure: Café Venezia: one storey, sage green, segment-arched shop windows with cream surrounds, long cornice, terrace with red chairs",
+   "source": "474584887151495,572693866969446"
+  },
+  "198204182": {
+   "style": "gruenderzeit",
+   "levels": 3,
+   "wall": "#d9cf9f",
+   "frame": "#5a4a40",
+   "roofColour": "#3d3132",
+   "about": "guess: Not seen, hidden by parked cars and trees"
+  },
+  "198204184": {
+   "levels": 3,
+   "wall": "#d9cd93",
+   "roofColour": "#4d3b39",
+   "about": "guess: not seen, wall colour like 194232142, levels from map: OSM building:levels"
+  },
+  "198204185": {
+   "style": "gruenderzeit",
+   "levels": 4,
+   "floors": [
+    2.87,
+    2.72,
+    2.72,
+    2.72
+   ],
+   "wall": "#d9cf9f",
+   "trim": "#e2d9bc",
+   "frame": "#5a4a40",
+   "panes": "transom",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "each",
+   "roof": "mansard",
+   "roofColour": "#4d4f55",
+   "roofSkin": "slate",
+   "ground": {
+    "2": "BB",
+    "6": "WW"
+   },
+   "about": "part: White painted side wall seen from the south, light stone-coloured street front",
+   "source": "3025419864450498,467770871179316,3987982164619749"
+  },
+  "198207873": {
+   "style": "gruenderzeit",
+   "levels": 4,
+   "floors": [
+    4.2,
+    3.78,
+    3.78,
+    3.78
+   ],
+   "wall": "#e0d6bc",
+   "trim": "#8f8f84",
+   "frame": "#efeeea",
+   "panes": "cross",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "first",
+   "quoins": false,
+   "shutters": false,
+   "roof": "hipped",
+   "roofColour": "#6d4b40",
+   "ground": {
+    "0": "W",
+    "1": "WWWW",
+    "6": "WW"
+   },
+   "about": "sure: Cream plaster, thin grey-green frames, bay with narrow side windows above a restaurant entrance with two white statues, stairs",
+   "source": "4306094049403085,813443349575312"
+  },
+  "198207883": {
+   "style": "villa",
+   "levels": 2,
+   "height": 7.2,
+   "wall": "#d9a03c",
+   "trim": "#8b8378",
+   "frame": "#efece4",
+   "panes": "cross",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "first",
+   "quoins": false,
+   "shutters": false,
+   "base": false,
+   "roof": "mansard",
+   "roofSkin": "slate",
+   "roofColour": "#4d4d53",
+   "dormers": "gable",
+   "about": "sure: Small ochre-yellow villa of two storeys, grey belt and surrounds, white windows, dark slate mansard with dormers",
+   "source": "4329695903709944,965390820873133"
+  },
+  "198207884": {
+   "style": "gruenderzeit",
+   "levels": 4,
+   "wall": "#cfd0cf",
+   "trim": "#c3c3c1",
+   "frame": "#efeee9",
+   "panes": "cross",
+   "window": [
+    1.25,
+    1.95,
+    0.8
+   ],
+   "surround": "none",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "base": false,
+   "isArched": true,
+   "plinthColour": "#b39f84",
+   "roofColour": "#5b5350",
+   "ground": {
+    "6": "WWWWWD"
+   },
+   "about": "sure: Grey-white plaster, white cross windows, arched portal at the right end, stone plinth, white blank side wall; its bay with a balcony is left out",
+   "source": "965390820873133,298546191883605,4329695903709944"
+  },
+  "198207887": {
+   "levels": 3,
+   "wall": "#cbb68f",
+   "roofColour": "#a2604e",
+   "about": "guess: not seen, wall colour like 198749033, levels from map: OSM building:levels"
+  },
+  "198207889": {
+   "style": "villa",
+   "levels": 4,
+   "floors": [
+    4.06,
+    3.86,
+    3.86,
+    3.86
+   ],
+   "wall": "#e3d3b0",
+   "trim": "#a9a18c",
+   "frame": "#e8e7e1",
+   "plinthColour": "#8d8779",
+   "panes": "cross",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "first",
+   "quoins": false,
+   "shutters": false,
+   "roof": "flat",
+   "roofColour": "#604740",
+   "ground": {
+    "1": "WWW",
+    "3": "WDW"
+   },
+   "about": "sure: Cream plaster with thin grey-green window frames, shallow middle bay with pale green stripes, stair and restaurant door, terrace with parasols",
+   "source": "813443349575312,336030744528909,453558372406584,580534249545056"
+  },
+  "198265035": {
+   "style": "oldTown",
+   "levels": 4,
+   "floors": [
+    3.45,
+    3.26,
+    3.26,
+    3.26
+   ],
+   "wall": "#aaa69b",
+   "trim": "#cdb583",
+   "frame": "#6a4a34",
+   "panes": "cross",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "half-hipped",
+   "roofColour": "#7f8a90",
+   "roofSkin": "slate",
+   "dormers": "shed",
+   "dormerRow": "second",
+   "ground": {
+    "2": "W",
+    "3": "DWWWWWWWGW",
+    "4": "WWWWBWW",
+    "5": "BWWB"
+   },
+   "about": "sure: Hochschule für Musik (former monastery): long grey roughcast house with uneven windows in yellow stone frames, barred openings, high steep roof of light grey slate, ivy on the east gable, niches in the gable",
+   "source": "1118702251968521,368673737911389,541991615648408,2520927768259879"
+  },
+  "198568947": {
+   "style": "gruenderzeit",
+   "levels": 3,
+   "floors": [
+    4.7,
+    4.45,
+    4.45
+   ],
+   "wall": "#d17a56",
+   "trim": "#e0ccb4",
+   "frame": "#eeede6",
+   "panes": "transom",
+   "surround": "flat",
+   "belts": "each",
+   "roof": "gabled",
+   "roofColour": "#6d4b40",
+   "ground": {
+    "2": "WWWW",
+    "5": "WWW"
+   },
+   "about": "part: Salmon-orange, banded ground floor, light window frames",
+   "source": "1675833532805363"
+  },
+  "198568950": {
+   "style": "gruenderzeit",
+   "levels": 3,
+   "floors": [
+    3.19,
+    3.01,
+    3.01
+   ],
+   "wall": "#cf9562",
+   "trim": "#8f8b7b",
+   "frame": "#ecebe4",
+   "panes": "cross",
+   "surround": "flat",
+   "roof": "gabled",
+   "roofColour": "#7a4a3c",
+   "ground": {
+    "0": "WWWDWW",
+    "4": "WWWW"
+   },
+   "about": "sure: Smooth orange plaster, grey-olive surrounds, belts and strips, white frames, limestone plinth, three storeys",
+   "source": "1008239791415389,2197030474062400,1427092088317280,3570208473275406",
+   "belts": "each",
+   "quoins": false,
+   "base": false,
+   "plinthColour": "#b3aca6"
+  },
+  "198568952": {
+   "style": "gruenderzeit",
+   "levels": 3,
+   "floors": [
+    5.3,
+    4.35,
+    4.35
+   ],
+   "wall": "#d8b36c",
+   "trim": "#8f8a80",
+   "frame": "#e9e5da",
+   "panes": "cross",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "each",
+   "quoins": false,
+   "shutters": false,
+   "roof": "mansard",
+   "roofColour": "#6f4c3c",
+   "dormers": "gable",
+   "ground": {
+    "0": "SSES"
+   },
+   "about": "sure: Yellow ochre with paired windows in grey surrounds, belts, row of gabled dormers behind a snow rail, light awning",
+   "source": "326183192245482,2048960302251036"
+  },
+  "198568954": {
+   "style": "villa",
+   "levels": 2,
+   "floors": [
+    6.04,
+    5.08
+   ],
+   "wall": "#ccc9b2",
+   "trim": "#dcd9ca",
+   "frame": "#eeeeea",
+   "panes": "cross",
+   "surround": "none",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "mansard",
+   "roofColour": "#9a4c3e",
+   "dormers": "shed",
+   "dormerRow": "second",
+   "ground": {
+    "16": "BBSWDW"
+   },
+   "about": "sure: Grey-beige plaster, white windows and French windows with rails, red tiled roof with slate-clad dormers and skylights; way in to the supermarket; limestone wall in front",
+   "source": "931157510981055,1200927941776704"
+  },
+  "198571426": {
+   "style": "postwar",
+   "levels": 4,
+   "floors": [
+    3.97,
+    3.77,
+    3.77,
+    3.77
+   ],
+   "wall": "#c9736a",
+   "trim": "#e4dcc4",
+   "frame": "#4a3630",
+   "panes": "wide",
+   "surround": "none",
+   "heads": "none",
+   "belts": "each",
+   "quoins": false,
+   "shutters": false,
+   "roofColour": "#6b4f47",
+   "ground": {
+    "1": "SSES",
+    "2": "SS",
+    "4": "SSESSG"
+   },
+   "about": "sure: Salmon red with cream belts, white balconies at the corner, white ground piers, striped awning, yellow passage, solar panels; the shop of the poultry market, start of its name not readable. Rear wall lilac-grey rough plaster with a brown timber gate",
+   "source": "1254689892661433,703448872232707,3897477026988405,215564896692302"
+  },
+  "198571428": {
+   "style": "oldTown",
+   "levels": 3,
+   "floors": [
+    3.03,
+    2.76,
+    2.76
+   ],
+   "wall": "#dba594",
+   "trim": "#d8c8b4",
+   "frame": "#8a9488",
+   "door": "#7f8f78",
+   "panes": "cross",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "each",
+   "quoins": false,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#a5433c",
+   "dormers": "none",
+   "ground": {
+    "1": "DSSSG"
+   },
+   "about": "sure: Peach-pink with beige bands, green-grey gate at the right; matched by the order of the row, photo poses are shifted by about 10 m",
+   "source": "498740671149066,290326186098688,636971867699413"
+  },
+  "198571431": {
+   "style": "postwar",
+   "levels": 3,
+   "floors": [
+    3.51,
+    3.33,
+    3.33
+   ],
+   "wall": "#d6703c",
+   "trim": "#e4ddd0",
+   "frame": "#efeee8",
+   "plinthColour": "#a3988c",
+   "panes": "double",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#6d4a40",
+   "dormers": "none",
+   "ground": {
+    "0": "WWWWWW"
+   },
+   "about": "sure: Strong orange, square bay over two upper storeys at the right end",
+   "source": "622282203603828"
+  },
+  "198571432": {
+   "style": "postwar",
+   "levels": 3,
+   "floors": [
+    3.11,
+    2.95,
+    2.95
+   ],
+   "wall": "#d6703c",
+   "trim": "#e4ddd0",
+   "frame": "#efeee8",
+   "plinthColour": "#a3988c",
+   "panes": "double",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#6d4a40",
+   "dormers": "none",
+   "ground": {
+    "0": "WWWWWW"
+   },
+   "about": "sure: Strong orange with light window frames, roof hatches",
+   "source": "622282203603828,700926065722229"
+  },
+  "198571433": {
+   "style": "classicist",
+   "levels": 3,
+   "floors": [
+    3.85,
+    3.32,
+    3.32
+   ],
+   "wall": "#ddd6bc",
+   "trim": "#54605e",
+   "frame": "#3d4a45",
+   "panes": "cross",
+   "surround": "moulded",
+   "heads": "ledge",
+   "belts": "each",
+   "quoins": false,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#8a5644",
+   "dormers": "shed",
+   "ground": {
+    "0": "SDSS"
+   },
+   "about": "sure: Cream plaster with dark green-grey frames, light brown stone shop front",
+   "source": "1048117793939071"
+  },
+  "198571434": {
+   "style": "postwar",
+   "levels": 3,
+   "floors": [
+    3.31,
+    3.15,
+    3.15
+   ],
+   "wall": "#e6d588",
+   "frame": "#efeee8",
+   "surround": "none",
+   "roofColour": "#7d5045",
+   "ground": {
+    "3": "WDW"
+   },
+   "about": "part: Pale yellow, dark thin eaves; the border to the off-white neighbour is not clear",
+   "source": "520093142687112,529978858354901"
+  },
+  "198571436": {
+   "style": "gruenderzeit",
+   "levels": 3,
+   "wall": "#a4553f",
+   "skin": "redBrick",
+   "trim": "#c0b19c",
+   "frame": "#4a4f4a",
+   "panes": "transom",
+   "window": [
+    0.95,
+    2.0,
+    0.8
+   ],
+   "surround": "flat",
+   "heads": "none",
+   "belts": "first",
+   "quoins": false,
+   "shutters": false,
+   "base": false,
+   "plinthColour": "#b7ab98",
+   "door": "#24483b",
+   "roofColour": "#5d5a5c",
+   "ground": {
+    "1": "GWWWWWWWWWG"
+   },
+   "about": "sure: Red brick with stone plinth and light stone belts, narrow windows, large dark green gate at each end; storeys from the map",
+   "source": "289536236243900,307568067659613,4074412792647617"
+  },
+  "198571438": {
+   "style": "oldTown",
+   "levels": 4,
+   "floors": [
+    3.15,
+    2.88,
+    2.88,
+    2.88
+   ],
+   "wall": "#a5876d",
+   "trim": "#e6dfc8",
+   "frame": "#efeee8",
+   "door": "#4a3a30",
+   "panes": "cross",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": "#7a4438",
+   "roofColour": "#a25b45",
+   "ground": {
+    "4": "WD"
+   },
+   "about": "sure: Brown with cream window fields and slatted red-brown shutters",
+   "source": "317203093188245,222862965931702"
+  },
+  "198571444": {
+   "style": "oldTown",
+   "levels": 3,
+   "floors": [
+    3.45,
+    3.09,
+    3.09
+   ],
+   "wall": "#e6cfa6",
+   "trim": "#efeee8",
+   "frame": "#4a4038",
+   "panes": "cross",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "each",
+   "quoins": false,
+   "shutters": false,
+   "roofColour": "#7c5044",
+   "ground": {
+    "3": "SESS"
+   },
+   "about": "sure: Peach-cream, three low storeys, paired small dark windows, white timber shop front with little columns",
+   "source": "222862965931702,520093142687112"
+  },
+  "198571447": {
+   "style": "postwar",
+   "levels": 3,
+   "floors": [
+    3.22,
+    3.07,
+    3.07
+   ],
+   "wall": "#d9a63c",
+   "trim": "#dcd6c8",
+   "frame": "#efeee8",
+   "plinthColour": "#c2bdb2",
+   "panes": "double",
+   "surround": "flat",
+   "roofColour": "#804238",
+   "ground": {
+    "6": "DW"
+   },
+   "about": "part: Golden yellow with a deep covered entrance and steps; street front hidden, photo poses do not match",
+   "source": "133793632130921"
+  },
+  "198571448": {
+   "style": "modern",
+   "levels": 3,
+   "floors": [
+    3.3,
+    3.14,
+    3.14
+   ],
+   "wall": "#e2e2e0",
+   "frame": "#4a3a36",
+   "panes": "wide",
+   "surround": "none",
+   "roofColour": "#8e4439",
+   "ground": {
+    "2": "BGS"
+   },
+   "about": "part: White modern house with a rounded corner, projecting storey over a louvred garage gate, dark brown windows",
+   "source": "290326186098688,498740671149066"
+  },
+  "198571451": {
+   "style": "outbuilding",
+   "levels": 3,
+   "wall": "#a39a8c",
+   "roofColour": "#4b3b3a",
+   "about": "guess: Hidden behind an ivy hedge, grey-brown wall glimpsed"
+  },
+  "198571452": {
+   "style": "classicist",
+   "levels": 4,
+   "floors": [
+    4.22,
+    3.36,
+    3.36,
+    3.36
+   ],
+   "wall": "#e4d6c4",
+   "trim": "#a79a7c",
+   "frame": "#5a463c",
+   "panes": "cross",
+   "surround": "none",
+   "heads": "none",
+   "belts": "each",
+   "quoins": false,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#a05a44",
+   "dormers": "none",
+   "ground": {
+    "1": "DSSSE"
+   },
+   "about": "sure: Light rose plaster with olive-beige belts, ground floor pale olive with three large openings, climbing plant, wide yellowish eaves",
+   "source": "173010664729378,1133914333776595"
+  },
+  "198571453": {
+   "style": "oldTown",
+   "levels": 3,
+   "floors": [
+    4.63,
+    4.22,
+    4.22
+   ],
+   "wall": "#a9b3a8",
+   "frame": "#efeee8",
+   "panes": "cross",
+   "surround": "flat",
+   "roofColour": "#2e282b",
+   "ground": {
+    "0": "SESSSSD",
+    "5": "WW"
+   },
+   "about": "part: Grey-green, white windows with red geraniums, brown stone shop front; rear lilac-grey rough plaster with ochre frames",
+   "source": "317203093188245,171876988155797,215564896692302"
+  },
+  "198571454": {
+   "style": "oldTown",
+   "levels": 3,
+   "floors": [
+    2.9,
+    2.65,
+    2.65
+   ],
+   "wall": "#b39ab0",
+   "trim": "#8f7f96",
+   "frame": "#efeee8",
+   "panes": "cross",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#5b5560",
+   "dormers": "none",
+   "ground": {
+    "1": "WSD"
+   },
+   "about": "sure: Lilac house, restaurant with lit menu boxes",
+   "source": "636971867699413,1903660496464775"
+  },
+  "198571457": {
+   "style": "gruenderzeit",
+   "levels": 3,
+   "floors": [
+    4.0,
+    2.95,
+    2.7
+   ],
+   "wall": "#dfb27c",
+   "trim": "#e6d3b4",
+   "frame": "#6f5745",
+   "panes": "transom",
+   "window": [
+    1.05,
+    1.75,
+    0.8
+   ],
+   "surround": "flat",
+   "heads": "pediments",
+   "belts": "first",
+   "quoins": false,
+   "base": false,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#a4573f",
+   "dormers": "shed",
+   "dormerRow": "second",
+   "gable": "none",
+   "ground": {
+    "3": "SSSSESSSS",
+    "4": "SSSS"
+   },
+   "about": "sure: Apricot plaster, nine axes, light flat surrounds with ledges on the first floor, brown windows with a transom light, slate-sided dormers",
+   "source": "326183192245482,299581855158975,2048960302251036,c72059937"
+  },
+  "198571460": {
+   "levels": 4,
+   "wall": "#d58f78",
+   "roofColour": "#644a42",
+   "about": "guess: not seen, wall colour like 230852069, levels from eaves height / 3.1 m"
+  },
+  "198571461": {
+   "style": "classicist",
+   "levels": 4,
+   "floors": [
+    4.35,
+    3.37,
+    3.37,
+    3.37
+   ],
+   "wall": "#dfbfc0",
+   "trim": "#a7986f",
+   "frame": "#4a3a36",
+   "panes": "cross",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "each",
+   "quoins": false,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#b8623f",
+   "dormers": "none",
+   "ground": {
+    "0": "BBBB",
+    "1": "BBBB"
+   },
+   "about": "sure: Rose-lilac plaster over an olive-beige ground floor without windows, dark windows in pale olive frames, orange tiles with small skylights",
+   "source": "1883279335755647,1133914333776595"
+  },
+  "198571463": {
+   "style": "oldTown",
+   "levels": 2,
+   "floors": [
+    4.28,
+    3.89
+   ],
+   "wall": "#ddd2b8",
+   "trim": "#cfc4aa",
+   "frame": "#6a3a32",
+   "panes": "cross",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#7d5240",
+   "dormers": "none",
+   "ground": {
+    "0": "WDW",
+    "6": "WWW",
+    "7": "WW"
+   },
+   "about": "sure: Cream corner tavern with dark red-brown windows",
+   "source": "1366885321298898,4112026492373596"
+  },
+  "198571464": {
+   "style": "classicist",
+   "levels": 3,
+   "floors": [
+    3.86,
+    3.13,
+    3.13
+   ],
+   "wall": "#d9dfe4",
+   "trim": "#6d7d8b",
+   "frame": "#edeff0",
+   "plinthColour": "#7b848c",
+   "panes": "cross",
+   "surround": "flat",
+   "heads": "ledge",
+   "belts": "each",
+   "quoins": false,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#7a4a3c",
+   "dormers": "shed",
+   "ground": {
+    "0": "SSSSG",
+    "1": "SSSS"
+   },
+   "about": "sure: White with a cool blue tone, blue-grey frames, ledges and belts, yellow flower boxes, wide passage at the right with a wrought sign",
+   "source": "2066591567183698,524156927442018,994351729551196"
+  },
+  "198571465": {
+   "style": "classicist",
+   "levels": 3,
+   "floors": [
+    5.05,
+    4.04,
+    4.04
+   ],
+   "wall": "#e4d8ae",
+   "trim": "#e4d8ae",
+   "frame": "#5f8a86",
+   "panes": "cross",
+   "surround": "none",
+   "heads": "none",
+   "belts": "first",
+   "quoins": true,
+   "shutters": false,
+   "roof": "mansard",
+   "roofColour": "#b4583e",
+   "dormers": "gable",
+   "dormerRow": "second",
+   "ground": {
+    "0": "WWWWW"
+   },
+   "about": "sure: Hotel Anna Amalia: pale yellow, grey-turquoise windows, orange-red tiled mansard with small white gabled dormers",
+   "source": "524156927442018,687152707380570,2066591567183698"
+  },
+  "198571467": {
+   "style": "classicist",
+   "levels": 3,
+   "floors": [
+    2.76,
+    2.56,
+    2.56
+   ],
+   "wall": "#e2cc85",
+   "trim": "#efece2",
+   "frame": "#4c4a3a",
+   "panes": "cross",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "each",
+   "quoins": false,
+   "shutters": false,
+   "roof": "hipped",
+   "roofColour": "#7d5240",
+   "ground": {
+    "6": "WDW",
+    "8": "WW"
+   },
+   "about": "sure: Pale yellow, white belts, triangle gable with a round window over three axes; the Donndorf fountain stands in front",
+   "source": "661990013660241,174874851206323,c202258421"
+  },
+  "198590682": {
+   "levels": 2,
+   "wall": "#a9a49a",
+   "roofColour": "#8b4d3f",
+   "about": "guess: not seen, wall colour like 198590694, levels from eaves height / 3.1 m"
+  },
+  "198590683": {
+   "style": "postwar",
+   "levels": 2,
+   "wall": "#7f6e4e",
+   "trim": "#8a7a5a",
+   "frame": "#efeeea",
+   "panes": "double",
+   "window": [
+    1.0,
+    1.2,
+    0.95
+   ],
+   "surround": "none",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "base": false,
+   "roof": "hipped",
+   "roofSlope": 35,
+   "roofColour": "#5e2f30",
+   "dormers": "none",
+   "ground": {
+    "0": "BBBDSSS"
+   },
+   "about": "sure: Olive-brown plaster, seven small white windows, door and three wide arched panes below, dark red hipped roof with roof windows",
+   "source": "464148731539260"
+  },
+  "198590684": {
+   "style": "classicist",
+   "levels": 2,
+   "floors": [
+    5.17,
+    4.13
+   ],
+   "wall": "#c9c5c6",
+   "trim": "#a9a6a6",
+   "frame": "#e6e6e3",
+   "panes": "cross",
+   "surround": "none",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "mansard",
+   "roofColour": "#b9583e",
+   "dormers": "shed",
+   "dormerRow": "second",
+   "ground": {
+    "2": "SDSSS"
+   },
+   "about": "sure: Light grey, banded ground floor with tall shop windows, two wide flat dormers almost like a third storey, orange-red tiles",
+   "source": "1008239791415389,797897181162813",
+   "gable": "none",
+   "dormerWidth": 2.6
+  },
+  "198590685": {
+   "style": "classicist",
+   "levels": 2,
+   "floors": [
+    5.68,
+    5.4
+   ],
+   "wall": "#ddd4bd",
+   "trim": "#b58a3f",
+   "frame": "#6a5a48",
+   "panes": "cross",
+   "surround": "moulded",
+   "heads": "ledge",
+   "belts": "first",
+   "quoins": false,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#a8604c",
+   "dormers": "shed",
+   "dormerRow": "second",
+   "ground": {
+    "0": "WWWWW",
+    "5": "B"
+   },
+   "about": "sure: Cream with ochre-brown window frames and cornice, banded ground floor on a rough stone plinth; the wall next to the neighbour is plain salmon-pink with two small attic windows",
+   "source": "1034272828677854,657694257263960,304342571409395"
+  },
+  "198590686": {
+   "style": "classicist",
+   "levels": 3,
+   "floors": [
+    4.83,
+    4.29,
+    4.29
+   ],
+   "wall": "#e3cd8c",
+   "trim": "#8f8f88",
+   "frame": "#efeee8",
+   "panes": "cross",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "mansard",
+   "roofColour": "#a4493a",
+   "dormers": "segment",
+   "dormerRow": "second",
+   "ground": {
+    "8": "DDW"
+   },
+   "about": "sure: Pale yellow, grey window frames, mural of pink-red stripes on the ground floor",
+   "source": "924203018421837,937589340336571"
+  },
+  "198590687": {
+   "style": "classicist",
+   "levels": 3,
+   "floors": [
+    4.65,
+    3.77,
+    3.77
+   ],
+   "wall": "#9cc0bc",
+   "trim": "#ece8da",
+   "frame": "#efeee8",
+   "panes": "double",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "first",
+   "quoins": false,
+   "shutters": false,
+   "roof": "mansard",
+   "roofColour": "#a4493a",
+   "dormers": "segment",
+   "dormerRow": "every",
+   "ground": {
+    "3": "WDDSB"
+   },
+   "about": "sure: Turquoise above, light blue ground floor with two doors and steps, one dark shop window",
+   "source": "937589340336571,139318574794706"
+  },
+  "198590689": {
+   "style": "classicist",
+   "levels": 3,
+   "floors": [
+    3.26,
+    2.83,
+    2.83
+   ],
+   "wall": "#b4bcc6",
+   "trim": "#d6d3ca",
+   "frame": "#7c2f33",
+   "door": "#7c2f33",
+   "panes": "cross",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "each",
+   "quoins": false,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#6d5247",
+   "ground": {
+    "0": "SSDSS"
+   },
+   "about": "sure: Pale blue-grey plaster, dark red windows and shop front with a central door",
+   "source": "1391075622134027"
+  },
+  "198590690": {
+   "style": "oldTown",
+   "levels": 2,
+   "floors": [
+    5.12,
+    4.15
+   ],
+   "wall": "#86ab98",
+   "trim": "#d6d0c4",
+   "frame": "#7a3a30",
+   "door": "#7a5030",
+   "panes": "cross",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "first",
+   "quoins": false,
+   "shutters": false,
+   "roof": "mansard",
+   "roofColour": "#a8503c",
+   "dormers": "shed",
+   "dormerRow": "second",
+   "ground": {
+    "2": "DSDSS"
+   },
+   "about": "sure: Grey-green plaster, light frames, red-brown windows, wide dormers; at the right a dark iron veranda on two storeys joins the neighbour. 2019: restaurant with small round red sign",
+   "source": "797897181162813,1422739312058145"
+  },
+  "198590691": {
+   "style": "villa",
+   "levels": 3,
+   "floors": [
+    3.67,
+    3.46,
+    3.46
+   ],
+   "wall": "#dba14a",
+   "trim": "#e6e2d6",
+   "frame": "#4a4c50",
+   "panes": "cross",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "first",
+   "quoins": false,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#6d5247",
+   "dormers": "none",
+   "ground": {
+    "2": "SSS",
+    "4": "WDW"
+   },
+   "about": "sure: Gable end orange-yellow with a wide triangular gable, recessed grey-white part beside it, painted curved bands on the ground floor",
+   "source": "1873998912767583,601957504095394"
+  },
+  "198590692": {
+   "style": "classicist",
+   "levels": 3,
+   "floors": [
+    3.86,
+    3.05,
+    3.05
+   ],
+   "wall": "#ddd3a8",
+   "trim": "#cfc49b",
+   "frame": "#6a4a44",
+   "panes": "cross",
+   "surround": "none",
+   "heads": "none",
+   "belts": "each",
+   "quoins": false,
+   "shutters": false,
+   "roof": "hipped",
+   "roofColour": "#6d5247",
+   "dormers": "none",
+   "ground": {
+    "6": "WWDWWWW"
+   },
+   "about": "sure: Pale yellow, narrow ground-floor windows, big round-arched doorway, wide flat eaves",
+   "source": "797897181162813,1008239791415389,1034272828677854"
+  },
+  "198590693": {
+   "style": "classicist",
+   "levels": 3,
+   "floors": [
+    4.66,
+    3.68,
+    3.68
+   ],
+   "wall": "#ddd3ab",
+   "trim": "#cfc49b",
+   "frame": "#6a4a44",
+   "panes": "cross",
+   "surround": "none",
+   "belts": "each",
+   "roof": "hipped",
+   "roofColour": "#6d5247",
+   "dormers": "none",
+   "ground": {
+    "7": "SDSS"
+   },
+   "about": "part: Same pale yellow row, small shops on the ground floor",
+   "source": "1008239791415389,570365833978265"
+  },
+  "198590694": {
+   "style": "classicist",
+   "levels": 3,
+   "floors": [
+    4.33,
+    3.79,
+    3.79
+   ],
+   "wall": "#a9a49a",
+   "trim": "#cdc0a0",
+   "frame": "#6a7078",
+   "panes": "cross",
+   "surround": "flat",
+   "heads": "ledge",
+   "belts": "each",
+   "quoins": false,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#6d5247",
+   "dormers": "shed",
+   "ground": {
+    "3": "GDWWSS"
+   },
+   "about": "sure: Two fronts in one: grey left part with two wide segment-arched openings, beige right part with ledges over the windows and a dentil frieze (in shade, colours judged darker than in sun)",
+   "source": "9706097412771299,3955778338019991"
+  },
+  "198631019": {
+   "levels": 1,
+   "wall": "#d9c69c",
+   "roofColour": "#813f34",
+   "about": "guess: not seen, wall colour like 675610408, levels from eaves height / 3.1 m"
+  },
+  "198631020": {
+   "style": "oldTown",
+   "levels": 3,
+   "floors": [
+    2.94,
+    2.52,
+    2.52
+   ],
+   "wall": "#dc9fae",
+   "trim": "#7f91a0",
+   "frame": "#7f91a0",
+   "panes": "transom",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": "#5f342e",
+   "roof": "half-hipped",
+   "roofColour": "#8a6a5c",
+   "dormers": "gable",
+   "dormerRow": "second",
+   "ground": {
+    "7": "SSESSSSSS"
+   },
+   "about": "sure: Pink pharmacy, blue-grey frames, red-brown shutters, brown mosaic shop front with a golden lion, awnings",
+   "source": "1034272828677854,304342571409395"
+  },
+  "198672036": {
+   "style": "gruenderzeit",
+   "levels": 4,
+   "floors": [
+    3.67,
+    3.49,
+    3.49,
+    3.49
+   ],
+   "wall": "#b5afb6",
+   "trim": "#d8d4cc",
+   "frame": "#b0803e",
+   "panes": "wide",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roofColour": "#463634",
+   "ground": {
+    "5": "SSESSWWDW",
+    "11": "SES"
+   },
+   "about": "sure: Lilac-grey, shop windows under segment arches in ochre timber",
+   "source": "220597906183846"
+  },
+  "198672044": {
+   "style": "gruenderzeit",
+   "levels": 4,
+   "floors": [
+    3.67,
+    3.49,
+    3.49,
+    3.49
+   ],
+   "wall": "#ddc58a",
+   "trim": "#ddc58a",
+   "frame": "#3f5a48",
+   "panes": "transom",
+   "surround": "moulded",
+   "roofColour": "#984d3c",
+   "ground": {
+    "1": "SES"
+   },
+   "about": "part: Cream-yellow, stone-like, dark green windows, bay above the ground floor, arched green shop front, oval white sign with a red 13",
+   "source": "1001869642133180"
+  },
+  "198672045": {
+   "style": "postwar",
+   "levels": 4,
+   "floors": [
+    3.26,
+    3.11,
+    3.11,
+    3.11
+   ],
+   "wall": "#e3c266",
+   "frame": "#4a4d50",
+   "panes": "wide",
+   "surround": "none",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roofColour": "#9b5140",
+   "ground": {
+    "1": "SSSESS",
+    "2": "SSE"
+   },
+   "about": "sure: Yellow panel grid with wide dark-grey windows, thin canopy along the whole front, beige stone ground floor, wide eaves",
+   "source": "29507732622205060,1033202538755864"
+  },
+  "198672050": {
+   "style": "classicist",
+   "levels": 3,
+   "floors": [
+    3.94,
+    3.66,
+    3.66
+   ],
+   "wall": "#ded4b4",
+   "trim": "#a9b870",
+   "frame": "#8f6a3c",
+   "panes": "cross",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "first",
+   "quoins": false,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#a04c3a",
+   "dormers": "gable",
+   "dormerRow": "second",
+   "ground": {
+    "1": "WWWGWW"
+   },
+   "about": "sure: Cream, light green frames, banded light green ground floor",
+   "source": "1031631218929833,703448872232707"
+  },
+  "198719708": {
+   "style": "oldTown",
+   "levels": 3,
+   "wall": "#cdb48c",
+   "roofColour": "#a0614d",
+   "about": "guess: Only a close view of a menu box on sand-coloured rough plaster",
+   "source": "124224500282567,476901867776843"
+  },
+  "198719709": {
+   "style": "classicist",
+   "levels": 4,
+   "floors": [
+    3.94,
+    3.46,
+    3.46,
+    3.46
+   ],
+   "wall": "#e2e1de",
+   "trim": "#c3c2c0",
+   "frame": "#8496ad",
+   "panes": "cross",
+   "surround": "moulded",
+   "heads": "ledge",
+   "belts": "first",
+   "quoins": false,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#5b5757",
+   "dormers": "none",
+   "dormerRow": "second",
+   "ground": {
+    "2": "BW",
+    "3": "DSSESSS"
+   },
+   "about": "sure: White plaster, blue window frames, grey surrounds, ledges on the first floor; seven axes, over the three left ones an attic with small windows under a round gable; gable side to the fountain clad with dark slate",
+   "source": "567448781085048,491872468825285,223502035890521,153726756717101",
+   "gable": "none",
+   "crossGable": {
+    "axes": [
+     0,
+     3
+    ],
+    "height": 2.2,
+    "rise": 1.5,
+    "windows": 3,
+    "isCurved": true
+   },
+   "opening": "none",
+   "base": true,
+   "cladding": {
+    "2": {
+     "from": 1,
+     "skin": "slate",
+     "colour": "#585c66",
+     "isBare": true
+    }
+   }
+  },
+  "198749033": {
+   "style": "gruenderzeit",
+   "levels": 4,
+   "floors": [
+    3.86,
+    3.13,
+    3.13,
+    3.13
+   ],
+   "wall": "#cbb68f",
+   "frame": "#e0ddd3",
+   "plinthColour": "#8c7f6a",
+   "panes": "transom",
+   "surround": "moulded",
+   "roof": "gabled",
+   "roofColour": "#75503f",
+   "dormers": "gable",
+   "ground": {
+    "7": "SDSSES"
+   },
+   "about": "part: Only the stone ground floor and beige upper front are in the photos (blurred)",
+   "source": "1762925827397588,644324930488960"
+  },
+  "198749034": {
+   "levels": 3,
+   "wall": "#e2d6b4",
+   "roofColour": "#79544a",
+   "about": "guess: not seen, wall colour like 229149506, levels from map: OSM building:levels"
+  },
+  "198749035": {
+   "style": "modern",
+   "levels": 3,
+   "floors": [
+    3.83,
+    5.27,
+    5.27
+   ],
+   "wall": "#b9c8bd",
+   "frame": "#3a3d3c",
+   "panes": "wide",
+   "surround": "none",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "flat",
+   "roofColour": "#745046",
+   "ground": {
+    "27": "SS",
+    "28": "S",
+    "29": "SS",
+    "30": "SE",
+    "31": "SS",
+    "32": "SSSS"
+   },
+   "about": "sure: Schillerkaufhaus: curved front of pale green glass panels, one row of narrow upright slots of different width with orange-brown side pieces, glazed ground floor, upper car park",
+   "source": "580534249545056,336030744528909,328590895295719,c145514429"
+  },
+  "198749036": {
+   "style": "oldTown",
+   "levels": 3,
+   "floors": [
+    3.71,
+    3.38,
+    3.38
+   ],
+   "wall": "#e6d873",
+   "trim": "#b5a8a2",
+   "frame": "#efeee8",
+   "plinthColour": "#8f8d8a",
+   "door": "#3f6a4c",
+   "panes": "cross",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "each",
+   "quoins": false,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#9a4438",
+   "dormers": "shed",
+   "dormerRow": "second",
+   "ground": {
+    "4": "SESSWD"
+   },
+   "about": "sure: Yellow, grey-lilac frames, dark brown shop windows, green arched door in a stone portal at the right",
+   "source": "1204049293382048,804458700176575"
+  },
+  "198749039": {
+   "style": "villa",
+   "levels": 4,
+   "floors": [
+    4.58,
+    3.64,
+    3.64,
+    3.64
+   ],
+   "wall": "#dfe3d6",
+   "trim": "#cbb996",
+   "frame": "#ecebe4",
+   "panes": "cross",
+   "surround": "none",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": "#3c4038",
+   "roof": "mansard",
+   "roofColour": "#a04f38",
+   "dormers": "segment",
+   "dormerRow": "every",
+   "ground": {
+    "7": "SSSS"
+   },
+   "about": "sure: Greenish-white plaster over a sandstone ground floor with round-arched shop windows, wide windows with dark shutters, balcony with balustrade in the roof, red mansard with arched dormers",
+   "source": "494326812013248,363214448452957"
+  },
+  "198749041": {
+   "style": "gruenderzeit",
+   "levels": 4,
+   "floors": [
+    5.31,
+    4.25,
+    4.25,
+    4.25
+   ],
+   "wall": "#cf9d96",
+   "trim": "#ddd2bd",
+   "frame": "#5c4a3e",
+   "plinthColour": "#9b8f7d",
+   "panes": "transom",
+   "surround": "moulded",
+   "heads": "pediments",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#7a4a3a",
+   "dormers": "gable",
+   "ground": {
+    "5": "SSBDS"
+   },
+   "about": "sure: Pink plaster with cream stone, ground floor of wide round arches, arched portal with a moulded frame on the right, relief panel; trees hide the upper storeys",
+   "source": "3064411843836503,276910837291402,1852891041545699"
+  },
+  "198749044": {
+   "style": "oldTown",
+   "levels": 3,
+   "floors": [
+    4.29,
+    3.91,
+    3.91
+   ],
+   "wall": "#e6d390",
+   "trim": "#c2b394",
+   "frame": "#efeee8",
+   "panes": "cross",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roofColour": "#5b4a42",
+   "dormers": "gable",
+   "dormerRow": "second",
+   "ground": {
+    "4": "WWWDWW"
+   },
+   "about": "sure: Yellow-cream, ochre stone ground floor with round-arched windows and portal",
+   "source": "395492974772911,212891273763777"
+  },
+  "198749045": {
+   "levels": 4,
+   "wall": "#e9e6de",
+   "roofColour": "#9e6f62",
+   "about": "guess: not seen, wall colour like 198749049, levels from eaves height / 3.1 m"
+  },
+  "198749046": {
+   "style": "classicist",
+   "levels": 3,
+   "wall": "#e6e5e0",
+   "trim": "#b9b6b0",
+   "frame": "#4b4f55",
+   "panes": "cross",
+   "surround": "moulded",
+   "heads": "ledge",
+   "belts": "each",
+   "quoins": false,
+   "shutters": false,
+   "base": true,
+   "roof": "gabled",
+   "roofColour": "#6d5247",
+   "dormers": "none",
+   "gable": "none",
+   "dentils": true,
+   "window": [
+    1.05,
+    1.75,
+    0.8
+   ],
+   "roofSlope": 30,
+   "floors": [
+    4.5,
+    3.3,
+    3.3
+   ],
+   "ground": {
+    "7": "SSES"
+   },
+   "about": "sure: Right part of the same white front, four axes, three storeys; the raised middle is 9000000002",
+   "source": "907215926792203,276910837291402,467143204597435,1240402790150065"
+  },
+  "198749047": {
+   "levels": 4,
+   "wall": "#e8cfa0",
+   "roofColour": "#7b524a",
+   "about": "guess: not seen, wall colour like 198749051, levels from eaves height / 3.1 m"
+  },
+  "198749049": {
+   "style": "classicist",
+   "levels": 3,
+   "wall": "#e6e5e0",
+   "trim": "#b9b6b0",
+   "frame": "#4b4f55",
+   "panes": "cross",
+   "surround": "moulded",
+   "heads": "ledge",
+   "belts": "each",
+   "quoins": false,
+   "shutters": false,
+   "base": true,
+   "roof": "gabled",
+   "roofColour": "#6d5247",
+   "dormers": "none",
+   "gable": "none",
+   "dentils": true,
+   "window": [
+    1.05,
+    1.75,
+    0.8
+   ],
+   "roofSlope": 30,
+   "floors": [
+    4.5,
+    3.3,
+    3.3
+   ],
+   "ground": {
+    "11": "SESS"
+   },
+   "about": "sure: White plaster with grey stone surrounds, three storeys, ledges over the first-floor windows, belts, wide shop windows between banded piers",
+   "source": "907215926792203,276910837291402,467143204597435,1240402790150065"
+  },
+  "198749050": {
+   "style": "gruenderzeit",
+   "levels": 4,
+   "floors": [
+    5.12,
+    4.35,
+    4.35,
+    4.35
+   ],
+   "wall": "#d8cba9",
+   "frame": "#5b6058",
+   "panes": "wide",
+   "surround": "none",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "mansard",
+   "roofColour": "#8a4c3a",
+   "dormers": "segment",
+   "ground": {
+    "8": "SSESS"
+   },
+   "about": "sure: Lower two storeys in ochre sandstone, first floor with shallow bay windows, thin dark canopy over the ground floor, light plaster above",
+   "source": "1852891041545699,3064411843836503"
+  },
+  "198749051": {
+   "style": "oldTown",
+   "levels": 3,
+   "floors": [
+    3.69,
+    3.36,
+    3.36
+   ],
+   "wall": "#e8cfa0",
+   "trim": "#8f9aa6",
+   "frame": "#7a2e30",
+   "door": "#7a2e30",
+   "panes": "cross",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "none",
+   "quoins": true,
+   "shutters": false,
+   "roofColour": "#493a3a",
+   "ground": {
+    "1": "B",
+    "4": "WWGWW"
+   },
+   "about": "sure: Apricot-cream with blue-grey banded pilaster strips and garland reliefs, big dark red gate in an arched stone frame",
+   "source": "212891273763777"
+  },
+  "199025001": {
+   "levels": 3,
+   "wall": "#ece9e1",
+   "roofColour": "#785a51",
+   "about": "guess: not seen, wall colour like 199025012, levels from eaves height / 3.1 m"
+  },
+  "199025007": {
+   "style": "classicist",
+   "levels": 3,
+   "floors": [
+    3.91,
+    3.63,
+    3.63
+   ],
+   "wall": "#d6d4ce",
+   "frame": "#77797a",
+   "panes": "wide",
+   "roofColour": "#985443",
+   "ground": {
+    "1": "SSED"
+   },
+   "about": "part: Taupe ground floor with wide grey shop window, light grey above",
+   "source": "315751766614358"
+  },
+  "199025009": {
+   "levels": 3,
+   "wall": "#e6e6e2",
+   "roofColour": "#5d4641",
+   "about": "guess: not seen, wall colour like 110312546, levels from map: OSM building:levels"
+  },
+  "199025011": {
+   "style": "oldTown",
+   "levels": 2,
+   "floors": [
+    3.44,
+    3.13
+   ],
+   "wall": "#9aa673",
+   "trim": "#bdbab2",
+   "frame": "#5f8480",
+   "panes": "wide",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "first",
+   "quoins": false,
+   "shutters": false,
+   "roofColour": "#5b4a42",
+   "ground": {
+    "0": "SSSG"
+   },
+   "about": "sure: Olive green, triple windows in light grey stone, teal shop windows, gate at the right",
+   "source": "395492974772911,212891273763777"
+  },
+  "199025012": {
+   "style": "gruenderzeit",
+   "levels": 3,
+   "floors": [
+    4.97,
+    4.65,
+    4.65
+   ],
+   "wall": "#ece9e1",
+   "trim": "#e6e1d6",
+   "frame": "#7a3b30",
+   "panes": "transom",
+   "surround": "moulded",
+   "heads": "pediments",
+   "belts": "each",
+   "quoins": true,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#4c4f52",
+   "dormers": "gable",
+   "dormerRow": "second",
+   "ground": {
+    "4": "SSESSSESS",
+    "5": "SSD"
+   },
+   "about": "sure: White corner house, bracket cornice, segment and triangle heads in turn, corner tower with three arched niches above the cornice, red-brown frames, dark slate roof with paired white dormers, café terrace",
+   "source": "454075309003487,538593920469833,284850699922633,c58053924"
+  },
+  "199025016": {
+   "style": "gruenderzeit",
+   "levels": 4,
+   "wall": "#e3dccb",
+   "frame": "#6a4b3a",
+   "panes": "transom",
+   "surround": "moulded",
+   "heads": "ledge",
+   "roof": "gabled",
+   "roofColour": "#6b5046",
+   "dormers": "gable",
+   "ground": {
+    "2": "SSSDSSSS"
+   },
+   "about": "guess: Hidden by trees; light plaster seen between leaves",
+   "source": "949200579245995"
+  },
+  "199025027": {
+   "style": "classicist",
+   "levels": 3,
+   "floors": [
+    4.27,
+    3.96,
+    3.96
+   ],
+   "wall": "#8f3f42",
+   "trim": "#e4dcc4",
+   "frame": "#efeee8",
+   "panes": "transom",
+   "surround": "moulded",
+   "heads": "none",
+   "belts": "each",
+   "quoins": false,
+   "shutters": false,
+   "roofColour": "#87463b",
+   "ground": {
+    "2": "SES"
+   },
+   "about": "sure: Dark red with cream belts and frames; ground floor partly hidden",
+   "source": "804458700176575"
+  },
+  "199170993": {
+   "style": "oldTown",
+   "levels": 4,
+   "floors": [
+    3.08,
+    2.81,
+    2.81,
+    2.81
+   ],
+   "wall": "#d3c8b2",
+   "trim": "#6e6458",
+   "frame": "#4f6b4a",
+   "panes": "cross",
+   "surround": "flat",
+   "roof": "gabled",
+   "roofColour": "#945040",
+   "ground": {
+    "4": "SDS"
+   },
+   "about": "part: Cream-grey, dark stone frames with green windows, carved gold and green timber bay window with a green roof on the first upper floor, arched ground openings",
+   "source": "703448872232707,1031631218929833,687865381067490"
+  },
+  "199170995": {
+   "levels": 3,
+   "wall": "#dcb064",
+   "roofColour": "#4c3735",
+   "about": "guess: not seen, wall colour like 199171017, levels from eaves height / 3.1 m"
+  },
+  "199170996": {
+   "levels": 4,
+   "wall": "#dcb064",
+   "roofColour": "#4d3835",
+   "about": "guess: not seen, wall colour like 199171017, levels from map: OSM building:levels"
+  },
+  "199170997": {
+   "style": "oldTown",
+   "levels": 3,
+   "floors": [
+    3.2,
+    2.92,
+    2.92
+   ],
+   "wall": "#d8cfb8",
+   "frame": "#4a4038",
+   "panes": "cross",
+   "surround": "flat",
+   "roof": "gabled",
+   "roofColour": "#9b4e3d",
+   "dormers": "window",
+   "dormerRow": "second",
+   "ground": {
+    "5": "SSED"
+   },
+   "about": "part: Narrow cream-grey house with small dark windows, shop below",
+   "source": "29507732622205060,1033202538755864"
+  },
+  "199170999": {
+   "style": "classicist",
+   "levels": 3,
+   "floors": [
+    3.62,
+    3.36,
+    3.36
+   ],
+   "wall": "#c9663f",
+   "trim": "#e4dcc4",
+   "frame": "#4a3a34",
+   "panes": "cross",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roofColour": "#78463e",
+   "dormers": "none",
+   "ground": {
+    "4": "SSSSD"
+   },
+   "about": "sure: Orange-red with cream frames, red-brown ground floor with an arched door at the right, low roof",
+   "source": "1254689892661433"
+  },
+  "199171000": {
+   "style": "oldTown",
+   "levels": 3,
+   "floors": [
+    3.42,
+    3.12,
+    3.12
+   ],
+   "wall": "#d6c4a4",
+   "trim": "#b48a4c",
+   "frame": "#5b4a3c",
+   "panes": "double",
+   "surround": "moulded",
+   "roof": "gabled",
+   "roofColour": "#9b5240",
+   "dormers": "gable",
+   "dormerRow": "every",
+   "ground": {
+    "0": "WWDW",
+    "2": "SDSS"
+   },
+   "about": "part: Beige Renaissance house, paired and triple windows in ochre stone, arched ground windows and portal, three small pointed dormers",
+   "source": "687865381067490,29507732622205060"
+  },
+  "199171003": {
+   "style": "classicist",
+   "levels": 3,
+   "floors": [
+    3.21,
+    2.98,
+    2.98
+   ],
+   "wall": "#c97050",
+   "trim": "#cdbfa2",
+   "frame": "#efeee8",
+   "panes": "cross",
+   "surround": "flat",
+   "roof": "gabled",
+   "roofColour": "#9f5640",
+   "dormers": "gable",
+   "dormerRow": "second",
+   "ground": {
+    "0": "SSES",
+    "4": "SES"
+   },
+   "about": "part: Orange-red plaster, beige stone frames, wide shop windows; matched by eaves height, photo poses are shifted",
+   "source": "3897477026988405,703448872232707,1031631218929833"
+  },
+  "199171004": {
+   "levels": 3,
+   "wall": "#d8cfb8",
+   "roofColour": "#5a423b",
+   "about": "guess: not seen, wall colour like 199170997, levels from eaves height / 3.1 m"
+  },
+  "199171006": {
+   "levels": 3,
+   "wall": "#c9663f",
+   "roofColour": "#583d3a",
+   "about": "guess: not seen, wall colour like 199170999, levels from map: OSM building:levels"
+  },
+  "199171009": {
+   "levels": 3,
+   "wall": "#dcb064",
+   "roofColour": "#56413c",
+   "about": "guess: not seen, wall colour like 199171017, levels from eaves height / 3.1 m"
+  },
+  "199171012": {
+   "levels": 3,
+   "wall": "#e6e6e2",
+   "roofColour": "#844337",
+   "about": "guess: not seen, wall colour like 110312546, levels from eaves height / 3.1 m"
+  },
+  "199171014": {
+   "levels": 3,
+   "wall": "#dcb064",
+   "roofColour": "#674942",
+   "about": "guess: not seen, wall colour like 199171017, levels from map: OSM building:levels"
+  },
+  "199171015": {
+   "style": "classicist",
+   "levels": 4,
+   "floors": [
+    3.02,
+    2.8,
+    2.8,
+    2.8
+   ],
+   "wall": "#dfe5ec",
+   "trim": "#8a8a72",
+   "frame": "#efeee8",
+   "panes": "cross",
+   "surround": "moulded",
+   "heads": "ledge",
+   "belts": "each",
+   "quoins": false,
+   "shutters": false,
+   "roofColour": "#8a483d",
+   "ground": {
+    "7": "SSES"
+   },
+   "about": "sure: Blue-white with olive-grey frames, flower boxes, shop with a pink sail awning",
+   "source": "1033202538755864,1254689892661433"
+  },
+  "199171017": {
+   "style": "oldTown",
+   "levels": 3,
+   "floors": [
+    3.34,
+    3.04,
+    3.04
+   ],
+   "wall": "#dcb064",
+   "trim": "#8a6248",
+   "frame": "#5f4636",
+   "panes": "double",
+   "surround": "moulded",
+   "roof": "gabled",
+   "roofColour": "#a8503c",
+   "dormers": "gable",
+   "dormerRow": "second",
+   "ground": {
+    "6": "SDS"
+   },
+   "about": "part: Yellow ochre, triple windows in brown stone, curved Renaissance gable with a small window",
+   "source": "1033202538755864,29507732622205060"
+  },
+  "199360449": {
+   "style": "oldTown",
+   "levels": 3,
+   "floors": [
+    3.28,
+    2.99,
+    2.99
+   ],
+   "wall": "#c9a493",
+   "frame": "#e8e6e0",
+   "door": "#4a3a30",
+   "panes": "cross",
+   "surround": "none",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#805043",
+   "dormers": "shed",
+   "dormerRow": "second",
+   "ground": {
+    "4": "WW",
+    "10": "BWB",
+    "13": "WWDWWW"
+   },
+   "about": "sure: Pinkish-beige roughcast, wide eaves, west gable wholly covered with ivy, ground openings under segment arches with dark timber",
+   "source": "174874851206323,10083246415041668,570826349380513"
+  },
+  "199383620": {
+   "style": "classicist",
+   "levels": 2,
+   "floors": [
+    5.17,
+    4.8
+   ],
+   "wall": "#ebe8de",
+   "trim": "#cf9c4e",
+   "frame": "#ece9e0",
+   "panes": "cross",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "each",
+   "quoins": false,
+   "shutters": false,
+   "roof": "flat",
+   "roofColour": "#202026",
+   "ground": {
+    "2": "SS"
+   },
+   "about": "sure: Two storeys, white with ochre bands, stone balustrade of the roof terrace on top, wide shop windows",
+   "source": "363214448452957,494326812013248"
+  },
+  "199383621": {
+   "style": "oldTown",
+   "levels": 3,
+   "floors": [
+    3.14,
+    2.94,
+    2.94
+   ],
+   "wall": "#e2bfa8",
+   "trim": "#8c847c",
+   "frame": "#8c2f2c",
+   "panes": "cross",
+   "surround": "flat",
+   "roof": "mansard",
+   "roofColour": "#84483c",
+   "dormers": "shed",
+   "about": "part: Rose plaster, triple windows with red frames in grey surrounds, ivy, red gate, red-brown eaves",
+   "source": "246140223967366,291270812548885"
+  },
+  "199383622": {
+   "style": "oldTown",
+   "levels": 3,
+   "floors": [
+    3.13,
+    2.93,
+    2.93
+   ],
+   "wall": "#8f4e3d",
+   "trim": "#8f4e3d",
+   "frame": "#e8e6e0",
+   "panes": "cross",
+   "surround": "none",
+   "roof": "mansard",
+   "roofColour": "#8a4a3c",
+   "dormers": "segment",
+   "ground": {
+    "0": "BG"
+   },
+   "about": "part: Red-brown plaster, white windows",
+   "source": "246140223967366,291270812548885"
+  },
+  "200395467": {
+   "style": "oldTown",
+   "levels": 3,
+   "wall": "#b59a94",
+   "roof": "half-hipped",
+   "roofColour": "#b5553c",
+   "about": "guess: A mauve-grey gable under red tiles behind Herderplatz 6 is probably this house",
+   "source": "704689818757320"
+  },
+  "200395468": {
+   "levels": 5,
+   "wall": "#d8cba9",
+   "roofColour": "#85635b",
+   "about": "guess: not seen, wall colour like 198749050, levels from eaves height / 3.1 m"
+  },
+  "200395470": {
+   "style": "outbuilding",
+   "levels": 2,
+   "floors": [
+    3.03,
+    2.89
+   ],
+   "wall": "#b8a98d",
+   "frame": "#6a4a34",
+   "surround": "none",
+   "roof": "flat",
+   "roofColour": "#2c2428",
+   "ground": {
+    "4": "WW"
+   },
+   "about": "part: Low part covered with ivy",
+   "source": "246140223967366"
+  },
+  "200395473": {
+   "style": "oldTown",
+   "levels": 2,
+   "floors": [
+    3.93,
+    2.83
+   ],
+   "wall": "#7fa594",
+   "trim": "#d2c6a4",
+   "frame": "#a56d2f",
+   "door": "#8a5a2c",
+   "panes": "cross",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#80463a",
+   "dormers": "none",
+   "ground": {
+    "2": "BSBSS",
+    "3": "SDS"
+   },
+   "about": "sure: Crêperie du Palais: sea-green plaster, stone round arches on the ground floor, oak-coloured windows, gable to the street, wide cross gable on the long side, red-brown plain tiles",
+   "source": "974351790002345,2520927768259879,29469416686006811"
+  },
+  "200395476": {
+   "levels": 3,
+   "wall": "#e2bfa8",
+   "roofColour": "#9f614f",
+   "about": "guess: not seen, wall colour like 199383621, levels from map: OSM building:levels"
+  },
+  "200395479": {
+   "style": "gruenderzeit",
+   "levels": 3,
+   "floors": [
+    4.37,
+    4.15,
+    4.15
+   ],
+   "wall": "#dfba5c",
+   "trim": "#efeee8",
+   "frame": "#c9c9c4",
+   "door": "#8a5f45",
+   "panes": "double",
+   "surround": "moulded",
+   "heads": "none",
+   "belts": "each",
+   "quoins": true,
+   "shutters": false,
+   "roof": "mansard",
+   "roofColour": "#4a4d52",
+   "roofSkin": "slate",
+   "dormers": "gable",
+   "dormerRow": "every",
+   "ground": {
+    "2": "SDSS"
+   },
+   "about": "sure: Yellow with white banded pilaster strips and garland reliefs, wide yellow-white middle dormer, carved brown sandstone portal with pediment, arched shop windows, terrace in front",
+   "source": "707602735070742,29469416686006811"
+  },
+  "200395481": {
+   "levels": 2,
+   "wall": "#dfba5c",
+   "roofColour": "#a2634d",
+   "about": "guess: not seen, wall colour like 200395479, levels from map: OSM building:levels"
+  },
+  "200395482": {
+   "levels": 3,
+   "wall": "#e9e6de",
+   "roofColour": "#985241",
+   "about": "guess: not seen, wall colour like 198749049, levels from eaves height / 3.1 m"
+  },
+  "200395483": {
+   "style": "oldTown",
+   "levels": 4,
+   "wall": "#dfb795",
+   "trim": "#d9cbb8",
+   "frame": "#efeee8",
+   "panes": "cross",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roofColour": "#995a48",
+   "about": "part: Apricot plaster, white windows in pale surrounds, segment arches on the ground floor; only the lower storeys are in the photo",
+   "source": "291270812548885"
+  },
+  "200395484": {
+   "style": "oldTown",
+   "levels": 2,
+   "floors": [
+    4.61,
+    4.2
+   ],
+   "wall": "#8a8480",
+   "trim": "#efeee8",
+   "frame": "#efeee8",
+   "panes": "wide",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#a8503c",
+   "dormers": "gable",
+   "dormerRow": "second",
+   "ground": {
+    "6": "SSD"
+   },
+   "about": "sure: Grey above, apricot ground floor, shop windows with white bars, one wide gabled dormer with three windows and a round one",
+   "source": "29469416686006811,1254689892661433"
+  },
+  "275974291": {
+   "style": "modern",
+   "wall": "#cfc5b0",
+   "frame": "#8b6f52",
+   "panes": "wide",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "flat",
+   "roofColour": "#815c51",
+   "ground": {
+    "1": "SSSW"
+   },
+   "about": "sure: Few large square windows in light frames, set irregularly; overhanging upper part over a passage with a timber lattice gate",
+   "source": "9658467177554775,704689818757320,1362805181499501,471089080822801"
+  },
+  "200395488": {
+   "levels": 3,
+   "wall": "#e2bfa8",
+   "roofColour": "#9f6250",
+   "about": "guess: not seen, wall colour like 199383621, levels from map: OSM building:levels"
+  },
+  "200395489": {
+   "levels": 3,
+   "wall": "#dfe3d6",
+   "roofColour": "#544542",
+   "about": "guess: not seen, wall colour like 198749039, levels from eaves height / 3.1 m"
+  },
+  "223404229": {
+   "style": "oldTown",
+   "levels": 2,
+   "wall": "#8fa294",
+   "trim": "#b05a4c",
+   "frame": "#efeee8",
+   "panes": "double",
+   "surround": "moulded",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roofColour": "#9f5943",
+   "ground": {
+    "4": "WWG"
+   },
+   "about": "sure: Grey-green, triple windows in salmon-red stone, round-arched gate, flag",
+   "source": "1218924966553523"
+  },
+  "223404232": {
+   "style": "gruenderzeit",
+   "levels": 3,
+   "floors": [
+    3.66,
+    3.18,
+    3.18
+   ],
+   "wall": "#e8ae62",
+   "trim": "#efc98a",
+   "frame": "#efeee8",
+   "panes": "transom",
+   "surround": "moulded",
+   "heads": "none",
+   "belts": "each",
+   "quoins": false,
+   "shutters": false,
+   "roof": "mansard",
+   "roofColour": "#8f959c",
+   "roofSkin": "slate",
+   "dormers": "window",
+   "dormerRow": "second",
+   "ground": {
+    "9": "WSESWWDSS"
+   },
+   "about": "sure: Orange-yellow with lighter pilaster strips and relief garlands, grey slate mansard with a red tiled upper part, red timber shop front, round-arched red shop entrance in the right part",
+   "source": "1366885321298898,4112026492373596"
+  },
+  "223404233": {
+   "style": "classicist",
+   "levels": 3,
+   "wall": "#d3d1ca",
+   "trim": "#d8d2ac",
+   "frame": "#6d7070",
+   "panes": "cross",
+   "window": [
+    1.1,
+    1.8,
+    0.8
+   ],
+   "surround": "flat",
+   "heads": "none",
+   "belts": "first",
+   "quoins": false,
+   "shutters": false,
+   "base": false,
+   "roofColour": "#8c5a49",
+   "ground": {
+    "0": "WWWWWWW"
+   },
+   "about": "sure: Pale grey plaster with cream belts, windows of the ground floor in round-arched fields (left out), at least three storeys",
+   "source": "307568067659613"
+  },
+  "223404234": {
+   "style": "oldTown",
+   "levels": 3,
+   "floors": [
+    3.77,
+    3.44,
+    3.44
+   ],
+   "wall": "#cfc3b5",
+   "trim": "#6f6c68",
+   "frame": "#b0803e",
+   "panes": "double",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roofColour": "#a5624a",
+   "ground": {
+    "0": "WWWWDD"
+   },
+   "about": "sure: Off-white with a rose tone, groups of windows in dark grey stone, ochre windows, small doors at the right",
+   "source": "1323122435454135"
+  },
+  "223404235": {
+   "style": "oldTown",
+   "levels": 3,
+   "floors": [
+    2.67,
+    2.4,
+    2.4
+   ],
+   "wall": "#efeee8",
+   "trim": "#2f2824",
+   "frame": "#d79a1c",
+   "panes": "cross",
+   "surround": "none",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#8f8068",
+   "dormers": "none",
+   "ground": {
+    "1": "WWWW",
+    "3": "WWWWW",
+    "6": "WWDWWWW"
+   },
+   "about": "sure: Rich timber-framed gable house: black beams with small crosses and diamonds, white fields, golden yellow windows in rows, white plastered ground floor, terrace with parasols and tubs in front",
+   "source": "2239950116421222,698502672542397,695257689758863"
+  },
+  "223404238": {
+   "style": "modern",
+   "levels": 4,
+   "floors": [
+    2.86,
+    2.72,
+    2.72,
+    2.72
+   ],
+   "wall": "#d98a4e",
+   "frame": "#3f5a44",
+   "panes": "double",
+   "surround": "none",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": "#4a4d4c",
+   "roofColour": "#9e5f4c",
+   "ground": {
+    "0": "SGSSES"
+   },
+   "about": "sure: La Casa dei Colori: orange upper storeys with rows of tall windows and dark folding shutters, yellow strips, light stone ground floor with a dark passage and green shop windows",
+   "source": "636971867699413"
+  },
+  "229149502": {
+   "levels": 2,
+   "wall": "#cbb68f",
+   "roofColour": "#714840",
+   "about": "guess: not seen, wall colour like 198749033, levels from eaves height / 3.1 m"
+  },
+  "229149506": {
+   "style": "gruenderzeit",
+   "levels": 4,
+   "floors": [
+    3.96,
+    3.76,
+    3.76,
+    3.76
+   ],
+   "wall": "#e2d6b4",
+   "trim": "#efece2",
+   "frame": "#4a4038",
+   "panes": "transom",
+   "surround": "flat",
+   "roofColour": "#8b463a",
+   "ground": {
+    "5": "DS",
+    "7": "SDS"
+   },
+   "about": "part: Cream, grey-green ground floor with white frames, dark shutters",
+   "source": "695029055038054,1762925827397588"
+  },
+  "229149507": {
+   "style": "classicist",
+   "levels": 4,
+   "floors": [
+    3.15,
+    2.4,
+    2.4,
+    2.4
+   ],
+   "wall": "#9ccbae",
+   "trim": "#dcd2ae",
+   "frame": "#e4e1d8",
+   "panes": "cross",
+   "surround": "flat",
+   "heads": "ledge",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#75503f",
+   "dormers": "gable",
+   "ground": {
+    "6": "SSGSES"
+   },
+   "about": "sure: Mint green with straw-coloured surrounds and belts, beige ground floor with an arched passage",
+   "source": "301216511568148,949200579245995"
+  },
+  "229149508": {
+   "levels": 3,
+   "wall": "#cfc3ac",
+   "roofColour": "#37282b",
+   "about": "guess: not seen, wall colour like 229149509, levels from map: OSM building:levels"
+  },
+  "229149509": {
+   "style": "classicist",
+   "levels": 4,
+   "floors": [
+    3.76,
+    3.01,
+    3.01,
+    3.01
+   ],
+   "wall": "#cfc3ac",
+   "trim": "#c2b59c",
+   "frame": "#e4e1d8",
+   "panes": "cross",
+   "surround": "flat",
+   "heads": "ledge",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#75503f",
+   "dormers": "gable",
+   "ground": {
+    "5": "SSSSDS"
+   },
+   "about": "sure: Beige plaster over a sandstone ground floor with round-arched windows; big street clock on a bracket",
+   "source": "949200579245995,1596585493873469"
+  },
+  "229149510": {
+   "style": "gruenderzeit",
+   "levels": 4,
+   "floors": [
+    4.44,
+    4.44,
+    4.44,
+    4.44
+   ],
+   "wall": "#cfcac2",
+   "trim": "#d9d4ca",
+   "frame": "#7a3337",
+   "panes": "wide",
+   "surround": "moulded",
+   "heads": "none",
+   "belts": "each",
+   "quoins": false,
+   "shutters": false,
+   "roof": "flat",
+   "roofColour": "#a37365",
+   "ground": {
+    "0": "BBBBBB",
+    "1": "SSESS"
+   },
+   "about": "sure: Large first-floor windows between pilasters with red frames, orange-brown brick between white frames higher up; the side wall is blank below with a painted quotation",
+   "source": "1131343800701528,685584075733767,1596585493873469"
+  },
+  "229149511": {
+   "style": "oldTown",
+   "levels": 3,
+   "floors": [
+    3.8,
+    3.46,
+    3.46
+   ],
+   "wall": "#d8d6d0",
+   "frame": "#efeee8",
+   "roof": "gabled",
+   "roofColour": "#9a4a3a",
+   "dormers": "gable",
+   "dormerRow": "second",
+   "about": "part: White, two wide dormers; seen from far",
+   "source": "505227824182831"
+  },
+  "229149512": {
+   "style": "oldTown",
+   "levels": 3,
+   "floors": [
+    2.88,
+    2.63,
+    2.63
+   ],
+   "wall": "#cfae68",
+   "frame": "#efeee8",
+   "roof": "gabled",
+   "roofColour": "#8a4a3c",
+   "dormers": "shed",
+   "dormerRow": "second",
+   "about": "part: Yellow ochre seen from the park over a hedge, red tiled roof",
+   "source": "505227824182831"
+  },
+  "230122151": {
+   "style": "gruenderzeit",
+   "levels": 4,
+   "floors": [
+    2.6,
+    2.47,
+    2.47,
+    2.47
+   ],
+   "wall": "#e6dcbc",
+   "trim": "#c9a552",
+   "frame": "#7a5a5a",
+   "panes": "transom",
+   "surround": "moulded",
+   "heads": "ledge",
+   "belts": "first",
+   "quoins": false,
+   "shutters": false,
+   "roof": "mansard",
+   "roofColour": "#6a6c74",
+   "dormers": "none",
+   "ground": {
+    "2": "BBB",
+    "3": "DSSD"
+   },
+   "about": "sure: Cream with yellow window frames, blank white side wall above a yellow yard wall with white tents",
+   "source": "289536236243900,937053357148735,4074412792647617"
+  },
+  "230122154": {
+   "style": "classicist",
+   "levels": 3,
+   "floors": [
+    2.74,
+    2.54,
+    2.54
+   ],
+   "wall": "#b9cbe4",
+   "trim": "#eee8d4",
+   "frame": "#eee8d4",
+   "panes": "cross",
+   "surround": "flat",
+   "belts": "first",
+   "roofColour": "#64443d",
+   "about": "part: Light blue, cream frames, ground-floor windows closed with cream boards; assigned by row order, the photo poses are not exact",
+   "source": "704689818757320,996970862552948"
+  },
+  "230122164": {
+   "style": "oldTown",
+   "levels": 3,
+   "floors": [
+    2.79,
+    2.5,
+    2.5
+   ],
+   "wall": "#cdb67c",
+   "frame": "#6a4038",
+   "panes": "cross",
+   "surround": "none",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#7a6a5c",
+   "dormers": "none",
+   "ground": {
+    "0": "DSSE"
+   },
+   "about": "sure: Worn yellow plaster with cracks, closed old shop front of ochre timber",
+   "source": "1216810533280442,688172307135448"
+  },
+  "230122166": {
+   "style": "oldTown",
+   "levels": 3,
+   "wall": "#bd882f",
+   "trim": "#a87a30",
+   "frame": "#efeeea",
+   "panes": "cross",
+   "surround": "none",
+   "heads": "none",
+   "belts": "first",
+   "quoins": false,
+   "shutters": false,
+   "roofColour": "#84645c",
+   "about": "sure: Ochre plaster, white windows, three storeys; roof from the map",
+   "source": "4074412792647617"
+  },
+  "230122167": {
+   "style": "gruenderzeit",
+   "levels": 4,
+   "floors": [
+    3.61,
+    3.14,
+    3.14,
+    3.14
+   ],
+   "wall": "#a9ab90",
+   "trim": "#c3c4ac",
+   "frame": "#b9b7a4",
+   "panes": "double",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "each",
+   "quoins": false,
+   "shutters": false,
+   "roof": "mansard",
+   "roofColour": "#6f6a68",
+   "dormers": "none",
+   "ground": {
+    "0": "SSSS"
+   },
+   "about": "sure: Grey-green with paired windows and light bands, wide bracketed eaves",
+   "source": "1345457733182445,1216810533280442"
+  },
+  "230122168": {
+   "style": "gruenderzeit",
+   "levels": 4,
+   "floors": [
+    3.48,
+    3.11,
+    3.11,
+    3.11
+   ],
+   "wall": "#c98a5c",
+   "trim": "#ddb48c",
+   "frame": "#33505a",
+   "plinthColour": "#a59c8c",
+   "panes": "transom",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "each",
+   "quoins": false,
+   "shutters": false,
+   "roof": "mansard",
+   "roofColour": "#a46751",
+   "ground": {
+    "0": "WDWWSS",
+    "1": "WSE"
+   },
+   "about": "sure: Orange-brown with lighter bands, dark teal windows, shop at the cut corner, closed timber balcony over the ground floor to the lane",
+   "source": "1345457733182445,1191268552692125,1485000049550816"
+  },
+  "230122176": {
+   "style": "postwar",
+   "levels": 3,
+   "floors": [
+    3.31,
+    3.15,
+    3.15
+   ],
+   "wall": "#dba93f",
+   "frame": "#efeee8",
+   "surround": "none",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "hipped",
+   "roofColour": "#7d4a3c",
+   "dormers": "none",
+   "ground": {
+    "0": "WWDWW",
+    "1": "B"
+   },
+   "about": "sure: Ochre yellow, white windows, white canopy, blank side wall",
+   "source": "506694047110545,928930824594741"
+  },
+  "230122177": {
+   "style": "postwar",
+   "levels": 3,
+   "floors": [
+    3.66,
+    3.48,
+    3.48
+   ],
+   "wall": "#d9c07a",
+   "frame": "#efeee8",
+   "panes": "wide",
+   "surround": "none",
+   "roofColour": "#a3634d",
+   "ground": {
+    "4": "WW"
+   },
+   "about": "part: Pale yellow side wall with a stepped outline and a projecting upper storey",
+   "source": "901192030731415,471089080822801"
+  },
+  "230122180": {
+   "style": "classicist",
+   "levels": 4,
+   "floors": [
+    3.16,
+    2.93,
+    2.93,
+    2.93
+   ],
+   "wall": "#e3e6ea",
+   "frame": "#efeee8",
+   "panes": "double",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "mansard",
+   "roofColour": "#5a5c62",
+   "ground": {
+    "0": "SES"
+   },
+   "about": "sure: Blue-white, paired windows, light grey shop front",
+   "source": "476422550305469,307568067659613"
+  },
+  "230122182": {
+   "style": "postwar",
+   "levels": 4,
+   "floors": [
+    2.57,
+    2.44,
+    2.44,
+    2.44
+   ],
+   "wall": "#e4e2de",
+   "frame": "#efeee8",
+   "panes": "wide",
+   "surround": "none",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": "#a5565a",
+   "roof": "gabled",
+   "roofColour": "#a5433c",
+   "ground": {
+    "0": "DSSS"
+   },
+   "about": "sure: White with a wide shallow bay over three storeys, red shutters, red-brown stone ground floor with shop windows",
+   "source": "307568067659613,937053357148735,289536236243900"
+  },
+  "230122183": {
+   "style": "oldTown",
+   "levels": 3,
+   "floors": [
+    3.0,
+    2.79,
+    2.79
+   ],
+   "wall": "#c2cc80",
+   "frame": "#efeee8",
+   "door": "#8c9088",
+   "panes": "cross",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "hipped",
+   "roofColour": "#77453d",
+   "dormers": "gable",
+   "dormerRow": "second",
+   "ground": {
+    "1": "DS"
+   },
+   "about": "sure: Light green, banded ground floor with a round-arched window, flower boxes under all upper windows, wide white eaves, dark hanging sign at the corner",
+   "source": "688172307135448,1216810533280442"
+  },
+  "230122186": {
+   "style": "oldTown",
+   "levels": 3,
+   "floors": [
+    3.71,
+    3.46,
+    3.46
+   ],
+   "wall": "#dfdcc0",
+   "trim": "#7fa0a4",
+   "frame": "#8a3f3c",
+   "panes": "cross",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#8a5a4a",
+   "dormers": "shed",
+   "dormerRow": "second",
+   "ground": {
+    "0": "SSE"
+   },
+   "about": "sure: Pale cream-green, blue-grey frames with red-brown windows, teal timber shop front, tubs with box plants",
+   "source": "1216810533280442,688172307135448"
+  },
+  "230122198": {
+   "levels": 3,
+   "wall": "#ddd28e",
+   "roofColour": "#a47365",
+   "about": "guess: not seen, wall colour like 176150303, levels from map: OSM building:levels"
+  },
+  "230123925": {
+   "style": "outbuilding",
+   "levels": 1,
+   "floors": [
+    3.0
+   ],
+   "wall": "#e0d8c4",
+   "frame": "#4a4038",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roofColour": "#4c2e2c",
+   "ground": {
+    "7": "WD"
+   },
+   "about": "sure: Low part with an orange-red wall, barred window and iron door",
+   "source": "4112026492373596,1761277388604082"
+  },
+  "230346424": {
+   "style": "gruenderzeit",
+   "levels": 4,
+   "floors": [
+    2.86,
+    2.62,
+    2.62,
+    2.62
+   ],
+   "wall": "#e0d9a8",
+   "trim": "#8f8a7a",
+   "frame": "#eeede6",
+   "plinthColour": "#a29a88",
+   "panes": "transom",
+   "surround": "none",
+   "heads": "none",
+   "belts": "first",
+   "quoins": false,
+   "shutters": false,
+   "roof": "hipped",
+   "roofColour": "#9a4c3e",
+   "ground": {
+    "5": "WBG",
+    "6": "WWWWWW"
+   },
+   "about": "sure: Pale yellow, segment-arched windows, grey sills, thin grey belt over the ground floor, stone plinth, red hipped roof",
+   "source": "159999246073897,1731475980378084"
+  },
+  "230346425": {
+   "style": "gruenderzeit",
+   "levels": 3,
+   "floors": [
+    4.81,
+    3.95,
+    3.95
+   ],
+   "wall": "#d6a95f",
+   "trim": "#aaa4a6",
+   "frame": "#e9e5da",
+   "panes": "cross",
+   "surround": "flat",
+   "belts": "each",
+   "roof": "gabled",
+   "roofColour": "#6f4c3c",
+   "dormers": "gable",
+   "ground": {
+    "10": "SE"
+   },
+   "about": "sure: Ochre plaster with grey-lilac surrounds and white windows, attic storey under a gable",
+   "source": "326183192245482,502837737740000,2048960302251036",
+   "crossGable": {
+    "axes": [
+     0,
+     2
+    ],
+    "height": 2.3,
+    "windows": 2
+   },
+   "opening": "none"
+  },
+  "230346426": {
+   "style": "gruenderzeit",
+   "levels": 4,
+   "wall": "#ddd6a4",
+   "trim": "#8f8a7a",
+   "frame": "#eeede6",
+   "plinthColour": "#a29a88",
+   "panes": "transom",
+   "surround": "none",
+   "heads": "none",
+   "belts": "first",
+   "quoins": false,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#6d4b40",
+   "ground": {
+    "1": "WWWWW",
+    "2": "BD"
+   },
+   "about": "sure: Pale yellow, segment-arched windows with grey sills, stone plinth; side to the yard brown-grey",
+   "source": "1675833532805363"
+  },
+  "230346439": {
+   "style": "gruenderzeit",
+   "levels": 3,
+   "floors": [
+    4.0,
+    2.9,
+    2.7
+   ],
+   "wall": "#e4dbda",
+   "trim": "#c58672",
+   "frame": "#f0ece6",
+   "panes": "transom",
+   "surround": "moulded",
+   "heads": "none",
+   "belts": "each",
+   "quoins": false,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#9a5a48",
+   "dormers": "none",
+   "dormerRow": "second",
+   "ground": {
+    "3": "SSES"
+   },
+   "about": "sure: White with pinkish-red window frames, four windows to a floor, curved gable with an oval field over the middle two; the red house on its left is 9000000001",
+   "source": "502837737740000,326160988945767,485220752682314,299581855158975",
+   "roofSlope": 40,
+   "crossGable": {
+    "axes": [
+     1,
+     2
+    ],
+    "width": 6.2,
+    "height": 2.2,
+    "rise": 1.9,
+    "windows": 1,
+    "isCurved": true,
+    "cutsEaves": true
+   },
+   "opening": "round"
+  },
+  "230852051": {
+   "style": "outbuilding",
+   "levels": 1,
+   "wall": "#e6e4de",
+   "roofColour": "#996b5d",
+   "about": "guess: not seen, wall colour like 230852067, levels from eaves height / 3.1 m"
+  },
+  "230852052": {
+   "levels": 4,
+   "wall": "#ddd6bc",
+   "roofColour": "#935142",
+   "about": "guess: not seen, wall colour like 198571433, levels from eaves height / 3.1 m"
+  },
+  "230852053": {
+   "levels": 3,
+   "wall": "#e4e5e4",
+   "roofColour": "#463432",
+   "about": "guess: not seen, wall colour like 230852071, levels from eaves height / 3.1 m"
+  },
+  "230852054": {
+   "style": "outbuilding",
+   "levels": 1,
+   "wall": "#d9dfe4",
+   "roofColour": "#49302f",
+   "about": "guess: not seen, wall colour like 198571464, levels from eaves height / 3.1 m"
+  },
+  "230852055": {
+   "levels": 1,
+   "wall": "#ddd9c8",
+   "roofColour": "#835a4d",
+   "about": "guess: not seen, wall colour like 230852066, levels from eaves height / 3.1 m"
+  },
+  "230852056": {
+   "levels": 3,
+   "wall": "#d9dfe4",
+   "roofColour": "#7b4c42",
+   "about": "guess: not seen, wall colour like 198571464, levels from eaves height / 3.1 m"
+  },
+  "230852057": {
+   "levels": 3,
+   "wall": "#e8e6e0",
+   "roofColour": "#543130",
+   "about": "guess: not seen, wall colour like 230852077, levels from eaves height / 3.1 m"
+  },
+  "230852058": {
+   "style": "outbuilding",
+   "levels": 1,
+   "wall": "#dccaa8",
+   "roofColour": "#362d2e",
+   "about": "guess: not seen, wall colour like 198571457, levels from eaves height / 3.1 m"
+  },
+  "230852059": {
+   "levels": 3,
+   "wall": "#d5823f",
+   "roofColour": "#644b41",
+   "about": "guess: not seen, wall colour like 230852073, levels from eaves height / 3.1 m"
+  },
+  "230852060": {
+   "levels": 3,
+   "wall": "#d9dfe4",
+   "roofColour": "#53403d",
+   "about": "guess: not seen, wall colour like 198571464, levels from eaves height / 3.1 m"
+  },
+  "230852061": {
+   "levels": 3,
+   "wall": "#ddd6bc",
+   "roofColour": "#955141",
+   "about": "guess: not seen, wall colour like 198571433, levels from eaves height / 3.1 m"
+  },
+  "230852062": {
+   "levels": 2,
+   "wall": "#dccaa8",
+   "roofColour": "#5b4747",
+   "about": "guess: not seen, wall colour like 198571457, levels from eaves height / 3.1 m"
+  },
+  "230852063": {
+   "levels": 4,
+   "wall": "#e6e4de",
+   "roofColour": "#9a5442",
+   "about": "guess: not seen, wall colour like 230852067, levels from eaves height / 3.1 m"
+  },
+  "230852064": {
+   "levels": 3,
+   "wall": "#e6e2d8",
+   "roofColour": "#72443d",
+   "about": "guess: not seen, wall colour like 1499608257, levels from map: OSM building:levels"
+  },
+  "230852065": {
+   "levels": 4,
+   "wall": "#e6e2d8",
+   "roofColour": "#7f4a41",
+   "about": "guess: not seen, wall colour like 1499608259, levels from eaves height / 3.1 m"
+  },
+  "230852066": {
+   "style": "classicist",
+   "levels": 2,
+   "floors": [
+    3.57,
+    2.97
+   ],
+   "wall": "#ddd9c8",
+   "trim": "#c8c2ae",
+   "frame": "#efeee8",
+   "panes": "cross",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#6d5247",
+   "dormers": "shed",
+   "ground": {
+    "0": "DSS"
+   },
+   "about": "sure: Cream upper storey, grey-green timber shop front, curved iron sign with yellow glasses",
+   "source": "4014269485300884"
+  },
+  "230852067": {
+   "style": "oldTown",
+   "levels": 2,
+   "wall": "#e6e4de",
+   "trim": "#d8d4ca",
+   "frame": "#4a3a32",
+   "panes": "cross",
+   "surround": "none",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#5e4a42",
+   "dormers": "shed",
+   "dormerRow": "second",
+   "ground": {
+    "0": "SDS"
+   },
+   "about": "sure: Small white tavern, flower boxes, warm lamps over a dark timber front",
+   "source": "853786395346212"
+  },
+  "198571456": {
+   "style": "classicist",
+   "wall": "#d9dcb6",
+   "trim": "#bfbdc4",
+   "frame": "#7d7a62",
+   "panes": "transom",
+   "surround": "flat",
+   "belts": "first",
+   "quoins": false,
+   "base": true,
+   "shutters": false,
+   "roof": "hipped",
+   "roofColour": "#a85a42",
+   "plinthColour": "#c9c6cc",
+   "levels": 2,
+   "floors": [
+    4.3,
+    4.4
+   ],
+   "window": [
+    1.15,
+    2.1,
+    1.0
+   ],
+   "roofSlope": 45,
+   "heads": "triangle",
+   "bareRest": true,
+   "headed": {
+    "4": [
+     1,
+     3
+    ],
+    "5": [
+     0,
+     0
+    ]
+   },
+   "dormers": "shed",
+   "dormerWidth": 1.05,
+   "dormerAxes": [
+    0,
+    4
+   ],
+   "ground": {
+    "4": "SSSSW",
+    "5": "SES"
+   },
+   "crossGable": {
+    "axes": [
+     1,
+     3
+    ],
+    "height": 2.6,
+    "rise": 1.7,
+    "windows": 3,
+    "cutsEaves": true,
+    "isBare": true
+   },
+   "opening": "none",
+   "about": "sure: Pale green-yellow with lilac-grey trim, wide shop windows in a grooved ground floor; over the middle three axes to the square an attic storey with a triangle, one plain bay on either side below the hipped roof with slate dormers",
+   "source": "485220752682314,299581855158975,502837737740000,c72059937"
+  },
+  "656794998": {
+   "style": "classicist",
+   "wall": "#d9dcb6",
+   "trim": "#bfbdc4",
+   "frame": "#7d7a62",
+   "panes": "transom",
+   "surround": "flat",
+   "belts": "first",
+   "quoins": false,
+   "base": true,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#a85a42",
+   "plinthColour": "#c9c6cc",
+   "levels": 2,
+   "floors": [
+    4.3,
+    3.4
+   ],
+   "window": [
+    1.05,
+    2.0,
+    0.85
+   ],
+   "heads": "none",
+   "dormers": "shed",
+   "dormerWidth": 1.05,
+   "dormerAxes": [
+    0,
+    2,
+    4
+   ],
+   "ground": {
+    "0": "SSSES"
+   },
+   "gable": "none",
+   "about": "sure: Two storeys with five plain windows, slate-sided dormers, grey pilasters around the shop windows",
+   "source": "485220752682314,299581855158975,502837737740000,c72059937"
+  },
+  "656794997": {
+   "style": "classicist",
+   "wall": "#d9dcb6",
+   "trim": "#bfbdc4",
+   "frame": "#7d7a62",
+   "panes": "transom",
+   "surround": "flat",
+   "belts": "first",
+   "quoins": false,
+   "base": true,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#a85a42",
+   "plinthColour": "#c9c6cc",
+   "levels": 2,
+   "floors": [
+    4.3,
+    4.4
+   ],
+   "window": [
+    1.05,
+    2.1,
+    1.0
+   ],
+   "roofSlope": 45,
+   "heads": "triangle",
+   "dormers": "none",
+   "ground": {
+    "3": "SSESS"
+   },
+   "crossGable": {
+    "axes": [
+     0,
+     5
+    ],
+    "height": 2.25,
+    "windows": 5,
+    "cutsEaves": true,
+    "isBare": true
+   },
+   "opening": "half",
+   "about": "sure: Five axes under one wide gable with small attic windows and a half-round window, triangle heads on the first floor; a figure of stone over the entrance is left out",
+   "source": "485220752682314,299581855158975,502837737740000,c72059937"
+  },
+  "230852069": {
+   "style": "gruenderzeit",
+   "levels": 3,
+   "floors": [
+    3.68,
+    3.29,
+    3.29
+   ],
+   "wall": "#d58f78",
+   "trim": "#e3c4b0",
+   "frame": "#e2dcd2",
+   "panes": "transom",
+   "surround": "moulded",
+   "heads": "none",
+   "belts": "each",
+   "quoins": false,
+   "shutters": false,
+   "roof": "flat",
+   "roofColour": "#7a4a3c",
+   "ground": {
+    "0": "SDSS"
+   },
+   "about": "sure: Salmon pink, tall segment-arched windows between flat strips, row of small attic openings below the cornice, black banner sign",
+   "source": "687152707380570,524156927442018"
+  },
+  "230852070": {
+   "style": "postwar",
+   "levels": 3,
+   "floors": [
+    3.84,
+    3.2,
+    3.2
+   ],
+   "wall": "#7f8f58",
+   "trim": "#e6e2d4",
+   "frame": "#f0efe8",
+   "panes": "double",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "first",
+   "quoins": false,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#a05a44",
+   "dormers": "shed",
+   "dormerRow": "every",
+   "ground": {
+    "0": "SDSSS",
+    "9": "SSWWB"
+   },
+   "about": "sure: Moss-green roughcast, white windows, ground floor of light sandstone slabs, four dark slate-clad dormers, bright blue letters",
+   "source": "687152707380570,524156927442018,939400140194622"
+  },
+  "230852071": {
+   "style": "classicist",
+   "levels": 3,
+   "floors": [
+    4.15,
+    3.39,
+    3.39
+   ],
+   "wall": "#e4e5e4",
+   "trim": "#8d7a69",
+   "frame": "#5f4636",
+   "panes": "cross",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "each",
+   "quoins": false,
+   "shutters": false,
+   "roof": "hipped",
+   "roofColour": "#b4553f",
+   "dormers": "gable",
+   "dormerRow": "second",
+   "ground": {
+    "3": "SSB",
+    "4": "WWWWWWWD"
+   },
+   "about": "sure: White with a cool tone, paired brown windows, brown stone belt, entrance under a segment arch at the right; hedge and fence in front",
+   "source": "10083246415041668,735866465769638"
+  },
+  "230852072": {
+   "style": "oldTown",
+   "levels": 3,
+   "floors": [
+    3.94,
+    3.59,
+    3.59
+   ],
+   "wall": "#b9aba8",
+   "trim": "#8d7a69",
+   "frame": "#5f4636",
+   "panes": "cross",
+   "surround": "flat",
+   "belts": "first",
+   "roofColour": "#a05a44",
+   "ground": {
+    "2": "SSS"
+   },
+   "about": "part: Mauve-grey plaster, paired brown windows, three wide shop windows under segment arches",
+   "source": "4112026492373596,827533218172184"
+  },
+  "230852073": {
+   "style": "classicist",
+   "levels": 3,
+   "floors": [
+    4.49,
+    3.78,
+    3.78
+   ],
+   "wall": "#d5823f",
+   "trim": "#d5823f",
+   "frame": "#3d4a45",
+   "panes": "wide",
+   "surround": "none",
+   "heads": "none",
+   "belts": "first",
+   "quoins": false,
+   "shutters": "#2f3d36",
+   "roof": "gabled",
+   "roofColour": "#7a4a3c",
+   "ground": {
+    "0": "SD",
+    "1": "WS",
+    "2": "WWD"
+   },
+   "about": "sure: Orange plaster, dark green slatted shutters, light stone ground floor",
+   "source": "827533218172184,498740671149066"
+  },
+  "230852074": {
+   "levels": 3,
+   "wall": "#e6e2d8",
+   "roofColour": "#984c3c",
+   "about": "guess: not seen, wall colour like 1499608257, levels from map: OSM building:levels"
+  },
+  "230852077": {
+   "style": "oldTown",
+   "levels": 2,
+   "floors": [
+    5.97,
+    4.92
+   ],
+   "wall": "#e8e6e0",
+   "trim": "#a49a86",
+   "frame": "#e4e2dc",
+   "panes": "double",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#5e5550",
+   "ground": {
+    "1": "WSW"
+   },
+   "about": "sure: White rough plaster, stone-framed pairs of windows, wide segment-arched stone shop opening",
+   "source": "853786395346212,173010664729378"
+  },
+  "230856933": {
+   "style": "outbuilding",
+   "levels": 1,
+   "wall": "#dba594",
+   "roofColour": "#7a443a",
+   "about": "guess: not seen, wall colour like 198571428, levels from eaves height / 3.1 m"
+  },
+  "231798191": {
+   "style": "oldTown",
+   "levels": 2,
+   "wall": "#e8e6e0",
+   "trim": "#a49a86",
+   "frame": "#e4e2dc",
+   "panes": "double",
+   "surround": "flat",
+   "roofColour": "#60463c",
+   "about": "guess: Rear wing behind Geleitstrasse, not seen",
+   "source": "200127381744155"
+  },
+  "232001500": {
+   "style": "outbuilding",
+   "levels": 1,
+   "wall": "#cfc3ac",
+   "about": "guess: not seen, wall colour like 229149509, levels from map: OSM building:levels"
+  },
+  "233480407": {
+   "levels": 1,
+   "wall": "#a9b3a8",
+   "roofColour": "#9f7062",
+   "about": "guess: not seen, wall colour like 198571453, levels from eaves height / 3.1 m"
+  },
+  "233480409": {
+   "style": "oldTown",
+   "levels": 3,
+   "floors": [
+    3.85,
+    3.51,
+    3.51
+   ],
+   "wall": "#b08d6c",
+   "trim": "#e6dfc8",
+   "frame": "#efeee8",
+   "panes": "cross",
+   "surround": "flat",
+   "roofColour": "#6d524c",
+   "ground": {
+    "0": "WWDWW"
+   },
+   "about": "part: Brown like its neighbour, tall windows in cream fields",
+   "source": "222862965931702"
+  },
+  "233480411": {
+   "levels": 1,
+   "wall": "#a5876d",
+   "roofColour": "#4b3d34",
+   "about": "guess: not seen, wall colour like 198571438, levels from map: OSM building:levels"
+  },
+  "234103165": {
+   "style": "classicist",
+   "levels": 2,
+   "floors": [
+    3.98,
+    2.59
+   ],
+   "wall": "#dfe0e0",
+   "trim": "#c9cbcc",
+   "frame": "#5a4a3e",
+   "panes": "cross",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "first",
+   "quoins": false,
+   "shutters": false,
+   "roof": "hipped",
+   "roofColour": "#5b5f66",
+   "roofSkin": "slate",
+   "dormers": "gable",
+   "dormerRow": "every",
+   "ground": {
+    "0": "SSESS",
+    "3": "SS"
+   },
+   "about": "sure: Two storeys of smooth white plaster, five wide dark shop openings between plain white pillars, narrow dark-brown windows, grey belt, dark slate hipped roof with small white dormers",
+   "source": "951227385664930,494326812013248,572693866969446",
+   "window": [
+    1.05,
+    1.7,
+    0.75
+   ],
+   "plinth": 0.1,
+   "dormerWidth": 1.1,
+   "dormerAxes": [
+    0,
+    2,
+    3
+   ],
+   "gable": "none"
+  },
+  "234103167": {
+   "levels": 6,
+   "wall": "#cfcac2",
+   "roofColour": "#473831",
+   "about": "guess: not seen, wall colour like 229149510, levels from eaves height / 3.1 m"
+  },
+  "234103170": {
+   "style": "modern",
+   "levels": 5,
+   "wall": "#dfe0e0",
+   "frame": "#54585e",
+   "panes": "cross",
+   "surround": "none",
+   "roof": "hipped",
+   "roofColour": "#a5573f",
+   "dormers": "none",
+   "ground": {
+    "4": "SSSSSED"
+   },
+   "about": "sure: White plaster block behind the low front, a row of six dark windows in the top storey over its roof, grey belt, red tiled hipped roof; to Schuetzengasse tall dark shop windows between white piers and a door at the right end",
+   "source": "951227385664930,825650928040144,185875113268716,688680945925376",
+   "trim": "#c9cbcc",
+   "window": [
+    1.15,
+    1.65,
+    0.75
+   ],
+   "belts": "each",
+   "roofSlope": 28,
+   "gable": "none",
+   "above": {
+    "0": [
+     6,
+     4
+    ]
+   }
+  },
+  "235144705": {
+   "style": "gruenderzeit",
+   "levels": 3,
+   "floors": [
+    4.67,
+    4.2,
+    4.2
+   ],
+   "wall": "#cfcab8",
+   "frame": "#6d6a66",
+   "roof": "gabled",
+   "roofColour": "#6d5247",
+   "ground": {
+    "2": "W"
+   },
+   "about": "part: Only one corner with a wide eave visible",
+   "source": "845292623484980"
+  },
+  "235144706": {
+   "style": "outbuilding",
+   "levels": 1,
+   "wall": "#d9d3c2",
+   "roofColour": "#242127",
+   "about": "guess: not seen, wall colour like 194233469, levels from eaves height / 3.1 m"
+  },
+  "235144707": {
+   "style": "outbuilding",
+   "levels": 1,
+   "wall": "#ae5464",
+   "roofColour": "#6e4f47",
+   "about": "guess: not seen, wall colour like 194233473, levels from eaves height / 3.1 m"
+  },
+  "235144708": {
+   "style": "gruenderzeit",
+   "levels": 3,
+   "wall": "#d9d49c",
+   "trim": "#cfc68c",
+   "frame": "#9a4a2c",
+   "plinthColour": "#9a958c",
+   "panes": "transom",
+   "surround": "none",
+   "roof": "gabled",
+   "roofColour": "#6d5247",
+   "ground": {
+    "1": "WWWWWW",
+    "2": "BB"
+   },
+   "about": "part: Pale yellow-green plaster, orange-brown windows, high grey stone plinth, arched yard door; the map gives only the low part",
+   "source": "3987982164619749,2307888292677570"
+  },
+  "235147701": {
+   "style": "outbuilding",
+   "levels": 2,
+   "wall": "#a98d78",
+   "frame": "#d8d5cc",
+   "panes": "cross",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#5b514b",
+   "ground": {
+    "10": "BDBB"
+   },
+   "about": "sure: Low annexe with dark timber framing filled with pinkish-brown render on the upper storey, green render below, brick chimney behind",
+   "source": "474584887151495"
+  },
+  "235147703": {
+   "style": "outbuilding",
+   "levels": 1,
+   "wall": "#ddd2b4",
+   "about": "guess: not seen, wall colour like 194599377, levels from eaves height / 3.1 m"
+  },
+  "235147705": {
+   "style": "modern",
+   "levels": 1,
+   "floors": [
+    3.33
+   ],
+   "wall": "#b3a68d",
+   "frame": "#dedcd6",
+   "panes": "wide",
+   "surround": "none",
+   "roof": "flat",
+   "roofColour": "#24232a",
+   "ground": {
+    "4": "SS",
+    "5": "SSSE"
+   },
+   "about": "part: Kebab stand: beige render, thick dark flat roof with a brown fascia, big sliding window over a coloured advertising panel",
+   "source": "461174281635542"
+  },
+  "235147707": {
+   "style": "classicist",
+   "levels": 2,
+   "floors": [
+    4.81,
+    3.58
+   ],
+   "wall": "#a9b897",
+   "trim": "#d9d6bd",
+   "frame": "#4c5a4c",
+   "plinthColour": "#8b8f78",
+   "panes": "cross",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "mansard",
+   "roofColour": "#7d3f30",
+   "dormers": "gable",
+   "dormerRow": "second",
+   "about": "sure: Theatercafé (2018 photo: Ristorante Pomodoro): sage green, flat columns between the shop windows, red-brown tiled mansard with four white dormers, terrace with parasols and planters",
+   "source": "474584887151495,c72059738"
+  },
+  "235147709": {
+   "style": "oldTown",
+   "levels": 3,
+   "floors": [
+    4.2,
+    3.6,
+    3.2
+   ],
+   "wall": "#d3ac7c",
+   "trim": "#b3736a",
+   "frame": "#efece4",
+   "panes": "cross",
+   "window": [
+    1.05,
+    1.75,
+    0.8
+   ],
+   "surround": "flat",
+   "heads": "ledge",
+   "belts": "each",
+   "quoins": false,
+   "shutters": false,
+   "base": false,
+   "plinthColour": "#b9ad9a",
+   "roof": "gabled",
+   "roofSlope": 22,
+   "roofColour": "#8d5547",
+   "dormers": "none",
+   "gable": "none",
+   "door": "#4a2a26",
+   "isArched": true,
+   "cladding": {
+    "3": {
+     "from": 0,
+     "to": 1,
+     "skin": "limePlaster",
+     "colour": "#b98550"
+    }
+   },
+   "ground": {
+    "3": "WEWWBWBDWBWBWBDBW"
+   },
+   "crossGable": {
+    "edge": 3,
+    "axes": [
+     7,
+     1
+    ],
+    "height": 1.7,
+    "rise": 0.4,
+    "windows": 1
+   },
+   "opening": "none",
+   "about": "sure: Long front, apricot over an orange ground floor, dusky pink surrounds, belts and window heads, white windows; nine axes on the right, a stair with a small attic, seven on the left, few and wide openings below; the round attic windows under the eaves are left out",
+   "source": "825650928040144,487111889401279,185875113268716"
+  },
+  "235147711": {
+   "style": "gruenderzeit",
+   "levels": 4,
+   "floors": [
+    4.31,
+    4.01,
+    4.01,
+    4.01
+   ],
+   "wall": "#e0d4b2",
+   "trim": "#cdb688",
+   "frame": "#4a3f36",
+   "plinthColour": "#a7997e",
+   "panes": "transom",
+   "surround": "moulded",
+   "heads": "pediments",
+   "belts": "each",
+   "quoins": false,
+   "shutters": false,
+   "roof": "flat",
+   "roofColour": "#543e3a",
+   "ground": {
+    "7": "WWWWWW",
+    "11": "WDDW"
+   },
+   "about": "sure: VR Bank: cream banded plaster, arched ground-floor windows, triangle and segment heads with consoles in turn on the first floor, balusters under the windows, small paired arched windows on top, strong bracket cornice, corner bays with wrought-iron balconies and red flowers",
+   "source": "267887072682569,1463299761136624,487579149023260,c76177489,c76177491"
+  },
+  "235261849": {
+   "levels": 2,
+   "wall": "#d9cd93",
+   "roofColour": "#32272b",
+   "about": "guess: not seen, wall colour like 194232142, levels from eaves height / 3.1 m"
+  },
+  "235261851": {
+   "style": "outbuilding",
+   "levels": 1,
+   "wall": "#a08f7c",
+   "roof": "flat",
+   "roofColour": "#60453c",
+   "ground": {
+    "0": "B"
+   },
+   "about": "guess: Behind a brown rendered garden wall",
+   "source": "467770871179316"
+  },
+  "235261852": {
+   "style": "postwar",
+   "levels": 3,
+   "floors": [
+    3.2,
+    2.9,
+    2.9
+   ],
+   "wall": "#e6e2da",
+   "frame": "#eeeeea",
+   "panes": "double",
+   "surround": "none",
+   "roof": "mansard",
+   "roofColour": "#4d4b4c",
+   "roofSkin": "slate",
+   "dormers": "segment",
+   "dormerRow": "second",
+   "about": "part: White house behind trees, dark slate mansard with small arched white dormers",
+   "source": "2307888292677570,3025419864450498"
+  },
+  "235261853": {
+   "style": "outbuilding",
+   "levels": 1,
+   "wall": "#e3d3b0",
+   "roofColour": "#6d5045",
+   "about": "guess: not seen, wall colour like 198207889, levels from map: OSM building:levels"
+  },
+  "235315614": {
+   "style": "outbuilding",
+   "levels": 1,
+   "wall": "#cdb6a6",
+   "frame": "#77736b",
+   "roof": "hipped",
+   "roofColour": "#6b4338",
+   "about": "part: Low pinkish-beige annexe with a grey timber gate behind a tree",
+   "source": "994916755122029,967886263956795"
+  },
+  "235315652": {
+   "style": "modern",
+   "levels": 3,
+   "floors": [
+    4.64,
+    4.31,
+    4.31
+   ],
+   "wall": "#c4ac98",
+   "frame": "#4a4744",
+   "panes": "wide",
+   "surround": "none",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "flat",
+   "roofColour": "#926252",
+   "ground": {
+    "2": "WBBW"
+   },
+   "about": "sure: School extension: smooth pinkish-beige cube, large flush dark windows set out of line, flat roof",
+   "source": "826733861261274,848012122728224"
+  },
+  "235446997": {
+   "levels": 1,
+   "wall": "#ece9e1",
+   "roofColour": "#4b3c31",
+   "about": "guess: not seen, wall colour like 199025012, levels from map: OSM building:levels"
+  },
+  "235446998": {
+   "levels": 1,
+   "wall": "#8f3f42",
+   "roofColour": "#5e4139",
+   "about": "guess: not seen, wall colour like 199025027, levels from map: OSM building:levels"
+  },
+  "235453459": {
+   "levels": 3,
+   "wall": "#dfba5c",
+   "roofColour": "#6d4d42",
+   "about": "guess: not seen, wall colour like 200395479, levels from eaves height / 3.1 m"
+  },
+  "235453460": {
+   "levels": 2,
+   "wall": "#dfba5c",
+   "roofColour": "#5e4541",
+   "about": "guess: not seen, wall colour like 200395479, levels from eaves height / 3.1 m"
+  },
+  "235453461": {
+   "style": "outbuilding",
+   "levels": 1,
+   "wall": "#d8cba9",
+   "roofColour": "#242026",
+   "about": "guess: not seen, wall colour like 198749050, levels from eaves height / 3.1 m"
+  },
+  "235453462": {
+   "levels": 2,
+   "wall": "#b8a98d",
+   "roofColour": "#7b594f",
+   "about": "guess: not seen, wall colour like 200395470, levels from eaves height / 3.1 m"
+  },
+  "235453463": {
+   "levels": 2,
+   "wall": "#8f4e3d",
+   "roofColour": "#69473c",
+   "about": "guess: not seen, wall colour like 199383622, levels from eaves height / 3.1 m"
+  },
+  "235453464": {
+   "style": "outbuilding",
+   "levels": 1,
+   "wall": "#8a8480",
+   "roofColour": "#202027",
+   "about": "guess: not seen, wall colour like 200395484, levels from eaves height / 3.1 m"
+  },
+  "235453465": {
+   "levels": 2,
+   "wall": "#d8cba9",
+   "roofColour": "#a57466",
+   "about": "guess: not seen, wall colour like 198749050, levels from eaves height / 3.1 m"
+  },
+  "235453467": {
+   "levels": 2,
+   "wall": "#8f4e3d",
+   "roofColour": "#5b4039",
+   "about": "guess: not seen, wall colour like 199383622, levels from eaves height / 3.1 m"
+  },
+  "235453469": {
+   "levels": 3,
+   "wall": "#cf9d96",
+   "roofColour": "#a2644e",
+   "about": "guess: not seen, wall colour like 198749041, levels from map: OSM building:levels"
+  },
+  "235472323": {
+   "levels": 1,
+   "wall": "#d6c4a4",
+   "roofColour": "#543e39",
+   "about": "guess: not seen, wall colour like 199171000, levels from eaves height / 3.1 m"
+  },
+  "235472325": {
+   "levels": 2,
+   "wall": "#e8cfa0",
+   "roofColour": "#5d423d",
+   "about": "guess: not seen, wall colour like 198749051, levels from eaves height / 3.1 m"
+  },
+  "235472327": {
+   "levels": 4,
+   "wall": "#e6d390",
+   "roofColour": "#a2644e",
+   "about": "guess: not seen, wall colour like 198749044, levels from eaves height / 3.1 m"
+  },
+  "235472336": {
+   "levels": 2,
+   "wall": "#dfe5ec",
+   "roofColour": "#4f3935",
+   "about": "guess: not seen, wall colour like 199171015, levels from eaves height / 3.1 m"
+  },
+  "235472338": {
+   "levels": 1,
+   "wall": "#e8cfa0",
+   "roofColour": "#564139",
+   "about": "guess: not seen, wall colour like 198749051, levels from eaves height / 3.1 m"
+  },
+  "235472341": {
+   "levels": 2,
+   "wall": "#d6c4a4",
+   "roofColour": "#362c2e",
+   "about": "guess: not seen, wall colour like 199171000, levels from eaves height / 3.1 m"
+  },
+  "235472344": {
+   "style": "outbuilding",
+   "levels": 1,
+   "wall": "#dcb064",
+   "roofColour": "#976354",
+   "about": "guess: not seen, wall colour like 199171017, levels from eaves height / 3.1 m"
+  },
+  "235472346": {
+   "style": "outbuilding",
+   "levels": 1,
+   "wall": "#dcb064",
+   "roofColour": "#3b2d2d",
+   "about": "guess: not seen, wall colour like 199171017, levels from eaves height / 3.1 m"
+  },
+  "235472348": {
+   "levels": 3,
+   "wall": "#d8cfb8",
+   "roofColour": "#3f282a",
+   "about": "guess: not seen, wall colour like 199170997, levels from eaves height / 3.1 m"
+  },
+  "235472350": {
+   "style": "modern",
+   "levels": 4,
+   "floors": [
+    2.78,
+    2.64,
+    2.64,
+    2.64
+   ],
+   "wall": "#e2e2e0",
+   "frame": "#3a3a3c",
+   "panes": "wide",
+   "surround": "none",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roofColour": "#825e55",
+   "ground": {
+    "0": "SS"
+   },
+   "about": "sure: Modern white house, large dark windows with red-brown panels and rails",
+   "source": "1204049293382048"
+  },
+  "235472353": {
+   "levels": 3,
+   "wall": "#dcb064",
+   "roofColour": "#5d4640",
+   "about": "guess: not seen, wall colour like 199171017, levels from map: OSM building:levels"
+  },
+  "235315632": {
+   "style": "gruenderzeit",
+   "wall": "#cf8268",
+   "trim": "#d79a80",
+   "frame": "#d8cfc0",
+   "plinthColour": "#b9b3a6",
+   "skin": "sandstone",
+   "panes": "double",
+   "surround": "moulded",
+   "heads": "none",
+   "belts": "each",
+   "quoins": false,
+   "shutters": false,
+   "roof": "hipped",
+   "roofColour": "#8f8a86",
+   "roofSkin": "slate",
+   "dormers": "none",
+   "about": "sure: Large school in salmon-red banded stonework, round-arched windows, small arches under the eaves, light stone plinth, lower gym part; metal fence and playground in front",
+   "source": "943678217725014,998551125724065,1235121775069288,215713656776260"
+  },
+  "228605130": {
+   "style": "gruenderzeit",
+   "wall": "#cf8268",
+   "trim": "#d79a80",
+   "frame": "#d8cfc0",
+   "plinthColour": "#b9b3a6",
+   "skin": "sandstone",
+   "panes": "double",
+   "surround": "moulded",
+   "heads": "none",
+   "belts": "each",
+   "quoins": false,
+   "shutters": false,
+   "roof": "hipped",
+   "roofColour": "#8f8a86",
+   "roofSkin": "slate",
+   "dormers": "none",
+   "ground": {
+    "8": "WWWWW"
+   },
+   "about": "sure: Large school in salmon-red banded stonework, round-arched windows, small arches under the eaves, light stone plinth, lower gym part; metal fence and playground in front",
+   "source": "943678217725014,998551125724065,1235121775069288,215713656776260"
+  },
+  "228605128": {
+   "style": "gruenderzeit",
+   "wall": "#cf8268",
+   "trim": "#d79a80",
+   "frame": "#d8cfc0",
+   "plinthColour": "#b9b3a6",
+   "skin": "sandstone",
+   "panes": "double",
+   "surround": "moulded",
+   "heads": "none",
+   "belts": "each",
+   "quoins": false,
+   "shutters": false,
+   "roof": "hipped",
+   "roofColour": "#8f8a86",
+   "roofSkin": "slate",
+   "dormers": "none",
+   "ground": {
+    "10": "WWW"
+   },
+   "about": "sure: Large school in salmon-red banded stonework, round-arched windows, small arches under the eaves, light stone plinth, lower gym part; metal fence and playground in front",
+   "source": "943678217725014,998551125724065,1235121775069288,215713656776260"
+  },
+  "236237143": {
+   "style": "gruenderzeit",
+   "wall": "#cf8268",
+   "trim": "#d79a80",
+   "frame": "#d8cfc0",
+   "plinthColour": "#b9b3a6",
+   "skin": "sandstone",
+   "panes": "double",
+   "surround": "moulded",
+   "heads": "none",
+   "belts": "each",
+   "quoins": false,
+   "shutters": false,
+   "roof": "hipped",
+   "roofColour": "#8f8a86",
+   "roofSkin": "slate",
+   "dormers": "none",
+   "about": "sure: Large school in salmon-red banded stonework, round-arched windows, small arches under the eaves, light stone plinth, lower gym part; metal fence and playground in front",
+   "source": "943678217725014,998551125724065,1235121775069288,215713656776260"
+  },
+  "236237142": {
+   "style": "gruenderzeit",
+   "wall": "#cf8268",
+   "trim": "#d79a80",
+   "frame": "#d8cfc0",
+   "plinthColour": "#b9b3a6",
+   "skin": "sandstone",
+   "panes": "double",
+   "surround": "moulded",
+   "heads": "none",
+   "belts": "each",
+   "quoins": false,
+   "shutters": false,
+   "roof": "hipped",
+   "roofColour": "#8f8a86",
+   "roofSkin": "slate",
+   "dormers": "none",
+   "about": "sure: Large school in salmon-red banded stonework, round-arched windows, small arches under the eaves, light stone plinth, lower gym part; metal fence and playground in front",
+   "source": "943678217725014,998551125724065,1235121775069288,215713656776260"
+  },
+  "235315651": {
+   "style": "gruenderzeit",
+   "wall": "#cf8268",
+   "trim": "#d79a80",
+   "frame": "#d8cfc0",
+   "plinthColour": "#b9b3a6",
+   "skin": "sandstone",
+   "panes": "double",
+   "surround": "moulded",
+   "heads": "none",
+   "belts": "each",
+   "quoins": false,
+   "shutters": false,
+   "roof": "hipped",
+   "roofColour": "#8f8a86",
+   "roofSkin": "slate",
+   "dormers": "none",
+   "about": "sure: Large school in salmon-red banded stonework, round-arched windows, small arches under the eaves, light stone plinth, lower gym part; metal fence and playground in front",
+   "source": "943678217725014,998551125724065,1235121775069288,215713656776260"
+  },
+  "235710674": {
+   "style": "gruenderzeit",
+   "wall": "#cf8268",
+   "trim": "#d79a80",
+   "frame": "#d8cfc0",
+   "plinthColour": "#b9b3a6",
+   "skin": "sandstone",
+   "panes": "double",
+   "surround": "moulded",
+   "heads": "none",
+   "belts": "each",
+   "quoins": false,
+   "shutters": false,
+   "roof": "hipped",
+   "roofColour": "#8f8a86",
+   "roofSkin": "slate",
+   "dormers": "none",
+   "about": "sure: Large school in salmon-red banded stonework, round-arched windows, small arches under the eaves, light stone plinth, lower gym part; metal fence and playground in front",
+   "source": "943678217725014,998551125724065,1235121775069288,215713656776260"
+  },
+  "236237141": {
+   "style": "gruenderzeit",
+   "wall": "#cf8268",
+   "trim": "#d79a80",
+   "frame": "#d8cfc0",
+   "plinthColour": "#b9b3a6",
+   "skin": "sandstone",
+   "panes": "double",
+   "surround": "moulded",
+   "heads": "none",
+   "belts": "each",
+   "quoins": false,
+   "shutters": false,
+   "roof": "hipped",
+   "roofColour": "#8f8a86",
+   "roofSkin": "slate",
+   "dormers": "none",
+   "about": "sure: Large school in salmon-red banded stonework, round-arched windows, small arches under the eaves, light stone plinth, lower gym part; metal fence and playground in front",
+   "source": "943678217725014,998551125724065,1235121775069288,215713656776260"
+  },
+  "236253932": {
+   "style": "gruenderzeit",
+   "levels": 3,
+   "floors": [
+    2.74,
+    2.6,
+    2.6
+   ],
+   "wall": "#d8d4c8",
+   "frame": "#e8e6e0",
+   "roofColour": "#4f3834",
+   "ground": {
+    "3": "SESS"
+   },
+   "about": "part: Blue-grey shop front with a cornice and a red number 19; upper storeys not read",
+   "source": "1980326392105829"
+  },
+  "236253933": {
+   "levels": 1,
+   "wall": "#e4d6c4",
+   "roofColour": "#734c41",
+   "about": "guess: not seen, wall colour like 198571452, levels from eaves height / 3.1 m"
+  },
+  "236253934": {
+   "style": "villa",
+   "levels": 1,
+   "floors": [
+    3.09
+   ],
+   "wall": "#c9cac4",
+   "trim": "#dcdcd4",
+   "frame": "#e2e2dc",
+   "plinthColour": "#b89a86",
+   "panes": "transom",
+   "surround": "moulded",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "flat",
+   "roofColour": "#634a45",
+   "ground": {
+    "0": "WWWWWWW",
+    "1": "DSB"
+   },
+   "about": "sure: Anno 1900: timber winter garden of about 1900 painted light grey, pilasters, round arches with thin bars, wide cornice on small brackets, red sandstone base, flower troughs",
+   "source": "524156927442018,687152707380570,2066591567183698"
+  },
+  "242960408": {
+   "levels": 3,
+   "wall": "#ddd3ab",
+   "roofColour": "#7f615a",
+   "about": "guess: not seen, wall colour like 198590693, levels from eaves height / 3.1 m"
+  },
+  "242960409": {
+   "levels": 2,
+   "wall": "#c9c5c6",
+   "roofColour": "#644b44",
+   "about": "guess: not seen, wall colour like 198590684, levels from eaves height / 3.1 m"
+  },
+  "242960411": {
+   "style": "outbuilding",
+   "levels": 1,
+   "floors": [
+    3.54
+   ],
+   "wall": "#e3d2b8",
+   "frame": "#8a8d8c",
+   "panes": "wide",
+   "surround": "none",
+   "roof": "gabled",
+   "roofColour": "#a45440",
+   "dormers": "none",
+   "ground": {
+    "7": "WD"
+   },
+   "about": "part: Low cream yard building",
+   "source": "2571054059867689"
+  },
+  "242960413": {
+   "levels": 3,
+   "wall": "#c9c5c6",
+   "roofColour": "#574039",
+   "about": "guess: not seen, wall colour like 198590684, levels from map: OSM building:levels"
+  },
+  "242960414": {
+   "style": "outbuilding",
+   "levels": 1,
+   "wall": "#e6dfc6",
+   "roofColour": "#3e383b",
+   "ground": {
+    "1": "GB"
+   },
+   "about": "guess: Behind trees and bins; cream yard wall with an iron stair and balcony stands close by",
+   "source": "489941378936239,233878758490387"
+  },
+  "242960417": {
+   "levels": 1,
+   "wall": "#d9a044",
+   "about": "guess: not seen, wall colour like 242960426, levels from eaves height / 3.1 m"
+  },
+  "242960418": {
+   "style": "outbuilding",
+   "levels": 1,
+   "wall": "#b98840",
+   "roofColour": "#4e3933",
+   "about": "guess: not seen, wall colour like 89166176, levels from eaves height / 3.1 m"
+  },
+  "242960419": {
+   "style": "outbuilding",
+   "levels": 1,
+   "wall": "#eceae4",
+   "roofColour": "#5b4540",
+   "about": "guess: not seen, wall colour like 170928611, levels from eaves height / 3.1 m"
+  },
+  "242960420": {
+   "levels": 1,
+   "wall": "#ddd4bd",
+   "roofColour": "#44352d",
+   "about": "guess: not seen, wall colour like 198590685, levels from eaves height / 3.1 m"
+  },
+  "242960422": {
+   "style": "oldTown",
+   "levels": 2,
+   "floors": [
+    2.85,
+    2.57
+   ],
+   "wall": "#d0ac78",
+   "trim": "#ddd0b4",
+   "frame": "#53574f",
+   "door": "#2f4a3c",
+   "panes": "cross",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "first",
+   "quoins": false,
+   "shutters": false,
+   "roof": "mansard",
+   "roofColour": "#b4543c",
+   "dormers": "shed",
+   "dormerRow": "second",
+   "ground": {
+    "7": "WWDWW"
+   },
+   "about": "sure: Light ochre plaster, white portal frame with green door, orange-red tiled mansard with two dark dormers",
+   "source": "937589340336571,757382004957036"
+  },
+  "242960424": {
+   "style": "classicist",
+   "levels": 3,
+   "floors": [
+    3.85,
+    3.35,
+    3.35
+   ],
+   "wall": "#d8ccab",
+   "trim": "#c9ba92",
+   "frame": "#6f7780",
+   "plinthColour": "#8a8478",
+   "panes": "cross",
+   "surround": "moulded",
+   "heads": "ledge",
+   "belts": "each",
+   "quoins": false,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#6d5247",
+   "dormers": "gable",
+   "dormerRow": "second",
+   "ground": {
+    "7": "WWDWWWS"
+   },
+   "about": "sure: Cream-beige, slightly projecting part with three windows under round shell arches and a relief above the door, frieze of small roses under the cornice, stone plinth",
+   "source": "1422739312058145,3570208473275406"
+  },
+  "242960425": {
+   "style": "classicist",
+   "levels": 3,
+   "floors": [
+    3.28,
+    2.85,
+    2.85
+   ],
+   "wall": "#bcc3cb",
+   "trim": "#d9d3c2",
+   "frame": "#7c2f33",
+   "door": "#7c2f33",
+   "panes": "cross",
+   "surround": "flat",
+   "heads": "ledge",
+   "belts": "each",
+   "quoins": false,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#6d5247",
+   "ground": {
+    "6": "SDSSSE"
+   },
+   "about": "sure: Pale blue-grey, wide triangular gable with a round window over five axes, carved ledges on the first floor, small triangular porch roof over the door, dark red awnings",
+   "source": "3955778338019991,1391075622134027"
+  },
+  "242960426": {
+   "style": "classicist",
+   "levels": 3,
+   "floors": [
+    3.67,
+    3.17,
+    3.17
+   ],
+   "wall": "#d9a044",
+   "trim": "#e9e4d6",
+   "frame": "#3f3d3c",
+   "door": "#2f4a3c",
+   "panes": "cross",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "first",
+   "quoins": false,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#6d5247",
+   "ground": {
+    "5": "SDSWGSS"
+   },
+   "about": "sure: Orange-yellow plaster, wide white window frames, dark windows, white shop windows with thin bars, dark green gate",
+   "source": "997429872602207,313961180272015"
+  },
+  "245769250": {
+   "style": "classicist",
+   "levels": 3,
+   "floors": [
+    3.6,
+    3.2,
+    3.2
+   ],
+   "wall": "#d3a13c",
+   "trim": "#e8e2d0",
+   "frame": "#4a3a34",
+   "panes": "cross",
+   "surround": "flat",
+   "belts": "first",
+   "roof": "gabled",
+   "roofColour": "#6d5247",
+   "ground": {
+    "0": "W",
+    "2": "W"
+   },
+   "about": "part: Yellow ochre, white window frames, dark windows; big plane tree in front",
+   "source": "4054325498173634,136982778484593,153182940098766"
+  },
+  "255665318": {
+   "levels": 2,
+   "wall": "#a08a74",
+   "roofColour": "#5a3f39",
+   "about": "guess: not seen, wall colour like 255665337, levels from eaves height / 3.1 m"
+  },
+  "255665337": {
+   "style": "outbuilding",
+   "levels": 1,
+   "floors": [
+    3.45
+   ],
+   "wall": "#a08a74",
+   "frame": "#4a3a32",
+   "door": "#3f332c",
+   "skin": "redBrick",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#8a5444",
+   "dormers": "none",
+   "ground": {
+    "0": "BGBD"
+   },
+   "about": "sure: Barn of worn brick and rubble stone with dark timber gates",
+   "source": "937589340336571,484598486297704"
+  },
+  "255665339": {
+   "style": "outbuilding",
+   "levels": 1,
+   "floors": [
+    3.43
+   ],
+   "wall": "#ab9c7e",
+   "frame": "#4a3a32",
+   "door": "#4a3a32",
+   "skin": "sandstone",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#8a5444",
+   "dormers": "none",
+   "ground": {
+    "0": "GBDB"
+   },
+   "about": "sure: Rubble stone barn with a dark timber gate",
+   "source": "239856537897862,757382004957036"
+  },
+  "262265938": {
+   "style": "outbuilding",
+   "levels": 1,
+   "floors": [
+    2.4
+   ],
+   "wall": "#b5b3ae",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roofColour": "#2f262a",
+   "about": "sure: Smooth grey garden wall with a stone cover in front of a pink house",
+   "source": "695257689758863"
+  },
+  "262265939": {
+   "levels": 4,
+   "wall": "#d98a4e",
+   "roofColour": "#a37467",
+   "about": "guess: not seen, wall colour like 223404238, levels from eaves height / 3.1 m"
+  },
+  "280718664": {
+   "style": "gruenderzeit",
+   "levels": 3,
+   "floors": [
+    4.2,
+    4.0,
+    4.0
+   ],
+   "wall": "#c4573f",
+   "trim": "#d8ccb2",
+   "frame": "#e2dfd8",
+   "panes": "transom",
+   "surround": "moulded",
+   "heads": "pediments",
+   "quoins": true,
+   "roof": "gabled",
+   "roofColour": "#6b4b40",
+   "ground": {
+    "2": "DW"
+   },
+   "about": "part: Dingelstedtstraße, next to the VR Bank: red plaster with cream bands and frames, round-arched doorway",
+   "source": "c72059173,959740358175768,841398200107964"
+  },
+  "307487294": {
+   "style": "classicist",
+   "levels": 3,
+   "floors": [
+    4.1,
+    3.4,
+    3.0
+   ],
+   "wall": "#d3cfc4",
+   "trim": "#eae8e0",
+   "frame": "#4d4a45",
+   "panes": "cross",
+   "window": [
+    1.1,
+    1.9,
+    0.75
+   ],
+   "surround": "moulded",
+   "heads": "pediments",
+   "belts": "first",
+   "quoins": true,
+   "base": true,
+   "shutters": false,
+   "plinthColour": "#d9d8d2",
+   "roof": "gabled",
+   "roofColour": "#9a5a47",
+   "dormers": "none",
+   "gable": "none",
+   "dentils": false,
+   "ground": {
+    "6": "SSSSSSS",
+    "7": "SSESD"
+   },
+   "about": "sure: Grey-beige plaster with white surrounds, ledges and triangles on the first floor, corner blocks, large shop windows between pale grooved piers; the paler half towards the fountain has the same plaster here; roof from the air photo",
+   "source": "1240402790150065,1192617571661555,165961112042388,276910837291402"
+  },
+  "307494509": {
+   "style": "oldTown",
+   "levels": 3,
+   "floors": [
+    3.28,
+    2.99,
+    2.99
+   ],
+   "wall": "#cdb48c",
+   "roofColour": "#9b4f3e",
+   "about": "part: Sand-coloured rough plaster; only a close view exists",
+   "source": "124224500282567"
+  },
+  "307533096": {
+   "levels": 4,
+   "wall": "#d8d6d0",
+   "roofColour": "#553d3a",
+   "about": "guess: not seen, wall colour like 229149511, levels from eaves height / 3.1 m"
+  },
+  "307533098": {
+   "levels": 2,
+   "wall": "#cfc3ac",
+   "about": "guess: not seen, wall colour like 229149509, levels from eaves height / 3.1 m"
+  },
+  "307533100": {
+   "levels": 2,
+   "wall": "#d8d6d0",
+   "roofColour": "#99695a",
+   "about": "guess: not seen, wall colour like 229149511, levels from map: OSM building:levels"
+  },
+  "307533101": {
+   "levels": 1,
+   "wall": "#cfae68",
+   "roofColour": "#2e262a",
+   "about": "guess: not seen, wall colour like 229149512, levels from map: OSM building:levels"
+  },
+  "316800000": {
+   "levels": 3,
+   "wall": "#e4e2de",
+   "roofColour": "#89635a",
+   "about": "guess: not seen, wall colour like 230122182, levels from eaves height / 3.1 m"
+  },
+  "316800001": {
+   "style": "oldTown",
+   "levels": 3,
+   "floors": [
+    3.26,
+    3.04,
+    3.04
+   ],
+   "wall": "#d9c39a",
+   "trim": "#a3a09c",
+   "frame": "#efeee8",
+   "panes": "wide",
+   "surround": "flat",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#8a5a4a",
+   "dormers": "shed",
+   "dormerRow": "second",
+   "ground": {
+    "1": "SS",
+    "2": "ESDS"
+   },
+   "about": "sure: Two fronts in one outline: left half ochre with triple windows in grey frames and one wide dark shop window; right half at the corner with an apricot ground floor, red-brown windows and light grey diamond slates on the upper storeys",
+   "source": "636971867699413,1903660496464775,476422550305469"
+  },
+  "316800002": {
+   "style": "gruenderzeit",
+   "levels": 4,
+   "floors": [
+    2.88,
+    2.73,
+    2.73,
+    2.73
+   ],
+   "wall": "#b9cdb0",
+   "trim": "#dfe5d4",
+   "frame": "#efeee8",
+   "door": "#8a6a3c",
+   "panes": "transom",
+   "surround": "moulded",
+   "heads": "none",
+   "belts": "first",
+   "quoins": false,
+   "shutters": false,
+   "roof": "mansard",
+   "roofColour": "#9e5e49",
+   "ground": {
+    "7": "SDS"
+   },
+   "about": "sure: Light green, shop windows and an arched timber entrance",
+   "source": "476422550305469,307568067659613,636971867699413"
+  },
+  "170928610": {
+   "style": "modern",
+   "wall": "#dfe3e2",
+   "trim": "#8fb8a0",
+   "frame": "#efeee8",
+   "panes": "wide",
+   "surround": "none",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "flat",
+   "roofColour": "#7d5447",
+   "dormers": "none",
+   "ground": {
+    "2": "WWWWW"
+   },
+   "about": "sure: Modern offices: white and light green panels, long front with ochre sliding slats and steel walkways, hedges in front",
+   "source": "902499663813794,584063399145686,1183137378806258"
+  },
+  "463233928": {
+   "style": "modern",
+   "levels": 4,
+   "floors": [
+    2.72,
+    2.59,
+    2.59,
+    2.59
+   ],
+   "wall": "#dfe3e2",
+   "trim": "#8fb8a0",
+   "frame": "#efeee8",
+   "panes": "wide",
+   "surround": "none",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "flat",
+   "roofColour": "#7d5447",
+   "dormers": "none",
+   "ground": {
+    "3": "WWSSS"
+   },
+   "about": "sure: Modern offices: white and light green panels, long front with ochre sliding slats and steel walkways, hedges in front",
+   "source": "902499663813794,584063399145686,1183137378806258"
+  },
+  "667907145": {
+   "style": "postwar",
+   "levels": 3,
+   "floors": [
+    3.22,
+    3.06,
+    3.06
+   ],
+   "wall": "#d19a90",
+   "frame": "#efeee8",
+   "surround": "none",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roofColour": "#a15a45",
+   "ground": {
+    "0": "WWDWWW"
+   },
+   "about": "sure: Pink, white windows, canopy",
+   "source": "133793632130921"
+  },
+  "667907146": {
+   "style": "postwar",
+   "levels": 3,
+   "floors": [
+    3.22,
+    3.06,
+    3.06
+   ],
+   "wall": "#dba974",
+   "frame": "#6f7f8c",
+   "plinthColour": "#77766a",
+   "surround": "none",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roofColour": "#a05944",
+   "dormers": "window",
+   "dormerRow": "second",
+   "ground": {
+    "0": "WWWDWWW"
+   },
+   "about": "sure: Peach, blue-grey windows, canopy, roof hatches",
+   "source": "928930824594741,520093142687112"
+  },
+  "675610408": {
+   "style": "classicist",
+   "levels": 1,
+   "floors": [
+    3.82
+   ],
+   "wall": "#d9c69c",
+   "trim": "#c9b586",
+   "frame": "#a08a50",
+   "panes": "wide",
+   "surround": "none",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "flat",
+   "roofColour": "#5b3f39",
+   "ground": {
+    "3": "SS"
+   },
+   "about": "sure: One-storey shop wing between two houses, pilasters, small striped awning",
+   "source": "159999246073897,24092139790392897"
+  },
+  "754217451": {
+   "style": "modern",
+   "levels": 4,
+   "wall": "#77757a",
+   "trim": "#6a686d",
+   "frame": "#3f5c8c",
+   "panes": "wide",
+   "surround": "none",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "flat",
+   "dormers": "none",
+   "about": "sure: Dark grey modern block of four storeys with bands of blue-framed windows and a flat roof",
+   "source": "813762956183058"
+  },
+  "995563317": {
+   "style": "outbuilding",
+   "levels": 1,
+   "wall": "#c4ac98",
+   "about": "guess: not seen, wall colour like 235315652, levels from eaves height / 3.1 m"
+  },
+  "1029642056": {
+   "levels": 2,
+   "wall": "#a9a49a",
+   "roofColour": "#242027",
+   "about": "guess: not seen, wall colour like 198590694, levels from eaves height / 3.1 m"
+  },
+  "1029642057": {
+   "levels": 3,
+   "wall": "#c9c5c6",
+   "roofColour": "#7e3f35",
+   "about": "guess: not seen, wall colour like 198590684, levels from eaves height / 3.1 m"
+  },
+  "1029642058": {
+   "style": "outbuilding",
+   "levels": 1,
+   "wall": "#d8ccab",
+   "roofColour": "#1f1f25",
+   "about": "guess: not seen, wall colour like 242960424, levels from eaves height / 3.1 m"
+  },
+  "1038337469": {
+   "style": "gruenderzeit",
+   "levels": 4,
+   "wall": "#cfc8ba",
+   "trim": "#e0d8c6",
+   "frame": "#4f453c",
+   "skin": "sandstone",
+   "panes": "transom",
+   "surround": "moulded",
+   "heads": "pediments",
+   "belts": "each",
+   "roof": "mansard",
+   "roofColour": "#8d5a4a",
+   "dormers": "segment",
+   "ground": {
+    "2": "SSSSESSSS",
+    "3": "SSDSESSSS"
+   },
+   "about": "part: Schillerstraße 13-15: old neo-baroque front kept (columns, balustrades, garlands) with a new house behind; photos show it held by steel frames in 2019, so colours after the repair are a guess",
+   "source": "c82602878,c82602888,140830954735831,825650928040144,185875113268716,825650928040144,185875113268716,825650928040144,185875113268716,825650928040144,185875113268716,825650928040144,185875113268716,825650928040144,185875113268716"
+  },
+  "1419101768": {
+   "levels": 4,
+   "wall": "#b08d6c",
+   "roofColour": "#a37264",
+   "about": "guess: not seen, wall colour like 233480409, levels from eaves height / 3.1 m"
+  },
+  "1499608252": {
+   "levels": 2,
+   "wall": "#8fa294",
+   "roofColour": "#502e2b",
+   "about": "guess: not seen, wall colour like 223404229, levels from eaves height / 3.1 m"
+  },
+  "1499608253": {
+   "levels": 2,
+   "wall": "#cfc3b5",
+   "roofColour": "#815c53",
+   "about": "guess: not seen, wall colour like 223404234, levels from eaves height / 3.1 m"
+  },
+  "1499608254": {
+   "style": "oldTown",
+   "levels": 2,
+   "wall": "#e6e2d8",
+   "trim": "#8b8782",
+   "frame": "#b0484a",
+   "plinthColour": "#a39c92",
+   "door": "#4a3a30",
+   "panes": "cross",
+   "surround": "moulded",
+   "belts": "first",
+   "quoins": true,
+   "roof": "gabled",
+   "roofColour": "#b4694a",
+   "dormers": "none",
+   "about": "part: Part of Johanns Hof seen from the side"
+  },
+  "1499608255": {
+   "levels": 3,
+   "wall": "#e6e2d8",
+   "roofColour": "#a6664e",
+   "about": "guess: not seen, wall colour like 1499608254, levels from eaves height / 3.1 m"
+  },
+  "1499608256": {
+   "levels": 3,
+   "wall": "#e6e2d8",
+   "roofColour": "#693933",
+   "about": "guess: not seen, wall colour like 1499608259, levels from eaves height / 3.1 m"
+  },
+  "1499608257": {
+   "style": "oldTown",
+   "levels": 2,
+   "floors": [
+    3.69,
+    3.58
+   ],
+   "wall": "#e6e2d8",
+   "trim": "#8b8782",
+   "frame": "#b0484a",
+   "plinthColour": "#a39c92",
+   "door": "#4a3a30",
+   "panes": "cross",
+   "surround": "moulded",
+   "heads": "none",
+   "belts": "first",
+   "quoins": true,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#b4694a",
+   "dormers": "none",
+   "ground": {
+    "0": "BDW",
+    "1": "DWWWWWW"
+   },
+   "about": "sure: Johanns Hof: white rough plaster, red-pink windows in deep grey stone frames, stone quoins, rounded corner with an arched gate, steep gable to Scherfgasse with an arched Renaissance portal",
+   "source": "2239950116421222,1883279335755647,800597623771714,200127381744155"
+  },
+  "1499608258": {
+   "style": "oldTown",
+   "levels": 2,
+   "floors": [
+    3.43,
+    2.91
+   ],
+   "wall": "#e2ddd0",
+   "trim": "#c2b79f",
+   "frame": "#6f665c",
+   "door": "#8f959c",
+   "panes": "double",
+   "surround": "moulded",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#b4694a",
+   "dormers": "none",
+   "ground": {
+    "1": "DWWWWWWW"
+   },
+   "about": "sure: Restaurant wing with a long row of narrow stone windows, wide low eaves, planters",
+   "source": "2239950116421222,698502672542397"
+  },
+  "1499608259": {
+   "style": "oldTown",
+   "levels": 2,
+   "floors": [
+    4.6,
+    4.47
+   ],
+   "wall": "#e6e2d8",
+   "trim": "#8b8782",
+   "frame": "#b0484a",
+   "plinthColour": "#a39c92",
+   "door": "#4a3a30",
+   "panes": "cross",
+   "surround": "moulded",
+   "heads": "none",
+   "belts": "first",
+   "quoins": true,
+   "shutters": false,
+   "roof": "gabled",
+   "roofColour": "#b4694a",
+   "dormers": "none",
+   "ground": {
+    "1": "WWWWW"
+   },
+   "about": "sure: South wing of Johanns Hof",
+   "source": "1133914333776595"
+  },
+  "1499608260": {
+   "levels": 3,
+   "wall": "#e6e2d8",
+   "roofColour": "#6e524c",
+   "about": "guess: not seen, wall colour like 1499608257, levels from eaves height / 3.1 m"
+  },
+  "1499608261": {
+   "levels": 3,
+   "wall": "#efeee8",
+   "roofColour": "#794f44",
+   "about": "guess: not seen, wall colour like 223404235, levels from eaves height / 3.1 m"
+  },
+  "9000000001": {
+   "style": "gruenderzeit",
+   "levels": 2,
+   "floors": [
+    3.75,
+    3.0
+   ],
+   "wall": "#a3654f",
+   "trim": "#e8e2d6",
+   "frame": "#efebe2",
+   "panes": "transom",
+   "window": [
+    1.0,
+    1.75,
+    0.8
+   ],
+   "surround": "flat",
+   "heads": "none",
+   "belts": "none",
+   "quoins": false,
+   "base": false,
+   "shutters": false,
+   "roof": "mansard",
+   "roofColour": "#8a4a3a",
+   "dormers": "shed",
+   "dormerWidth": 1.9,
+   "dormerAxes": [
+    1,
+    3
+   ],
+   "gable": "none",
+   "ground": {
+    "0": "GSSES"
+   },
+   "about": "sure: Red-orange plaster, five upper windows in flat white surrounds, red tiled mansard with a triple and a single dormer, shops below",
+   "source": "502837737740000,326160988945767,485220752682314,299581855158975"
+  },
+  "9000000002": {
+   "style": "classicist",
+   "levels": 4,
+   "wall": "#e6e5e0",
+   "trim": "#b9b6b0",
+   "frame": "#4b4f55",
+   "panes": "cross",
+   "surround": "moulded",
+   "heads": "ledge",
+   "belts": "each",
+   "quoins": false,
+   "shutters": false,
+   "base": true,
+   "roof": "gabled",
+   "roofColour": "#6d5247",
+   "dormers": "none",
+   "gable": "none",
+   "dentils": true,
+   "window": [
+    1.05,
+    1.75,
+    0.8
+   ],
+   "roofSlope": 8,
+   "gableFront": true,
+   "isArched": true,
+   "floors": [
+    4.5,
+    3.3,
+    3.3,
+    3.1
+   ],
+   "ground": {
+    "0": "SSDS"
+   },
+   "about": "sure: Raised middle of the white front, four axes with an attic storey under a very flat triangle, passage next to the shop",
+   "source": "907215926792203,276910837291402,467143204597435,1240402790150065"
+  }
+ }
+}

@@ -1,0 +1,2 @@
+/** Ends of ridges: metres between two cross-sections, sections over which a ridge ends, metres past the beginning of its end at which nothing lies any more, share of the reach by which the rim of the end wanders, share of the height that is lost towards it and how far, in the measure of the rows, the last bit sinks so that no splinters are left lying */
+export const ridgeEnd = { step: 0.25, sections: 5, reach: 1.25, wander: 0.55, lower: 0.3, sunk: 0.15 }

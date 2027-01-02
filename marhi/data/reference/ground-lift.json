@@ -1,0 +1,266 @@
+{
+ "about": "The forecourt of the institute made level; heights above the lowest ground",
+ "reach": 45,
+ "stiffness": 1,
+ "marks": [
+  {
+   "x": 22,
+   "z": 0,
+   "y": 10.0,
+   "sigma": 0.02,
+   "why": "forecourt, level before the two door steps (m-1)"
+  },
+  {
+   "x": 22,
+   "z": 10,
+   "y": 10.0,
+   "sigma": 0.02,
+   "why": "forecourt, level before the two door steps (m-1)"
+  },
+  {
+   "x": 22,
+   "z": 20,
+   "y": 10.0,
+   "sigma": 0.02,
+   "why": "forecourt, level before the two door steps (m-1)"
+  },
+  {
+   "x": 30,
+   "z": 0,
+   "y": 10.0,
+   "sigma": 0.02,
+   "why": "forecourt, level before the two door steps (m-1)"
+  },
+  {
+   "x": 30,
+   "z": 10,
+   "y": 10.0,
+   "sigma": 0.02,
+   "why": "forecourt, level before the two door steps (m-1)"
+  },
+  {
+   "x": 30,
+   "z": 20,
+   "y": 10.0,
+   "sigma": 0.02,
+   "why": "forecourt, level before the two door steps (m-1)"
+  },
+  {
+   "x": 40,
+   "z": 0,
+   "y": 10.0,
+   "sigma": 0.02,
+   "why": "forecourt, level before the two door steps (m-1)"
+  },
+  {
+   "x": 40,
+   "z": 10,
+   "y": 10.0,
+   "sigma": 0.02,
+   "why": "forecourt, level before the two door steps (m-1)"
+  },
+  {
+   "x": 40,
+   "z": 20,
+   "y": 10.0,
+   "sigma": 0.02,
+   "why": "forecourt, level before the two door steps (m-1)"
+  },
+  {
+   "x": 58,
+   "z": -70,
+   "y": 12.85,
+   "sigma": 0.05,
+   "why": "lower, so that the foot of 11/3 is right (m-1, photo 200603927)"
+  },
+  {
+   "x": 58,
+   "z": -50,
+   "y": 12.15,
+   "sigma": 0.05,
+   "why": "lower, so that the foot of 11/3 is right (m-1, photo 200603927)"
+  },
+  {
+   "x": 58,
+   "z": -30,
+   "y": 11.8,
+   "sigma": 0.05,
+   "why": "lower, so that the foot of 11/3 is right (m-1, photo 200603927)"
+  },
+  {
+   "x": 58,
+   "z": -10,
+   "y": 11.14,
+   "sigma": 0.05,
+   "why": "stays"
+  },
+  {
+   "x": 58,
+   "z": 10,
+   "y": 10.51,
+   "sigma": 0.05,
+   "why": "stays"
+  },
+  {
+   "x": 58,
+   "z": 30,
+   "y": 10.09,
+   "sigma": 0.05,
+   "why": "stays"
+  },
+  {
+   "x": 58,
+   "z": 50,
+   "y": 9.86,
+   "sigma": 0.05,
+   "why": "stays"
+  },
+  {
+   "x": 58,
+   "z": 70,
+   "y": 9.76,
+   "sigma": 0.05,
+   "why": "stays"
+  },
+  {
+   "x": -20,
+   "z": -70,
+   "y": 11.03,
+   "sigma": 0.05,
+   "why": "stays"
+  },
+  {
+   "x": -20,
+   "z": -50,
+   "y": 10.96,
+   "sigma": 0.05,
+   "why": "stays"
+  },
+  {
+   "x": -20,
+   "z": -30,
+   "y": 10.71,
+   "sigma": 0.05,
+   "why": "stays"
+  },
+  {
+   "x": -20,
+   "z": -10,
+   "y": 10.31,
+   "sigma": 0.05,
+   "why": "stays"
+  },
+  {
+   "x": -20,
+   "z": 10,
+   "y": 9.83,
+   "sigma": 0.05,
+   "why": "stays"
+  },
+  {
+   "x": -20,
+   "z": 30,
+   "y": 9.35,
+   "sigma": 0.05,
+   "why": "stays"
+  },
+  {
+   "x": -20,
+   "z": 50,
+   "y": 8.97,
+   "sigma": 0.05,
+   "why": "stays"
+  },
+  {
+   "x": -20,
+   "z": 70,
+   "y": 8.73,
+   "sigma": 0.05,
+   "why": "stays"
+  },
+  {
+   "x": 0,
+   "z": -60,
+   "y": 11.81,
+   "sigma": 0.05,
+   "why": "stays"
+  },
+  {
+   "x": 0,
+   "z": 70,
+   "y": 9.11,
+   "sigma": 0.05,
+   "why": "stays"
+  },
+  {
+   "x": 20,
+   "z": -60,
+   "y": 12.27,
+   "sigma": 0.05,
+   "why": "stays"
+  },
+  {
+   "x": 20,
+   "z": 70,
+   "y": 9.35,
+   "sigma": 0.05,
+   "why": "stays"
+  },
+  {
+   "x": 40,
+   "z": -60,
+   "y": 12.3,
+   "sigma": 0.05,
+   "why": "lower, so that the foot of 11/3 is right (m-1, photo 200603927)"
+  },
+  {
+   "x": 40,
+   "z": 70,
+   "y": 9.5,
+   "sigma": 0.05,
+   "why": "stays"
+  },
+  {
+   "x": 48.5,
+   "z": -24,
+   "y": 11.3,
+   "sigma": 0.03,
+   "why": "foot of the wall of 11/3, m-1 after photo 200603927 (April 2026)"
+  },
+  {
+   "x": 48.5,
+   "z": -45,
+   "y": 11.75,
+   "sigma": 0.03,
+   "why": "foot of the wall of 11/3, m-1 after photo 200603927 (April 2026)"
+  },
+  {
+   "x": 48.5,
+   "z": -57,
+   "y": 12.05,
+   "sigma": 0.03,
+   "why": "foot of the wall of 11/3, m-1 after photo 200603927 (April 2026)"
+  },
+  {
+   "x": 48.5,
+   "z": -68,
+   "y": 12.5,
+   "sigma": 0.03,
+   "why": "foot of the wall of 11/3, m-1 after photo 200603927 (April 2026)"
+  },
+  {
+   "x": 40,
+   "z": -70,
+   "y": 12.55,
+   "sigma": 0.03,
+   "why": "foot of the wall of 11/3, m-1 after photo 200603927 (April 2026)"
+  },
+  {
+   "x": 34,
+   "z": -70,
+   "y": 12.5,
+   "sigma": 0.03,
+   "why": "foot of the wall of 11/3, m-1 after photo 200603927 (April 2026)"
+  }
+ ]
+}

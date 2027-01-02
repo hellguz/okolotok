@@ -1,0 +1,8 @@
+{
+ "about": "One height offset per house in metres. It moves the whole measured front together with the wall tops and raised parts of its design; walls, cornices, windows, signs and gates keep their places to each other. Set it when the terrain under a house changes.",
+ "offsets": {
+  "396795660": -1.2,
+  "36814761": -1.2,
+  "1189351060": 0
+ }
+}

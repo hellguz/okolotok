@@ -1,0 +1,196 @@
+{
+ "zebra": {
+  "length": 3.0,
+  "bar": 0.5,
+  "gap": 0.5,
+  "yellowBetween": false
+ },
+ "middleLine": {
+  "dash": 3,
+  "gap": 9,
+  "width": 0.1,
+  "doubleFrom": 4
+ },
+ "laneLine": {
+  "dash": 3,
+  "gap": 9,
+  "width": 0.1
+ },
+ "stopLine": 0.5,
+ "unmarkedKinds": [
+  "service",
+  "residential",
+  "living_street",
+  "track",
+  "unclassified"
+ ],
+ "crossingSigns": true,
+ "tactilePlates": false,
+ "pavingTones": {
+  "about": "concrete tiles, concrete slabs, stone dust of paths and yards, bare rock",
+  "slabs": 0,
+  "pavers": 128,
+  "redPavers": 190,
+  "setts": 255
+ },
+ "surfacesOf": {
+  "road": {
+   "gravel": "redPavers",
+   "fine_gravel": "redPavers",
+   "compacted": "redPavers",
+   "pebblestone": "redPavers",
+   "unpaved": "redPavers",
+   "concrete:plates": "pavers"
+  },
+  "parking": {
+   "gravel": "redPavers",
+   "fine_gravel": "redPavers",
+   "compacted": "redPavers",
+   "unpaved": "redPavers"
+  },
+  "path": {
+   "concrete:plates": "pavers"
+  }
+ },
+ "defaultLevels": {
+  "kindergarten": 1,
+  "school": 2,
+  "apartments": 4,
+  "house": 1,
+  "detached": 1,
+  "garage": 1,
+  "garages": 1,
+  "shed": 1,
+  "retail": 1,
+  "service": 1,
+  "yes": 1
+ },
+ "storey": {
+  "stalinist": 3.0,
+  "public": 3.2,
+  "small": 2.8,
+  "brick": 2.8,
+  "panel": 2.8
+ },
+ "roofs": {
+  "pitchedUpTo": 2,
+  "pitched": [
+   "house",
+   "detached",
+   "yes",
+   "residential",
+   "semidetached_house",
+   "farm",
+   "shed",
+   "barn",
+   "church",
+   "train_station"
+  ],
+  "smallest": 14,
+  "pitchedLargest": 420,
+  "shape": "gabled",
+  "pitch": {
+   "gabled": 30,
+   "hipped": 24,
+   "mansard": 65,
+   "skillion": 10
+  },
+  "skin": "waveSheet",
+  "flatSkin": null,
+  "colours": [
+   "#8d8f8b",
+   "#7a2f2a",
+   "#2f5a40",
+   "#8d8f8b",
+   "#4c3426",
+   "#6d7478"
+  ],
+  "flatColour": "#77797a"
+ },
+ "walls": {
+  "stalinist": [
+   "#e4e0d6"
+  ],
+  "panel": [
+   "#e2dfd6",
+   "#d9d5ca",
+   "#e6e4de"
+  ],
+  "brick": [
+   "#e0ddd3",
+   "#b98e6c",
+   "#d8d2c4"
+  ],
+  "small": [
+   "#d8d2c4",
+   "#b4603f",
+   "#c9b27c",
+   "#8f9a8c"
+  ],
+  "public": [
+   "#e2dfd6",
+   "#d8d2c4"
+  ]
+ },
+ "wallsByKind": {
+  "garages": [
+   "#cfccc2"
+  ],
+  "garage": [
+   "#cfccc2"
+  ],
+  "retail": [
+   "#d9d5ca",
+   "#e2dfd6"
+  ],
+  "shed": [
+   "#8a4a38",
+   "#6f6a60"
+  ],
+  "kindergarten": [
+   "#d8d2c4"
+  ]
+ },
+ "trims": [
+  "#e8e6e0"
+ ],
+ "wallSkins": {
+  "small": null
+ },
+ "guessedTrees": {
+  "gardens": 0.0025,
+  "woods": 0.03,
+  "kinds": {
+   "pine": 6,
+   "birch": 3,
+   "spruce": 2,
+   "maple": 0.5,
+   "bird-cherry": 0.6,
+   "poplar": 0.4
+  }
+ },
+ "shopWords": {
+  "convenience": "Kioski",
+  "supermarket": "Ruokakauppa",
+  "pharmacy": "Apteekki",
+  "florist": "Kukkakauppa",
+  "fast_food": "Grilli",
+  "restaurant": "Ravintola",
+  "pub": "Pub",
+  "bar": "Baari",
+  "cafe": "Kahvila",
+  "bakery": "Leipomo",
+  "hairdresser": "Parturi-Kampaamo",
+  "beauty": "Kauneushoitola",
+  "bank": "Pankki",
+  "clothes": "Vaatteet",
+  "books": "Kirjakauppa",
+  "second_hand": "Kirpputori",
+  "bicycle": "Pyörähuolto",
+  "library": "Kirjasto",
+  "kindergarten": "Päiväkoti",
+  "other": "Liike"
+ },
+ "about_fi": "Helsinki suburb of the 1960s: yellow and white road marks, concrete paving, flat felt roofs, walls of panels and white plaster",
+ "lampsOnlyMapped": true
+}

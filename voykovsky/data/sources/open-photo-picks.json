@@ -1,0 +1,1139 @@
+{
+ "about": "Photos chosen by eye for v2. fetch-open-photos.mjs checks the licence of each again before it downloads.",
+ "categories": [
+  "Voykovskaya",
+  "Leningradskoye Highway",
+  "Ganetskogo Square",
+  "Kosmonavta Volkova Street",
+  "Zoi i Aleksandra Kosmodemyanskikh Street",
+  "Varshava cinema, Moscow",
+  "1st Novopodmoskovniy Lane",
+  "2nd Novopodmoskovniy Lane",
+  "Voykovsky District, Moscow",
+  "Voykovsky District",
+  "1st Voykovsky Passage",
+  "2nd Voykovsky Passage"
+ ],
+ "commons": [
+  {
+   "id": 39404660,
+   "title": "1NovopodmPereulok.jpg",
+   "subject": "building facade"
+  },
+  {
+   "id": 39404658,
+   "title": "1NovopodmPereulok2.jpg",
+   "subject": "building facade"
+  },
+  {
+   "id": 39404652,
+   "title": "1NovopodmPereulok3.jpg",
+   "subject": "street and ground"
+  },
+  {
+   "id": 141771914,
+   "title": "1st Novopodmoskovniy lane 2023-12 1701627633.tif",
+   "subject": "courtyard"
+  },
+  {
+   "id": 178842753,
+   "title": "20180514 Voykovsky district 03.jpg",
+   "subject": "trees"
+  },
+  {
+   "id": 178954975,
+   "title": "20180517 Voykovsky district 01.jpg",
+   "subject": "park"
+  },
+  {
+   "id": 178132676,
+   "title": "20180522 Voykovsky district 01.jpg",
+   "subject": "building facade"
+  },
+  {
+   "id": 178132673,
+   "title": "20180522 Voykovsky district 02.jpg",
+   "subject": "building facade"
+  },
+  {
+   "id": 178132675,
+   "title": "20180522 Voykovsky district 03.jpg",
+   "subject": "park"
+  },
+  {
+   "id": 177622134,
+   "title": "20181120 Zoi i Aleksandra Kosmodemyanskikh Street 04.jpg",
+   "subject": "street and ground"
+  },
+  {
+   "id": 177622135,
+   "title": "20181120 Zoi i Aleksandra Kosmodemyanskikh Street 05.jpg",
+   "subject": "street and ground"
+  },
+  {
+   "id": 176965423,
+   "title": "20191004 Voykovsky district 01.jpg",
+   "subject": "trees"
+  },
+  {
+   "id": 176544896,
+   "title": "20200303 Voykovsky district 01.jpg",
+   "subject": "park"
+  },
+  {
+   "id": 176544895,
+   "title": "20200303 Voykovsky district 02.jpg",
+   "subject": "park"
+  },
+  {
+   "id": 176544894,
+   "title": "20200303 Voykovsky district 03.jpg",
+   "subject": "park"
+  },
+  {
+   "id": 176159403,
+   "title": "20210329 Voykovsky district 01.jpg",
+   "subject": "street objects"
+  },
+  {
+   "id": 176159404,
+   "title": "20210329 Voykovsky district 02.jpg",
+   "subject": "street objects"
+  },
+  {
+   "id": 41400255,
+   "title": "2VoikoskiProezdMsk3.JPG",
+   "subject": "building facade"
+  },
+  {
+   "id": 40769838,
+   "title": "GanezkokoSqMsk1.JPG",
+   "subject": "square"
+  },
+  {
+   "id": 40769837,
+   "title": "GanezkokoSqMsk2.JPG",
+   "subject": "square"
+  },
+  {
+   "id": 40769841,
+   "title": "GanezkokoSqMsk3.JPG",
+   "subject": "square"
+  },
+  {
+   "id": 40769842,
+   "title": "GanezkokoSqMsk5.JPG",
+   "subject": "square"
+  },
+  {
+   "id": 143135572,
+   "title": "Master Bank 2013-11 1385842620.JPG",
+   "subject": "building facade"
+  },
+  {
+   "id": 143135578,
+   "title": "Master Bank 2013-11 1385842627.JPG",
+   "subject": "building facade"
+  },
+  {
+   "id": 141772021,
+   "title": "Metro Voikovskaya tram loop 2023-12 1701626604.tif",
+   "subject": "metro entrance"
+  },
+  {
+   "id": 151869405,
+   "title": "Moscow - Chestnut leaves, Vorovsky Park.jpg",
+   "subject": "trees"
+  },
+  {
+   "id": 151869402,
+   "title": "Moscow - Chestnut leaves, Vorovsky Park1.jpg",
+   "subject": "trees"
+  },
+  {
+   "id": 155133823,
+   "title": "Moscow - Vorovsky Park 2024-6 2.jpg",
+   "subject": "street objects"
+  },
+  {
+   "id": 155156685,
+   "title": "Moscow - Zoya and Alexander Kosmodemyanskikh Street.jpg",
+   "subject": "trees"
+  },
+  {
+   "id": 156479875,
+   "title": "Moscow 3rd Leningradsky overpass 2003-01 1042201533.JPG",
+   "subject": "building facade"
+  },
+  {
+   "id": 156479989,
+   "title": "Moscow Podmoskovnaya station 2003-01 1042201650.JPG",
+   "subject": "bridge"
+  },
+  {
+   "id": 156445160,
+   "title": "Moscow Zoi i Aleksandra Kosmodemyanskikh Street 2003-03 1047822323.JPG",
+   "subject": "street and ground"
+  },
+  {
+   "id": 153508528,
+   "title": "Moscow Zoi i Aleksandra Kosmodemyanskikh Street 2003-06 1055169040.JPG",
+   "subject": "trees"
+  },
+  {
+   "id": 154779410,
+   "title": "Moscow bus 11402 2010-02 1267293884 Zoi i Aleksandra Kosmodemyanskikh Street Ikarus 415.tif",
+   "subject": "building facade"
+  },
+  {
+   "id": 114642029,
+   "title": "Moscow metro 2006-03-19 Crash at Voikovskaya 04.jpg",
+   "subject": "building facade"
+  },
+  {
+   "id": 114621777,
+   "title": "Moscow metro Unimog truck 2006-03-19 м825ен99.jpg",
+   "subject": "building facade"
+  },
+  {
+   "id": 195832912,
+   "title": "Moscow tram 0314 2006-03 1142867696 Leningradskoye Highway GS-4.JPG",
+   "subject": "bridge"
+  },
+  {
+   "id": 195713254,
+   "title": "Moscow tram 0326 2006-01 1136297610 Zoi i Aleksandra Kosmodemyanskikh Street Tatra T3.jpg",
+   "subject": "building facade"
+  },
+  {
+   "id": 195713344,
+   "title": "Moscow tram 0326 2006-01 1136297613 Zoi i Aleksandra Kosmodemyanskikh Street Tatra T3.jpg",
+   "subject": "building facade"
+  },
+  {
+   "id": 195713439,
+   "title": "Moscow tram 0326 2006-01 1136297616 Zoi i Aleksandra Kosmodemyanskikh Street Tatra T3.jpg",
+   "subject": "building facade"
+  },
+  {
+   "id": 141772923,
+   "title": "Moscow tram 30606 2023-12 1701627240 Zoi i Aleksandra Kosmodemyanskikh Street 71-911.tif",
+   "subject": "street objects"
+  },
+  {
+   "id": 141792297,
+   "title": "Moscow tram 30616 2023-12 1701626626 Metro Voikovskaya tram loop 71-911.tif",
+   "subject": "street objects"
+  },
+  {
+   "id": 141772570,
+   "title": "Moscow tram 31422 2023-12 1701627264 Zoi i Aleksandra Kosmodemyanskikh Street 71-931.tif",
+   "subject": "building facade"
+  },
+  {
+   "id": 141772834,
+   "title": "Moscow tram 31453 2023-12 1701627083 Zoi i Aleksandra Kosmodemyanskikh Street 71-931.tif",
+   "subject": "building facade"
+  },
+  {
+   "id": 153512890,
+   "title": "Moscow tram 3352 2004-07 1090515413 Zoi i Aleksandra Kosmodemyanskikh Street Tatra T3.jpg",
+   "subject": "street and ground"
+  },
+  {
+   "id": 143135705,
+   "title": "Moscow tram 3453 2013-11 1385846816 Metro Voikovskaya tram loop Tatra T3.tif",
+   "subject": "street objects"
+  },
+  {
+   "id": 59510584,
+   "title": "Moscow tram LM-99AE 3009 - panoramio (1).jpg",
+   "subject": "building facade"
+  },
+  {
+   "id": 59510856,
+   "title": "Moscow tram LM-99AE 3015 - panoramio (7).jpg",
+   "subject": "street objects"
+  },
+  {
+   "id": 59413733,
+   "title": "Moscow tram Tatra T3SU 3577 (32627827631).jpg",
+   "subject": "building facade"
+  },
+  {
+   "id": 59413762,
+   "title": "Moscow tram Tatra T3SU 3643 (31937666943).jpg",
+   "subject": "building facade"
+  },
+  {
+   "id": 59413839,
+   "title": "Moscow tram Tatra T3SU 3655 (31908668784).jpg",
+   "subject": "street and ground"
+  },
+  {
+   "id": 59413865,
+   "title": "Moscow tram Tatra T3SU 3730 (31908766374).jpg",
+   "subject": "building facade"
+  },
+  {
+   "id": 59413995,
+   "title": "Moscow tram Tatra T3SU 3763 (32752011315).jpg",
+   "subject": "bridge"
+  },
+  {
+   "id": 59414251,
+   "title": "Moscow tram Tatra T3SU 3951 (32711575146).jpg",
+   "subject": "street and ground"
+  },
+  {
+   "id": 59414285,
+   "title": "Moscow tram Tatra T3SU 3969 (31938500233).jpg",
+   "subject": "building facade"
+  },
+  {
+   "id": 156479888,
+   "title": "Moscow tramway track 2003-01 1042201605.JPG",
+   "subject": "bridge"
+  },
+  {
+   "id": 156480240,
+   "title": "Moscow tramway track 2004-05 1085323421.jpg",
+   "subject": "street and ground"
+  },
+  {
+   "id": 156480264,
+   "title": "Moscow tramway track 2004-05 1085323430.jpg",
+   "subject": "street and ground"
+  },
+  {
+   "id": 156480290,
+   "title": "Moscow tramway track 2004-05 1085323439.jpg",
+   "subject": "trees"
+  },
+  {
+   "id": 70317307,
+   "title": "Moscow, Ganetskogo Square 1 - former Varshava Cinema (30658100693).jpg",
+   "subject": "cinema"
+  },
+  {
+   "id": 70125921,
+   "title": "Moscow, Kosmonavta Volkova Street 3 (20625313274).jpg",
+   "subject": "building facade"
+  },
+  {
+   "id": 70317338,
+   "title": "Moscow, Kosmonavta Volkova Street and Mikoyan buildings (31095312480).jpg",
+   "subject": "square"
+  },
+  {
+   "id": 70125929,
+   "title": "Moscow, Kosmonavta Volkova Street memorial (20626867483).jpg",
+   "subject": "square"
+  },
+  {
+   "id": 70317339,
+   "title": "Moscow, Kosmonavta Volkova Street memorial (30625071424).jpg",
+   "subject": "square"
+  },
+  {
+   "id": 70317341,
+   "title": "Moscow, Kosmonavta Volkova Street memorial (31351106721).jpg",
+   "subject": "building facade"
+  },
+  {
+   "id": 70125934,
+   "title": "Moscow, Leningradskoe Highway approaching Victory Bridge (21248002255).jpg",
+   "subject": "street and ground"
+  },
+  {
+   "id": 70317325,
+   "title": "Moscow, Leningradskoe Highway, Victory Bridge ramp (31351108091).jpg",
+   "subject": "street objects"
+  },
+  {
+   "id": 202384523,
+   "title": "Moscow, Leningradskoye Highway, 1st Novopodmoskovny 2 Oct 2026 07.jpg",
+   "subject": "building facade"
+  },
+  {
+   "id": 70317317,
+   "title": "Moscow, Leningradskoye Highway, Voykovskaya tram loop (31351109451).jpg",
+   "subject": "metro entrance"
+  },
+  {
+   "id": 70125928,
+   "title": "Moscow, Victory Bridge (20625312314).jpg",
+   "subject": "bridge"
+  },
+  {
+   "id": 70125932,
+   "title": "Moscow, Victory Bridge ramp, dying planted sod (20626866163).jpg",
+   "subject": "street and ground"
+  },
+  {
+   "id": 70125927,
+   "title": "Moscow, east end of 1st Voykovsky Proezd (20626866973).jpg",
+   "subject": "building facade"
+  },
+  {
+   "id": 70317308,
+   "title": "Moscow, old tram stop pavilion near Voykovskaya metro (30658100473).jpg",
+   "subject": "tram pavilion"
+  },
+  {
+   "id": 70317318,
+   "title": "Moscow, old tram stop pavilion near Voykovskaya metro (31351109081).jpg",
+   "subject": "tram pavilion"
+  },
+  {
+   "id": 70106539,
+   "title": "Moscow, view east from Victory Bridge (16780786992).jpg",
+   "subject": "building facade"
+  },
+  {
+   "id": 40775979,
+   "title": "ParkVorovskogo1.JPG",
+   "subject": "trees"
+  },
+  {
+   "id": 40775981,
+   "title": "ParkVorovskogo2.JPG",
+   "subject": "sports ground"
+  },
+  {
+   "id": 40775980,
+   "title": "ParkVorovskogo3.JPG",
+   "subject": "trees"
+  },
+  {
+   "id": 57337591,
+   "title": "Tram Pesa Twist 71-414 3552 in MSK.jpg",
+   "subject": "street objects"
+  },
+  {
+   "id": 46816331,
+   "title": "Tram Pesa Twist 71-414 in MSK (img2).jpg",
+   "subject": "street objects"
+  },
+  {
+   "id": 46816555,
+   "title": "Tram Tatra T3 MTTA in MSK (img2).jpg",
+   "subject": "building facade"
+  },
+  {
+   "id": 18089483,
+   "title": "Voikovskaya metro entrance.JPG",
+   "subject": "metro entrance"
+  },
+  {
+   "id": 151270933,
+   "title": "Vorovsky Park 2024-6 1.jpg",
+   "subject": "park"
+  },
+  {
+   "id": 151270936,
+   "title": "Vorovsky Park 2024-6 2.jpg",
+   "subject": "park"
+  },
+  {
+   "id": 151270946,
+   "title": "Vorovsky Park 2024-6 3.jpg",
+   "subject": "trees"
+  },
+  {
+   "id": 155426240,
+   "title": "Vorovsky Park, Moscow.jpg",
+   "subject": "trees"
+  },
+  {
+   "id": 155426241,
+   "title": "Vorovsky Park, Moscow1.jpg",
+   "subject": "park"
+  },
+  {
+   "id": 155426238,
+   "title": "Vorovsky Park, Moscow2.jpg",
+   "subject": "playground"
+  },
+  {
+   "id": 155426231,
+   "title": "Vorovsky Park, Moscow3.jpg",
+   "subject": "park"
+  },
+  {
+   "id": 155426372,
+   "title": "Vorovsky Park, Moscow4.jpg",
+   "subject": "trees"
+  },
+  {
+   "id": 15194557,
+   "title": "Vorovsky park alley.jpg",
+   "subject": "trees"
+  },
+  {
+   "id": 15194458,
+   "title": "Vorovsky park center.JPG",
+   "subject": "building facade"
+  },
+  {
+   "id": 143135588,
+   "title": "Voykovskaya 2013-11 1385846622.JPG",
+   "subject": "metro entrance"
+  },
+  {
+   "id": 141772424,
+   "title": "Voykovskaya 2023-12 1701627065.tif",
+   "subject": "metro entrance"
+  },
+  {
+   "id": 57466723,
+   "title": "Voykovsky District, Moscow, Russia - panoramio (8).jpg",
+   "subject": "street and ground"
+  },
+  {
+   "id": 40770935,
+   "title": "ZiAKosmodemianskiStr1.JPG",
+   "subject": "building facade"
+  },
+  {
+   "id": 40770931,
+   "title": "ZiAKosmodemianskiStr2.JPG",
+   "subject": "building facade"
+  },
+  {
+   "id": 40770929,
+   "title": "ZiAKosmodemianskiStr4.JPG",
+   "subject": "building facade"
+  },
+  {
+   "id": 40770933,
+   "title": "ZiAKosmodemianskiStr7.JPG",
+   "subject": "building facade"
+  },
+  {
+   "id": 40770930,
+   "title": "ZiAKosmodemianskiStr8.JPG",
+   "subject": "building facade"
+  },
+  {
+   "id": 152131998,
+   "title": "Zoi i Aleksandra Kosmodemyanskikh Street - Moscow.jpg",
+   "subject": "street and ground"
+  },
+  {
+   "id": 152131997,
+   "title": "Zoi i Aleksandra Kosmodemyanskikh Street - Moscow1.jpg",
+   "subject": "street and ground"
+  },
+  {
+   "id": 152132069,
+   "title": "Zoi i Aleksandra Kosmodemyanskikh Street - Moscow2.jpg",
+   "subject": "street and ground"
+  },
+  {
+   "id": 155426260,
+   "title": "Zoi i Aleksandra Kosmodemyanskikh Street, yard near 8th building - Moscow.jpg",
+   "subject": "courtyard"
+  },
+  {
+   "id": 155426247,
+   "title": "Zoi i Aleksandra Kosmodemyanskikh Street, yard near 8th building - Moscow1.jpg",
+   "subject": "courtyard"
+  },
+  {
+   "id": 155426257,
+   "title": "Zoi i Aleksandra Kosmodemyanskikh Street, yard near 8th building - Moscow2.jpg",
+   "subject": "courtyard"
+  },
+  {
+   "id": 16530033,
+   "title": "Zoya and Aleksander Kosmodemyansky street (Moscow).jpg",
+   "subject": "building facade"
+  },
+  {
+   "id": 39884052,
+   "title": "Академия управления МВД России 01.JPG",
+   "subject": "building facade"
+  },
+  {
+   "id": 39884051,
+   "title": "Академия управления МВД России 02.JPG",
+   "subject": "building facade"
+  },
+  {
+   "id": 149985462,
+   "title": "Вид на 5-й Новоподмосковный переулок с ул. Зои и Александра Космодемьянских, Москва.jpg",
+   "subject": "building facade"
+  },
+  {
+   "id": 110147614,
+   "title": "Москва, парк им.Воровского (монумент).jpg",
+   "subject": "park"
+  },
+  {
+   "id": 110147569,
+   "title": "Москва, парк им.Воровского.jpg",
+   "subject": "park"
+  },
+  {
+   "id": 199219264,
+   "title": "Памятник-бюст В.Н. Волкову улица Космонавта Волкова Москва 2026 01.jpg",
+   "subject": "square"
+  },
+  {
+   "id": 132757171,
+   "title": "Парк (10114448154).jpg",
+   "subject": "park"
+  },
+  {
+   "id": 40730396,
+   "title": "Паровоз Эу-683-89 платформа Ленинградская (16451084108).jpg",
+   "subject": "street and ground"
+  },
+  {
+   "id": 39289870,
+   "title": "Партизанский госпиталь времен Великой отечественной войны - panoramio.jpg",
+   "subject": "building facade"
+  },
+  {
+   "id": 174988859,
+   "title": "Реплика школы, в которой училась Зоя Космодемьянская Москва 2025 01.jpg",
+   "subject": "building facade"
+  },
+  {
+   "id": 174988858,
+   "title": "Реплика школы, в которой училась Зоя Космодемьянская Москва 2025 02.jpg",
+   "subject": "building facade"
+  },
+  {
+   "id": 113601549,
+   "title": "Сквер космонавта Волкова.jpg",
+   "subject": "building facade"
+  },
+  {
+   "id": 119456915,
+   "title": "Старые уличные фонари, 1950-е, Москва1.jpg",
+   "subject": "street objects"
+  },
+  {
+   "id": 199219450,
+   "title": "Статуя женщины-воина Ленинградское шоссе Москва 2026 01.jpg",
+   "subject": "street objects"
+  },
+  {
+   "id": 103722191,
+   "title": "Трамвайный павильон на Войковской 2013.jpg",
+   "subject": "tram pavilion"
+  },
+  {
+   "id": 149542466,
+   "title": "Улица Зои и Александра Космодемьянских, Москва.jpg",
+   "subject": "street and ground"
+  },
+  {
+   "id": 126782933,
+   "title": "Улица Зои и Александра Космодемьянских, район Коптево, Москва.jpg",
+   "subject": "building facade"
+  },
+  {
+   "id": 199219615,
+   "title": "Школа, в которой училась Зоя Анатольевна Космодемьянская Москва 2026 01.jpg",
+   "subject": "building facade"
+  },
+  {
+   "id": 43807542,
+   "title": "Школа-201-разрушение-DSC 0181.JPG",
+   "subject": "building facade"
+  },
+  {
+   "id": 43807543,
+   "title": "Школа-201-разрушение-DSC 0189.JPG",
+   "subject": "street and ground"
+  },
+  {
+   "id": 176549270,
+   "title": "20181229 Voykovsky district tram loop 02.jpg",
+   "subject": "tram loop"
+  },
+  {
+   "id": 177006048,
+   "title": "20190712 Voykovsky tram loop 02.jpg",
+   "subject": "tram loop"
+  },
+  {
+   "id": 176549273,
+   "title": "20181229 Voykovsky district tram loop 04.jpg",
+   "subject": "tram loop"
+  },
+  {
+   "id": 176549269,
+   "title": "20181229 Voykovsky district tram loop 03.jpg",
+   "subject": "tram loop"
+  },
+  {
+   "id": 176549271,
+   "title": "20181229 Voykovsky district tram loop 01.jpg",
+   "subject": "tram loop"
+  },
+  {
+   "id": 177006047,
+   "title": "20190712 Voykovsky tram loop 01.jpg",
+   "subject": "tram loop"
+  },
+  {
+   "id": 176623655,
+   "title": "20181214 Voykovskaya tram loop 01.jpg",
+   "subject": "tram loop"
+  },
+  {
+   "id": 107427269,
+   "title": "Офис банка Хоум Кредит (ХКФ) около метро Войковская в Москве",
+   "subject": "building facade"
+  },
+  {
+   "id": 70437345,
+   "title": "Moscow, Leningradsky Bridge (30806823053).jpg",
+   "subject": "bridge"
+  }
+ ],
+ "inaturalist": [
+  {
+   "observation": 119108631,
+   "photo": 201311779,
+   "species": "Acer platanoides",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 119108631,
+   "photo": 201312011,
+   "species": "Acer platanoides",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 119108631,
+   "photo": 201312099,
+   "species": "Acer platanoides",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 376225406,
+   "photo": 687864346,
+   "species": "Acer negundo",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 376869933,
+   "photo": 689110927,
+   "species": "Acer negundo",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 376869933,
+   "photo": 689111023,
+   "species": "Acer negundo",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 377709771,
+   "photo": 690737387,
+   "species": "Acer negundo",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 421626891,
+   "photo": 777454254,
+   "species": "Acer negundo",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 421626891,
+   "photo": 777454259,
+   "species": "Acer negundo",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 377720473,
+   "photo": 690756389,
+   "species": "Acer negundo",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 153667849,
+   "photo": 265440019,
+   "species": "Acer saccharinum",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 377174256,
+   "photo": 689694931,
+   "species": "Acer tataricum",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 119029262,
+   "photo": 201177224,
+   "species": "Aesculus hippocastanum",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 119029262,
+   "photo": 201177243,
+   "species": "Aesculus hippocastanum",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 377179529,
+   "photo": 689704697,
+   "species": "Aesculus hippocastanum",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 377705577,
+   "photo": 690729490,
+   "species": "Aesculus hippocastanum",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 38103491,
+   "photo": 60510924,
+   "species": "Betula pendula",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 376385641,
+   "photo": 688170257,
+   "species": "Fraxinus pennsylvanica",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 377712582,
+   "photo": 690742671,
+   "species": "Fraxinus pennsylvanica",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 377712582,
+   "photo": 690742756,
+   "species": "Fraxinus pennsylvanica",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 119106474,
+   "photo": 201308233,
+   "species": "Lonicera tatarica",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 377704286,
+   "photo": 690727026,
+   "species": "Malus domestica",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 377447126,
+   "photo": 690229934,
+   "species": "Malus baccata",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 372863226,
+   "photo": 681378579,
+   "species": "Philadelphus coronarius",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 376881104,
+   "photo": 689129941,
+   "species": "Physocarpus opulifolius",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 38116041,
+   "photo": 60532726,
+   "species": "Picea abies",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 38103431,
+   "photo": 60510803,
+   "species": "Pinus sylvestris",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 38103431,
+   "photo": 60510869,
+   "species": "Pinus sylvestris",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 421626884,
+   "photo": 777454172,
+   "species": "Populus",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 421626884,
+   "photo": 777454169,
+   "species": "Populus",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 389512318,
+   "photo": 713394529,
+   "species": "Populus alba",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 421757400,
+   "photo": 777718784,
+   "species": "Populus alba",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 421631220,
+   "photo": 777462530,
+   "species": "Populus tremula",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 421631220,
+   "photo": 777462541,
+   "species": "Populus tremula",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 248429363,
+   "photo": 443889184,
+   "species": "Populus × canadensis",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 248429363,
+   "photo": 443889329,
+   "species": "Populus × canadensis",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 248429363,
+   "photo": 443889355,
+   "species": "Populus × canadensis",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 248429363,
+   "photo": 443889406,
+   "species": "Populus × canadensis",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 248429363,
+   "photo": 443889448,
+   "species": "Populus × canadensis",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 248429363,
+   "photo": 443889473,
+   "species": "Populus × canadensis",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 248429363,
+   "photo": 443889512,
+   "species": "Populus × canadensis",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 248429363,
+   "photo": 443889548,
+   "species": "Populus × canadensis",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 117114973,
+   "photo": 197753014,
+   "species": "Prunus domestica",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 78583080,
+   "photo": 128624301,
+   "species": "Prunus padus",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 117027495,
+   "photo": 197593342,
+   "species": "Prunus padus",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 117113421,
+   "photo": 197750451,
+   "species": "Prunus padus",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 117113421,
+   "photo": 197750518,
+   "species": "Prunus padus",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 117114403,
+   "photo": 197752170,
+   "species": "Pyrus communis",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 117114403,
+   "photo": 197752247,
+   "species": "Pyrus communis",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 117113669,
+   "photo": 197751038,
+   "species": "Ribes aureum",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 377703372,
+   "photo": 690725701,
+   "species": "Robinia pseudoacacia",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 119103163,
+   "photo": 201302134,
+   "species": "Salix alba",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 119103163,
+   "photo": 201302267,
+   "species": "Salix alba",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 119103163,
+   "photo": 201302378,
+   "species": "Salix alba",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 119103163,
+   "photo": 201302470,
+   "species": "Salix alba",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 66039243,
+   "photo": 106377045,
+   "species": "Salix euxina",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 66039243,
+   "photo": 106377057,
+   "species": "Salix euxina",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 389512158,
+   "photo": 713393529,
+   "species": "Salix",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 352016293,
+   "photo": 642457627,
+   "species": "Sorbaria sorbifolia",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 377193382,
+   "photo": 689731209,
+   "species": "Sorbaria sorbifolia",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 377193382,
+   "photo": 689731328,
+   "species": "Sorbaria sorbifolia",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 185243305,
+   "photo": 323494941,
+   "species": "Symphoricarpos",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 185243305,
+   "photo": 323495027,
+   "species": "Symphoricarpos",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 377706249,
+   "photo": 690730682,
+   "species": "Syringa josikaea",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 377706249,
+   "photo": 690730746,
+   "species": "Syringa josikaea",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 52001687,
+   "photo": 82647383,
+   "species": "Syringa vulgaris",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 377447568,
+   "photo": 690230639,
+   "species": "Syringa vulgaris",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 291432798,
+   "photo": 524356708,
+   "species": "Tilia platyphyllos",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 291432798,
+   "photo": 524356709,
+   "species": "Tilia platyphyllos",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 389512116,
+   "photo": 713393035,
+   "species": "Ulmus glabra",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 389512234,
+   "photo": 713394067,
+   "species": "Ulmus laevis",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 389512290,
+   "photo": 713394363,
+   "species": "Ulmus laevis",
+   "subject": "tree or shrub"
+  },
+  {
+   "observation": 389512290,
+   "photo": 713394368,
+   "species": "Ulmus laevis",
+   "subject": "tree or shrub"
+  }
+ ]
+}

@@ -1,0 +1,1227 @@
+{
+ "purpose": "Photo references for outdoor lighting. For looking only; not to be used as textures or pasted into the model.",
+ "area": {
+  "north": 55.819952,
+  "south": 55.814979,
+  "west": 37.497559,
+  "east": 37.507698
+ },
+ "collected": "2026-12-27",
+ "contactSheets": [
+  "pictures/reference/light-night-01.jpg",
+  "pictures/reference/light-daylight-01.jpg"
+ ],
+ "notes": [
+  "Colour temperatures are guesses from pictures; camera white balance shifts them strongly.",
+  "RGB values are medians of small patches of the processed photo (sRGB 0-255), not light measurements.",
+  "Sun heights are computed from photo time and place. Window shares are counted by eye.",
+  "Commons licences were checked per file through the Commons API on 2026-12-27. Mapillary licences come from the project record data/sources/street-level.json and were not opened again page by page.",
+  "Mapillary photos have a date but no time here.",
+  "All snow photos look brighter at ground level than a snowless night.",
+  "Lamp heights: see data/reference/street-observations.json (highway 11-12 m, street 9-10 m, boulevard 4-5 m)."
+ ],
+ "gaps": [
+  "No official colour temperature for Moscow street lamps found.",
+  "No night photo of the new highway lamps after 2021 found.",
+  "No summer night photo on foot in a yard; the only summer yard is a dashcam frame.",
+  "No sunrise photo identified.",
+  "Commons text and map search was too busy, so only categories were searched."
+ ],
+ "photos": [
+  {
+   "file": "pictures/reference/night/commons-141772923.jpg",
+   "condition": "night avenue, snow",
+   "title": "Moscow tram 30606 2023-12 1701627240 Zoi i Aleksandra Kosmodemyanskikh Street 71-911.tif",
+   "author": "Artyom Svetlov",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Moscow_tram_30606_2023-12_1701627240_Zoi_i_Aleksandra_Kosmodemyanskikh_Street_71-911.tif",
+   "source": "Wikimedia Commons",
+   "taken": "3 December 2023, 18:14:00",
+   "timeKnown": true,
+   "lat": 55.818505,
+   "lon": 37.500692,
+   "relation": "inside area",
+   "metresFromArea": 0,
+   "light": {
+    "lamps": "Two kinds together: street lamps on curved arms with orange light, and a row of white globe lanterns on posts along the tram stop, warm white with a wide halo.",
+    "colourEstimate": "orange about 2000-2200 K, globes about 3000 K (guess)",
+    "spacing": "Orange lamps form an unbroken line of points to the horizon.",
+    "pools": "Globe lanterns burn out to white; snow near them is pale peach, the facade above the lamp line gets darker.",
+    "sky": "Brown-grey overcast glow, brighter than the unlit trees (sky patch RGB 109,74,55).",
+    "windows": "Few lit in the brick block, cream to neutral.",
+    "signs": "Tram outlined in white LED, green or white roof line, amber route display.",
+    "shadows": "Soft and overlapping, several lamps at once."
+   }
+  },
+  {
+   "file": "pictures/reference/night/commons-141772570.jpg",
+   "condition": "night avenue, snow",
+   "title": "Moscow tram 31422 2023-12 1701627264 Zoi i Aleksandra Kosmodemyanskikh Street 71-931.tif",
+   "author": "Artyom Svetlov",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Moscow_tram_31422_2023-12_1701627264_Zoi_i_Aleksandra_Kosmodemyanskikh_Street_71-931.tif",
+   "source": "Wikimedia Commons",
+   "taken": "3 December 2023, 18:14:24",
+   "timeKnown": true,
+   "lat": 55.818505,
+   "lon": 37.500755,
+   "relation": "inside area",
+   "metresFromArea": 0,
+   "light": {
+    "lamps": "Twin orange lamps on a curved arm in front of the facade; white globes on the right.",
+    "colourEstimate": "orange about 2000-2200 K (guess)",
+    "pools": "Stone facade is salmon near the lamp and falls off upwards.",
+    "sky": "Dark brown (86,53,34).",
+    "windows": "Upper floors mostly dark, a few warm yellow.",
+    "signs": "Red roof sign; ground floor shops cold white, yellow and red; red tram tail light colours the snow for several metres.",
+    "shadows": "Weak, multi-source."
+   }
+  },
+  {
+   "file": "pictures/reference/night/commons-141772834.jpg",
+   "condition": "night avenue, snow",
+   "title": "Moscow tram 31453 2023-12 1701627083 Zoi i Aleksandra Kosmodemyanskikh Street 71-931.tif",
+   "author": "Artyom Svetlov",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Moscow_tram_31453_2023-12_1701627083_Zoi_i_Aleksandra_Kosmodemyanskikh_Street_71-931.tif",
+   "source": "Wikimedia Commons",
+   "taken": "3 December 2023, 18:11:23",
+   "timeKnown": true,
+   "lat": 55.818461,
+   "lon": 37.499101,
+   "relation": "inside area",
+   "metresFromArea": 0,
+   "light": {
+    "lamps": "One visible orange street lamp, small globe lanterns at the fence.",
+    "pools": "Orange snow; the tram headlights cut a blue-white patch across it and show every ridge by grazing light.",
+    "sky": "Brown-grey.",
+    "windows": "Roughly one in six lit (counted by eye); mix of warm cream, yellow and cool white, spread at random.",
+    "signs": "Red roof sign, yellow-green bakery sign, white shop windows.",
+    "shadows": "People are near-black silhouettes against lit snow."
+   }
+  },
+  {
+   "file": "pictures/reference/night/commons-141772424.jpg",
+   "condition": "night metro entrance, snow",
+   "title": "Voykovskaya 2023-12 1701627065.tif",
+   "author": "Artyom Svetlov",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Voykovskaya_2023-12_1701627065.tif",
+   "source": "Wikimedia Commons",
+   "taken": "3 December 2023, 18:11:05",
+   "timeKnown": true,
+   "lat": 55.81853,
+   "lon": 37.499111,
+   "relation": "inside area",
+   "metresFromArea": 0,
+   "light": {
+    "lamps": "Metro pavilion lit by cool white linear lamps under the canopy; orange street lamps far behind.",
+    "colourEstimate": "canopy about 4000-5000 K (guess)",
+    "pools": "Light spills only a few metres in front of the doors, then quick falloff.",
+    "sky": "Very dark brown (38,28,25).",
+    "windows": "Block behind almost dark, small random lights.",
+    "signs": "Red M, small green light below it; the M tints the snowy roof pink; coloured strip of shops at the street.",
+    "shadows": "Long soft shadow of the person at left."
+   }
+  },
+  {
+   "file": "pictures/reference/night/commons-141771914.jpg",
+   "condition": "night yard gate, snow",
+   "title": "1st Novopodmoskovniy lane 2023-12 1701627633.tif",
+   "author": "Artyom Svetlov",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:1st_Novopodmoskovniy_lane_2023-12_1701627633.tif",
+   "source": "Wikimedia Commons",
+   "taken": "3 December 2023, 18:20:33",
+   "timeKnown": true,
+   "lat": 55.817475,
+   "lon": 37.501695,
+   "relation": "inside area",
+   "metresFromArea": 0,
+   "light": {
+    "lamps": "One orange lamp on a mast above the yard, one cool white wall lamp at the gate door.",
+    "pools": "Orange side light on tree and pillars; white pool around the door, both visible on one wall.",
+    "sky": "Light grey (165,171,178): long exposure and another white balance than the photos taken minutes earlier.",
+    "windows": "About one third lit (by eye): mostly neutral or cool white, some cream, one magenta, a few blue.",
+    "signs": "None.",
+    "shadows": "Very soft."
+   }
+  },
+  {
+   "file": "pictures/reference/night/commons-141792297.jpg",
+   "condition": "night tram loop, snow",
+   "title": "Moscow tram 30616 2023-12 1701626626 Metro Voikovskaya tram loop 71-911.tif",
+   "author": "Artyom Svetlov",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Moscow_tram_30616_2023-12_1701626626_Metro_Voikovskaya_tram_loop_71-911.tif",
+   "source": "Wikimedia Commons",
+   "taken": "3 December 2023, 18:03:46",
+   "timeKnown": true,
+   "lat": 55.81925,
+   "lon": 37.498545,
+   "relation": "inside area",
+   "metresFromArea": 0,
+   "light": {
+    "lamps": "Single orange-white lamp on a tram pole with a curved arm.",
+    "colourEstimate": "about 2200-2700 K (guess)",
+    "pools": "Snow peach near the lamp, violet-grey away from it.",
+    "sky": "Grey-violet glow (123,113,122).",
+    "windows": "Few, far right.",
+    "signs": "Tram roof strip in green lights the branches above it; tram front makes a blue patch on snow.",
+    "shadows": "Park behind the fence stays almost black."
+   }
+  },
+  {
+   "file": "pictures/reference/night/commons-176549273.jpg",
+   "condition": "night tram loop, snow",
+   "title": "20181229 Voykovsky district tram loop 04.jpg",
+   "author": "Sergey A.",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20181229_Voykovsky_district_tram_loop_04.jpg",
+   "source": "Wikimedia Commons",
+   "taken": "2018-12-29 17:31:26",
+   "timeKnown": true,
+   "lat": null,
+   "lon": null,
+   "relation": "same district, exact point not recorded",
+   "metresFromArea": null,
+   "light": {
+    "lamps": "Single-arm lamps on tram poles, yellow-orange, with glare.",
+    "colourEstimate": "about 2200 K (guess)",
+    "pools": "Ground is fully golden, almost one colour; brighter ellipse under each lamp.",
+    "sky": "Dark grey-brown.",
+    "windows": "Office block with rows of cool white windows.",
+    "signs": "Stalin-era blocks across the highway have white architectural lighting: upward spots along the cornice.",
+    "shadows": "Weak."
+   }
+  },
+  {
+   "file": "pictures/reference/night/commons-176623655.jpg",
+   "condition": "night tram loop, thin snow",
+   "title": "20181214 Voykovskaya tram loop 01.jpg",
+   "author": "Sergey A.",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20181214_Voykovskaya_tram_loop_01.jpg",
+   "source": "Wikimedia Commons",
+   "taken": "2018-12-14 22:09:11",
+   "timeKnown": true,
+   "lat": null,
+   "lon": null,
+   "relation": "same district, exact point not recorded",
+   "metresFromArea": null,
+   "light": {
+    "lamps": "Widely spaced orange lamps on tram poles.",
+    "pools": "Clear dark gaps between pools; fence side is near black.",
+    "sky": "Dark, slightly brown.",
+    "windows": "Few, small, neutral.",
+    "signs": "White cornice lighting on blocks across the highway still on at 22:09; tram headlights shine along the rails.",
+    "shadows": "People are silhouettes."
+   }
+  },
+  {
+   "file": "pictures/reference/night/commons-178576395.jpg",
+   "condition": "night tram street, dry, newest local photo",
+   "title": "20251116 Tram in Voykovsky district.jpg",
+   "author": "Sergey A.",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20251116_Tram_in_Voykovsky_district.jpg",
+   "source": "Wikimedia Commons",
+   "taken": "16 November 2025",
+   "timeKnown": false,
+   "lat": 55.81835,
+   "lon": 37.5005199,
+   "relation": "inside area",
+   "metresFromArea": 0,
+   "light": {
+    "lamps": "Paired orange lamps on curved arms still in a line down the street in November 2025.",
+    "colourEstimate": "orange about 2000-2500 K (guess)",
+    "pools": "Stop platform is almost black (15,11,10); this exposure is made for the tram.",
+    "sky": "Black.",
+    "windows": "Two or three visible, warm.",
+    "signs": "Tram outline white and violet, violet strip on the platform edge.",
+    "shadows": "Rails give thin bright lines."
+   }
+  },
+  {
+   "file": "pictures/reference/night/commons-143135588.jpg",
+   "condition": "night, old sodium look, 2013",
+   "title": "Voykovskaya 2013-11 1385846622.JPG",
+   "author": "Artyom Svetlov",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Voykovskaya_2013-11_1385846622.JPG",
+   "source": "Wikimedia Commons",
+   "taken": "30 November 2013, 21:23:42",
+   "timeKnown": true,
+   "lat": 55.81868,
+   "lon": 37.499148,
+   "relation": "inside area",
+   "metresFromArea": 0,
+   "light": {
+    "lamps": "High-pressure sodium flood, strong yellow-orange. Historical: do not copy as today.",
+    "pools": "Whole square one yellow colour, wall colours lost.",
+    "sky": "Dark violet-brown.",
+    "windows": "Cool white and greenish against the yellow wall.",
+    "signs": "White billboard on the roof, red M.",
+    "shadows": "Star-shaped glare comes from the lens aperture, not from the lamp."
+   }
+  },
+  {
+   "file": "pictures/reference/night/commons-119456915.jpg",
+   "condition": "dusk lamp close-up, 2013",
+   "title": "Старые уличные фонари, 1950-е, Москва1.jpg",
+   "author": "trolleway",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%A1%D1%82%D0%B0%D1%80%D1%8B%D0%B5_%D1%83%D0%BB%D0%B8%D1%87%D0%BD%D1%8B%D0%B5_%D1%84%D0%BE%D0%BD%D0%B0%D1%80%D0%B8,_1950-%D0%B5,_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B01.jpg",
+   "source": "Wikimedia Commons",
+   "taken": "2013-07-17 22:15:53",
+   "timeKnown": true,
+   "lat": 55.820284,
+   "lon": 37.504191,
+   "relation": "district, just outside the area",
+   "metresFromArea": 37,
+   "light": {
+    "lamps": "Old cast two-arm lantern with ribbed glass cones, deep orange, light source visible inside. Whether it still stands is not checked.",
+    "colourEstimate": "about 2000 K (guess)",
+    "pools": "Lamp lights only the nearest leaves and its own arm.",
+    "sky": "Even blue-grey (96,127,166), brighter than the leaves.",
+    "shadows": "None from the sky."
+   }
+  },
+  {
+   "file": "pictures/reference/night/commons-182211888.jpg",
+   "condition": "blue hour, rain",
+   "title": "Marshal Biryuzov Street (Moscow), rain, evening 01.jpg",
+   "author": "MBH",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Marshal_Biryuzov_Street_(Moscow),_rain,_evening_01.jpg",
+   "source": "Wikimedia Commons",
+   "taken": "2025-05-05 20:29:45",
+   "timeKnown": true,
+   "lat": null,
+   "lon": null,
+   "relation": "similar place, distance not known",
+   "metresFromArea": null,
+   "light": {
+    "lamps": "Single-arm lamps, yellow-white with a halo in rain.",
+    "colourEstimate": "about 2700-3000 K (guess)",
+    "pools": "Coarse asphalt breaks the lamp reflection into a wide field of sparkles, not a mirror.",
+    "sky": "Saturated blue (47,110,191), a little lighter at the horizon.",
+    "windows": "Tower: about one in six, warm and cool mixed.",
+    "signs": "Red signals and tail lights in vertical smears on the wet path.",
+    "shadows": "Haze from rain makes distant trees paler."
+   }
+  },
+  {
+   "file": "pictures/reference/night/commons-182211895.jpg",
+   "condition": "blue hour, after rain",
+   "title": "Marshal Biryuzov Street (Moscow), rain, evening 06.jpg",
+   "author": "MBH",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Marshal_Biryuzov_Street_(Moscow),_rain,_evening_06.jpg",
+   "source": "Wikimedia Commons",
+   "taken": "2025-05-05 20:37:03",
+   "timeKnown": true,
+   "lat": null,
+   "lon": null,
+   "relation": "similar place, distance not known",
+   "metresFromArea": null,
+   "light": {
+    "lamps": "Yellow street lamps on the road and a row of low cone-shaped post lamps, neutral-warm, beside the shops.",
+    "pools": "Road is warm near lamps; smooth wet footpath is a dark blue mirror.",
+    "sky": "Blue-grey (74,113,169); the mirror path is about four times darker (23,30,48).",
+    "windows": "Few in blocks; shop windows are the brightest large areas.",
+    "signs": "White letters and shopfronts; green and red signals mirrored.",
+    "reflections": "Smooth path: near-perfect mirror. Rough road: broad warm glare."
+   }
+  },
+  {
+   "file": "pictures/reference/night/commons-182211897.jpg",
+   "condition": "blue hour, after rain",
+   "title": "Marshal Biryuzov Street (Moscow), rain, evening 07.jpg",
+   "author": "MBH",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Marshal_Biryuzov_Street_(Moscow),_rain,_evening_07.jpg",
+   "source": "Wikimedia Commons",
+   "taken": "2025-05-05 20:37:53",
+   "timeKnown": true,
+   "lat": null,
+   "lon": null,
+   "relation": "similar place, distance not known",
+   "metresFromArea": null,
+   "light": {
+    "lamps": "Lamp inside a tree crown: leaves around it glow yellow-green, trees without a lamp are nearly black.",
+    "sky": "Blue (103,142,205).",
+    "windows": "A few warm ones, one white lamp above an entrance.",
+    "signs": "White bus stop panel reflected as a long vertical strip.",
+    "reflections": "Sky and tree silhouettes mirrored in the path."
+   }
+  },
+  {
+   "file": "pictures/reference/night/commons-70109641.jpg",
+   "condition": "wet night, 2015",
+   "title": "Улица Генерала Кузнецова ночью (май 2015).jpg",
+   "author": "Gennady Grachev from Moscow, Russia",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%A3%D0%BB%D0%B8%D1%86%D0%B0_%D0%93%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D0%BB%D0%B0_%D0%9A%D1%83%D0%B7%D0%BD%D0%B5%D1%86%D0%BE%D0%B2%D0%B0_%D0%BD%D0%BE%D1%87%D1%8C%D1%8E_(%D0%BC%D0%B0%D0%B9_2015).jpg",
+   "source": "Wikimedia Commons",
+   "taken": "1 May 2015, 22:59",
+   "timeKnown": true,
+   "lat": 55.684708,
+   "lon": 37.855636,
+   "relation": "similar place",
+   "metresFromArea": 26150,
+   "light": {
+    "lamps": "Single-arm lamps both sides, warm.",
+    "colourEstimate": "about 2200-2700 K (guess); photo has a filter look",
+    "spacing": "Regular line, points merge in the distance.",
+    "pools": "Dark asphalt between long warm vertical streaks.",
+    "sky": "Black-green (9,19,19), no clouds.",
+    "windows": "Few flats lit; stairwells are full vertical strips in cool white or green.",
+    "signs": "Metro pavilion glows green-white from inside.",
+    "reflections": "Streak length is many times the lamp size; grain of asphalt visible in it."
+   }
+  },
+  {
+   "file": "pictures/reference/night/commons-180515699.jpg",
+   "condition": "wet night, rain, strong contrast edit",
+   "title": "Late autumn rainy night in Moscow (54889230493).jpg",
+   "author": "kishjar? from Moscow, Russia",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Late_autumn_rainy_night_in_Moscow_(54889230493).jpg",
+   "source": "Wikimedia Commons",
+   "taken": "29 October 2025, 20:49",
+   "timeKnown": true,
+   "lat": null,
+   "lon": null,
+   "relation": "similar place, distance not known",
+   "metresFromArea": null,
+   "light": {
+    "lamps": "LED street heads on long arms, neutral to warm, small bright sources.",
+    "pools": "Blacks are crushed by editing; do not copy the exposure.",
+    "sky": "Black.",
+    "signs": "Red and yellow neon-like outlines, white bus stop frame.",
+    "reflections": "Every source makes its own vertical coloured streak; ripples cut it horizontally.",
+    "shadows": "People as silhouettes; blue-white haze around headlights."
+   }
+  },
+  {
+   "file": "pictures/reference/night/mapillary-477909969987345.jpg",
+   "condition": "night yard, summer",
+   "title": "Mapillary photo 477909969987345",
+   "author": "phoneuploader",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://www.mapillary.com/app/?pKey=477909969987345",
+   "source": "Mapillary",
+   "taken": "2020-08-07",
+   "timeKnown": false,
+   "lat": 55.816356069163,
+   "lon": 37.5065354029,
+   "relation": "inside area",
+   "metresFromArea": 0,
+   "light": {
+    "lamps": "One warm lamp on a tall pole for a whole yard side.",
+    "pools": "Pale yellow wall is bright on the lower two floors, upper floors disappear; lawn dark green.",
+    "windows": "Few: cream, plus cyan-tinted stair windows.",
+    "shadows": "Large tree shadows on the wall, partly from headlights.",
+    "caveat": "Dashcam: foreground is lit by the car headlights; the grainy glossy strip at the bottom is the dashboard, not asphalt."
+   }
+  },
+  {
+   "file": "pictures/reference/night/mapillary-308260074085857.jpg",
+   "condition": "wet night, main avenue",
+   "title": "Mapillary photo 308260074085857",
+   "author": "phoneuploader",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://www.mapillary.com/app/?pKey=308260074085857",
+   "source": "Mapillary",
+   "taken": "2020-11-09",
+   "timeKnown": false,
+   "lat": 55.818891315638,
+   "lon": 37.498633851047,
+   "relation": "inside area",
+   "metresFromArea": 0,
+   "light": {
+    "lamps": "Highway lamps, warm yellow-white, on both sides.",
+    "spacing": "Dense double line that converges far away.",
+    "pools": "Road is evenly brown-gold, no deep gaps.",
+    "sky": "Near black.",
+    "windows": "Office block: regular small cool points.",
+    "signs": "Bus stop advertising panels in strong cyan-white, reflected on wet pavement.",
+    "caveat": "Dashcam: foreground is lit by the car headlights; the grainy glossy strip at the bottom is the dashboard, not asphalt."
+   }
+  },
+  {
+   "file": "pictures/reference/night/mapillary-1392768447746348.jpg",
+   "condition": "wet night, main avenue",
+   "title": "Mapillary photo 1392768447746348",
+   "author": "phoneuploader",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://www.mapillary.com/app/?pKey=1392768447746348",
+   "source": "Mapillary",
+   "taken": "2020-10-18",
+   "timeKnown": false,
+   "lat": 55.817001588288,
+   "lon": 37.498547815361,
+   "relation": "inside area",
+   "metresFromArea": 0,
+   "light": {
+    "lamps": "Warm yellow lamps, some seen through trees.",
+    "pools": "Wet carriageway warm, side paths take shop colours.",
+    "sky": "Dark grey.",
+    "signs": "Cyan and white shops at left; red tail lights make two long red streaks.",
+    "caveat": "Dashcam: foreground is lit by the car headlights; the grainy glossy strip at the bottom is the dashboard, not asphalt. Raindrops on the windscreen."
+   }
+  },
+  {
+   "file": "pictures/reference/night/mapillary-307113840946923.jpg",
+   "condition": "night street",
+   "title": "Mapillary photo 307113840946923",
+   "author": "phoneuploader",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://www.mapillary.com/app/?pKey=307113840946923",
+   "source": "Mapillary",
+   "taken": "2020-10-18",
+   "timeKnown": false,
+   "lat": 55.815482764734,
+   "lon": 37.506154487005,
+   "relation": "inside area",
+   "metresFromArea": 0,
+   "light": {
+    "lamps": "Single lamps alternating on both sides on tram or trolleybus poles, warm white.",
+    "colourEstimate": "about 2700-3000 K (guess)",
+    "pools": "Road visible all along, footpath and trees beside it fall to black.",
+    "sky": "Black-brown.",
+    "windows": "Few cool ones.",
+    "caveat": "Dashcam: foreground is lit by the car headlights; the grainy glossy strip at the bottom is the dashboard, not asphalt."
+   }
+  },
+  {
+   "file": "pictures/reference/night/mapillary-781867355867737.jpg",
+   "condition": "night street with newer lamps",
+   "title": "Mapillary photo 781867355867737",
+   "author": "phoneuploader",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://www.mapillary.com/app/?pKey=781867355867737",
+   "source": "Mapillary",
+   "taken": "2020-10-18",
+   "timeKnown": false,
+   "lat": 55.815421451662,
+   "lon": 37.498678232906,
+   "relation": "inside area",
+   "metresFromArea": 0,
+   "light": {
+    "lamps": "Tall straight poles with two short arms on one side plus low post lamps with a flat tilted head along the path; neutral white.",
+    "colourEstimate": "about 3500-4000 K (guess)",
+    "spacing": "Low lamps are clearly closer together than the tall ones.",
+    "pools": "Pavement under low lamps is brighter than the road; even light.",
+    "sky": "Neutral dark grey (33,31,33).",
+    "caveat": "Dashcam: foreground is lit by the car headlights; the grainy glossy strip at the bottom is the dashboard, not asphalt."
+   }
+  },
+  {
+   "file": "pictures/reference/night/mapillary-196064229205154.jpg",
+   "condition": "night yard, close facade, snow",
+   "title": "Mapillary photo 196064229205154",
+   "author": "phoneuploader",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://www.mapillary.com/app/?pKey=196064229205154",
+   "source": "Mapillary",
+   "taken": "2021-01-03",
+   "timeKnown": false,
+   "lat": 55.818235178996,
+   "lon": 37.504369290065,
+   "relation": "inside area",
+   "metresFromArea": 0,
+   "light": {
+    "lamps": "No lamp in view; warm light from the side.",
+    "windows": "One white window with blinds, one warm with curtain and ceiling lamp visible, others dark.",
+    "signs": "Blue lit house-number plate with a blue halo on brick; cool lamp under the entrance canopy.",
+    "shadows": "Hard bright part of the snow is from headlights.",
+    "caveat": "Dashcam: foreground is lit by the car headlights; the grainy glossy strip at the bottom is the dashboard, not asphalt."
+   }
+  },
+  {
+   "file": "pictures/reference/night/mapillary-1825711227633460.jpg",
+   "condition": "evening shops and windows, snow",
+   "title": "Mapillary photo 1825711227633460",
+   "author": "phoneuploader",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://www.mapillary.com/app/?pKey=1825711227633460",
+   "source": "Mapillary",
+   "taken": "2021-01-03",
+   "timeKnown": false,
+   "lat": 55.8192148559,
+   "lon": 37.508435855246,
+   "relation": "district, just outside the area",
+   "metresFromArea": 46,
+   "light": {
+    "lamps": "No street lamp dominates; light comes from shops.",
+    "windows": "Close to half lit (by eye): cream, neutral, cool white, one violet, one blue.",
+    "signs": "Blue and violet flower-shop sign, large cool white shop windows, orange logo.",
+    "reflections": "Sign colours appear as short blue and violet streaks on wet asphalt.",
+    "sky": "Dark grey.",
+    "caveat": "Dashcam: foreground is lit by the car headlights; the grainy glossy strip at the bottom is the dashboard, not asphalt."
+   }
+  },
+  {
+   "file": "pictures/reference/night/mapillary-746558819406187.jpg",
+   "condition": "night yard lane, snow",
+   "title": "Mapillary photo 746558819406187",
+   "author": "phoneuploader",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://www.mapillary.com/app/?pKey=746558819406187",
+   "source": "Mapillary",
+   "taken": "2021-01-03",
+   "timeKnown": false,
+   "lat": 55.818431923451,
+   "lon": 37.505712250423,
+   "relation": "inside area",
+   "metresFromArea": 0,
+   "light": {
+    "lamps": "One orange street lamp in the distance, one white globe in a playground, cool or greenish lamps at entrances.",
+    "pools": "Large dark gaps; snow keeps the lane readable.",
+    "sky": "Grey-violet, brighter than the trees.",
+    "windows": "About a quarter lit, mostly neutral-warm.",
+    "reflections": "Wheel tracks with water mirror the lamp as thin lines.",
+    "caveat": "Dashcam: foreground is lit by the car headlights; the grainy glossy strip at the bottom is the dashboard, not asphalt."
+   }
+  },
+  {
+   "file": "pictures/reference/night/mapillary-774745136738465.jpg",
+   "condition": "wet night yard, autumn",
+   "title": "Mapillary photo 774745136738465",
+   "author": "phoneuploader",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://www.mapillary.com/app/?pKey=774745136738465",
+   "source": "Mapillary",
+   "taken": "2020-11-20",
+   "timeKnown": false,
+   "lat": 55.818932029625,
+   "lon": 37.507493882186,
+   "relation": "inside area",
+   "metresFromArea": 0,
+   "light": {
+    "lamps": "Two strong cool white wall lamps on a small service building; few orange street lamps behind.",
+    "colourEstimate": "wall lamps about 5000-6000 K (guess)",
+    "pools": "Very hard contrast: white patch around the building, black elsewhere.",
+    "windows": "Almost none visible.",
+    "reflections": "White streak along the wet kerb; wet leaves shine orange.",
+    "caveat": "Dashcam: foreground is lit by the car headlights; the grainy glossy strip at the bottom is the dashboard, not asphalt."
+   }
+  },
+  {
+   "file": "pictures/reference/night/mapillary-189108643251492.jpg",
+   "condition": "blue hour street",
+   "title": "Mapillary photo 189108643251492",
+   "author": "phoneuploader",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://www.mapillary.com/app/?pKey=189108643251492",
+   "source": "Mapillary",
+   "taken": "2021-03-30",
+   "timeKnown": false,
+   "lat": 55.819981987467,
+   "lon": 37.504649186223,
+   "relation": "district, just outside the area",
+   "metresFromArea": 3,
+   "light": {
+    "lamps": "Lamps already on, warm yellow, one mast with two heads.",
+    "colourEstimate": "about 2200-2700 K (guess)",
+    "spacing": "Line on the right side; park side has lower lamps.",
+    "pools": "Branches next to a lamp glow amber.",
+    "sky": "Deep blue (60,95,150), paler at the horizon.",
+    "windows": "Few, cool.",
+    "signs": "Reflective road signs flash bright only because of headlights.",
+    "caveat": "Dashcam: foreground is lit by the car headlights; the grainy glossy strip at the bottom is the dashboard, not asphalt."
+   }
+  },
+  {
+   "file": "pictures/reference/night/mapillary-807001479997253.jpg",
+   "condition": "dusk, lamps still off",
+   "title": "Mapillary photo 807001479997253",
+   "author": "trolleway",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://www.mapillary.com/app/?pKey=807001479997253",
+   "source": "Mapillary",
+   "taken": "2016-08-26",
+   "timeKnown": false,
+   "lat": 55.819257981104,
+   "lon": 37.498624720307,
+   "relation": "inside area",
+   "metresFromArea": 0,
+   "light": {
+    "lamps": "Street lamps not on yet.",
+    "pools": "No pools: even blue light.",
+    "sky": "Blue with pink-violet cloud edges (111,158,235).",
+    "windows": "Almost none lit.",
+    "signs": "Lit advertising panel already stands out.",
+    "shadows": "No direct shadows; trees nearly black."
+   }
+  },
+  {
+   "file": "pictures/reference/daylight/mapillary-2002525327070674.jpg",
+   "condition": "clear summer day",
+   "title": "Mapillary photo 2002525327070674",
+   "author": "kirikset",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://www.mapillary.com/app/?pKey=2002525327070674",
+   "source": "Mapillary",
+   "taken": "2026-07-19",
+   "timeKnown": false,
+   "lat": 55.820039166859,
+   "lon": 37.497354019657,
+   "relation": "district, just outside the area",
+   "metresFromArea": 16,
+   "light": {
+    "sky": "Deep blue above (71,123,190), pale at horizon (144,197,238), no clouds.",
+    "shadows": "Hard-edged, short to medium, blue-grey.",
+    "surfaces": "Asphalt mid grey (72,79,87); glass block mirrors the sky; pale facades bright but not clipped."
+   }
+  },
+  {
+   "file": "pictures/reference/daylight/mapillary-316035733375863.jpg",
+   "condition": "summer day with cumulus",
+   "title": "Mapillary photo 316035733375863",
+   "author": "phoneuploader",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://www.mapillary.com/app/?pKey=316035733375863",
+   "source": "Mapillary",
+   "taken": "2020-07-30",
+   "timeKnown": false,
+   "lat": 55.817950352055,
+   "lon": 37.498603736572,
+   "relation": "inside area",
+   "metresFromArea": 0,
+   "light": {
+    "sky": "Blue with small white clouds that have grey bases.",
+    "shadows": "One street side lit, the opposite side in cool shade.",
+    "surfaces": "Peach plaster slightly warm in sun.",
+    "caveat": "Dashcam, dashboard in the foreground."
+   }
+  },
+  {
+   "file": "pictures/reference/daylight/commons-40770935.jpg",
+   "condition": "summer midday, broken cloud",
+   "title": "ZiAKosmodemianskiStr1.JPG",
+   "author": "Qweasdqwe",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:ZiAKosmodemianskiStr1.JPG",
+   "source": "Wikimedia Commons",
+   "taken": "2015-02-21 01:13:35",
+   "timeKnown": false,
+   "lat": null,
+   "lon": null,
+   "relation": "same district, exact point not recorded",
+   "metresFromArea": null,
+   "light": {
+    "sky": "Blue gaps and heavy bright-edged clouds.",
+    "shadows": "Short shadows under balconies and cornices; foreground tree in deep shade.",
+    "surfaces": "White stone facade nearly neutral.",
+    "caveat": "Camera clock says 01:13 in February, which is wrong for this summer daylight photo."
+   }
+  },
+  {
+   "file": "pictures/reference/daylight/commons-152131998.jpg",
+   "condition": "hazy bright afternoon, green street",
+   "title": "Zoi i Aleksandra Kosmodemyanskikh Street - Moscow.jpg",
+   "author": "Юрий Д.К.",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Zoi_i_Aleksandra_Kosmodemyanskikh_Street_-_Moscow.jpg",
+   "source": "Wikimedia Commons",
+   "taken": "31 May 2024, 17:42:16",
+   "timeKnown": true,
+   "lat": null,
+   "lon": null,
+   "relation": "same district, exact point not recorded",
+   "metresFromArea": null,
+   "light": {
+    "sky": "Almost white.",
+    "shadows": "Very soft, close to none on the path.",
+    "surfaces": "Fresh leaves glow yellow-green against the light; under the trees dark green."
+   }
+  },
+  {
+   "file": "pictures/reference/daylight/commons-202384523.jpg",
+   "condition": "low autumn sun",
+   "title": "Moscow, Leningradskoye Highway, 1st Novopodmoskovny 2 Oct 2026 07.jpg",
+   "author": "Retired electrician",
+   "licence": "CC0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Moscow,_Leningradskoye_Highway,_1st_Novopodmoskovny_2_Oct_2026_07.jpg",
+   "source": "Wikimedia Commons",
+   "taken": "2026-10-24 14:13:16",
+   "timeKnown": true,
+   "lat": null,
+   "lon": null,
+   "relation": "same district, exact point not recorded",
+   "metresFromArea": null,
+   "light": {
+    "sky": "Muted blue-grey (150,155,180).",
+    "shadows": "Long relief shadows show every cornice, balcony and pilaster; sun 18 degrees high (computed).",
+    "surfaces": "Stone facade warm cream (239,209,175); windows reflect pale sky."
+   }
+  },
+  {
+   "file": "pictures/reference/daylight/mapillary-869612503769905.jpg",
+   "condition": "low sun, hard shadows",
+   "title": "Mapillary photo 869612503769905",
+   "author": "wowik",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://www.mapillary.com/app/?pKey=869612503769905",
+   "source": "Mapillary",
+   "taken": "2018-05-08",
+   "timeKnown": false,
+   "lat": 55.820125230311,
+   "lon": 37.507147324867,
+   "relation": "district, just outside the area",
+   "metresFromArea": 19,
+   "light": {
+    "sky": "Out of frame.",
+    "shadows": "Sharp and very dark (40,38,37) beside sunlit paving (198,160,114); phone contrast exaggerates it.",
+    "surfaces": "Yellow brick golden (242,219,164)."
+   }
+  },
+  {
+   "file": "pictures/reference/daylight/mapillary-219573119972373.jpg",
+   "condition": "low sun through trees",
+   "title": "Mapillary photo 219573119972373",
+   "author": "wowik",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://www.mapillary.com/app/?pKey=219573119972373",
+   "source": "Mapillary",
+   "taken": "2018-05-08",
+   "timeKnown": false,
+   "lat": 55.819560749937,
+   "lon": 37.50503121493,
+   "relation": "inside area",
+   "metresFromArea": 0,
+   "light": {
+    "sky": "Light blue to white at the horizon.",
+    "shadows": "Long tree shadows across the road with soft gaps.",
+    "surfaces": "Young leaves yellow-green; asphalt golden-pink in sun, blue in shade."
+   }
+  },
+  {
+   "file": "pictures/reference/daylight/mapillary-968823457206624.jpg",
+   "condition": "golden hour",
+   "title": "Mapillary photo 968823457206624",
+   "author": "trolleway",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://www.mapillary.com/app/?pKey=968823457206624",
+   "source": "Mapillary",
+   "taken": "2016-08-22",
+   "timeKnown": false,
+   "lat": 55.819579943935,
+   "lon": 37.505404135688,
+   "relation": "inside area",
+   "metresFromArea": 0,
+   "light": {
+    "sky": "Pale blue with cream clouds.",
+    "shadows": "Tree side fully in shade; facade side lit; patches of sun across the tram track.",
+    "surfaces": "Facade strong gold; rails catch the sky."
+   }
+  },
+  {
+   "file": "pictures/reference/daylight/commons-176544896.jpg",
+   "condition": "overcast, late winter park",
+   "title": "20200303 Voykovsky district 01.jpg",
+   "author": "Sergey A.",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20200303_Voykovsky_district_01.jpg",
+   "source": "Wikimedia Commons",
+   "taken": "2020-03-03 16:51:41",
+   "timeKnown": true,
+   "lat": null,
+   "lon": null,
+   "relation": "same district, exact point not recorded",
+   "metresFromArea": null,
+   "light": {
+    "sky": "White, clipped by the camera.",
+    "shadows": "None directed, only darkening under benches.",
+    "surfaces": "Colours muted, brown leaves and red bench stay readable; far blocks lose contrast."
+   }
+  },
+  {
+   "file": "pictures/reference/daylight/commons-57466723.jpg",
+   "condition": "overcast tram loop",
+   "title": "Voykovsky District, Moscow, Russia - panoramio (8).jpg",
+   "author": "Svetlov Artem",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Voykovsky_District,_Moscow,_Russia_-_panoramio_(8).jpg",
+   "source": "Wikimedia Commons",
+   "taken": "25 March 2014 (original upload date)",
+   "timeKnown": false,
+   "lat": 55.818474,
+   "lon": 37.499321,
+   "relation": "inside area",
+   "metresFromArea": 0,
+   "light": {
+    "sky": "Pale grey with soft structure (213,210,210).",
+    "shadows": "Only contact darkening under trams and people.",
+    "surfaces": "Ground grey-brown; tram displays and headlights visible in daylight.",
+    "caveat": "Only the upload date (2014) is known."
+   }
+  },
+  {
+   "file": "pictures/reference/daylight/mapillary-145738584237626.jpg",
+   "condition": "soft shade under trees",
+   "title": "Mapillary photo 145738584237626",
+   "author": "dmbreaker",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://www.mapillary.com/app/?pKey=145738584237626",
+   "source": "Mapillary",
+   "taken": "2020-09-15",
+   "timeKnown": false,
+   "lat": 55.817481182736,
+   "lon": 37.496815429411,
+   "relation": "district, just outside the area",
+   "metresFromArea": 47,
+   "light": {
+    "sky": "Bright white gaps between leaves.",
+    "shadows": "Soft; no strong sun spots in view.",
+    "surfaces": "Leaves near the light yellow-green, trunks dark brown."
+   }
+  },
+  {
+   "file": "pictures/reference/daylight/mapillary-373056524176954.jpg",
+   "condition": "wet street in daylight",
+   "title": "Mapillary photo 373056524176954",
+   "author": "phoneuploader",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://www.mapillary.com/app/?pKey=373056524176954",
+   "source": "Mapillary",
+   "taken": "2021-04-28",
+   "timeKnown": false,
+   "lat": 55.817080526613,
+   "lon": 37.502445532009,
+   "relation": "inside area",
+   "metresFromArea": 0,
+   "light": {
+    "sky": "Broken cloud, bright.",
+    "shadows": "Weak.",
+    "reflections": "Smooth concrete along the rails mirrors facades and trees as vertical smears; the coarser lane beside it stays dull.",
+    "surfaces": "Wet asphalt darker, cars glossy."
+   }
+  },
+  {
+   "file": "pictures/reference/daylight/commons-178132675.jpg",
+   "condition": "dusk in dense trees",
+   "title": "20180522 Voykovsky district 03.jpg",
+   "author": "Sergey A.",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20180522_Voykovsky_district_03.jpg",
+   "source": "Wikimedia Commons",
+   "taken": "2018-05-22 21:01:55",
+   "timeKnown": true,
+   "lat": null,
+   "lon": null,
+   "relation": "same district, exact point not recorded",
+   "metresFromArea": null,
+   "light": {
+    "sky": "White dots between leaves.",
+    "lamps": "Park lantern present, not on.",
+    "shadows": "No direct shadows; trunks nearly black, path cool grey. Sun 2 degrees below the horizon (computed).",
+    "surfaces": "Far opening is the brightest point and leads the eye."
+   }
+  }
+ ],
+ "moscowLightingSources": [
+  {
+   "claim": "LED is over 61 percent of Moscow outdoor and architectural lighting; sodium and halogen lamps are being replaced; more than 1.3 million lamps and other light sources are switched on every evening.",
+   "url": "https://www.m24.ru/news/16122026/976516",
+   "date": "2026-12-16",
+   "alsoAt": "https://www.mos.ru/news/item/180219073/"
+  },
+  {
+   "claim": "Winter mode: lighting follows a schedule plus light sensors, earlier in bad weather. Architectural lighting goes off at 23:00 on residential buildings, 00:00 on administrative buildings, 01:00 on metro entrance halls, 03:00 on central bridges.",
+   "url": "https://www.vedomosti.ru/gorod/ourcity/articles/zimnii-rezhim",
+   "date": "2025-10-15"
+  }
+ ],
+ "whatToAimFor": {
+  "clearSummerAfternoon": [
+   {
+    "statement": "Sky strong blue above, clearly paler at the horizon; asphalt mid grey, never black.",
+    "basis": "observed",
+    "files": [
+     "daylight/mapillary-2002525327070674.jpg"
+    ]
+   },
+   {
+    "statement": "Often small cumulus with grey bases, one street side lit and the other in cool shade.",
+    "basis": "observed",
+    "files": [
+     "daylight/mapillary-316035733375863.jpg"
+    ]
+   },
+   {
+    "statement": "Shade under trees is deep green, backlit leaves are yellow-green.",
+    "basis": "observed",
+    "files": [
+     "daylight/commons-152131998.jpg"
+    ]
+   },
+   {
+    "statement": "Sun about 5500 K, sky fill bluish; sun to shade about 5:1 to 8:1 on the ground.",
+    "basis": "guess"
+   }
+  ],
+  "goldenHour": [
+   {
+    "statement": "Facades facing the sun turn gold or cream while the opposite side of the street is fully shaded.",
+    "basis": "observed",
+    "files": [
+     "daylight/mapillary-968823457206624.jpg",
+     "daylight/mapillary-869612503769905.jpg"
+    ]
+   },
+   {
+    "statement": "Low sun draws every cornice and balcony; long tree shadows cross the road.",
+    "basis": "observed",
+    "files": [
+     "daylight/commons-202384523.jpg",
+     "daylight/mapillary-219573119972373.jpg"
+    ]
+   },
+   {
+    "statement": "Shade is cooler than sunlit asphalt.",
+    "basis": "observed",
+    "files": [
+     "daylight/mapillary-219573119972373.jpg"
+    ]
+   },
+   {
+    "statement": "Sun 5-12 degrees high, about 3000-4000 K, light haze in the distance.",
+    "basis": "guess"
+   }
+  ],
+  "blueHour": [
+   {
+    "statement": "Sky is saturated blue and still brighter than trees and most walls.",
+    "basis": "observed",
+    "files": [
+     "night/commons-182211888.jpg",
+     "night/commons-182211897.jpg",
+     "night/mapillary-189108643251492.jpg"
+    ]
+   },
+   {
+    "statement": "Street lamps are on with the sun only 2-3 degrees below the horizon in rain (computed from photo time); in another dusk photo they were still off.",
+    "basis": "observed",
+    "files": [
+     "night/commons-182211888.jpg",
+     "night/mapillary-807001479997253.jpg"
+    ]
+   },
+   {
+    "statement": "Warm lamps against blue sky is the main contrast; leaves near a lamp glow, other crowns are dark.",
+    "basis": "observed",
+    "files": [
+     "night/commons-182211897.jpg"
+    ]
+   },
+   {
+    "statement": "Best moment for the model: sun 3-6 degrees below the horizon.",
+    "basis": "guess"
+   }
+  ],
+  "nightMainAvenue": [
+   {
+    "statement": "Highway lamps merge into two converging lines; the road is lit almost evenly, gaps are not black.",
+    "basis": "observed",
+    "files": [
+     "night/mapillary-308260074085857.jpg"
+    ]
+   },
+   {
+    "statement": "Street lamp light in photos is warm; orange lamps were still in the tram street in December 2023 and November 2025.",
+    "basis": "observed",
+    "files": [
+     "night/commons-141772923.jpg",
+     "night/commons-178576395.jpg"
+    ]
+   },
+   {
+    "statement": "Coloured accents: cyan-white advertising panels, cold white shops, red roof sign and red M, red tail lights, tram outlines.",
+    "basis": "observed",
+    "files": [
+     "night/mapillary-308260074085857.jpg",
+     "night/commons-141772570.jpg",
+     "night/commons-141772424.jpg"
+    ]
+   },
+   {
+    "statement": "Stalin-era blocks across the highway had white cornice lighting in December 2018.",
+    "basis": "observed",
+    "files": [
+     "night/commons-176549273.jpg",
+     "night/commons-176623655.jpg"
+    ]
+   },
+   {
+    "statement": "The highway now has flat LED heads (2026 daylight photo), so use about 3000-4000 K there and orange about 2100 K in the tram street. No night photo of the new heads was found.",
+    "basis": "guess"
+   }
+  ],
+  "nightYard": [
+   {
+    "statement": "Much darker than the street: one or two lamps per yard side, large dark gaps, lower floors lit and upper floors dark.",
+    "basis": "observed",
+    "files": [
+     "night/mapillary-477909969987345.jpg",
+     "night/mapillary-746558819406187.jpg"
+    ]
+   },
+   {
+    "statement": "Mixed lamp colours in one view: orange mast, cool white wall lamp, white globe, greenish entrance lamp.",
+    "basis": "observed",
+    "files": [
+     "night/commons-141771914.jpg",
+     "night/mapillary-746558819406187.jpg",
+     "night/mapillary-774745136738465.jpg"
+    ]
+   },
+   {
+    "statement": "Lit windows about 1 in 6 to 1 in 3 between 18:00 and 18:20 in December, close to half on one panel block (untimed); cream, neutral and cool mixed, rarely violet or blue; curtains and ceiling lamps visible close up.",
+    "basis": "observed",
+    "files": [
+     "night/commons-141772834.jpg",
+     "night/commons-141771914.jpg",
+     "night/mapillary-1825711227633460.jpg",
+     "night/mapillary-196064229205154.jpg"
+    ]
+   },
+   {
+    "statement": "House-number plates glow blue.",
+    "basis": "observed",
+    "files": [
+     "night/mapillary-196064229205154.jpg"
+    ]
+   },
+   {
+    "statement": "After midnight reduce lit flats to about 3-8 percent and keep stairwells on.",
+    "basis": "guess"
+   }
+  ],
+  "overcast": [
+   {
+    "statement": "Sky pale grey, the brightest thing in view; no directed shadows, only dark contact areas under cars, trams and benches.",
+    "basis": "observed",
+    "files": [
+     "daylight/commons-57466723.jpg",
+     "daylight/commons-176544896.jpg"
+    ]
+   },
+   {
+    "statement": "Colours muted; distant blocks lose contrast.",
+    "basis": "observed",
+    "files": [
+     "daylight/commons-176544896.jpg"
+    ]
+   },
+   {
+    "statement": "Tram displays and headlights stand out even by day.",
+    "basis": "observed",
+    "files": [
+     "daylight/commons-57466723.jpg"
+    ]
+   },
+   {
+    "statement": "Light about 6500 K; keep ambient occlusion strong because it carries all the form.",
+    "basis": "guess"
+   }
+  ],
+  "wetNight": [
+   {
+    "statement": "Rough asphalt stretches each lamp into a long grainy vertical streak; smooth paths and puddles are real mirrors.",
+    "basis": "observed",
+    "files": [
+     "night/commons-70109641.jpg",
+     "night/commons-182211888.jpg",
+     "night/commons-182211895.jpg"
+    ]
+   },
+   {
+    "statement": "Every coloured source gets its own streak: red signals, cyan panels, white shops.",
+    "basis": "observed",
+    "files": [
+     "night/commons-180515699.jpg",
+     "night/mapillary-1392768447746348.jpg",
+     "night/mapillary-308260074085857.jpg"
+    ]
+   },
+   {
+    "statement": "Asphalt between the streaks is very dark; probably darker than when dry (no dry photo of the same place to compare).",
+    "basis": "guess"
+   },
+   {
+    "statement": "Rain adds a halo around lamps and pale haze in the distance.",
+    "basis": "observed",
+    "files": [
+     "night/commons-182211888.jpg"
+    ]
+   },
+   {
+    "statement": "Road roughness about 0.25-0.4 when wet, puddles below 0.08, stretched vertically by small normals.",
+    "basis": "guess"
+   }
+  ],
+  "nightSky": [
+   {
+    "statement": "Low cloud over snow glows brown to grey-violet and is brighter than the trees; without low cloud or snow it is nearly black.",
+    "basis": "observed",
+    "files": [
+     "night/commons-141772923.jpg",
+     "night/commons-141792297.jpg",
+     "night/commons-70109641.jpg"
+    ]
+   },
+   {
+    "statement": "Two photos nine minutes apart show brown and light grey sky: camera settings, so sky colour is a free choice within this range.",
+    "basis": "observed",
+    "files": [
+     "night/commons-141772834.jpg",
+     "night/commons-141771914.jpg"
+    ]
+   }
+  ]
+ }
+}

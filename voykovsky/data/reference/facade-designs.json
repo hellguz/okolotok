@@ -1,0 +1,2701 @@
+{
+ "about": "How the photographed facades are built up, keyed by OSM way. Rule: photos decide, the map gives the footprint. walls: edge numbers of the uncut footprint (ring 0 in area.json order), or street, yard, ends, all; later entries win. pattern: one letter per bay, repeated and centred; middle replaces the central bays. W window, P wide pair, n stair window, R ribbon, . blank, B open balcony, G wide glazed balcony, L loggia, T bay window, H window over two levels, O round window, | giant pilaster, ! full-height strip. Levels in belts count from the ground level up. parts split a footprint. seen and guessed say what photos prove.",
+ "attribution": "facades seen in Mapillary photos, CC BY-SA 4.0",
+ "buildings": {
+  "396795661": {
+   "name": "Ленинградское шоссе 8 к2",
+   "levels": 7,
+   "levelsNote": "7 window levels with the shops, then a low attic; the end block by 8 к1 shows at least 8 window rows, about 9 with the base",
+   "attic": 1.8,
+   "atticWindows": "small",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.35,
+     "depth": 0.25
+    },
+    {
+     "level": 5,
+     "height": 0.7,
+     "depth": 0.45
+    },
+    {
+     "level": 7,
+     "height": 0.3,
+     "depth": 0.22
+    }
+   ],
+   "cornice": {
+    "depth": 0.7,
+    "height": 0.45,
+    "brackets": true
+   },
+   "passage": {
+    "height": 8.6
+   },
+   "parts": [
+    {
+     "name": "end block",
+     "area": [
+      [-121, 113.6],
+      [-87, 98],
+      [-78, 118],
+      [-112, 133]
+     ],
+     "levels": 9,
+     "levelsNote": "8 or more rows counted in facade-8k2, the hidden base is estimated",
+     "attic": 2.5,
+     "atticWindows": "round",
+     "rail": "steel",
+     "belts": [
+      {
+       "level": 1,
+       "height": 0.35,
+       "depth": 0.25
+      },
+      {
+       "level": 5,
+       "height": 0.8,
+       "depth": 0.5
+      },
+      {
+       "level": 8,
+       "height": 0.35,
+       "depth": 0.25
+      }
+     ],
+     "cornice": {
+      "depth": 1.15,
+      "height": 0.6,
+      "brackets": true
+     },
+     "sides": [
+      {
+       "walls": [
+        1
+       ],
+       "pattern": "WWBBWW",
+       "middle": "",
+       "bay": 3.3
+      },
+      {
+       "walls": [
+        0
+       ],
+       "pattern": "!WWBWWBWW!",
+       "middle": "",
+       "bay": 3.6,
+       "strip": "#e2cfb2"
+      }
+     ]
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "all"
+     ],
+     "wall": "#ede6d1",
+     "base": "#e9e1c9",
+     "balcony": "#a9aaa6",
+     "balconyFrom": 2,
+     "baseLevels": 1,
+     "plinth": "#b5a898"
+    },
+    {
+     "walls": [
+      1
+     ],
+     "pattern": "W|B|W",
+     "middle": "nW!B!Wn",
+     "bay": 3.1,
+     "pilasters": [1, 5],
+     "strip": "#e7dfc9",
+     "shops": {
+      "levels": 1,
+      "sign": "#4a3a36",
+      "pier": 0.7,
+      "separate": true
+     },
+     "surrounds": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "shops": {
+      "levels": 1,
+      "sign": "#4a3a36",
+      "pier": 0.7,
+      "separate": true
+     },
+     "surrounds": true
+    },
+    {
+     "walls": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ],
+     "pattern": "WBWnWBW",
+     "bars": true,
+     "gasPipe": true
+    }
+   ],
+   "seen": "giant pilasters with ochre capitals, belts, attic, grey ribbed balconies in stacks, shops, tall arch, taller end block",
+   "guessed": "number of bays between the pilasters, yard side pattern"
+  },
+  "38749508": {
+   "name": "Ленинградское шоссе 13 к1",
+   "flat": true,
+   "levels": 10,
+   "levelsNote": "towers 13 as mapped with flat tops (46816555, 2016), the middle about 9-10 (tower-13k1, avenue-9k1-panel)",
+   "levelsConfidence": "medium",
+   "belts": [
+    {
+     "level": 2,
+     "height": 0.4,
+     "depth": 0.28
+    },
+    {
+     "level": 8,
+     "height": 0.3,
+     "depth": 0.22
+    }
+   ],
+   "cornice": {
+    "depth": 1,
+    "height": 0.55,
+    "brackets": true
+   },
+   "passage": {
+    "height": 7
+   },
+   "parts": [
+    {
+     "name": "north tower",
+     "area": [
+      [-417.8, -164.1],
+      [-308.4, -213.7],
+      [-341.4, -286.6],
+      [-450.8, -237]
+     ],
+     "levels": 10,
+     "levelsNote": "13 in all: a heavy double cornice above level 10, three set-back levels over it (tower-13k1)",
+     "cornice": {
+      "depth": 0.95,
+      "height": 0.7,
+      "brackets": true
+     },
+     "belts": [
+      {
+       "level": 2,
+       "height": 0.4,
+       "depth": 0.28
+      },
+      {
+       "level": 6,
+       "height": 0.35,
+       "depth": 0.25
+      },
+      {
+       "level": 9,
+       "height": 0.45,
+       "depth": 0.4
+      }
+     ],
+     "tiers": [
+      {
+       "levels": 13,
+       "inset": 0.7
+      }
+     ],
+     "sides": [
+      {
+       "walls": [
+        "street"
+       ],
+       "pattern": "!W",
+       "strip": "#d8bf98",
+       "middle": "",
+       "balcony": "none"
+      }
+     ]
+    },
+    {
+     "name": "south tower",
+     "area": [
+      [-376.8, -76.1],
+      [-267.4, -125.7],
+      [-242.6, -71],
+      [-352, -21.4]
+     ],
+     "levels": 10,
+     "levelsNote": "13 in all: a heavy double cornice above level 10, three set-back levels over it (tower-13k1)",
+     "cornice": {
+      "depth": 0.95,
+      "height": 0.7,
+      "brackets": true
+     },
+     "belts": [
+      {
+       "level": 2,
+       "height": 0.4,
+       "depth": 0.28
+      },
+      {
+       "level": 6,
+       "height": 0.35,
+       "depth": 0.25
+      },
+      {
+       "level": 9,
+       "height": 0.45,
+       "depth": 0.4
+      }
+     ],
+     "tiers": [
+      {
+       "levels": 13,
+       "inset": 0.7
+      }
+     ],
+     "sides": [
+      {
+       "walls": [
+        "street"
+       ],
+       "pattern": "!W",
+       "strip": "#d8bf98",
+       "middle": "",
+       "balcony": "none"
+      }
+     ]
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "all"
+     ],
+     "base": "#b5a48c",
+     "baseSkin": "grooved",
+     "baseLevels": 2,
+     "balcony": "#dcd6c6",
+     "balconyFrom": 2,
+     "wall": "#d8bf98",
+     "plinth": "#80685a"
+    },
+    {
+     "walls": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ],
+     "pattern": "WWWBWWW",
+     "strip": "#d8bf98",
+     "shops": {
+      "levels": 2,
+      "sign": "#3b3532"
+     }
+    },
+    {
+     "walls": [
+      21,
+      18,
+      19,
+      20,
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "pattern": "WWnWBW",
+     "gasPipe": true,
+     "bars": true
+    }
+   ],
+   "seen": "two towers and a lower middle, yellow tile, two-level shop fronts, arches, striped base and yellow gas pipe in the yard",
+   "guessed": "level count of the middle, bay pattern of the yard"
+  },
+  "38749495": {
+   "name": "Ленинградское шоссе 9 к1",
+   "cornice": {
+    "depth": 0.2,
+    "height": 0.3
+   },
+   "sides": [
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "WWGGWW",
+     "shops": {
+      "levels": 1,
+      "gallery": 0.9,
+      "sign": "#c9cac6"
+     },
+     "balconyFrom": 1
+    },
+    {
+     "walls": [
+      2
+     ],
+     "pattern": "WGWnW",
+     "balconyFrom": 1,
+     "bars": true
+    },
+    {
+     "walls": [0, 2],
+     "wall": "#ccb086",
+     "balcony": "#ddd3bb"
+    },
+    {
+     "walls": [1, 3],
+     "wall": "#dcdad2",
+     "skin": "plaster",
+     "isPlain": true
+    }
+   ],
+   "seen": "brick, wide light grey glazed stacks, white end wall, shop gallery along the whole front",
+   "guessed": "yard side"
+  },
+  "1189351060": {
+   "name": "улица Зои и Александра Космодемьянских 8 к1",
+   "flat": true,
+   "levels": 7,
+   "top": 31.1,
+   "levelsNote": "7 rows counted (commons-39884051); the wall top is measured (facade-details.json)",
+   "proportions": {
+    "plinth": 0.6,
+    "floor": 3.2
+   },
+   "belts": [
+    {
+     "level": 4,
+     "height": 0.45,
+     "depth": 0.3
+    }
+   ],
+   "cornice": {
+    "depth": 0.95,
+    "height": 0.5,
+    "brackets": true,
+    "isEaves": true
+   },
+   "sides": [
+    {
+     "walls": [
+      "all"
+     ],
+     "wall": "#c4b1a3",
+     "balcony": "none",
+     "plinth": "#7b5e4d",
+     "pattern": "W"
+    }
+   ],
+   "seen": "7 levels, 3 tall dark red arches, loggia with 8 square columns over the top three levels, arched top windows in it, belt above level 4, window pairs above it, stepped attic, bracket cornice; the whole street front is in facade-details.json",
+   "guessed": "yard side"
+  },
+  "1189351061": {
+   "name": "улица Зои и Александра Космодемьянских 8 к2",
+   "belts": [
+    {
+     "level": 4,
+     "height": 0.45,
+     "depth": 0.3
+    }
+   ],
+   "cornice": {
+    "depth": 1.2,
+    "height": 0.7,
+    "brackets": true
+   },
+   "sides": [
+    {
+     "walls": [
+      "all"
+     ],
+     "wall": "#bd9a7c",
+     "base": "#c2a68b",
+     "baseSkin": "grooved",
+     "baseLevels": 2,
+     "plinth": "#6b4a3f",
+     "plinthSkin": "largeTile",
+     "grille": {
+      "kind": "diamond",
+      "colour": "#3a3531"
+     },
+     "balcony": "none",
+     "tallGround": true,
+     "bars": true,
+     "acs": 0.08,
+     "pattern": "W"
+    }
+   ],
+   "seen": "warm stone, stone lower levels with tall barred windows, brown plinth, belt, big cornice, air conditioners",
+   "guessed": "bay count"
+  },
+  "1189340161": {
+   "name": "улица Зои и Александра Космодемьянских 8 к3",
+   "belts": [
+    {
+     "level": 4,
+     "height": 0.45,
+     "depth": 0.3
+    }
+   ],
+   "cornice": {
+    "depth": 1.2,
+    "height": 0.7,
+    "brackets": true
+   },
+   "sides": [
+    {
+     "walls": [
+      "all"
+     ],
+     "wall": "#cdb18c",
+     "base": "#dcc6a4",
+     "baseSkin": "grooved",
+     "baseLevels": 2,
+     "plinth": "#6d4036",
+     "plinthSkin": "largeTile",
+     "grille": {
+      "kind": "diamond",
+      "colour": "#3a3531"
+     },
+     "balcony": "none",
+     "tallGround": true,
+     "bars": true,
+     "acs": 0.08,
+     "pattern": "W"
+    },
+    {
+     "walls": [
+      3
+     ],
+     "porches": [
+      {
+       "at": 0.965,
+       "width": 3.9,
+       "depth": 1.7,
+       "height": 4.3,
+       "colour": "#1f8a5b"
+      }
+     ]
+    }
+   ],
+   "seen": "warm stone, stone lower levels with tall barred windows, brown plinth, belt, big cornice, air conditioners",
+   "guessed": "bay count"
+  },
+  "28171585": {
+   "name": "улица Космонавта Волкова 5 к1",
+   "levels": 13,
+   "levelsConfidence": "medium",
+   "levelsNote": "map 13 kept for the middle, which no photo shows whole; the west end has 10 rows counted, the east end is drawn alike and is guessed",
+   "belts": [
+    {
+     "level": 3,
+     "height": 0.45,
+     "depth": 0.3
+    },
+    {
+     "level": 12,
+     "height": 0.3,
+     "depth": 0.22
+    }
+   ],
+   "cornice": {
+    "depth": 0.9,
+    "height": 0.5,
+    "brackets": true
+   },
+   "parts": [
+    {
+     "name": "west end",
+     "area": [
+      [235, 95],
+      [262, 95],
+      [262, 150],
+      [235, 150]
+     ],
+     "levels": 10,
+     "levelsNote": "7 light rows and 3 brown ones counted (517697502819751, 932496267607679)",
+     "belts": [
+      {
+       "level": 3,
+       "height": 0.45,
+       "depth": 0.3
+      },
+      {
+       "level": 9,
+       "height": 0.3,
+       "depth": 0.22
+      }
+     ],
+     "sides": [
+      {
+       "walls": [
+        3
+       ],
+       "pattern": "W",
+       "ladder": 0.88
+      }
+     ]
+    },
+    {
+     "name": "east end",
+     "area": [
+      [364, 95],
+      [392, 95],
+      [392, 150],
+      [364, 150]
+     ],
+     "levels": 10,
+     "levelsNote": "guessed like the west end",
+     "belts": [
+      {
+       "level": 3,
+       "height": 0.45,
+       "depth": 0.3
+      },
+      {
+       "level": 9,
+       "height": 0.3,
+       "depth": 0.22
+      }
+     ]
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "all"
+     ],
+     "base": "#a3937a",
+     "baseSkin": "grooved",
+     "baseLevels": 3,
+     "balcony": "#cfc6ae",
+     "balconyFrom": 3
+    },
+    {
+     "walls": [
+      7
+     ],
+     "pattern": "WTWBWnWBWTW",
+     "archedLevels": [
+      1
+     ],
+     "bars": true
+    },
+    {
+     "walls": [
+      3
+     ],
+     "pattern": "WBWnWBW",
+     "gasPipe": true,
+     "bars": true
+    }
+   ],
+   "seen": "browner rusticated lower levels with a belt, fire ladder on the west end, bays, gas pipe",
+   "guessed": "middle and east end heights, bay positions"
+  },
+  "28171586": {
+   "name": "улица Космонавта Волкова 7",
+   "belts": [
+    {
+     "level": 2,
+     "height": 0.45,
+     "depth": 0.32,
+     "colour": "#8a7a66"
+    },
+    {
+     "level": 8,
+     "height": 0.3,
+     "depth": 0.22,
+     "colour": "#7d644a"
+    }
+   ],
+   "cornice": {
+    "depth": 1.35,
+    "height": 0.4,
+    "colour": "#4d3a2b",
+    "heavy": true
+   },
+   "turrets": [
+    {
+     "x": 373.2,
+     "z": 158.5,
+     "radius": 2.0,
+     "height": 1.8
+    },
+    {
+     "x": 392,
+     "z": 171.2,
+     "radius": 2.0,
+     "height": 1.8
+    },
+    {
+     "x": 430,
+     "z": 169.2,
+     "radius": 2.0,
+     "height": 1.8
+    },
+    {
+     "x": 470,
+     "z": 167,
+     "radius": 2.0,
+     "height": 1.8
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "all"
+     ],
+     "balcony": "#b9a68c",
+     "wall": "#97764f",
+     "darkFrames": 0.75,
+     "plinth": "#6e4a3e",
+     "brackets": true,
+     "balconies": [
+      "#5c3d30",
+      "#6e4c39",
+      "#7c5c42",
+      "#8d8f8c",
+      "#c9c4b6",
+      "#5b6266",
+      "#7a6048",
+      "#86694c"
+     ]
+    },
+    {
+     "walls": [
+      6,
+      7,
+      8,
+      0,
+      1,
+      2
+     ],
+     "skin": "brick",
+     "base": "#988770",
+     "baseSkin": "grooved",
+     "baseLevels": 2,
+     "pattern": "WBWnWTW",
+     "bayArch": true,
+     "balconyFrom": 2
+    },
+    {
+     "walls": [
+      3,
+      4,
+      5
+     ],
+     "base": "#a3917a",
+     "baseSkin": "grooved",
+     "baseLevels": 2,
+     "pattern": "WTWBWWBW"
+    }
+   ],
+   "seen": "brown brick on the yard and end sides, dark deep eaves, light base, light domed lanterns with spikes in a row along the roof (892318041345542, 943307229806011, 4551850628166461), brown tile and cream rusticated lower levels on the street",
+   "guessed": "street side pattern, exact places of the lanterns"
+  },
+  "28171587": {
+   "name": "улица Космонавта Волкова 3",
+   "flat": true,
+   "doors": [
+    {
+     "edge": 7,
+     "at": 50
+    },
+    {
+     "edge": 7,
+     "at": 21
+    }
+   ],
+   "belts": [
+    {
+     "level": 2,
+     "height": 0.4,
+     "depth": 0.42,
+     "dentils": true
+    },
+    {
+     "level": 8,
+     "height": 0.3,
+     "depth": 0.22
+    }
+   ],
+   "cornice": {
+    "depth": 1,
+    "height": 0.5,
+    "brackets": true
+   },
+   "sides": [
+    {
+     "walls": [
+      3,
+      4,
+      2,
+      5
+     ],
+     "brackets": true,
+     "bayArch": true,
+     "bayFrom": 1,
+     "wall": "#c8b48c",
+     "skin": "tile",
+     "base": "#b0735f",
+     "baseSkin": "plaster",
+     "baseLevels": 2,
+     "plinth": "#84453f",
+     "balcony": "#c9b79a",
+     "balconyFrom": 3,
+     "pattern": "WTWBW",
+     "acs": 0.3,
+     "pipes": "#d4d2ca",
+     "shops": {
+      "levels": 1,
+      "sign": "#1f2b4d",
+      "frame": "#4a2c22",
+      "pier": 0.72,
+      "separate": true,
+      "blocks": true,
+      "shutters": 0.4
+     }
+    },
+    {
+     "walls": [
+      3
+     ],
+     "awnings": [
+      {
+       "at": 0.33,
+       "width": 11,
+       "height": 3.1,
+       "depth": 1.8,
+       "colour": "#8a3a30",
+       "isFrame": true
+      }
+     ],
+     "portals": [
+      {
+       "at": 0.243,
+       "width": 2.4,
+       "height": 3.3,
+       "kind": "granite",
+       "colour": "#d8d5cc"
+      }
+     ]
+    },
+    {
+     "walls": [
+      7,
+      6,
+      0,
+      1
+     ],
+     "wall": "#ab9984",
+     "skin": "brick",
+     "base": "#f6dfbf",
+     "baseSkin": "plaster",
+     "baseLevels": 2,
+     "grille": {
+      "kind": "belly",
+      "colour": "#5a3a34"
+     },
+     "canopy": "#6b3a34",
+     "cellar": "#74423c",
+     "plinth": "#5e3028",
+     "balcony": "#a9a393",
+     "balconyFrom": 2,
+     "pattern": "WBWnWBW",
+     "gasPipe": true,
+     "bars": true,
+     "notices": true,
+     "plinthHeight": 0.5
+    }
+   ],
+   "seen": "red rusticated street base with shops, consoles and bays, steel frame canopy, cream and grey-brick yard side, dark red plinth, gas pipe, bellied grilles, sheet roofs over doors, cellar lid",
+   "guessed": "order of bays, exact place of the yard doors"
+  },
+  "36814762": {
+   "name": "1-й Новоподмосковный переулок 2/1",
+   "flat": true,
+   "levels": 13,
+   "levelsNote": "Counted and measured: wings 9 levels, cornice 37.6 m; main block 13, cornice 51.0 m; block bays 11, 44.1 m (world height). Commons 202384523 of 2026-10-24 and solved cameras. OpenStreetMap says 9.",
+   "levelsConfidence": "high",
+   "attic": 0.3,
+   "proportions": {
+    "floor": 3.26,
+    "plinth": 0.45,
+    "sill": 0.8,
+    "window": [1.3, 1.72]
+   },
+   "cut": [
+    [71.914, 59.818],
+    [128.369, 182.447],
+    [82.951, 203.356],
+    [54.941, 142.514],
+    [71.164, 135.046],
+    [74.133, 141.495],
+    [73.239, 143.403],
+    [74.435, 146.002],
+    [76.466, 146.564],
+    [78.059, 150.024],
+    [77.036, 151.651],
+    [78.04, 153.832],
+    [80.025, 154.294],
+    [83.208, 161.207],
+    [83.989, 160.848],
+    [90.085, 174.09],
+    [82.502, 177.581],
+    [81.348, 177.155],
+    [78.031, 178.681],
+    [77.224, 180.683],
+    [78.286, 182.991],
+    [79.935, 183.608],
+    [82.277, 188.694],
+    [81.673, 190.348],
+    [82.74, 192.665],
+    [84.752, 193.281],
+    [88.069, 191.754],
+    [88.495, 190.6],
+    [120.562, 175.793],
+    [114.749, 163.165],
+    [104.938, 167.681],
+    [67.491, 86.339],
+    [77.319, 81.815],
+    [72.682, 71.717],
+    [40.57, 86.5],
+    [39.416, 86.073],
+    [36.091, 87.604],
+    [35.138, 89.552],
+    [36.192, 91.842],
+    [37.89, 92.469],
+    [40.277, 97.655],
+    [39.65, 99.353],
+    [40.704, 101.643],
+    [42.997, 102.581],
+    [46.313, 101.054],
+    [46.719, 99.854],
+    [54.384, 96.326],
+    [60.246, 109.059],
+    [59.383, 109.456],
+    [62.57, 116.378],
+    [61.63, 118.187],
+    [62.634, 120.368],
+    [64.536, 120.649],
+    [66.129, 124.109],
+    [65.235, 126.017],
+    [66.431, 128.616],
+    [68.462, 129.178],
+    [71.155, 135.028],
+    [54.933, 142.496],
+    [26.496, 80.727]
+   ],
+   "belts": [
+    {
+     "level": 2.18,
+     "height": 0.7,
+     "depth": 0.25
+    },
+    {
+     "level": 8.123,
+     "height": 0.32,
+     "depth": 0.3
+    },
+    {
+     "level": 7.834,
+     "height": 0.24,
+     "depth": 0.1
+    }
+   ],
+   "cornice": {
+    "depth": 0.6,
+    "height": 0.6,
+    "brackets": false
+   },
+   "rail": "stone",
+   "railShape": {
+    "solidBelow": 4.6,
+    "skip": [
+     3
+    ]
+   },
+   "soiling": 0.5,
+   "parts": [
+    {
+     "name": "north wing",
+     "area": [
+      [60.247, 109.059],
+      [54.384, 96.324],
+      [46.718, 99.854],
+      [46.312, 101.053],
+      [42.997, 102.58],
+      [40.705, 101.642],
+      [39.651, 99.353],
+      [40.278, 97.655],
+      [37.89, 92.468],
+      [36.192, 91.841],
+      [35.139, 89.552],
+      [36.092, 87.605],
+      [39.416, 86.074],
+      [40.57, 86.501],
+      [72.681, 71.718],
+      [77.318, 81.814],
+      [67.49, 86.339],
+      [74.854, 102.335]
+     ],
+     "levels": 9,
+     "attic": 0.15,
+     "cornice": {
+      "depth": 0.55,
+      "height": 0.4,
+      "brackets": false
+     },
+     "railShape": {
+      "solidBelow": 4
+     }
+    },
+    {
+     "name": "south wing",
+     "area": [
+      [83.989, 160.847],
+      [90.087, 174.09],
+      [82.502, 177.582],
+      [81.348, 177.156],
+      [78.032, 178.682],
+      [77.225, 180.683],
+      [78.287, 182.99],
+      [79.936, 183.607],
+      [82.278, 188.694],
+      [81.674, 190.348],
+      [82.741, 192.664],
+      [84.752, 193.28],
+      [88.068, 191.753],
+      [88.494, 190.599],
+      [120.561, 175.793],
+      [114.748, 163.166],
+      [104.938, 167.683],
+      [98.678, 154.084]
+     ],
+     "levels": 9,
+     "attic": 0.15,
+     "cornice": {
+      "depth": 0.55,
+      "height": 0.4,
+      "brackets": false
+     },
+     "railShape": {
+      "solidBelow": 4
+     }
+    },
+    {
+     "name": "block bay 1",
+     "area": [
+      [62.571, 116.378],
+      [61.631, 118.187],
+      [62.635, 120.367],
+      [64.536, 120.648]
+     ],
+     "levels": 11,
+     "attic": 0,
+     "cornice": {
+      "depth": 0.35,
+      "height": 0.3,
+      "brackets": true
+     },
+     "railShape": {
+      "solidBelow": 0
+     }
+    },
+    {
+     "name": "block bay 2",
+     "area": [
+      [66.13, 124.109],
+      [65.236, 126.017],
+      [66.432, 128.615],
+      [68.463, 129.177]
+     ],
+     "levels": 11,
+     "attic": 0,
+     "cornice": {
+      "depth": 0.35,
+      "height": 0.3,
+      "brackets": true
+     },
+     "railShape": {
+      "solidBelow": 0
+     }
+    },
+    {
+     "name": "block bay 3",
+     "area": [
+      [74.134, 141.495],
+      [73.24, 143.403],
+      [74.436, 146.001],
+      [76.467, 146.563]
+     ],
+     "levels": 11,
+     "attic": 0,
+     "cornice": {
+      "depth": 0.35,
+      "height": 0.3,
+      "brackets": true
+     },
+     "railShape": {
+      "solidBelow": 0
+     }
+    },
+    {
+     "name": "block bay 4",
+     "area": [
+      [78.06, 150.024],
+      [77.037, 151.651],
+      [78.041, 153.831],
+      [80.026, 154.294]
+     ],
+     "levels": 11,
+     "attic": 0,
+     "cornice": {
+      "depth": 0.35,
+      "height": 0.3,
+      "brackets": true
+     },
+     "railShape": {
+      "solidBelow": 0
+     }
+    },
+    {
+     "name": "lane porch",
+     "added": true,
+     "note": "Not on the map; measured in 148098370563325 and 546158166552733",
+     "area": [
+      [51.353, 81.537],
+      [49.463, 77.431],
+      [55.004, 74.88],
+      [56.894, 78.986]
+     ],
+     "height": 5.28,
+     "levels": 2,
+     "attic": 0,
+     "belts": [],
+     "cornice": {
+      "depth": 0.35,
+      "height": 0.29,
+      "brackets": false
+     },
+     "railShape": {
+      "solidBelow": 0,
+      "skip": [
+       0,
+       1,
+       2,
+       3
+      ]
+     }
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "all"
+     ],
+     "wall": "#ebdfbd",
+     "base": "#f0d9a8",
+     "baseSkin": "grooved",
+     "baseLevels": 2,
+     "balcony": "#ddd5c3",
+     "balconyFrom": 2,
+     "pattern": "WWBWW",
+     "surrounds": false
+    },
+    {
+     "walls": [
+      0
+     ],
+     "gasPipe": true,
+     "plinth": "#3a2b27",
+     "portals": [
+      {
+       "at": 0.283,
+       "width": 3.6,
+       "height": 5,
+       "kind": "arch",
+       "colour": "#e9dfc8",
+       "block": {
+        "width": 6.6,
+        "height": 6.9,
+        "depth": 1.6
+       }
+      }
+     ]
+    },
+    {
+     "walls": [
+      9
+     ],
+     "roofline": {
+      "belvederes": {
+       "width": 10.4,
+       "depth": 9,
+       "height": 5.65,
+       "at": [-0.0351, 0.8276],
+       "foot": 0.89,
+       "columns": 5,
+       "pier": 0.75,
+       "mast": 0,
+       "cornice": 0.75,
+       "urn": 2.5,
+       "urnRadius": 0.58,
+       "cornerPier": 1.3,
+       "hasGarlands": true
+      },
+      "pediments": [0.2563, 0.7451],
+      "flag": 0.5017,
+      "shells": [
+       {
+        "at": 0.2116,
+        "foot": 1.74,
+        "radius": 0.66,
+        "height": 1.35,
+        "lean": 0.4
+       },
+       {
+        "at": 0.301,
+        "foot": 1.74,
+        "radius": 0.66,
+        "height": 1.35,
+        "lean": -0.4
+       },
+       {
+        "at": 0.7004,
+        "foot": 1.74,
+        "radius": 0.66,
+        "height": 1.35,
+        "lean": 0.4
+       },
+       {
+        "at": 0.7898,
+        "foot": 1.74,
+        "radius": 0.66,
+        "height": 1.35,
+        "lean": -0.4
+       }
+      ],
+      "urns": [
+       0.1418,
+       0.3693,
+       0.6367,
+       0.8612
+      ],
+      "sizes": {
+       "pediment": {
+        "foot": -0.12,
+        "half": 2.31,
+        "rise": 3.48,
+        "rays": 28
+       },
+       "urn": {
+        "foot": 1.64,
+        "height": 1.45,
+        "radius": 0.525
+       },
+       "flag": {
+        "foot": 1.54,
+        "height": 11.35
+       }
+      }
+     }
+    }
+   ],
+   "seen": "every wall listed in facade-details; two belvederes, two round pediments, four urns, flag, star plaques, four half-octagon bays that end under L12 with a balustrade",
+   "guessed": "yard walls, the lane wall beyond 13.4 m from the corner and the far part of the south side (no photo): only this pattern; belvedere depth"
+  },
+  "396795660": {
+   "name": "Ленинградское шоссе 8 к1",
+   "levels": 8,
+   "top": 38.4,
+   "levelsNote": "8 rows up to the main cornice and one more in the towers; heights measured (facade-details.json)",
+   "proportions": {
+    "floor": 3.5
+   },
+   "belts": [
+    {
+     "level": 4,
+     "height": 0.9,
+     "depth": 0.5
+    },
+    {
+     "level": 5,
+     "height": 0.45,
+     "depth": 0.28
+    }
+   ],
+   "cornice": {
+    "depth": 1.3,
+    "height": 0.5,
+    "brackets": true,
+    "isEaves": true
+   },
+   "parts": [
+    {
+     "name": "north corner tower",
+     "area": [
+      [-36.24, 24.65],
+      [-40.2, 16.13],
+      [-56.11, 23.52],
+      [-52.15, 32.04]
+     ],
+     "levels": 8
+    },
+    {
+     "name": "north corner tower top",
+     "area": [
+      [-32.85, 31.96],
+      [-40.2, 16.13],
+      [-56.11, 23.52],
+      [-48.76, 39.34]
+     ],
+     "levels": 1,
+     "foot": 38.4,
+     "top": 42.4,
+     "levelsNote": "one raised level with arched windows, a balustrade and finials (261750362107198)",
+     "rail": "stone",
+     "belts": [],
+     "proportions": {
+      "plinth": 0.2,
+      "floor": 3.8
+     },
+     "cornice": {
+      "depth": 1.1,
+      "height": 0.55,
+      "isEaves": true
+     },
+     "sides": [
+      {
+       "walls": [
+        "all"
+       ],
+       "pattern": "W",
+       "baseLevels": 0,
+       "shops": null,
+       "balcony": "none",
+       "archedLevels": [
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "name": "west tower",
+     "area": [
+      [-61.56, 107.14],
+      [-84.73, 117.9],
+      [-92.82, 100.49],
+      [-69.64, 89.73]
+     ],
+     "levels": 1,
+     "foot": 38.03,
+     "top": 43.86,
+     "levelsNote": "one tall raised level over the west end; its depth is a guess",
+     "belts": [],
+     "proportions": {
+      "plinth": 0.2,
+      "floor": 5.2
+     },
+     "cornice": {
+      "depth": 0.7,
+      "height": 0.4,
+      "isEaves": true
+     },
+     "sides": [
+      {
+       "walls": [
+        "all"
+       ],
+       "pattern": "W",
+       "baseLevels": 0,
+       "shops": null,
+       "balcony": "none"
+      }
+     ]
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "all"
+     ],
+     "wall": "#e8dcc4",
+     "balcony": "#a9aaa6",
+     "balconyFrom": 2,
+     "base": "#e4d8c3",
+     "baseSkin": "grooved",
+     "baseLevels": 1,
+     "plinth": "#8f7f6d",
+     "pattern": "WBWnWBW"
+    }
+   ],
+   "seen": "cool grey lane side and warm cream south side, wide belt cornice, big main cornice, window and balcony frames, red shop signs, raised north corner with balustrade and finials, raised west end; the street fronts are in facade-details.json",
+   "guessed": "yard sides, depth of the west tower"
+  },
+  "36814769": {
+   "name": "1-й Новоподмосковный переулок 4",
+   "levels": 9,
+   "attic": 2.6,
+   "proportions": {
+    "plinth": 1.6,
+    "floor": 3.5,
+    "window": [1.4, 1.8]
+   },
+   "doors": [
+    {
+     "edge": 1,
+     "at": 6
+    }
+   ],
+   "soiling": 0.6,
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.35,
+     "depth": 0.25,
+     "colour": "#9a857a",
+     "skip": [
+      0
+     ]
+    },
+    {
+     "level": 5,
+     "height": 0.4,
+     "depth": 0.28,
+     "colour": "#b39d74",
+     "skip": [
+      0
+     ]
+    },
+    {
+     "level": 6,
+     "height": 0.3,
+     "depth": 0.2,
+     "colour": "#a5855e",
+     "skip": [
+      0,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "level": 8,
+     "height": 0.22,
+     "depth": 0.14,
+     "colour": "#d3c391",
+     "skip": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "cornice": {
+    "depth": 0.95,
+    "height": 0.5,
+    "brackets": true,
+    "colour": "#cfbf90"
+   },
+   "sides": [
+    {
+     "walls": [
+      "all"
+     ],
+     "wall": "#d9ca9a",
+     "base": "#ae827b",
+     "baseSkin": "grooved",
+     "baseLevels": 1,
+     "plinth": "#83605a",
+     "balcony": "#ddd2b6",
+     "balconyFrom": 3,
+     "glazed": 0.4,
+     "pattern": "WWBWWW",
+     "surrounds": false,
+     "tallGround": true
+    },
+    {
+     "walls": [
+      0
+     ],
+     "singleShops": true,
+     "loggia": {
+      "share": 0.07,
+      "levels": [6, 7],
+      "columns": 3
+     }
+    },
+    {
+     "walls": [
+      1
+     ],
+     "fields": [
+      {
+       "at": [0, 1],
+       "level": 5,
+       "colour": "#b39a72",
+       "band": "#a5855e"
+      }
+     ],
+     "pattern": "W..W..B",
+     "balcony": "#6d4a35",
+     "bars": true,
+     "singleShops": true
+    },
+    {
+     "walls": [
+      2
+     ],
+     "pattern": "W.W..",
+     "bay": 3.02,
+     "fields": [
+      {
+       "at": [0, 1],
+       "level": 5,
+       "colour": "#b39a72",
+       "band": "#a5855e"
+      }
+     ],
+     "roofline": {
+      "roundGables": [
+       {
+        "at": 0.61,
+        "width": 6.4,
+        "height": 2.2,
+        "shoulder": 0.5
+       }
+      ]
+     }
+    },
+    {
+     "walls": [
+      4
+     ],
+     "balcony": "#6d4a35",
+     "roofline": {
+      "roundGables": [
+       {
+        "at": 0.32,
+        "width": 7.1,
+        "height": 3.2,
+        "shoulder": 2.4
+       }
+      ]
+     }
+    }
+   ],
+   "seen": "rose ground level with white surrounds and tall windows, pale brown-yellow walls, orange-brown upper levels on the narrow wall by the lane only, belts, deep bracketed cornice, two gables with round tops, arched loggia near the middle, cream and brown balconies (820005512258651, 518966932610964)",
+   "guessed": "order of the balcony stacks; the east side (walls 3 to 7) and the south end (8) have no clear photo"
+  },
+  "38749493": {
+   "name": "улица Космонавта Волкова 5 к2",
+   "sides": [
+    {
+     "walls": [
+      2
+     ],
+     "pattern": "GWWG",
+     "bay": 4.4,
+     "wall": "#b08c76",
+     "balcony": "#e4e2da",
+     "glazed": 0.95
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": "WnnW"
+    },
+    {
+     "walls": [1, 3],
+     "pattern": "WLWWnWWWLW",
+     "balcony": "#e4e2da",
+     "glazed": 0.95
+    }
+   ],
+   "seen": "two full-height corner stacks of white loggias on the SE end",
+   "guessed": "the long sides"
+  },
+  "28161735": {
+   "name": "улица Зои и Александра Космодемьянских 10",
+   "sides": [
+    {
+     "walls": [
+      "all"
+     ],
+     "wall": "#d9c9bb",
+     "skin": "largeTile",
+     "strip": "#846c6e",
+     "isStripFlush": true,
+     "balcony": "#d8d3c6",
+     "pattern": "WLW!n!WLW",
+     "balconyFrom": 1
+    },
+    {
+     "walls": [
+      1
+     ],
+     "pattern": "W!L!WnWL",
+     "gasPipe": true
+    },
+    {
+     "walls": [
+      7,
+      14,
+      16,
+      22,
+      30
+     ],
+     "pattern": "W!n!W",
+     "middle": "",
+     "balcony": "none",
+     "stairs": "#ccb2a0"
+    },
+    {
+     "walls": [
+      9,
+      18,
+      26,
+      34
+     ],
+     "pattern": "W",
+     "middle": "",
+     "balcony": "none",
+     "fields": [
+      {
+       "at": [0, 0.8],
+       "level": 3,
+       "colour": "#cfb59f",
+       "band": "#846c6e"
+      }
+     ]
+    }
+   ],
+   "seen": "beige tile with thin mauve strips, pale loggias, gas pipe above the ground level",
+   "guessed": "which walls beyond the seen west ones carry the stair strips and the framed fields"
+  },
+  "28161731": {
+   "name": "улица Зои и Александра Космодемьянских 7 к1",
+   "sides": [
+    {
+     "walls": [
+      "all"
+     ],
+     "wall": "#a0968a",
+     "plinth": "#3f7566",
+     "plinthHeight": 0.5,
+     "balcony": "#cfcdc6"
+    },
+    {
+     "walls": [1, 3],
+     "pattern": "GGWnWGG",
+     "middle": "",
+     "bay": 3.6,
+     "balcony": "#c9c7c0",
+     "glazed": 0.95,
+     "acs": 0.15,
+     "lowAcs": 0.8
+    },
+    {
+     "walls": [
+      3
+     ],
+     "awnings": [
+      {
+       "at": 0.7,
+       "width": 3.4,
+       "height": 2.9,
+       "depth": 1.6,
+       "colour": "#b3261f"
+      }
+     ]
+    },
+    {
+     "walls": [0, 2],
+     "wall": "#cbb49c",
+     "skin": "plaster",
+     "plinth": "#8d7b6c",
+     "seam": "#b7a28b",
+     "bay": 5.17,
+     "pattern": ".W.",
+     "middle": "",
+     "stripes": {
+      "colour": "#5e2529",
+      "width": 0.55,
+      "upright": [
+       [0, 0.042],
+       [0.275, 0.31],
+       [0.69, 0.725],
+       [0.958, 1]
+      ],
+      "level": {
+       "at": [0.31, 0.69],
+       "floors": [
+        4,
+        6,
+        8,
+        10,
+        12
+       ]
+      }
+     },
+     "signStrip": {
+      "at": 2.75,
+      "colour": "#b3261f",
+      "texts": [
+       "Игрушки",
+       "Подарки"
+      ]
+     }
+    }
+   ],
+   "seen": "long sides of stone-chip panels with white seams; end wall of pinkish-beige stone chips with brown-red strips at the corners, beside the middle bay and along every second floor, one column of windows (Commons 149985462), separate letters above the shop",
+   "guessed": "loggias of the long sides"
+  },
+  "52657948": {
+   "name": "улица Зои и Александра Космодемьянских 5",
+   "levels": 7,
+   "levelsNote": "7 rows plus a low attic",
+   "attic": 1.6,
+   "atticWindows": "small",
+   "cornice": {
+    "depth": 0.7,
+    "height": 0.5,
+    "brackets": true
+   },
+   "sides": [
+    {
+     "walls": [
+      "all"
+     ],
+     "pattern": "!P",
+     "bay": 5.5,
+     "strip": "#cab090",
+     "balcony": "none",
+     "fins": true,
+     "tallGround": true
+    },
+    {
+     "walls": [
+      6
+     ],
+     "portals": [
+      {
+       "at": 0.5,
+       "width": 2.6,
+       "height": 4.2,
+       "kind": "granite"
+      }
+     ]
+    }
+   ],
+   "seen": "projecting brick piers, pairs of windows, ribbed fins between levels, attic",
+   "guessed": "portal position"
+  },
+  "36814770": {
+   "name": "улица Зои и Александра Космодемьянских 6",
+   "sides": [
+    {
+     "walls": [
+      "all"
+     ],
+     "balcony": "#7d3f38",
+     "plinth": "#8a4a40",
+     "balconyFrom": 1
+    },
+    {
+     "walls": [
+      4
+     ],
+     "pattern": "WBWWBW"
+    },
+    {
+     "walls": [1, 2],
+     "pattern": "WBWnWBW",
+     "shafts": true,
+     "bars": true
+    }
+   ],
+   "seen": "white glazed lift shafts on red bases at the yard doors, dark red parapets, barred ground windows",
+   "guessed": "street side"
+  },
+  "38749525": {
+   "name": "Ленинградское шоссе 15",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.35,
+     "depth": 0.25
+    },
+    {
+     "level": 6,
+     "height": 0.5,
+     "depth": 0.35,
+     "dentils": true
+    }
+   ],
+   "cornice": {
+    "depth": 1,
+    "height": 0.55,
+    "brackets": true
+   },
+   "sides": [
+    {
+     "walls": [
+      "all"
+     ],
+     "wall": "#dcc08a",
+     "balcony": "#cfc4aa",
+     "balconyFrom": 2,
+     "baseLevels": 1,
+     "archedLevels": [
+      8
+     ],
+     "pattern": "WWBWWWW"
+    },
+    {
+     "walls": [
+      41,
+      43,
+      1,
+      4,
+      5,
+      6,
+      15,
+      31
+     ],
+     "pattern": "WWBWWWW",
+     "shops": {
+      "levels": 1,
+      "sign": "#a63a34",
+      "pier": 0.5
+     },
+     "surrounds": true
+    },
+    {
+     "walls": [
+      42
+     ],
+     "pattern": "WBWnWBW",
+     "gasPipe": true,
+     "bars": true
+    }
+   ],
+   "seen": "toothed belt at level 7, arched top windows, bracketed cornice, bank front",
+   "guessed": "yard"
+  },
+  "38749507": {
+   "name": "2-й Войковский проезд 2/11",
+   "sides": [
+    {
+     "walls": [
+      "all"
+     ],
+     "balcony": "#dfe0dc"
+    },
+    {
+     "walls": [
+      3
+     ],
+     "pattern": "WBWWBW",
+     "plinth": "#7f3a3b",
+     "shops": {
+      "levels": 1,
+      "sign": "#1f7a55",
+      "frame": "#5a3a2a",
+      "pier": 0.35
+     }
+    },
+    {
+     "walls": [
+      1
+     ],
+     "pattern": "WBWnWBW",
+     "gasPipe": true,
+     "bars": true
+    },
+    {
+     "walls": [0, 2],
+     "pattern": "W",
+     "base": "#8a4a44",
+     "shops": {
+      "levels": 1,
+      "sign": "#1f7a55",
+      "frame": "#5a3a2a",
+      "pier": 0.5
+     }
+    }
+   ],
+   "seen": "cream ground level, white corrugated parapets, gas pipe, bars, shops to the boulevard",
+   "guessed": "bay order"
+  },
+  "36814761": {
+   "name": "Ленинградское шоссе 8 к3",
+   "flat": true,
+   "passage": {
+    "height": 9.2,
+    "width": 4.04
+   },
+   "levels": 8,
+   "top": 38.6,
+   "levelsNote": "8 rows up to the main cornice and one more in the corner tower; heights measured (facade-details.json)",
+   "proportions": {
+    "floor": 3.4
+   },
+   "belts": [
+    {
+     "level": 4,
+     "height": 0.9,
+     "depth": 0.5
+    },
+    {
+     "level": 5,
+     "height": 0.45,
+     "depth": 0.28
+    }
+   ],
+   "cornice": {
+    "depth": 1.3,
+    "height": 0.5,
+    "brackets": true,
+    "isEaves": true
+   },
+   "parts": [
+    {
+     "name": "corner tower",
+     "area": [
+      [-63.67, -36.45],
+      [-59.63, -27.74],
+      [-85.93, -15.52],
+      [-89.97, -24.23]
+     ],
+     "levels": 8
+    },
+    {
+     "name": "corner tower top",
+     "area": [
+      [-67.1, -43.83],
+      [-59.63, -27.74],
+      [-85.93, -15.52],
+      [-93.4, -31.61]
+     ],
+     "levels": 1,
+     "foot": 38.6,
+     "top": 43.1,
+     "levelsNote": "one raised level with arched windows, a balustrade and finials (261750362107198)",
+     "rail": "stone",
+     "belts": [],
+     "proportions": {
+      "plinth": 0.2,
+      "floor": 3.8
+     },
+     "cornice": {
+      "depth": 1.1,
+      "height": 0.55,
+      "isEaves": true
+     },
+     "sides": [
+      {
+       "walls": [
+        "all"
+       ],
+       "pattern": "W",
+       "baseLevels": 0,
+       "shops": null,
+       "balcony": "none",
+       "archedLevels": [
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "all"
+     ],
+     "wall": "#ddd2c3",
+     "base": "#d6c3b2",
+     "balcony": "#c5c0b4",
+     "balconyFrom": 2,
+     "baseSkin": "grooved",
+     "baseLevels": 1,
+     "pattern": "WBWnWBW"
+    }
+   ],
+   "seen": "block-jointed lower levels, large arched portal, raised corner with balustrade; the street fronts are in facade-details.json",
+   "guessed": "yard sides"
+  },
+  "577853458": {
+   "name": "улица Зои и Александра Космодемьянских 4 к1",
+   "attic": 4.4,
+   "proportions": {
+    "plinth": 1.45,
+    "floor": 3.165,
+    "window": [1.35, 1.64],
+    "sill": 1.045
+   },
+   "cornice": {
+    "depth": 0.55,
+    "height": 0.22,
+    "brackets": true,
+    "spacing": 1.2,
+    "colour": "#a39a8b",
+    "isEaves": true
+   },
+   "sides": [
+    {
+     "walls": [
+      "all"
+     ],
+     "wall": "#d9b393",
+     "skin": "ceramic",
+     "base": "#d8d4cb",
+     "baseSkin": "paintedCeramic",
+     "baseLevels": 1,
+     "plinth": "#4a4f50",
+     "balcony": "#4f3b32",
+     "balconyFrom": 2,
+     "pattern": "WWBWWn",
+     "bay": 3.4,
+     "singleShops": true,
+     "gasPipe": true,
+     "glazed": 0.4
+    },
+    {
+     "walls": [
+      6
+     ],
+     "pattern": "BWWWWB",
+     "bay": 3.55,
+     "balcony": "#7d4636"
+    },
+    {
+     "walls": [
+      5
+     ],
+     "base": "#c4a68a",
+     "baseSkin": "ceramic",
+     "pattern": "WWBWWB",
+     "bay": 3.4,
+     "balcony": "#4a332c",
+     "glazed": 0.25
+    },
+    {
+     "walls": [
+      1
+     ],
+     "pattern": "WWBnB",
+     "bay": 4,
+     "glazed": 0.6
+    },
+    {
+     "walls": [
+      3
+     ],
+     "pattern": ".B..",
+     "bay": 3.8,
+     "glazed": 0.7
+    },
+    {
+     "walls": [
+      4
+     ],
+     "pattern": "W",
+     "bay": 3.6
+    }
+   ],
+   "seen": "9 levels of 3.165 m, windows 1.64 m high; peach ceramic blocks with dark joints; ground level painted white to y 11.6 on the end walls, bare blocks on the street wall; dark grey plinth with a rounded lip; gas pipe under the windows of level 2; red-brown or dark sheet balconies from level 3 up; two balcony stacks on the south end",
+   "guessed": "walls 0 and 2 (yard of the two wings) have no photo; wall 7 stands against 4 к2; wall 1 before metre 38, wall 5 between metres 26 and 61; three western columns of wall 4 above level 1"
+  },
+  "577853454": {
+   "name": "улица Зои и Александра Космодемьянских 4 к2",
+   "cornice": {
+    "depth": 0.5,
+    "height": 0.22,
+    "colour": "#cfc6b6"
+   },
+   "sides": [
+    {
+     "walls": [
+      "all"
+     ],
+     "wall": "#cdad94",
+     "skin": "ceramic",
+     "base": "#e0dace",
+     "baseSkin": "paintedCeramic",
+     "baseLevels": 1,
+     "balcony": "#5d4036",
+     "balconyFrom": 2,
+     "pattern": "WWBW",
+     "bay": 3.5,
+     "glazed": 0.4
+    },
+    {
+     "walls": [
+      3
+     ],
+     "singleShops": true,
+     "gasPipe": true
+    }
+   ],
+   "seen": "street side: peach brick, white single windows, narrow brown balconies, partly glazed, gas pipe, light ground level without a shop front",
+   "guessed": "bay order; walls 0, 1 and 2 have no photo"
+  },
+  "36814766": {
+   "name": "улица Зои и Александра Космодемьянских 4 к3",
+   "attic": 3.07,
+   "proportions": {
+    "plinth": -0.42,
+    "floor": 3.45,
+    "sill": 1.0,
+    "window": [1.4, 1.92]
+   },
+   "cornice": {
+    "depth": 0.45,
+    "height": 0.22,
+    "colour": "#ddd6c8"
+   },
+   "sides": [
+    {
+     "walls": [
+      "all"
+     ],
+     "wall": "#d2b69e",
+     "skin": "ceramic",
+     "base": "#e6e2d9",
+     "baseSkin": "paintedCeramic",
+     "baseLevels": 1,
+     "plinth": "#5a504a",
+     "balcony": "#4f3b32",
+     "balconyFrom": 2,
+     "pattern": "WWBW",
+     "bay": 3.5,
+     "singleShops": true,
+     "glazed": 0.35
+    },
+    {
+     "walls": [
+      4
+     ],
+     "pattern": "..W.",
+     "bay": 3.65
+    }
+   ],
+   "seen": "8 levels, peach ceramic blocks with dark joints, white ground level, dark plinth, gas pipe, brown balcony stacks, dentist sign, green awning, canopies on dark red frames at the south-east end, nearly blank south end",
+   "guessed": "metres of the sign, the awning and the two entrances along their walls, bay order; walls 5, 6 and 7 have no photo, walls 0 and 1 only at a flat angle"
+  },
+  "36814767": {
+   "name": "улица Зои и Александра Космодемьянских 4А",
+   "levels": 5,
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.35,
+     "depth": 0.25
+    },
+    {
+     "level": 3,
+     "height": 0.35,
+     "depth": 0.22
+    }
+   ],
+   "cornice": {
+    "depth": 1,
+    "height": 0.5,
+    "brackets": true,
+    "colour": "#e6e0d0"
+   },
+   "sides": [
+    {
+     "walls": [
+      "all"
+     ],
+     "wall": "#ecdcc0",
+     "base": "#ece8de",
+     "baseSkin": "grooved",
+     "baseLevels": 1,
+     "plinth": "#9a9388",
+     "pattern": "W",
+     "bay": 2.9
+    },
+    {
+     "walls": [
+      0
+     ],
+     "isPlain": true,
+     "wall": "#dacbac",
+     "skin": "brick",
+     "base": "#dacbac",
+     "baseSkin": "brick"
+    },
+    {
+     "walls": [
+      7
+     ],
+     "pattern": "!WWW",
+     "bay": 2.15,
+     "strip": "#efe6cf",
+     "portals": [
+      {
+       "at": 0.6,
+       "width": 5.2,
+       "height": 4.6,
+       "kind": "columns",
+       "colour": "#dbe4e8"
+      }
+     ],
+     "roofline": {
+      "gables": [
+       {
+        "at": 0.5,
+        "width": 4.5,
+        "height": 1.8
+       }
+      ]
+     }
+    }
+   ],
+   "seen": "south side: cream wall, tall narrow windows in threes between piers, belts above levels 1 and 3, bracketed cornice, small gable, pale portico; blank brick west end",
+   "guessed": "exact place of the portico, number of window groups; walls 1 to 5 have no photo, wall 6 only a part"
+  },
+  "358536193": {
+   "name": "улица Зои и Александра Космодемьянских 4 с2",
+   "levels": 1,
+   "shops": [
+    {
+     "edge": 1,
+     "at": 8,
+     "name": "Стоматология"
+    }
+   ],
+   "proportions": {
+    "plinth": 0.85,
+    "floor": 2.85,
+    "sill": 0.2,
+    "window": [1.3, 1.75]
+   },
+   "cornice": {
+    "depth": 0.14,
+    "height": 0.26,
+    "colour": "#4a3f3b",
+    "isEaves": true
+   },
+   "sides": [
+    {
+     "walls": [
+      "all"
+     ],
+     "wall": "#eadbbd",
+     "skin": "facing",
+     "baseLevels": 0,
+     "plinth": "#77544f",
+     "plinthSkin": "facing",
+     "plinthHeight": 0.85,
+     "pattern": "W...",
+     "singleShops": true
+    },
+    {
+     "walls": [
+      1
+     ],
+     "pattern": "...W"
+    },
+    {
+     "walls": [
+      2
+     ],
+     "pattern": ".W.W",
+     "awnings": [
+      {
+       "at": 0.16,
+       "width": 7,
+       "height": 2.6,
+       "depth": 1.2,
+       "colour": "#8c2a26"
+      }
+     ]
+    }
+   ],
+   "seen": "long cream facing tiles with dark joints, thin dark eaves board, dark red tile plinth, dentist at the east end, supermarket with a red canopy at the west part of the south side",
+   "guessed": "windows of the south side; wall 0 has no photo"
+  },
+  "386148491": {
+   "name": "улица Зои и Александра Космодемьянских, hut",
+   "levels": 1,
+   "ridge": 1.7,
+   "doors": [
+    {
+     "edge": 3,
+     "at": 2.8
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "all"
+     ],
+     "wall": "#e9e8e3",
+     "pattern": ".",
+     "door": "#4f86b8"
+    },
+    {
+     "walls": [1, 3],
+     "roofline": {
+      "gables": [
+       {
+        "at": 0.5,
+        "width": 5.6,
+        "height": 1.7
+       }
+      ]
+     }
+    }
+   ],
+   "seen": "white hut, gable end with a blue door towards the lane, blank long side",
+   "guessed": "metre position of the door, pitch of the roof"
+  },
+  "28161739": {
+   "name": "2-й Новоподмосковный переулок 8",
+   "sides": [
+    {
+     "walls": [
+      "all"
+     ],
+     "pattern": "WLWnWLW",
+     "balcony": "#c9c4b8"
+    },
+    {
+     "walls": [
+      0
+     ],
+     "shops": {
+      "levels": 1,
+      "gallery": 1.2,
+      "sign": "#8c2f28"
+     }
+    },
+    {
+     "walls": [1, 3],
+     "isPlain": true
+    }
+   ],
+   "seen": "shop wing under a dark canopy with red signs, panel seams",
+   "guessed": "which end carries the shops"
+  },
+  "28171588": {
+   "name": "2-й Новоподмосковный переулок 3А",
+   "belts": [
+    {
+     "level": 6,
+     "height": 0.3,
+     "depth": 0.12
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "all"
+     ],
+     "balcony": "#d9cfb4",
+     "pattern": "W",
+     "middle": ""
+    },
+    {
+     "walls": [1, 3],
+     "pattern": "WWWW",
+     "middle": "BWnW"
+    }
+   ],
+   "seen": "one stack of cream balconies, light string course two thirds up",
+   "guessed": "side of the stack"
+  },
+  "312131702": {
+   "name": "Ленинградское шоссе 7",
+   "levels": 2,
+   "levelsNote": "217475016959941 and 260732312240237 show a low brick annex here; the tall ribbon-window block is way 38749498",
+   "levelsConfidence": "medium",
+   "sides": [
+    {
+     "walls": [
+      "all"
+     ],
+     "pattern": "W.",
+     "balcony": "none",
+     "wall": "#a9866a",
+     "skin": "brick"
+    }
+   ],
+   "seen": "low brick volume",
+   "guessed": "exact height, windows"
+  },
+  "38749498": {
+   "name": "Ленинградское шоссе 7",
+   "levels": 8,
+   "levelsNote": "7 ribbon rows over a glazed base; 8 windows in the west end wall",
+   "levelsConfidence": "high",
+   "cornice": {
+    "depth": 0.12,
+    "height": 0.3,
+    "colour": "#4a4440"
+   },
+   "sides": [
+    {
+     "walls": [
+      "all"
+     ],
+     "balcony": "none",
+     "wall": "#bb9b7e",
+     "skin": "brick"
+    },
+    {
+     "walls": [0, 4],
+     "pattern": "R",
+     "bay": 4.8,
+     "wall": "#4a4844",
+     "skin": "plaster",
+     "acs": 0.35
+    },
+    {
+     "walls": [
+      5
+     ],
+     "pattern": ".W.",
+     "bay": 4.5,
+     "acs": 0
+    },
+    {
+     "walls": [
+      1,
+      2,
+      3
+     ],
+     "pattern": "."
+    }
+   ],
+   "seen": "ribbon windows, brick ends, one column of small windows, air conditioners",
+   "guessed": "none of the main features"
+  },
+  "1190127791": {
+   "name": "улица Зои и Александра Космодемьянских 5",
+   "cornice": {
+    "depth": 0.7,
+    "height": 0.5,
+    "brackets": true
+   },
+   "sides": [
+    {
+     "walls": [
+      "all"
+     ],
+     "wall": "#cab090",
+     "skin": "brick",
+     "pattern": "!P",
+     "bay": 5.5,
+     "strip": "#cab090",
+     "balcony": "none"
+    }
+   ],
+   "seen": "nothing",
+   "guessed": "all of it, after way 52657948 at the same address"
+  },
+  "38749501": {
+   "name": "",
+   "sides": [
+    {
+     "walls": [
+      "all"
+     ],
+     "pattern": "WLWnWLW",
+     "balcony": "#c9c4b8"
+    }
+   ],
+   "seen": "nothing usable",
+   "guessed": "all of it, after way 38749499"
+  },
+  "38749500": {
+   "name": "",
+   "sides": [
+    {
+     "walls": [
+      "all"
+     ],
+     "pattern": "WLWnWLW",
+     "balcony": "#c9c4b8"
+    }
+   ],
+   "seen": "nothing usable",
+   "guessed": "all of it, after way 38749499"
+  },
+  "7173367": {
+   "name": "",
+   "sides": [
+    {
+     "walls": [
+      "all"
+     ],
+     "pattern": "WLWnWLW",
+     "balcony": "#c9c4b8"
+    }
+   ],
+   "seen": "nothing usable",
+   "guessed": "all of it, after way 38749499"
+  },
+  "38749540": {
+   "name": "",
+   "sides": [
+    {
+     "walls": [
+      "all"
+     ],
+     "pattern": "WLWnWLW",
+     "balcony": "#c9c4b8"
+    }
+   ],
+   "seen": "nothing usable",
+   "guessed": "all of it, after way 38749499"
+  },
+  "38749492": {
+   "name": "2-й Новоподмосковный переулок 3",
+   "sides": [
+    {
+     "walls": [
+      "all"
+     ],
+     "pattern": "WLWnWLW",
+     "balcony": "#c9c4b8"
+    }
+   ],
+   "seen": "long tile block from 120 m",
+   "guessed": "balconies"
+  },
+  "38749499": {
+   "name": "1-й Войковский проезд 4 к1",
+   "sides": [
+    {
+     "walls": [
+      "all"
+     ],
+     "pattern": "WLWnWLW",
+     "balcony": "#c9c4b8"
+    },
+    {
+     "walls": [
+      0
+     ],
+     "shops": {
+      "levels": 1,
+      "sign": "#3f4a4d"
+     }
+    }
+   ],
+   "seen": "household services on the ground level",
+   "guessed": "balconies"
+  },
+  "38749497": {
+   "name": "",
+   "sides": [
+    {
+     "walls": [
+      "all"
+     ],
+     "pattern": "WLWnWLW",
+     "balcony": "#c4bfb2"
+    }
+   ],
+   "seen": "wall and ground level",
+   "guessed": "balcony stacks"
+  },
+  "38749491": {
+   "name": "",
+   "sides": [
+    {
+     "walls": [
+      "all"
+     ],
+     "pattern": "WLWnWLW",
+     "balcony": "#c4bfb2"
+    }
+   ],
+   "seen": "wall and ground level",
+   "guessed": "balcony stacks"
+  },
+  "336745370": {
+   "name": "Ленинградское шоссе 6",
+   "levels": 14,
+   "levelsNote": "12 rows visible above the trees in commons-70317338, so 13-14",
+   "levelsConfidence": "medium",
+   "seen": "ribbon bands",
+   "guessed": "hidden lower levels"
+  },
+  "36814764": {
+   "name": "Ленинградское шоссе 10",
+   "levels": 3,
+   "levelsNote": "counted",
+   "levelsConfidence": "high",
+   "belts": [
+    {
+     "level": 1,
+     "height": 0.3,
+     "depth": 0.15
+    },
+    {
+     "level": 2,
+     "height": 0.5,
+     "depth": 0.4,
+     "dentils": true
+    }
+   ],
+   "cornice": {
+    "depth": 0.45,
+    "height": 0.25
+   },
+   "sides": [
+    {
+     "walls": [
+      "all"
+     ],
+     "pattern": "W",
+     "bay": 3.6,
+     "strip": "#ddd3b6",
+     "base": "#a9c0c4",
+     "baseSkin": "grooved",
+     "baseLevels": 1,
+     "plinth": "#8fa0a3",
+     "surrounds": true,
+     "surroundColour": "#eef0ec",
+     "smallTop": true,
+     "bars": true,
+     "balcony": "none"
+    },
+    {
+     "walls": [
+      3
+     ],
+     "middle": "W",
+     "portals": [
+      {
+       "at": 0.5,
+       "width": 1.9,
+       "height": 3.3,
+       "kind": "columns"
+      }
+     ],
+     "roofline": {
+      "gables": [
+       {
+        "at": 0.5,
+        "width": 4.6,
+        "height": 1.7
+       }
+      ]
+     }
+    },
+    {
+     "walls": [0, 2],
+     "roofline": {
+      "gables": [
+       {
+        "at": 0.5,
+        "width": 16.4,
+        "height": 3.4
+       }
+      ]
+     }
+    }
+   ],
+   "seen": "pale blue plaster, white surrounds, cream panels, dentil belt between levels 2 and 3, small top windows, wide gables on the short sides, entrance gable",
+   "guessed": "which long side has the entrance is read from the statue in front; the rounded bay is left out"
+  },
+  "30790581": {
+   "name": "улица Зои и Александра Космодемьянских 3/2",
+   "flat": true,
+   "levels": 3,
+   "levelsNote": "3 rows and a blank band (commons-174988859)",
+   "levelsConfidence": "high",
+   "attic": 2.6,
+   "cornice": {
+    "depth": 0.15,
+    "height": 0.25
+   },
+   "parts": [
+    {
+     "name": "middle and south end",
+     "area": [
+      [141.6, -303],
+      [158, -268],
+      [192, -284],
+      [175.6, -319]
+     ],
+     "levels": 3,
+     "attic": 3.6,
+     "sides": [
+      {
+       "walls": [
+        1
+       ],
+       "pattern": "!H!H!H!H!HWWW",
+       "strip": "#eceae4",
+       "portals": [
+        {
+         "at": 0.35,
+         "width": 6,
+         "height": 3.4,
+         "kind": "canopy"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "sides": [
+    {
+     "walls": [
+      "all"
+     ],
+     "balcony": "none",
+     "skin": "largeTile",
+     "pattern": "W",
+     "bay": 4.4
+    },
+    {
+     "walls": [
+      0
+     ],
+     "pattern": ".",
+     "middle": "O"
+    }
+   ],
+   "seen": "light panels, 3 rows, blank band, tall windows over two levels between pilasters, round windows in the end wall, canopy on columns",
+   "guessed": "yard sides, exact split of the front"
+  }
+ }
+}

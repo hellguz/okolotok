@@ -1,0 +1,14 @@
+{
+  "about": "Wall, foot and balcony finishes and painted kerbs that photos show and the map does not know. scripts/bake-area.py copies them into public/data/area.json. ids are OSM buildings, photos are Mapillary images used only to look at; circle is x, z and radius in metres.",
+  "buildings": [
+    { "ids": [36814766, 577853454, 577853458, 38749499, 38749492], "finish": { "skin": "tile" }, "shows": "Pink and tan ceramic tile that looks like brick from afar", "photos": ["1172047213218367"] },
+    { "ids": [28171587], "finish": { "skin": "largeTile" }, "shows": "Large ceramic tile", "photos": ["372587474040810"] },
+    { "ids": [1189340161, 1189351061, 1189351060, 2814223], "finish": { "skin": "stone" }, "shows": "Tan stone slabs", "photos": ["303291368108909", "3142628259304508"] },
+    { "ids": [399621628, 399621630, 100651937, 178941680, 771253523], "finish": { "plinthSkin": "plinth" }, "shows": "Polished granite foot of the metro pavilions", "photos": ["166219395581433"] },
+    { "ids": [161938725, 38749496], "finish": { "balconySkin": "mosaic" }, "shows": "Balconies clad in small mosaic", "photos": ["177658910920078", "901125600445013"] }
+  ],
+  "paintedYards": [
+    { "circle": [262, 130, 50], "shows": "Painted kerbs in a yard", "photos": ["363804551909949"] },
+    { "circle": [38, 85, 35], "shows": "Painted kerbs in a yard", "photos": ["890736641473543"] }
+  ]
+}

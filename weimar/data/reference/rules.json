@@ -1,0 +1,34 @@
+{
+ "about": "paving of ground.paving in place.json: slabs = granite-slabs, pavers = setts-large, redPavers = setts-rows, setts = setts-arcs. Small setts in arcs are the usual pavement and roadway of the old town",
+ "pavingTones": {
+  "slabs": 0,
+  "pavers": 128,
+  "redPavers": 190,
+  "setts": 255
+ },
+ "defaultSurface": {
+  "road": "asphalt",
+  "path": "setts",
+  "square": "setts",
+  "parking": "setts"
+ },
+ "surfacesOf": {
+  "road": {
+   "sett": "setts",
+   "cobblestone": "pavers",
+   "unhewn_cobblestone": "pavers"
+  },
+  "path": {
+   "unhewn_cobblestone": "pavers"
+  },
+  "square": {
+   "sett": "setts",
+   "unhewn_cobblestone": "pavers"
+  }
+ },
+ "objects": {
+  "waste_basket": "post-bin",
+  "bollard": "iron-bollard",
+  "bicycle_parking": null
+ }
+}

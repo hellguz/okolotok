@@ -1,0 +1,23 @@
+# keys
+.env
+.env.*
+
+# the first experiment, only on this computer
+v1-open-data
+
+# settings of the editor
+.vscode
+
+# made by tools, can be built or downloaded again
+node_modules
+.venv
+__pycache__
+dist
+.work
+voykovsky/preview
+voykovsky/.preview-build
+**/data/raw
+
+# pictures stay on this computer: large, and some are references that must not be published
+pictures
+pics

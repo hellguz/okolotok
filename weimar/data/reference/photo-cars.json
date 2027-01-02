@@ -1,0 +1,2136 @@
+{
+ "about": "paint of cars from DOM1 is the nearest to the orthophoto at that spot, which is of another day: a guess; all other bodies and paints are guesses",
+ "places": [
+  {
+   "name": "Weimar",
+   "photo": "orthophoto, DOM1 minus DGM1, street photos",
+   "clear": [],
+   "width": 0,
+   "cars": [
+    {
+     "seen": "lane north of the theatre, orthophoto",
+     "sure": "sure",
+     "car": [
+      -99,
+      -12,
+      1.1607,
+      2,
+      4
+     ]
+    },
+    {
+     "seen": "lane north of the theatre, orthophoto",
+     "sure": "sure",
+     "car": [
+      -94,
+      -16,
+      1.1607,
+      4,
+      7
+     ]
+    },
+    {
+     "seen": "lane north of the theatre, orthophoto",
+     "sure": "sure",
+     "car": [
+      -84,
+      -14,
+      1.1607,
+      3,
+      7
+     ]
+    },
+    {
+     "seen": "lane north of the theatre, orthophoto",
+     "sure": "sure",
+     "car": [
+      -66,
+      -14,
+      1.1607,
+      0,
+      2
+     ]
+    },
+    {
+     "seen": "lane north of the theatre, orthophoto",
+     "sure": "sure",
+     "car": [
+      -63,
+      -16,
+      1.1607,
+      5,
+      3
+     ]
+    },
+    {
+     "seen": "lane north of the theatre, orthophoto",
+     "sure": "sure",
+     "car": [
+      -68,
+      -7,
+      1.1607,
+      5,
+      0
+     ]
+    },
+    {
+     "seen": "lane north of the theatre, orthophoto",
+     "sure": "sure",
+     "car": [
+      -76,
+      -24,
+      1.1607,
+      2,
+      0
+     ]
+    },
+    {
+     "seen": "lane north of the theatre, orthophoto",
+     "sure": "sure",
+     "car": [
+      -73,
+      -26,
+      1.1607,
+      2,
+      2
+     ]
+    },
+    {
+     "seen": "lane north of the theatre, orthophoto",
+     "sure": "sure",
+     "car": [
+      -64,
+      -19,
+      1.1607,
+      0,
+      0
+     ]
+    },
+    {
+     "seen": "lane north of the theatre, orthophoto",
+     "sure": "sure",
+     "car": [
+      -84,
+      -22,
+      1.1607,
+      0,
+      6
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      102.12,
+      -188.5,
+      -0.0,
+      5,
+      2
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      134.47,
+      -178.12,
+      -1.2924,
+      5,
+      3
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "guess",
+     "car": [
+      -109.12,
+      -170.0,
+      -3.1416,
+      6,
+      9
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      135.88,
+      -172.38,
+      -1.5708,
+      0,
+      9
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      3.21,
+      -152.13,
+      -0.1648,
+      5,
+      9
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      140.38,
+      -152.0,
+      -1.5708,
+      5,
+      9
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      -194.52,
+      -148.65,
+      -1.352,
+      1,
+      3
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "guess",
+     "car": [
+      182.25,
+      -149.12,
+      -0.0,
+      5,
+      9
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      -94.99,
+      -142.84,
+      -1.8163,
+      1,
+      0
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      -97.42,
+      -143.45,
+      -1.8163,
+      1,
+      2
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      -99.85,
+      -144.06,
+      -1.8163,
+      1,
+      3
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      142.88,
+      -140.75,
+      -1.5708,
+      5,
+      9
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "guess",
+     "car": [
+      -104.38,
+      -115.0,
+      -1.5708,
+      5,
+      2
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "guess",
+     "car": [
+      -101.52,
+      -104.5,
+      1.4464,
+      5,
+      5
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      -110.0,
+      -94.87,
+      1.2494,
+      0,
+      7
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      117.2,
+      -92.81,
+      0.3803,
+      1,
+      3
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "guess",
+     "car": [
+      192.97,
+      -93.15,
+      -0.2455,
+      0,
+      9
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "guess",
+     "car": [
+      192.41,
+      -90.88,
+      -0.2455,
+      0,
+      9
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      35.46,
+      -92.2,
+      -0.2911,
+      5,
+      3
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      112.66,
+      -91.86,
+      0.2661,
+      1,
+      2
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      107.38,
+      -90.6,
+      0.1102,
+      5,
+      9
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      -145.9,
+      -90.45,
+      0.0711,
+      3,
+      3
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      -129.16,
+      -88.69,
+      -1.2219,
+      3,
+      2
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      -131.59,
+      -87.81,
+      -1.2219,
+      3,
+      3
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      -145.88,
+      -84.62,
+      -3.1416,
+      3,
+      0
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      -145.88,
+      -87.38,
+      -3.1416,
+      3,
+      2
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      39.12,
+      -86.12,
+      -0.0,
+      5,
+      9
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "guess",
+     "car": [
+      -123.2,
+      -83.6,
+      0.9095,
+      0,
+      9
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      186.0,
+      -84.38,
+      -0.0,
+      5,
+      9
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      -127.95,
+      -82.79,
+      0.405,
+      5,
+      5
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      25.75,
+      -81.62,
+      -0.0,
+      5,
+      2
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      181.22,
+      -81.33,
+      0.5402,
+      5,
+      5
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "guess",
+     "car": [
+      -169.29,
+      -79.29,
+      -1.3858,
+      3,
+      4
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      -144.25,
+      -80.12,
+      -0.0,
+      5,
+      2
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "guess",
+     "car": [
+      176.56,
+      -78.44,
+      0.7854,
+      0,
+      9
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      172.12,
+      -75.47,
+      0.5402,
+      0,
+      3
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      -123.85,
+      -70.79,
+      0.2784,
+      0,
+      9
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      -201.75,
+      -61.25,
+      0.7854,
+      0,
+      0
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "guess",
+     "car": [
+      -192.99,
+      -61.93,
+      0.0911,
+      0,
+      3
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      -131.38,
+      -59.62,
+      -1.5708,
+      5,
+      5
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      -137.89,
+      -56.48,
+      -1.2924,
+      0,
+      2
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      -128.38,
+      -53.5,
+      -0.0,
+      5,
+      5
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      -199.25,
+      -51.25,
+      -0.0,
+      5,
+      0
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      -140.24,
+      -37.91,
+      1.2494,
+      5,
+      9
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      -137.1,
+      -37.57,
+      1.2494,
+      0,
+      5
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      -68.98,
+      -30.57,
+      -1.0633,
+      1,
+      4
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "guess",
+     "car": [
+      -79.62,
+      -23.0,
+      -1.5708,
+      0,
+      7
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      -64.5,
+      -22.38,
+      -0.0,
+      0,
+      2
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      -86.99,
+      -12.98,
+      -1.1905,
+      0,
+      4
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      -92.33,
+      -11.27,
+      -1.1658,
+      0,
+      4
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "guess",
+     "car": [
+      -102.24,
+      -7.22,
+      -1.3253,
+      1,
+      3
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      107.79,
+      -6.1,
+      0.9273,
+      0,
+      9
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "guess",
+     "car": [
+      -186.38,
+      -1.75,
+      -0.4636,
+      1,
+      3
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      100.81,
+      4.6,
+      0.6947,
+      0,
+      3
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "guess",
+     "car": [
+      -4.8,
+      65.46,
+      0.2341,
+      6,
+      9
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      -19.0,
+      92.25,
+      -0.0,
+      5,
+      3
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      -39.62,
+      93.62,
+      -0.0,
+      5,
+      5
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      -32.41,
+      95.36,
+      -0.3214,
+      1,
+      0
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      -1.07,
+      97.23,
+      -0.3214,
+      6,
+      7
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      -21.75,
+      98.12,
+      -0.0,
+      5,
+      3
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      15.38,
+      101.71,
+      -0.1799,
+      1,
+      7
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      0.2,
+      104.33,
+      -0.5075,
+      0,
+      9
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      16.55,
+      109.16,
+      -0.2188,
+      1,
+      7
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      22.25,
+      110.62,
+      -0.0,
+      5,
+      3
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      27.25,
+      111.88,
+      -0.0,
+      0,
+      3
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "guess",
+     "car": [
+      -66.37,
+      125.7,
+      1.3736,
+      5,
+      9
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      -70.2,
+      130.15,
+      1.1756,
+      3,
+      5
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      46.0,
+      134.4,
+      1.3736,
+      0,
+      4
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "guess",
+     "car": [
+      -82.94,
+      134.61,
+      0.2455,
+      5,
+      3
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      48.5,
+      136.62,
+      -1.5708,
+      3,
+      4
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "guess",
+     "car": [
+      -122.53,
+      136.26,
+      -0.3803,
+      1,
+      7
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      54.12,
+      143.88,
+      -0.0,
+      6,
+      9
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "guess",
+     "car": [
+      -57.7,
+      146.1,
+      0.4636,
+      0,
+      4
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      100.81,
+      165.38,
+      -1.5708,
+      0,
+      2
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      98.44,
+      165.38,
+      -1.5708,
+      0,
+      0
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      96.06,
+      165.38,
+      -1.5708,
+      0,
+      0
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      93.69,
+      165.38,
+      -1.5708,
+      0,
+      0
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      -15.02,
+      174.31,
+      -0.2661,
+      3,
+      9
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      99.18,
+      174.85,
+      -1.1071,
+      5,
+      9
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      115.96,
+      178.28,
+      -0.1526,
+      0,
+      9
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "sure",
+     "car": [
+      32.67,
+      185.88,
+      -0.1972,
+      0,
+      3
+     ]
+    },
+    {
+     "seen": "DOM1 minus DGM1, car-sized lump",
+     "sure": "guess",
+     "car": [
+      -98.0,
+      188.88,
+      -0.0,
+      5,
+      0
+     ]
+    },
+    {
+     "seen": "Eisfeld north side, orthophoto",
+     "sure": "sure",
+     "car": [
+      197.39,
+      -131.88,
+      -0.2437,
+      0,
+      3
+     ]
+    },
+    {
+     "seen": "Eisfeld north side, orthophoto",
+     "sure": "sure",
+     "car": [
+      203.46,
+      -130.37,
+      -0.2437,
+      0,
+      0
+     ]
+    },
+    {
+     "seen": "Eisfeld south side, orthophoto",
+     "sure": "sure",
+     "car": [
+      188.12,
+      -125.98,
+      -0.1338,
+      2,
+      3
+     ]
+    },
+    {
+     "seen": "Eisfeld south side, orthophoto",
+     "sure": "sure",
+     "car": [
+      195.01,
+      -125.05,
+      -0.1338,
+      5,
+      6
+     ]
+    },
+    {
+     "seen": "Eisfeld south side, orthophoto",
+     "sure": "sure",
+     "car": [
+      201.17,
+      -124.22,
+      -0.1338,
+      5,
+      1
+     ]
+    },
+    {
+     "seen": "Eisfeld south side, orthophoto",
+     "sure": "sure",
+     "car": [
+      207.94,
+      -123.31,
+      -0.1338,
+      2,
+      3
+     ]
+    },
+    {
+     "seen": "Böttchergasse, OSM parking on both sides 17 cars",
+     "sure": "guess",
+     "car": [
+      44.72,
+      -92.21,
+      0.1414,
+      0,
+      0
+     ]
+    },
+    {
+     "seen": "Böttchergasse, OSM parking on both sides 17 cars",
+     "sure": "guess",
+     "car": [
+      56.51,
+      -93.89,
+      0.1414,
+      4,
+      0
+     ]
+    },
+    {
+     "seen": "Böttchergasse, OSM parking on both sides 17 cars",
+     "sure": "guess",
+     "car": [
+      62.48,
+      -94.74,
+      0.1408,
+      0,
+      7
+     ]
+    },
+    {
+     "seen": "Böttchergasse, OSM parking on both sides 17 cars",
+     "sure": "guess",
+     "car": [
+      68.0,
+      -95.52,
+      0.1408,
+      5,
+      1
+     ]
+    },
+    {
+     "seen": "Böttchergasse, OSM parking on both sides 17 cars",
+     "sure": "guess",
+     "car": [
+      79.58,
+      -97.16,
+      0.1408,
+      1,
+      4
+     ]
+    },
+    {
+     "seen": "Böttchergasse, OSM parking on both sides 17 cars",
+     "sure": "guess",
+     "car": [
+      85.49,
+      -96.92,
+      -0.4195,
+      6,
+      0
+     ]
+    },
+    {
+     "seen": "Böttchergasse, OSM parking on both sides 17 cars",
+     "sure": "guess",
+     "car": [
+      90.98,
+      -94.47,
+      -0.4524,
+      0,
+      4
+     ]
+    },
+    {
+     "seen": "Böttchergasse, OSM parking on both sides 17 cars",
+     "sure": "guess",
+     "car": [
+      94.08,
+      -90.14,
+      -1.0365,
+      0,
+      8
+     ]
+    },
+    {
+     "seen": "Böttchergasse, OSM parking on both sides 17 cars",
+     "sure": "guess",
+     "car": [
+      98.76,
+      -88.36,
+      0.2215,
+      4,
+      0
+     ]
+    },
+    {
+     "seen": "Böttchergasse, OSM parking on both sides 17 cars",
+     "sure": "guess",
+     "car": [
+      121.72,
+      -93.54,
+      0.2215,
+      6,
+      2
+     ]
+    },
+    {
+     "seen": "Karlstraße east side, orthophoto + photos",
+     "sure": "sure",
+     "car": [
+      138.29,
+      -161.98,
+      -1.3382,
+      2,
+      2
+     ]
+    },
+    {
+     "seen": "Geleitstraße south side, photos",
+     "sure": "sure",
+     "car": [
+      15.12,
+      -112.75,
+      0.0375,
+      4,
+      1
+     ]
+    },
+    {
+     "seen": "Marktstraße north side, photos",
+     "sure": "sure",
+     "car": [
+      175.01,
+      -3.53,
+      0.1732,
+      2,
+      4
+     ]
+    },
+    {
+     "seen": "Marktstraße north side, photos",
+     "sure": "sure",
+     "car": [
+      181.47,
+      -4.66,
+      0.1732,
+      4,
+      3
+     ]
+    },
+    {
+     "seen": "Marktstraße north side, photos",
+     "sure": "sure",
+     "car": [
+      187.91,
+      -5.78,
+      0.1732,
+      3,
+      5
+     ]
+    },
+    {
+     "seen": "Marktstraße north side, photos",
+     "sure": "sure",
+     "car": [
+      194.6,
+      -6.96,
+      0.1732,
+      6,
+      8
+     ]
+    },
+    {
+     "seen": "Marktstraße north side, photos",
+     "sure": "sure",
+     "car": [
+      200.82,
+      -8.04,
+      0.1732,
+      0,
+      1
+     ]
+    },
+    {
+     "seen": "Marktstraße south side, photos",
+     "sure": "sure",
+     "car": [
+      176.75,
+      2.03,
+      0.1107,
+      0,
+      4
+     ]
+    },
+    {
+     "seen": "Marktstraße south side, photos",
+     "sure": "sure",
+     "car": [
+      183.1,
+      1.32,
+      0.1107,
+      1,
+      2
+     ]
+    },
+    {
+     "seen": "Marktstraße south side, photos",
+     "sure": "sure",
+     "car": [
+      195.3,
+      -0.03,
+      0.1107,
+      0,
+      1
+     ]
+    },
+    {
+     "seen": "Marktstraße south side, photos",
+     "sure": "sure",
+     "car": [
+      200.83,
+      -0.65,
+      0.1107,
+      2,
+      0
+     ]
+    },
+    {
+     "seen": "Hummelstraße north side, orthophoto + photos",
+     "sure": "sure",
+     "car": [
+      -57.32,
+      81.93,
+      -0.2647,
+      5,
+      0
+     ]
+    },
+    {
+     "seen": "Hummelstraße north side, orthophoto + photos",
+     "sure": "sure",
+     "car": [
+      -45.77,
+      85.06,
+      -0.2647,
+      2,
+      1
+     ]
+    },
+    {
+     "seen": "Hummelstraße north side, orthophoto + photos",
+     "sure": "sure",
+     "car": [
+      -40.07,
+      86.6,
+      -0.2647,
+      3,
+      1
+     ]
+    },
+    {
+     "seen": "Hummelstraße north side, orthophoto + photos",
+     "sure": "sure",
+     "car": [
+      -34.18,
+      88.2,
+      -0.2647,
+      5,
+      3
+     ]
+    },
+    {
+     "seen": "Hummelstraße north side, orthophoto + photos",
+     "sure": "sure",
+     "car": [
+      -28.5,
+      89.74,
+      -0.2647,
+      0,
+      2
+     ]
+    },
+    {
+     "seen": "Hummelstraße north side, orthophoto + photos",
+     "sure": "sure",
+     "car": [
+      -11.93,
+      94.23,
+      -0.2647,
+      2,
+      8
+     ]
+    },
+    {
+     "seen": "Hummelstraße north side, orthophoto + photos",
+     "sure": "sure",
+     "car": [
+      5.21,
+      98.88,
+      -0.2647,
+      1,
+      6
+     ]
+    },
+    {
+     "seen": "Hummelstraße north side, orthophoto + photos",
+     "sure": "sure",
+     "car": [
+      10.95,
+      100.43,
+      -0.2647,
+      2,
+      2
+     ]
+    },
+    {
+     "seen": "Hummelstraße north side, orthophoto + photos",
+     "sure": "sure",
+     "car": [
+      22.28,
+      103.2,
+      -0.2201,
+      2,
+      1
+     ]
+    },
+    {
+     "seen": "Hummelstraße north side, orthophoto + photos",
+     "sure": "sure",
+     "car": [
+      28.44,
+      104.58,
+      -0.2201,
+      5,
+      0
+     ]
+    },
+    {
+     "seen": "Hummelstraße north side, orthophoto + photos",
+     "sure": "sure",
+     "car": [
+      34.0,
+      105.83,
+      -0.2201,
+      0,
+      0
+     ]
+    },
+    {
+     "seen": "Hummelstraße north side, orthophoto + photos",
+     "sure": "sure",
+     "car": [
+      39.58,
+      107.07,
+      -0.2201,
+      2,
+      1
+     ]
+    },
+    {
+     "seen": "Hummelstraße north side, orthophoto + photos",
+     "sure": "sure",
+     "car": [
+      50.98,
+      109.62,
+      -0.2201,
+      4,
+      3
+     ]
+    },
+    {
+     "seen": "Hummelstraße south side, orthophoto + photos",
+     "sure": "sure",
+     "car": [
+      -14.79,
+      100.26,
+      -0.2583,
+      1,
+      4
+     ]
+    },
+    {
+     "seen": "Hummelstraße south side, orthophoto + photos",
+     "sure": "sure",
+     "car": [
+      -9.12,
+      101.76,
+      -0.2583,
+      2,
+      3
+     ]
+    },
+    {
+     "seen": "Hummelstraße south side, orthophoto + photos",
+     "sure": "sure",
+     "car": [
+      8.23,
+      106.42,
+      -0.2674,
+      5,
+      5
+     ]
+    },
+    {
+     "seen": "Hummelstraße south side, orthophoto + photos",
+     "sure": "sure",
+     "car": [
+      42.01,
+      115.67,
+      -0.2674,
+      6,
+      2
+     ]
+    },
+    {
+     "seen": "Hummelstraße south side, orthophoto + photos",
+     "sure": "sure",
+     "car": [
+      47.7,
+      117.23,
+      -0.2674,
+      0,
+      0
+     ]
+    },
+    {
+     "seen": "Hegelstraße, both sides full in photos",
+     "sure": "sure",
+     "car": [
+      -15.47,
+      111.41,
+      -1.9266,
+      2,
+      5
+     ]
+    },
+    {
+     "seen": "Hegelstraße, both sides full in photos",
+     "sure": "sure",
+     "car": [
+      -17.49,
+      116.83,
+      -1.9266,
+      3,
+      1
+     ]
+    },
+    {
+     "seen": "Hegelstraße, both sides full in photos",
+     "sure": "sure",
+     "car": [
+      -19.34,
+      121.83,
+      -1.9266,
+      0,
+      0
+     ]
+    },
+    {
+     "seen": "Hegelstraße, both sides full in photos",
+     "sure": "sure",
+     "car": [
+      -21.45,
+      127.49,
+      -1.9266,
+      0,
+      2
+     ]
+    },
+    {
+     "seen": "Hegelstraße, both sides full in photos",
+     "sure": "sure",
+     "car": [
+      -23.4,
+      132.74,
+      -1.9266,
+      0,
+      0
+     ]
+    },
+    {
+     "seen": "Hegelstraße, both sides full in photos",
+     "sure": "sure",
+     "car": [
+      -25.42,
+      138.19,
+      -1.9266,
+      5,
+      1
+     ]
+    },
+    {
+     "seen": "Hegelstraße, both sides full in photos",
+     "sure": "sure",
+     "car": [
+      -27.47,
+      143.7,
+      -1.9266,
+      2,
+      3
+     ]
+    },
+    {
+     "seen": "Hegelstraße, both sides full in photos",
+     "sure": "sure",
+     "car": [
+      -29.53,
+      149.23,
+      -1.9266,
+      0,
+      2
+     ]
+    },
+    {
+     "seen": "Hegelstraße, both sides full in photos",
+     "sure": "sure",
+     "car": [
+      -31.49,
+      154.52,
+      -1.9266,
+      4,
+      5
+     ]
+    },
+    {
+     "seen": "Hegelstraße, both sides full in photos",
+     "sure": "sure",
+     "car": [
+      -33.42,
+      159.71,
+      -1.9266,
+      3,
+      3
+     ]
+    },
+    {
+     "seen": "Hegelstraße, both sides full in photos",
+     "sure": "sure",
+     "car": [
+      -35.49,
+      165.27,
+      -1.9266,
+      5,
+      2
+     ]
+    },
+    {
+     "seen": "Hegelstraße, both sides full in photos",
+     "sure": "sure",
+     "car": [
+      -37.43,
+      170.51,
+      -1.9266,
+      2,
+      1
+     ]
+    },
+    {
+     "seen": "Hegelstraße, both sides full in photos",
+     "sure": "sure",
+     "car": [
+      -39.36,
+      175.7,
+      -1.9266,
+      0,
+      0
+     ]
+    },
+    {
+     "seen": "Hegelstraße, both sides full in photos",
+     "sure": "sure",
+     "car": [
+      -43.42,
+      186.6,
+      -1.9267,
+      0,
+      6
+     ]
+    },
+    {
+     "seen": "Hegelstraße, both sides full in photos",
+     "sure": "sure",
+     "car": [
+      -8.93,
+      107.6,
+      -1.9266,
+      2,
+      0
+     ]
+    },
+    {
+     "seen": "Hegelstraße, both sides full in photos",
+     "sure": "sure",
+     "car": [
+      -13.0,
+      118.54,
+      -1.9266,
+      2,
+      2
+     ]
+    },
+    {
+     "seen": "Hegelstraße, both sides full in photos",
+     "sure": "sure",
+     "car": [
+      -16.95,
+      129.18,
+      -1.9266,
+      1,
+      0
+     ]
+    },
+    {
+     "seen": "Hegelstraße, both sides full in photos",
+     "sure": "sure",
+     "car": [
+      -20.97,
+      139.99,
+      -1.9266,
+      2,
+      3
+     ]
+    },
+    {
+     "seen": "Hegelstraße, both sides full in photos",
+     "sure": "sure",
+     "car": [
+      -24.98,
+      150.77,
+      -1.9266,
+      2,
+      1
+     ]
+    },
+    {
+     "seen": "Hegelstraße, both sides full in photos",
+     "sure": "sure",
+     "car": [
+      -26.99,
+      156.18,
+      -1.9266,
+      4,
+      0
+     ]
+    },
+    {
+     "seen": "Hegelstraße, both sides full in photos",
+     "sure": "sure",
+     "car": [
+      -28.85,
+      161.2,
+      -1.9266,
+      3,
+      1
+     ]
+    },
+    {
+     "seen": "Hegelstraße, both sides full in photos",
+     "sure": "sure",
+     "car": [
+      -30.94,
+      166.82,
+      -1.9266,
+      0,
+      0
+     ]
+    },
+    {
+     "seen": "Hegelstraße, both sides full in photos",
+     "sure": "sure",
+     "car": [
+      -33.03,
+      172.43,
+      -1.9266,
+      5,
+      3
+     ]
+    },
+    {
+     "seen": "Hegelstraße, both sides full in photos",
+     "sure": "sure",
+     "car": [
+      -35.03,
+      177.81,
+      -1.9266,
+      5,
+      0
+     ]
+    },
+    {
+     "seen": "Hegelstraße, both sides full in photos",
+     "sure": "sure",
+     "car": [
+      -36.88,
+      182.78,
+      -1.9266,
+      4,
+      0
+     ]
+    },
+    {
+     "seen": "Hegelstraße, both sides full in photos",
+     "sure": "sure",
+     "car": [
+      -38.96,
+      188.4,
+      -1.9267,
+      5,
+      8
+     ]
+    },
+    {
+     "seen": "Coudraystraße east side, photos",
+     "sure": "guess",
+     "car": [
+      -205.34,
+      -185.48,
+      -1.2789,
+      2,
+      2
+     ]
+    },
+    {
+     "seen": "Coudraystraße east side, photos",
+     "sure": "guess",
+     "car": [
+      -203.72,
+      -180.07,
+      -1.2789,
+      2,
+      4
+     ]
+    },
+    {
+     "seen": "Coudraystraße east side, photos",
+     "sure": "guess",
+     "car": [
+      -202.04,
+      -174.49,
+      -1.2789,
+      0,
+      0
+     ]
+    },
+    {
+     "seen": "Coudraystraße east side, photos",
+     "sure": "guess",
+     "car": [
+      -200.43,
+      -169.12,
+      -1.2789,
+      1,
+      7
+     ]
+    },
+    {
+     "seen": "Coudraystraße east side, photos",
+     "sure": "guess",
+     "car": [
+      -198.77,
+      -163.4,
+      -1.2942,
+      0,
+      0
+     ]
+    },
+    {
+     "seen": "Coudraystraße east side, photos",
+     "sure": "guess",
+     "car": [
+      -191.68,
+      -141.39,
+      -1.2492,
+      1,
+      0
+     ]
+    },
+    {
+     "seen": "Coudraystraße east side, photos",
+     "sure": "guess",
+     "car": [
+      -190.02,
+      -136.4,
+      -1.2492,
+      5,
+      3
+     ]
+    },
+    {
+     "seen": "Coudraystraße east side, photos",
+     "sure": "guess",
+     "car": [
+      -188.21,
+      -130.99,
+      -1.2492,
+      0,
+      0
+     ]
+    },
+    {
+     "seen": "Coudraystraße east side, photos",
+     "sure": "guess",
+     "car": [
+      -186.27,
+      -125.15,
+      -1.2492,
+      5,
+      0
+     ]
+    },
+    {
+     "seen": "Coudraystraße east side, photos",
+     "sure": "guess",
+     "car": [
+      -184.46,
+      -119.72,
+      -1.2492,
+      2,
+      2
+     ]
+    },
+    {
+     "seen": "Coudraystraße east side, photos",
+     "sure": "guess",
+     "car": [
+      -182.67,
+      -114.34,
+      -1.2492,
+      1,
+      1
+     ]
+    },
+    {
+     "seen": "Coudraystraße east side, photos",
+     "sure": "guess",
+     "car": [
+      -180.8,
+      -108.75,
+      -1.2492,
+      1,
+      0
+     ]
+    },
+    {
+     "seen": "Coudraystraße east side, photos",
+     "sure": "guess",
+     "car": [
+      -177.26,
+      -98.12,
+      -1.2492,
+      0,
+      2
+     ]
+    },
+    {
+     "seen": "Coudraystraße east side, photos",
+     "sure": "guess",
+     "car": [
+      -175.49,
+      -92.81,
+      -1.2492,
+      1,
+      0
+     ]
+    },
+    {
+     "seen": "Coudraystraße east side, photos",
+     "sure": "guess",
+     "car": [
+      -168.16,
+      -70.63,
+      -1.2767,
+      5,
+      0
+     ]
+    },
+    {
+     "seen": "Coudraystraße east side, photos",
+     "sure": "guess",
+     "car": [
+      -166.5,
+      -65.14,
+      -1.2767,
+      4,
+      0
+     ]
+    },
+    {
+     "seen": "Coudraystraße east side, photos",
+     "sure": "guess",
+     "car": [
+      -164.96,
+      -60.06,
+      -1.2767,
+      0,
+      3
+     ]
+    },
+    {
+     "seen": "Coudraystraße east side, photos",
+     "sure": "guess",
+     "car": [
+      -163.18,
+      -54.19,
+      -1.2767,
+      4,
+      4
+     ]
+    },
+    {
+     "seen": "Coudraystraße east side, photos",
+     "sure": "guess",
+     "car": [
+      -158.02,
+      -31.76,
+      -1.5048,
+      1,
+      4
+     ]
+    },
+    {
+     "seen": "Coudraystraße east side, photos",
+     "sure": "guess",
+     "car": [
+      -158.17,
+      -26.4,
+      -1.6047,
+      2,
+      3
+     ]
+    },
+    {
+     "seen": "Schützengasse west side, photos",
+     "sure": "sure",
+     "car": [
+      61.7,
+      185.71,
+      1.5131,
+      0,
+      0
+     ]
+    },
+    {
+     "seen": "Schützengasse west side, photos",
+     "sure": "sure",
+     "car": [
+      62.02,
+      180.16,
+      1.5131,
+      2,
+      7
+     ]
+    },
+    {
+     "seen": "Schützengasse west side, photos",
+     "sure": "sure",
+     "car": [
+      62.36,
+      174.43,
+      1.5131,
+      6,
+      4
+     ]
+    },
+    {
+     "seen": "Schützengasse west side, photos",
+     "sure": "sure",
+     "car": [
+      62.71,
+      168.31,
+      1.5131,
+      1,
+      2
+     ]
+    },
+    {
+     "seen": "Schützengasse west side, photos",
+     "sure": "sure",
+     "car": [
+      63.07,
+      162.11,
+      1.5108,
+      1,
+      1
+     ]
+    },
+    {
+     "seen": "Schützengasse west side, photos",
+     "sure": "sure",
+     "car": [
+      63.76,
+      150.7,
+      1.5108,
+      6,
+      1
+     ]
+    },
+    {
+     "seen": "Schützengasse west side, photos",
+     "sure": "sure",
+     "car": [
+      64.12,
+      144.72,
+      1.5108,
+      2,
+      1
+     ]
+    },
+    {
+     "seen": "Schützengasse west side, photos",
+     "sure": "sure",
+     "car": [
+      64.5,
+      138.38,
+      1.5108,
+      0,
+      1
+     ]
+    },
+    {
+     "seen": "Schützengasse west side, photos",
+     "sure": "sure",
+     "car": [
+      65.21,
+      126.57,
+      1.5108,
+      4,
+      0
+     ]
+    },
+    {
+     "seen": "Schützengasse west side, photos",
+     "sure": "sure",
+     "car": [
+      64.24,
+      120.74,
+      2.0048,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}

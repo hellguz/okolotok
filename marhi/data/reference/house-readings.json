@@ -1,0 +1,2854 @@
+{
+ "about": "What is known of single houses from OpenStreetMap tags (colour, storeys, roof) and from street photos of 2015 to 2026 (entries with a source); wins over town-styles.json",
+ "houses": {
+  "2834107": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7c4a3e",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "style": "gruenderzeit"
+  },
+  "3334829": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7c4a3e",
+   "roofSlope": 20,
+   "style": "classicist"
+  },
+  "3334805": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7c4a3e",
+   "roofSlope": 18,
+   "style": "classicist"
+  },
+  "3334778": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7c4a3e",
+   "roofSlope": 22,
+   "style": "classicist"
+  },
+  "3334828": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roofSlope": 20,
+   "style": "classicist"
+  },
+  "1551040507": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7c4a3e",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "wall": "#e6e3da",
+   "style": "classicist"
+  },
+  "3334775": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7c4a3e",
+   "roofSlope": 24,
+   "style": "classicist"
+  },
+  "3334806": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#788580",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "style": "classicist"
+  },
+  "3334811": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#5f7566",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "style": "classicist"
+  },
+  "3334821": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7c4a3e",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "style": "classicist"
+  },
+  "3334818": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "style": "classicist"
+  },
+  "3334772": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "classicist"
+  },
+  "3334830": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#8d9395",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "style": "classicist"
+  },
+  "13779332": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7c4a3e",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "style": "gruenderzeit"
+  },
+  "3334812": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#8d9395",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "style": "classicist"
+  },
+  "3334813": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#6d4a40",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "style": "classicist"
+  },
+  "3334823": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#6d4a40",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "style": "classicist"
+  },
+  "3334822": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#6d4a40",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "style": "classicist"
+  },
+  "2669539": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#788580",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "gruenderzeit"
+  },
+  "2669525": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#788580",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "style": "gruenderzeit"
+  },
+  "6210570": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7c4a3e",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "style": "gruenderzeit"
+  },
+  "2669532": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "style": "gruenderzeit"
+  },
+  "2669527": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#8d9395",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "style": "gruenderzeit"
+  },
+  "2669546": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7c4a3e",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "style": "gruenderzeit"
+  },
+  "2669537": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "style": "gruenderzeit"
+  },
+  "7216537": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#8d9395",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "style": "gruenderzeit"
+  },
+  "7216536": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "wall": "#e6e3da",
+   "style": "gruenderzeit"
+  },
+  "2669479": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "style": "gruenderzeit"
+  },
+  "15518317": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#8d9395",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "style": "gruenderzeit"
+  },
+  "5963496": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#8d9395",
+   "roofSlope": 20,
+   "style": "gruenderzeit"
+  },
+  "7191579": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "wall": "#e6e3da",
+   "style": "gruenderzeit"
+  },
+  "7216539": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#8d9395",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "style": "gruenderzeit"
+  },
+  "7627800": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#6d4a40",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "style": "gruenderzeit"
+  },
+  "15514730": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#6d4a40",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "style": "gruenderzeit"
+  },
+  "8910984": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#6d4a40",
+   "roofSlope": 22,
+   "style": "classicist"
+  },
+  "8152663": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7c4a3e",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "classicist"
+  },
+  "7627801": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#5f7566",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "style": "classicist"
+  },
+  "22231050": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#8d9395",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "style": "classicist"
+  },
+  "2669503": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "gruenderzeit",
+   "levels": 3,
+   "wall": "#e0dcd2",
+   "trim": "#f0ece4",
+   "shops": true,
+   "source": "Commons 76867689 of 2018"
+  },
+  "6210575": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "style": "classicist"
+  },
+  "2669509": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "gruenderzeit",
+   "levels": 3,
+   "floors": [
+    4.6,
+    4.4,
+    4.0
+   ],
+   "wall": "#e6dad0",
+   "trim": "#f0ece4",
+   "frame": "#eeece6",
+   "shops": true,
+   "heads": "ledge",
+   "source": "Commons 202697572, 202697579 of March 2026"
+  },
+  "3334810": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#5f7566",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "style": "classicist"
+  },
+  "3334807": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#788580",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "style": "classicist"
+  },
+  "3334808": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "style": "classicist"
+  },
+  "3334809": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "classicist"
+  },
+  "3334816": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7c4a3e",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "classicist"
+  },
+  "3334817": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "classicist"
+  },
+  "7191578": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "wall": "#e6e3da",
+   "style": "classicist"
+  },
+  "8910983": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7c4a3e",
+   "roofSlope": 18,
+   "wall": "#ead9a6",
+   "style": "classicist"
+  },
+  "9413735": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "wall": "#b5c9d2",
+   "style": "classicist"
+  },
+  "22231049": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "style": "classicist"
+  },
+  "7627805": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#5f7566",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "style": "classicist"
+  },
+  "7216538": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#5f7566",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "classicist"
+  },
+  "15518318": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#8d9395",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "style": "classicist"
+  },
+  "15514729": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#788580",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "classicist"
+  },
+  "7216542": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#6d4a40",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "classicist"
+  },
+  "2834105": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7c4a3e",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "dormers": "none",
+   "style": "classicist"
+  },
+  "7216541": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#788580",
+   "roofSlope": 24,
+   "style": "classicist"
+  },
+  "15353115": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#5f7566",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "style": "modern",
+   "levels": 8,
+   "wall": "#d8cfbc"
+  },
+  "15353122": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "wall": "#c3c2bb",
+   "style": "postwar",
+   "levels": 9
+  },
+  "52835463": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#6d4a40",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "wall": "#c3c2bb",
+   "style": "gruenderzeit"
+  },
+  "7627799": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7c4a3e",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "style": "gruenderzeit"
+  },
+  "530604": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roofSlope": 22,
+   "style": "gruenderzeit",
+   "skin": "redBrick"
+  },
+  "1135283095": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roofSlope": 20,
+   "wall": "#dca46a",
+   "style": "gruenderzeit"
+  },
+  "17404367": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roofSlope": 20,
+   "wall": "#dca46a",
+   "style": "gruenderzeit"
+  },
+  "6210564": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 24
+  },
+  "10595749": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roofSlope": 24,
+   "skin": "redBrick"
+  },
+  "19569819": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "wall": "#dccdb0"
+  },
+  "52944450": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#788580",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "style": "gruenderzeit"
+  },
+  "51257864": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#8d9395",
+   "roofSlope": 20,
+   "wall": "#e2c27c",
+   "style": "gruenderzeit"
+  },
+  "17096996": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "gruenderzeit"
+  },
+  "31608134": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#6d4a40",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "gruenderzeit"
+  },
+  "8910972": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#6d4a40",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "gruenderzeit",
+   "wall": "#b7b7b3",
+   "trim": "#c3c2bd",
+   "heads": "none",
+   "surround": "none",
+   "plinthColour": "#3a3937",
+   "base": false,
+   "ground": {
+    "4": "WWWDWWW"
+   },
+   "source": "photos 510595776663739, 381462940001082, 3862871183749283 and 1012710249470391"
+  },
+  "37453461": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "wall": "#dccdb0",
+   "style": "gruenderzeit"
+  },
+  "456932": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "gruenderzeit"
+  },
+  "13779333": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#a3a8a9",
+   "roofSlope": 18,
+   "wall": "#dccdb0"
+  },
+  "2669485": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#788580",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "style": "gruenderzeit"
+  },
+  "52877800": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "wall": "#a5604d",
+   "style": "gruenderzeit"
+  },
+  "52661724": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7c4a3e",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "wall": "#ead9a6",
+   "style": "gruenderzeit"
+  },
+  "8910967": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#8d9395",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "style": "gruenderzeit"
+  },
+  "44642915": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#5f7566",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "style": "gruenderzeit"
+  },
+  "49578741": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roofSlope": 24,
+   "wall": "#9a7a62",
+   "style": "gruenderzeit",
+   "skin": "redBrick"
+  },
+  "1939138": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "wall": "#ead9a6",
+   "style": "gruenderzeit"
+  },
+  "8910971": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7c4a3e",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "style": "gruenderzeit"
+  },
+  "52518486": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "style": "gruenderzeit"
+  },
+  "6204093": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "style": "gruenderzeit"
+  },
+  "31608129": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#788580",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "wall": "#c3c2bb",
+   "style": "gruenderzeit"
+  },
+  "85763": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "wall": "#b5ac9c",
+   "style": "modern",
+   "levels": 6,
+   "frame": "#3c3a36",
+   "source": "Commons 202697586 of March 2026"
+  },
+  "52673159": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roofSlope": 18,
+   "wall": "#dccdb0",
+   "style": "gruenderzeit"
+  },
+  "15353118": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7c4a3e",
+   "roofSlope": 18,
+   "wall": "#e2c27c",
+   "style": "gruenderzeit"
+  },
+  "11369154": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#5f7f6a",
+   "roofSlope": 20,
+   "wall": "#e2c27c",
+   "style": "gruenderzeit"
+  },
+  "52944452": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "style": "gruenderzeit"
+  },
+  "47138593": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#6d4a40",
+   "roofSlope": 18,
+   "style": "gruenderzeit"
+  },
+  "6210567": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#5b6063",
+   "roofSlope": 22,
+   "wall": "#9c9388",
+   "style": "gruenderzeit",
+   "levels": 5,
+   "trim": "#b0a89c",
+   "frame": "#d8d2c6",
+   "heads": "ledge",
+   "base": true,
+   "shops": true,
+   "source": "Commons 202697558, 202697568 of March 2026"
+  },
+  "7998666": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "style": "gruenderzeit"
+  },
+  "1939146": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "style": "gruenderzeit"
+  },
+  "31608128": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#788580",
+   "roofSlope": 24,
+   "style": "gruenderzeit"
+  },
+  "2669522": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#5f7566",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "style": "gruenderzeit"
+  },
+  "46513023": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#5f7566",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "style": "gruenderzeit"
+  },
+  "46512991": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "wall": "#d2d1ca",
+   "style": "gruenderzeit"
+  },
+  "455525": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#a3a8a9",
+   "roofSlope": 20,
+   "wall": "#a5604d",
+   "style": "gruenderzeit"
+  },
+  "15685244": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#5f7566",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "style": "gruenderzeit"
+  },
+  "530429": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#5f7566",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "gruenderzeit"
+  },
+  "2669504": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7c4a3e",
+   "roofSlope": 20,
+   "style": "gruenderzeit"
+  },
+  "8910970": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#5f7566",
+   "roofSlope": 20,
+   "wall": "#dcc898",
+   "style": "gruenderzeit",
+   "levels": 4,
+   "height": 17.6,
+   "trim": "#efe3c4",
+   "base": true,
+   "plinthColour": "#cfc3ad",
+   "shops": false,
+   "source": "wall, number of storeys and height against the neighbour after photos 1418569031859005 and 796357034346831"
+  },
+  "530605": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#70777a",
+   "roofSlope": 18,
+   "wall": "#cfd0cb",
+   "style": "gruenderzeit",
+   "levels": 5,
+   "floors": [
+    5.4,
+    4.1,
+    4.1,
+    4.1,
+    3.8
+   ],
+   "trim": "#dddcd6",
+   "frame": "#4d4f50",
+   "window": [
+    1.7,
+    2.4,
+    0.7
+   ],
+   "shops": true,
+   "heads": "none",
+   "surround": "flat",
+   "source": "Commons 202697587, 202697595 of March 2026"
+  },
+  "6861463": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "wall": "#cdbf9f",
+   "style": "modern",
+   "levels": 5
+  },
+  "352957135": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#5f7566",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "style": "gruenderzeit"
+  },
+  "6761758": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#8d9395",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "gruenderzeit"
+  },
+  "6812720": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#5f7566",
+   "roofSlope": 22,
+   "wall": "#dcb765",
+   "style": "classicist",
+   "levels": 4,
+   "trim": "#efe6cf",
+   "source": "Mapillary 1634890733374450"
+  },
+  "1939143": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "style": "gruenderzeit"
+  },
+  "17096997": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#8d9395",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "style": "classicist",
+   "levels": 4,
+   "wall": "#8fc0d2",
+   "trim": "#f2f1ec",
+   "frame": "#eeece6",
+   "window": [
+    1.15,
+    2.0,
+    0.85
+   ],
+   "belts": "each",
+   "base": false,
+   "gate": true,
+   "plinthColour": "#7d4a3c",
+   "surround": "flat",
+   "heads": "none",
+   "source": "Commons 196693850, 198915837 of June 2026"
+  },
+  "52835485": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roofSlope": 22,
+   "wall": "#dfb0a2",
+   "style": "gruenderzeit"
+  },
+  "15353116": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#8d9395",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "wall": "#c3c2bb",
+   "style": "gruenderzeit"
+  },
+  "15353134": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#a3a8a9",
+   "roofSlope": 20,
+   "wall": "#e2c27c",
+   "style": "gruenderzeit"
+  },
+  "52951299": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "style": "gruenderzeit"
+  },
+  "52877815": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#6d4a40",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "wall": "#a5604d",
+   "style": "gruenderzeit"
+  },
+  "6210572": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#a3a8a9",
+   "roofSlope": 18,
+   "style": "gruenderzeit"
+  },
+  "1939141": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "style": "gruenderzeit"
+  },
+  "15685238": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#6d4a40",
+   "roofSlope": 24,
+   "style": "gruenderzeit"
+  },
+  "6210580": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "wall": "#a5604d",
+   "style": "gruenderzeit"
+  },
+  "15353133": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#a3a8a9",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "wall": "#e2c27c",
+   "style": "gruenderzeit"
+  },
+  "52944451": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roofSlope": 18,
+   "style": "gruenderzeit"
+  },
+  "6210578": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#a3a8a9",
+   "roofSlope": 18,
+   "wall": "#dccdb0",
+   "style": "gruenderzeit"
+  },
+  "52880368": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#5f7566",
+   "roofSlope": 20,
+   "style": "gruenderzeit"
+  },
+  "15685243": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "gruenderzeit"
+  },
+  "52518033": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "style": "gruenderzeit"
+  },
+  "52944453": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#8d9395",
+   "roofSlope": 20,
+   "style": "gruenderzeit"
+  },
+  "52877758": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#6d4a40",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "gruenderzeit"
+  },
+  "50381104": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#a3a8a9",
+   "roofSlope": 22,
+   "wall": "#e2c27c",
+   "style": "gruenderzeit"
+  },
+  "50381107": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#a3a8a9",
+   "roofSlope": 24,
+   "style": "gruenderzeit"
+  },
+  "52877784": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7c4a3e",
+   "roofSlope": 18,
+   "style": "gruenderzeit"
+  },
+  "8910969": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#8d9395",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "style": "gruenderzeit"
+  },
+  "15353135": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#a3a8a9",
+   "roofSlope": 22,
+   "wall": "#e2c27c",
+   "style": "gruenderzeit"
+  },
+  "15360856": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#6d4a40",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "style": "gruenderzeit"
+  },
+  "52877767": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#788580",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "wall": "#c3c2bb",
+   "style": "gruenderzeit"
+  },
+  "31608133": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#8d9395",
+   "roofSlope": 18,
+   "wall": "#dccdb0",
+   "style": "gruenderzeit"
+  },
+  "6210577": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roofSlope": 22,
+   "wall": "#b5c9d2",
+   "style": "gruenderzeit"
+  },
+  "3315075": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#8d9395",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "style": "gruenderzeit"
+  },
+  "1939147": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "style": "gruenderzeit"
+  },
+  "20397951": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#788580",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "gruenderzeit",
+   "wall": "#ebe6de",
+   "trim": "#f4f1ea",
+   "base": false,
+   "window": [
+    2.3,
+    2.3,
+    0.9
+   ],
+   "plinthColour": "#77746f",
+   "cladding": {
+    "15": {
+     "from": 0,
+     "to": 1,
+     "skin": "limePlaster",
+     "colour": "#b98c82"
+    }
+   },
+   "ground": {
+    "15": "WWDWWWWWWWWWWWWWWW"
+   },
+   "source": "photos 3862871183749283, 1012710249470391 and 2952924351646369"
+  },
+  "15353132": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "wall": "#e2c27c",
+   "style": "gruenderzeit"
+  },
+  "6210571": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roofSlope": 24,
+   "wall": "#e2c27c",
+   "style": "gruenderzeit"
+  },
+  "15353127": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7d3a34",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "wall": "#e2c27c",
+   "style": "gruenderzeit"
+  },
+  "1939142": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "gruenderzeit"
+  },
+  "49591024": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#6d4a40",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "wall": "#e2c27c",
+   "style": "gruenderzeit"
+  },
+  "8910987": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#6d4a40",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "gruenderzeit"
+  },
+  "31608144": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#6d4a40",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "wall": "#d6d2c6",
+   "style": "classicist",
+   "levels": 3,
+   "trim": "#e9e6dc"
+  },
+  "455522": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roofSlope": 18,
+   "wall": "#ead9a6",
+   "style": "gruenderzeit"
+  },
+  "52880381": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#6d4a40",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "style": "gruenderzeit"
+  },
+  "31608155": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#a3a8a9",
+   "roofSlope": 24,
+   "wall": "#dccdb0",
+   "style": "gruenderzeit"
+  },
+  "323224364": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#a3a8a9",
+   "roofSlope": 20,
+   "wall": "#ead9a6",
+   "style": "gruenderzeit"
+  },
+  "530606": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roofSlope": 24,
+   "wall": "#e0c47c",
+   "style": "gruenderzeit",
+   "levels": 4,
+   "trim": "#eddcae",
+   "frame": "#6b4a38",
+   "shops": true,
+   "heads": "pediments",
+   "source": "Commons 202697595 of March 2026"
+  },
+  "52955653": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "style": "classicist"
+  },
+  "8910975": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#a3a8a9",
+   "roofSlope": 20,
+   "wall": "#dccdb0",
+   "style": "classicist"
+  },
+  "51259015": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7c4a3e",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "classicist"
+  },
+  "15360854": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#788580",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "style": "classicist"
+  },
+  "52877760": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#8d9395",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "wall": "#dfb0a2",
+   "style": "classicist"
+  },
+  "52877763": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#5f7566",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "wall": "#a5604d",
+   "style": "classicist"
+  },
+  "461146298": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#5f7566",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "classicist"
+  },
+  "8910981": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roofSlope": 22,
+   "style": "classicist"
+  },
+  "19723797": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7c4a3e",
+   "roofSlope": 20,
+   "wall": "#dba48c",
+   "style": "classicist"
+  },
+  "52877809": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#5f7566",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "wall": "#e2c27c",
+   "style": "classicist"
+  },
+  "15353124": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#a3a8a9",
+   "roofSlope": 22,
+   "wall": "#e2c27c",
+   "style": "classicist"
+  },
+  "52880357": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "style": "classicist"
+  },
+  "51258940": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#5f7566",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "style": "classicist"
+  },
+  "52835490": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roofSlope": 18,
+   "wall": "#e2c27c",
+   "style": "classicist"
+  },
+  "52835491": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roofSlope": 18,
+   "wall": "#e2c27c",
+   "style": "classicist"
+  },
+  "52661720": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "style": "classicist"
+  },
+  "52877769": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roofSlope": 18,
+   "wall": "#a5604d",
+   "style": "classicist"
+  },
+  "17404366": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roofSlope": 24,
+   "wall": "#dccdb0",
+   "style": "classicist"
+  },
+  "15353125": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#a3a8a9",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "wall": "#e2c27c",
+   "style": "classicist"
+  },
+  "52835484": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roofSlope": 24,
+   "wall": "#e2c27c",
+   "style": "classicist"
+  },
+  "52877818": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#8d9395",
+   "roofSlope": 24,
+   "wall": "#e2c27c",
+   "style": "classicist"
+  },
+  "51259031": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#a3a8a9",
+   "roofSlope": 22,
+   "wall": "#dca46a",
+   "style": "classicist"
+  },
+  "52877761": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#788580",
+   "roofSlope": 24,
+   "wall": "#c3c2bb",
+   "style": "classicist"
+  },
+  "52835495": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roofSlope": 22,
+   "wall": "#e2c27c",
+   "style": "classicist"
+  },
+  "52877807": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#6d4a40",
+   "roofSlope": 20,
+   "wall": "#c3c2bb",
+   "style": "classicist"
+  },
+  "6812719": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#788580",
+   "roofSlope": 22,
+   "wall": "#e2c27c",
+   "style": "classicist"
+  },
+  "51259124": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7b2b2e",
+   "roofSlope": 22,
+   "wall": "#c4694f",
+   "style": "gruenderzeit",
+   "skin": "plaster",
+   "levels": 2,
+   "floors": [
+    3.3,
+    4.8
+   ],
+   "window": [
+    1.2,
+    2,
+    0.8
+   ],
+   "trim": "#ece6dc",
+   "frame": "#e7dcc2",
+   "heads": "none",
+   "source": "Commons 196693864, 198915886, 198915914 of June 2026"
+  },
+  "2669523": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#5f7566",
+   "roofSlope": 20,
+   "style": "classicist"
+  },
+  "2669558": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "style": "classicist",
+   "levels": 3,
+   "floors": [
+    5,
+    4.6,
+    4.2
+   ],
+   "wall": "#e3ab92",
+   "trim": "#eed2c0",
+   "frame": "#7a6a5c",
+   "window": [
+    2.5,
+    3.3,
+    0.5
+   ],
+   "panes": "wide",
+   "surround": "none",
+   "heads": "none",
+   "shops": true,
+   "source": "Mapillary 489031275553820 of 2020, Commons 202697591 of March 2026"
+  },
+  "17096999": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#6d4a40",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "style": "classicist"
+  },
+  "14619261": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#788580",
+   "roofSlope": 18,
+   "wall": "#c3c2bb",
+   "style": "classicist"
+  },
+  "51259167": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#788580",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "style": "classicist"
+  },
+  "2669552": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roofSlope": 24,
+   "wall": "#c5d2cb",
+   "style": "classicist",
+   "levels": 3,
+   "trim": "#eceae2",
+   "frame": "#eeece6",
+   "window": [
+    1.3,
+    1.9,
+    0.85
+   ],
+   "panes": "double",
+   "surround": "flat",
+   "heads": "none",
+   "base": false,
+   "shops": true,
+   "source": "Commons 41973663 of 2015 and 202697579 of March 2026"
+  },
+  "49578624": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "classicist"
+  },
+  "49578623": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "classicist"
+  },
+  "52518491": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7c4a3e",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "classicist"
+  },
+  "31608127": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#6d4a40",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "style": "classicist"
+  },
+  "15353120": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#6d4a40",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "wall": "#e2c27c",
+   "style": "classicist"
+  },
+  "2669556": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "style": "classicist",
+   "levels": 3,
+   "wall": "#d9c3ab",
+   "trim": "#ebe3d3",
+   "shops": true,
+   "source": "Commons 202697591 of March 2026"
+  },
+  "52877808": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#8d9395",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "wall": "#ead9a6",
+   "style": "classicist"
+  },
+  "15353119": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#8d9395",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "wall": "#e2c27c",
+   "style": "classicist"
+  },
+  "8910989": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#8d9395",
+   "roofSlope": 18,
+   "style": "classicist"
+  },
+  "2669544": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#6d4a40",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "classicist"
+  },
+  "14137958": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "modern",
+   "levels": 6,
+   "wall": "#b9b0a0",
+   "skin": "travertine",
+   "frame": "#3c3a36",
+   "window": [
+    1.9,
+    2.5,
+    0.5
+   ],
+   "source": "Commons 202697586, 202697595 of March 2026"
+  },
+  "6210573": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "style": "classicist"
+  },
+  "17097000": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#a3a8a9",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "wall": "#dccdb0",
+   "style": "classicist"
+  },
+  "2669511": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "style": "classicist"
+  },
+  "2669505": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#788580",
+   "roofSlope": 22,
+   "style": "classicist"
+  },
+  "1939144": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "classicist"
+  },
+  "2669551": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#a3a8a9",
+   "roofSlope": 18,
+   "wall": "#c9d2c2",
+   "style": "classicist",
+   "levels": 3,
+   "trim": "#eceae2",
+   "frame": "#eeece6",
+   "window": [
+    1.3,
+    1.9,
+    0.85
+   ],
+   "panes": "double",
+   "surround": "flat",
+   "heads": "none",
+   "base": false,
+   "shops": true,
+   "source": "Commons 202697572 of March 2026"
+  },
+  "52673166": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roofSlope": 18,
+   "wall": "#b5c9d2",
+   "style": "classicist"
+  },
+  "2669555": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "style": "classicist"
+  },
+  "15685242": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7c4a3e",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "classicist"
+  },
+  "17096998": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#788580",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "classicist"
+  },
+  "15353130": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "wall": "#dd9f86",
+   "style": "classicist",
+   "levels": 3,
+   "trim": "#efdccb",
+   "shops": true,
+   "heads": "ledge",
+   "source": "Commons 202697591 of March 2026"
+  },
+  "2669502": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#8d9395",
+   "roofSlope": 20,
+   "style": "classicist"
+  },
+  "96935135": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#788580",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "wall": "#e2c883",
+   "style": "gruenderzeit",
+   "levels": 3,
+   "floors": [
+    5.2,
+    5.6,
+    4.4
+   ],
+   "trim": "#f0ead8"
+  },
+  "85762": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#5f7566",
+   "roofSlope": 20,
+   "style": "classicist"
+  },
+  "52661703": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7c4a3e",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "wall": "#e2c27c",
+   "style": "classicist"
+  },
+  "52877823": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#788580",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "wall": "#c3c2bb",
+   "style": "classicist"
+  },
+  "166688843": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roofSlope": 20,
+   "wall": "#e6e3da",
+   "style": "classicist"
+  },
+  "461146296": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#6d4a40",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "style": "classicist"
+  },
+  "52955654": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roofSlope": 24,
+   "style": "classicist"
+  },
+  "166688842": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#5f7566",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "classicist"
+  },
+  "52661722": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "wall": "#e2c27c",
+   "style": "classicist"
+  },
+  "51259936": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roofSlope": 18,
+   "wall": "#ead9a6",
+   "style": "classicist"
+  },
+  "15685237": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#5f7566",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "style": "classicist"
+  },
+  "52877825": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#788580",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "wall": "#e2c27c",
+   "style": "classicist"
+  },
+  "8910982": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#a3a8a9",
+   "roofSlope": 22,
+   "wall": "#dccdb0",
+   "style": "classicist"
+  },
+  "8910977": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#a3a8a9",
+   "roofSlope": 20,
+   "wall": "#b5c9d2",
+   "style": "classicist"
+  },
+  "143218140": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "style": "classicist"
+  },
+  "8910988": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#788580",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "style": "classicist"
+  },
+  "681140440": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#a3a8a9",
+   "roofSlope": 24,
+   "style": "classicist"
+  },
+  "15393021": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "style": "classicist"
+  },
+  "15685240": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "style": "classicist"
+  },
+  "6957066": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#788580",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "style": "classicist"
+  },
+  "52609194": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#5f7566",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "classicist"
+  },
+  "52835489": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roofSlope": 24,
+   "wall": "#e2c27c",
+   "style": "classicist"
+  },
+  "15353131": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "wall": "#e2c27c",
+   "style": "classicist"
+  },
+  "49591166": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7b2b2e",
+   "roofSlope": 18,
+   "wall": "#e9cd7e",
+   "style": "classicist",
+   "levels": 2,
+   "trim": "#efe9d6",
+   "frame": "#6a4634",
+   "window": [
+    1.1,
+    1.6,
+    0.9
+   ],
+   "surround": "none",
+   "heads": "none",
+   "belts": "first",
+   "roof": "hipped",
+   "plinthColour": "#b9a98a",
+   "source": "Commons 198915856 of June 2026"
+  },
+  "6812721": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#788580",
+   "roofSlope": 20,
+   "wall": "#dcb765",
+   "style": "classicist",
+   "levels": 3,
+   "surround": "none",
+   "heads": "none",
+   "frame": "#e6e2d8",
+   "trim": "#efe6cf",
+   "source": "Mapillary 1634890733374450, 4621514404532190"
+  },
+  "6812718": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7c4a3e",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "style": "classicist"
+  },
+  "52877816": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roofSlope": 22,
+   "wall": "#e0bd72",
+   "style": "classicist",
+   "levels": 2
+  },
+  "2669517": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#5f7566",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "style": "classicist"
+  },
+  "17404365": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roofSlope": 18,
+   "wall": "#e2c27c",
+   "style": "classicist"
+  },
+  "20397948": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7c4a3e",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "style": "classicist"
+  },
+  "8910990": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7c4a3e",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "classicist"
+  },
+  "15360855": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roofSlope": 20,
+   "wall": "#ead9a6",
+   "style": "classicist"
+  },
+  "15393022": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roofSlope": 24,
+   "wall": "#dca46a",
+   "style": "classicist"
+  },
+  "52673164": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roofSlope": 20,
+   "wall": "#dccdb0",
+   "style": "classicist"
+  },
+  "1134960724": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "wall": "#dccdb0",
+   "style": "classicist",
+   "skin": "redBrick"
+  },
+  "8910985": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#a3a8a9",
+   "roofSlope": 18,
+   "wall": "#ead9a6",
+   "style": "classicist",
+   "skin": "redBrick"
+  },
+  "8910976": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#a3a8a9",
+   "roofSlope": 18,
+   "wall": "#b5c9d2",
+   "style": "classicist"
+  },
+  "52877822": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#5f7566",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "wall": "#e2c27c",
+   "style": "classicist"
+  },
+  "52877759": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#6d4a40",
+   "roofSlope": 18,
+   "wall": "#a5604d",
+   "style": "classicist"
+  },
+  "52877803": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#5f7566",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "wall": "#c3c2bb",
+   "style": "classicist"
+  },
+  "52877811": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#6d4a40",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "wall": "#c3c2bb",
+   "style": "classicist"
+  },
+  "52673174": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roofSlope": 18,
+   "wall": "#dccdb0",
+   "style": "classicist"
+  },
+  "15360853": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#6d4a40",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "style": "classicist"
+  },
+  "52951259": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#5f7f6a",
+   "roofSlope": 20,
+   "style": "classicist"
+  },
+  "52835482": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#8d9395",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "classicist"
+  },
+  "52944411": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#8d9395",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "style": "classicist"
+  },
+  "50381105": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#a3a8a9",
+   "roofSlope": 20,
+   "wall": "#dca46a",
+   "style": "classicist"
+  },
+  "17097001": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#a3a8a9",
+   "roofSlope": 24,
+   "style": "classicist"
+  },
+  "636971341": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "style": "classicist"
+  },
+  "20397950": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#788580",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "style": "classicist"
+  },
+  "52673162": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7d3a34",
+   "roofSlope": 18,
+   "style": "classicist"
+  },
+  "2669520": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#5f7566",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "classicist"
+  },
+  "52475408": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#a3a8a9",
+   "roofSlope": 18,
+   "wall": "#e6e3da",
+   "style": "classicist"
+  },
+  "3325783": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roofSlope": 18,
+   "wall": "#ead9a6",
+   "style": "classicist"
+  },
+  "49578626": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#8d9395",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "classicist"
+  },
+  "51258981": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#a5393a",
+   "roofSlope": 22,
+   "wall": "#e6bd62",
+   "style": "classicist",
+   "levels": 2,
+   "trim": "#efe2bb",
+   "frame": "#eeece6",
+   "surround": "flat",
+   "heads": "none",
+   "source": "Commons 198915879 of June 2026"
+  },
+  "51257890": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "wall": "#a3cfbb",
+   "style": "classicist",
+   "trim": "#eef0e6",
+   "source": "photo 764783324202314"
+  },
+  "52673160": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#6d4a40",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "classicist"
+  },
+  "52877780": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#6d4a40",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "style": "classicist"
+  },
+  "52951312": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roofSlope": 22,
+   "style": "classicist"
+  },
+  "18055693": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "style": "classicist"
+  },
+  "6210581": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "style": "classicist"
+  },
+  "31608142": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#a3a8a9",
+   "roofSlope": 22,
+   "style": "classicist"
+  },
+  "15685251": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7c4a3e",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "classicist"
+  },
+  "31608156": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#a3a8a9",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "wall": "#e6e3da",
+   "style": "classicist"
+  },
+  "2669512": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#5f7566",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "gruenderzeit",
+   "levels": 3,
+   "wall": "#d2c2bb",
+   "trim": "#ebe5de",
+   "frame": "#3c2c26",
+   "window": [
+    2.3,
+    2.4,
+    0.7
+   ],
+   "panes": "wide",
+   "shops": true,
+   "surround": "flat",
+   "heads": "none",
+   "source": "Commons 73265241 of 2018"
+  },
+  "15685236": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#6d4a40",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "style": "classicist"
+  },
+  "6812723": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#788580",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "wall": "#e2c27c",
+   "style": "classicist"
+  },
+  "8911004": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#5f7566",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "wall": "#ecdccd",
+   "style": "classicist"
+  },
+  "198797037": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#8d9395",
+   "roofSlope": 20,
+   "style": "classicist"
+  },
+  "530059118": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#5f7566",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "style": "classicist"
+  },
+  "6761757": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "style": "outbuilding"
+  },
+  "52877779": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#5f7566",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "style": "classicist"
+  },
+  "52877805": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "style": "classicist"
+  },
+  "96934919": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7c4a3e",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "classicist"
+  },
+  "52835505": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "wall": "#e6e3da",
+   "style": "outbuilding"
+  },
+  "1420954638": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#6d4a40",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "style": "outbuilding"
+  },
+  "681140422": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "style": "classicist"
+  },
+  "537125946": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "wall": "#e6e3da",
+   "style": "outbuilding"
+  },
+  "464132504": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#6d4a40",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "style": "outbuilding"
+  },
+  "464132531": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#8d9395",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "wall": "#a5604d",
+   "style": "classicist"
+  },
+  "1135283102": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "wall": "#dccdb0",
+   "style": "outbuilding",
+   "skin": "redBrick"
+  },
+  "352957136": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7c4a3e",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "style": "outbuilding"
+  },
+  "1135283128": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roofSlope": 22,
+   "style": "outbuilding"
+  },
+  "52613476": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#788580",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "style": "outbuilding"
+  },
+  "143218139": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#5f7566",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "classicist"
+  },
+  "1134960767": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7d3a34",
+   "roofSlope": 20,
+   "wall": "#e2c27c",
+   "style": "outbuilding"
+  },
+  "52877778": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#5f7566",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "style": "classicist"
+  },
+  "20397949": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#788580",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "style": "outbuilding"
+  },
+  "464132543": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7d3a34",
+   "roofSlope": 24,
+   "wall": "#a5604d",
+   "style": "outbuilding",
+   "skin": "redBrick"
+  },
+  "52835504": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "wall": "#dccdb0",
+   "style": "outbuilding",
+   "skin": "redBrick"
+  },
+  "15353123": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "style": "outbuilding"
+  },
+  "296623976": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#788580",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "wall": "#a5604d",
+   "style": "classicist"
+  },
+  "52877817": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#6d4a40",
+   "roofSlope": 18,
+   "wall": "#e6e3da",
+   "style": "classicist"
+  },
+  "15685252": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#6d4a40",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "style": "classicist"
+  },
+  "52877797": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "wall": "#c3c2bb",
+   "style": "classicist"
+  },
+  "20397947": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#6d4a40",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "style": "classicist"
+  },
+  "15353117": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#6d4a40",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "wall": "#e2c27c",
+   "style": "classicist"
+  },
+  "15393018": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "wall": "#dccdb0",
+   "style": "outbuilding",
+   "skin": "redBrick"
+  },
+  "6812722": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7c4a3e",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "wall": "#e2c27c",
+   "style": "classicist"
+  },
+  "15685253": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#6d4a40",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "classicist"
+  },
+  "15685239": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7c4a3e",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "style": "classicist"
+  },
+  "52877806": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#6d4a40",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "wall": "#a5604d",
+   "style": "classicist"
+  },
+  "52877804": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#788580",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "wall": "#a5604d",
+   "style": "classicist"
+  },
+  "15685241": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7c4a3e",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "style": "classicist"
+  },
+  "52877765": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#788580",
+   "roofSlope": 22,
+   "wall": "#a5604d",
+   "style": "classicist"
+  },
+  "2669500": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#788580",
+   "roofSlope": 18,
+   "style": "classicist"
+  },
+  "14619262": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#8d9395",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "wall": "#e2c27c",
+   "style": "classicist"
+  },
+  "11369155": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7c4a3e",
+   "roofSlope": 20,
+   "wall": "#e2c27c",
+   "style": "classicist"
+  },
+  "31608141": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#a3a8a9",
+   "roofSlope": 20,
+   "wall": "#dca46a",
+   "style": "outbuilding",
+   "skin": "redBrick"
+  },
+  "15685235": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#6d4a40",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "style": "classicist"
+  },
+  "52661709": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#8d9395",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "wall": "#c3c2bb",
+   "style": "classicist"
+  },
+  "6960950": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "wall": "#e2c27c",
+   "style": "classicist"
+  },
+  "2669510": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roofSlope": 18,
+   "style": "classicist"
+  },
+  "31608126": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#6d4a40",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "style": "classicist"
+  },
+  "31608125": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7c4a3e",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "style": "classicist"
+  },
+  "198766731": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "classicist"
+  },
+  "473430253": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#5f7566",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "style": "classicist"
+  },
+  "491622543": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#8d9395",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "style": "classicist"
+  },
+  "490114794": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#5f7566",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "classicist"
+  },
+  "832684039": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#8d9395",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "classicist"
+  },
+  "17096995": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#8d9395",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "style": "classicist"
+  },
+  "166688844": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#6d4a40",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "style": "classicist"
+  },
+  "681247015": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#788580",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "style": "classicist"
+  },
+  "52673168": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#5f7566",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "style": "classicist"
+  },
+  "1135283139": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roofSlope": 20,
+   "wall": "#dccdb0",
+   "style": "classicist"
+  },
+  "491622542": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#6d4a40",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "style": "classicist"
+  },
+  "461146293": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#8d9395",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "style": "classicist"
+  },
+  "461146286": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#788580",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "style": "classicist"
+  },
+  "490114806": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7c4a3e",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "style": "classicist"
+  },
+  "52880370": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7c4a3e",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "style": "classicist"
+  },
+  "491369795": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#6d4a40",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "classicist"
+  },
+  "52951304": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7c4a3e",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "style": "classicist"
+  },
+  "95809707": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#5f7566",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "classicist"
+  },
+  "491369796": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7c4a3e",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "style": "classicist"
+  },
+  "52944447": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#788580",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "style": "classicist"
+  },
+  "52951307": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#6d4a40",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "classicist"
+  },
+  "52951305": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7c4a3e",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "classicist"
+  },
+  "52951309": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#8d9395",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "style": "classicist"
+  },
+  "15360852": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7c4a3e",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "classicist"
+  },
+  "52951266": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "classicist"
+  },
+  "52835486": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#6d4a40",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "style": "classicist"
+  },
+  "46513025": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#6d4a40",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "style": "classicist"
+  },
+  "52944446": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "style": "classicist"
+  },
+  "52518490": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#6d4a40",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "style": "classicist"
+  },
+  "52835472": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7c4a3e",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "style": "classicist"
+  },
+  "46513024": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "style": "classicist"
+  },
+  "52518493": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "style": "classicist"
+  },
+  "2669529": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "style": "gruenderzeit",
+   "levels": 4,
+   "floors": [
+    4.6,
+    4.2,
+    4.2,
+    3.2
+   ],
+   "wall": "#9dbb9d",
+   "trim": "#dfe6d8",
+   "frame": "#4a3a30",
+   "window": [
+    2.4,
+    2.7,
+    0.6
+   ],
+   "panes": "wide",
+   "shops": true,
+   "surround": "flat",
+   "heads": "none",
+   "base": false,
+   "source": "Commons 97124442 of 2020"
+  },
+  "52475856": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 24,
+   "style": "classicist"
+  },
+  "1525705771": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "style": "classicist"
+  },
+  "17097002": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#5f7566",
+   "roof": "hipped",
+   "roofSlope": 18,
+   "style": "classicist"
+  },
+  "31608140": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#6d4a40",
+   "roofSlope": 18,
+   "style": "classicist"
+  },
+  "8911003": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 22,
+   "style": "classicist",
+   "wall": "#ecdccd"
+  },
+  "31560524": {
+   "roofSkin": "roofMetal",
+   "roofColour": "#7f8688",
+   "roof": "hipped",
+   "roofSlope": 20,
+   "style": "classicist"
+  }
+ }
+}

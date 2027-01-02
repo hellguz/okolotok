@@ -1,0 +1,4670 @@
+{
+ "about": "How each sign of shop-signs.json is built; look photo = read from a photo, guess = the name comes from the map only: plain letters, or a small plate for practices and offices.",
+ "unplacedBuildings": [],
+ "skip": [],
+ "shopFronts": [],
+ "designs": {
+  "sign-41897796-2": {
+   "make": "letters",
+   "metres": 7.05,
+   "w": 1.9,
+   "h": 0.45,
+   "y": 4.3,
+   "lines": [
+    [
+     [
+      "REWE",
+      "#c8332a",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-41897796-3": {
+   "make": "letters",
+   "metres": 17.2,
+   "w": 1.9,
+   "h": 0.3,
+   "y": 4.1,
+   "lines": [
+    [
+     [
+      "Die Techniker",
+      "#f2f0ea",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-41897796-5": {
+   "make": "film",
+   "metres": 4.5,
+   "w": 1.9,
+   "h": 0.8,
+   "y": 4.5,
+   "lines": [
+    [
+     [
+      "dm",
+      "#23306e",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-194599386-1": {
+   "make": "letters",
+   "metres": 3.0,
+   "w": 4.2,
+   "h": 0.45,
+   "y": 3.3,
+   "lines": [
+    [
+     [
+      "EIS CAFE VENEZIA",
+      "#b8231f",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-235147701-1": {
+   "make": "letters",
+   "metres": 1.1,
+   "w": 1.8,
+   "h": 0.35,
+   "y": 3.2,
+   "lines": [
+    [
+     [
+      "CAFE-PIZZA",
+      "#b8231f",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-198749050-1": {
+   "make": "box",
+   "metres": 4.43,
+   "w": 1.4,
+   "h": 0.7,
+   "y": 3.2,
+   "lines": [
+    [
+     [
+      "KIND",
+      "#f2f0ea",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true,
+   "back": "#2a4f9a"
+  },
+  "sign-198749050-2": {
+   "make": "panel",
+   "metres": 4.43,
+   "w": 1.3,
+   "h": 2.4,
+   "y": 7.6,
+   "back": "#f1efe9",
+   "lines": [
+    [
+     [
+      "GA",
+      "#8a8a86",
+      "sans"
+     ]
+    ],
+    [
+     [
+      "LE",
+      "#8a8a86",
+      "sans"
+     ]
+    ],
+    [
+     [
+      "RIE",
+      "#8a8a86",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-198749041-1": {
+   "make": "letters",
+   "metres": 13.08,
+   "w": 2.6,
+   "h": 0.4,
+   "y": 4.1,
+   "back": "#ddd2bd",
+   "lines": [
+    [
+     [
+      "COMMERZBANK",
+      "#4a4a44",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": false
+  },
+  "sign-234103170-1": {
+   "make": "letters",
+   "w": 1.6,
+   "h": 0.32,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "Fielmann",
+      "#2f3a4a",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.15,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "sign-199025012-1": {
+   "make": "film",
+   "metres": 6.69,
+   "w": 3.0,
+   "h": 0.9,
+   "y": 1.6,
+   "lines": [
+    [
+     [
+      "VENEZIA",
+      "#b8231f",
+      "sans"
+     ]
+    ],
+    [
+     [
+      "PIZZERIA RISTORANTE CAFÉ",
+      "#b8231f",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-41950597-1": {
+   "make": "letters",
+   "w": 3,
+   "h": 0.32,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "Giancarlo's Gelateria Italiana",
+      "#5e2a25",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.15,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "sign-198719709-1": {
+   "make": "letters",
+   "metres": 7.99,
+   "w": 6.0,
+   "h": 0.5,
+   "y": 3.9,
+   "lines": [
+    [
+     [
+      "HOFFMANN'S BUCHHANDLUNG",
+      "#2c2f33",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-169345344-1": {
+   "make": "letters",
+   "metres": 10.78,
+   "w": 2.6,
+   "h": 0.4,
+   "y": 3.6,
+   "lines": [
+    [
+     [
+      "ANTILOPE",
+      "#d9dcd4",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-229149510-1": {
+   "make": "letters",
+   "metres": 7.34,
+   "w": 3.4,
+   "h": 0.45,
+   "y": 4.6,
+   "lines": [
+    [
+     [
+      "BÜCHER Thalia.de",
+      "#a08040",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-229149507-1": {
+   "make": "letters",
+   "metres": 4.33,
+   "w": 1.6,
+   "h": 0.45,
+   "y": 3.4,
+   "lines": [
+    [
+     [
+      "Think!",
+      "#3a2c26",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-198749035-1": {
+   "make": "letters",
+   "metres": 2.4,
+   "w": 6.0,
+   "h": 1.7,
+   "y": 11.0,
+   "lines": [
+    [
+     [
+      "Schiller",
+      "#232c50",
+      "script"
+     ]
+    ],
+    [
+     [
+      "KAUFHAUS",
+      "#232c50",
+      "script"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-234103165-1": {
+   "make": "letters",
+   "metres": 4.0,
+   "w": 2.6,
+   "h": 0.45,
+   "y": 4.7,
+   "lines": [
+    [
+     [
+      "FRISCHBACK",
+      "#7c2f2a",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-235147711-1": {
+   "make": "letters",
+   "metres": 8.44,
+   "w": 2.0,
+   "h": 0.5,
+   "y": 4.6,
+   "lines": [
+    [
+     [
+      "VR Bank",
+      "#2b5a94",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-198207889-1": {
+   "make": "letters",
+   "metres": 2.89,
+   "w": 3.6,
+   "h": 0.4,
+   "y": 4.0,
+   "back": "#e3d3b0",
+   "lines": [
+    [
+     [
+      "ASIA FOOD SUSHI BAR",
+      "#8c3a3a",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-198207889-2": {
+   "make": "blade",
+   "metres": 1.5,
+   "w": 0.45,
+   "h": 1.5,
+   "y": 3.6,
+   "lines": [
+    [
+     [
+      "SUSHI BAR",
+      "#b8231f",
+      "sans"
+     ]
+    ],
+    [
+     [
+      "ASIA FOOD",
+      "#b8231f",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true,
+   "back": "#f2f0ea"
+  },
+  "sign-194232142-2": {
+   "make": "film",
+   "metres": 6.5,
+   "w": 1.0,
+   "h": 0.35,
+   "y": 2.6,
+   "lines": [
+    [
+     [
+      "vodafone",
+      "#f2f0ea",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-194599376-1": {
+   "make": "film",
+   "metres": 12.03,
+   "w": 4.6,
+   "h": 0.7,
+   "y": 4.9,
+   "lines": [
+    [
+     [
+      "CUBE STORE | WEIMAR",
+      "#2b2a28",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-194599382-1": {
+   "make": "letters",
+   "metres": 13.17,
+   "w": 2.8,
+   "h": 0.5,
+   "y": 4.6,
+   "lines": [
+    [
+     [
+      "SCHUH-MANN",
+      "#b02a2a",
+      "heavy"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-198749033-1": {
+   "make": "blade",
+   "metres": 3.1,
+   "w": 0.6,
+   "h": 0.9,
+   "y": 2.5,
+   "lines": [
+    [
+     [
+      "AUGE & OHR",
+      "#2b2a28",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true,
+   "back": "#f2f0ea"
+  },
+  "sign-200395473-1": {
+   "make": "letters",
+   "metres": 3.85,
+   "w": 4.0,
+   "h": 0.5,
+   "y": 3.4,
+   "lines": [
+    [
+     [
+      "CRÊPERIE DU PALAIS",
+      "#2d3b36",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-200395473-2": {
+   "make": "letters",
+   "metres": 13.3,
+   "w": 2.6,
+   "h": 0.35,
+   "y": 3.2,
+   "lines": [
+    [
+     [
+      "Café · Restaurant",
+      "#24221f",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-60818728-1": {
+   "make": "letters",
+   "metres": 6.5,
+   "w": 3.6,
+   "h": 0.4,
+   "y": 4.1,
+   "lines": [
+    [
+     [
+      "BACK-FACTORY",
+      "#6e1f2b",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-60818728-2": {
+   "make": "letters",
+   "metres": 6.2,
+   "w": 3.0,
+   "h": 0.35,
+   "y": 4.2,
+   "lines": [
+    [
+     [
+      "T",
+      "#9b1c5c",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-198568952-1": {
+   "make": "fascia",
+   "metres": 1.89,
+   "w": 2.4,
+   "h": 0.4,
+   "y": 3.9,
+   "back": "#7c2f33",
+   "lines": [
+    [
+     [
+      "BLUME 2000",
+      "#f0e6d8",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-198568952-2": {
+   "make": "letters",
+   "metres": 2.0,
+   "w": 5.5,
+   "h": 0.35,
+   "y": 4.2,
+   "lines": [
+    [
+     [
+      "Tabakfachgeschäft - Lotto u. Toto",
+      "#3a2a20",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-230346439-1": {
+   "make": "letters",
+   "metres": 7.2,
+   "w": 2.8,
+   "h": 0.5,
+   "y": 4.4,
+   "lines": [
+    [
+     [
+      "NORDSEE",
+      "#232c66",
+      "heavy"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-230852068-1": {
+   "make": "fascia",
+   "metres": 9.26,
+   "w": 1.8,
+   "h": 0.4,
+   "y": 3.6,
+   "back": "#2f7a48",
+   "lines": [
+    [
+     [
+      "SUBWAY",
+      "#e6c93c",
+      "heavy"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-230852068-2": {
+   "make": "letters",
+   "metres": 3.5,
+   "w": 2.0,
+   "h": 0.4,
+   "y": 4.5,
+   "lines": [
+    [
+     [
+      "Gusti Leder",
+      "#d9a93a",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-242960426-1": {
+   "make": "fascia",
+   "metres": 10.84,
+   "w": 2.6,
+   "h": 0.35,
+   "y": 3.3,
+   "back": "#2b3040",
+   "lines": [
+    [
+     [
+      "VON POLL IMMOBILIEN",
+      "#efefec",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-198590689-1": {
+   "make": "plate",
+   "metres": 9.6,
+   "w": 1.6,
+   "h": 0.35,
+   "y": 3.0,
+   "lines": [
+    [
+     [
+      "RAD DOKTOR",
+      "#3b3d40",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true,
+   "back": "#f2f0ea"
+  },
+  "sign-198590693-1": {
+   "make": "film",
+   "metres": 5.44,
+   "w": 2.6,
+   "h": 0.4,
+   "y": 3.2,
+   "back": "#3a3430",
+   "lines": [
+    [
+     [
+      "ÄNDERUNGSSCHNEIDEREI",
+      "#e2b23c",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-675610408-1": {
+   "make": "blade",
+   "metres": 0.3,
+   "w": 1.0,
+   "h": 0.7,
+   "y": 3.2,
+   "lines": [
+    [
+     [
+      "Uhren",
+      "#232c66",
+      "sans"
+     ]
+    ],
+    [
+     [
+      "Schmuck",
+      "#232c66",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true,
+   "back": "#f2f0ea"
+  },
+  "sign-198568954-1": {
+   "make": "letters",
+   "metres": 10.09,
+   "w": 1.8,
+   "h": 0.45,
+   "y": 3.4,
+   "lines": [
+    [
+     [
+      "REWE",
+      "#b8bab8",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-194233476-1": {
+   "make": "letters",
+   "metres": 19.44,
+   "w": 2.6,
+   "h": 0.5,
+   "y": 5.1,
+   "lines": [
+    [
+     [
+      "VR Bank",
+      "#2b5a94",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-198207873-1": {
+   "make": "film",
+   "metres": 2.5,
+   "w": 2.6,
+   "h": 0.5,
+   "y": 5.0,
+   "lines": [
+    [
+     [
+      "mythos RHODOS",
+      "#232c66",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-198571433-1": {
+   "make": "letters",
+   "metres": 6.0,
+   "w": 2.4,
+   "h": 0.45,
+   "y": 4.35,
+   "lines": [
+    [
+     [
+      "DERTOUR",
+      "#b8231f",
+      "heavy"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-236253934-1": {
+   "make": "panel",
+   "metres": 0.82,
+   "w": 0.8,
+   "h": 1.3,
+   "y": 3.0,
+   "back": "#262627",
+   "lines": [
+    [
+     [
+      "ANNO",
+      "#eceae4",
+      "serif"
+     ]
+    ],
+    [
+     [
+      "1900",
+      "#eceae4",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-236253934-2": {
+   "make": "blade",
+   "metres": 13.5,
+   "w": 1.1,
+   "h": 0.7,
+   "y": 4.0,
+   "lines": [
+    [
+     [
+      "RESTAURANT",
+      "#2b2a28",
+      "sans"
+     ]
+    ],
+    [
+     [
+      "ANNO 1900",
+      "#2b2a28",
+      "sans"
+     ]
+    ],
+    [
+     [
+      "CAFÉ",
+      "#2b2a28",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true,
+   "back": "#d5d4cc"
+  },
+  "sign-198571465-1": {
+   "make": "letters",
+   "metres": 3.8,
+   "w": 3.6,
+   "h": 0.6,
+   "y": 6.8,
+   "lines": [
+    [
+     [
+      "Hotel Anna Amalia",
+      "#3c7a4a",
+      "script"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-230852070-1": {
+   "make": "letters",
+   "metres": 9.0,
+   "w": 6.5,
+   "h": 0.45,
+   "y": 3.2,
+   "lines": [
+    [
+     [
+      "MÖBELHAUS HELMREICH",
+      "#2c4a8c",
+      "heavy"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-198571452-1": {
+   "make": "panel",
+   "metres": 5.8,
+   "w": 1.4,
+   "h": 0.5,
+   "y": 3.2,
+   "back": "#2a2a2c",
+   "lines": [
+    [
+     [
+      "STADTELSTER",
+      "#ecebe4",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-198571461-1": {
+   "make": "letters",
+   "metres": 10.8,
+   "w": 5.0,
+   "h": 0.5,
+   "y": 3.2,
+   "lines": [
+    [
+     [
+      "Hotel Anna Amalia",
+      "#8f8a45",
+      "script"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-230852066-1": {
+   "make": "letters",
+   "metres": 3.8,
+   "w": 2.6,
+   "h": 0.4,
+   "y": 3.0,
+   "lines": [
+    [
+     [
+      "OPTIKER PICHT",
+      "#7a2420",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-28743728-1": {
+   "make": "film",
+   "metres": 13.0,
+   "w": 2.6,
+   "h": 0.7,
+   "y": 4.7,
+   "lines": [
+    [
+     [
+      "mon ami",
+      "#8c2430",
+      "sans"
+     ]
+    ],
+    [
+     [
+      "Jugend- und Kulturzentrum",
+      "#8c2430",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-200395479-1": {
+   "make": "letters",
+   "metres": 3.95,
+   "w": 2.3,
+   "h": 0.45,
+   "y": 3.7,
+   "lines": [
+    [
+     [
+      "Pizzeria Da Antonio",
+      "#24221f",
+      "script"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-198749036-1": {
+   "make": "film",
+   "metres": 10.5,
+   "w": 1.6,
+   "h": 0.45,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "NAPOLI PIZZERIA • RISTORANTE",
+      "#f2f0ea",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-199025011-1": {
+   "make": "film",
+   "metres": 8.94,
+   "w": 1.4,
+   "h": 0.4,
+   "y": 1.7,
+   "lines": [
+    [
+     [
+      "WÄSCHE OUTLET",
+      "#f2f0ea",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-198571426-1": {
+   "make": "film",
+   "metres": 8.0,
+   "w": 2.8,
+   "h": 0.5,
+   "y": 1.6,
+   "lines": [
+    [
+     [
+      "Gönnataler",
+      "#f2f0ea",
+      "sans"
+     ]
+    ],
+    [
+     [
+      "Wild- und Geflügelfrischmarkt",
+      "#f2f0ea",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-198571453-1": {
+   "make": "letters",
+   "metres": 2.85,
+   "w": 4.4,
+   "h": 0.4,
+   "y": 3.7,
+   "lines": [
+    [
+     [
+      "ANNELIES PENNEWITZ",
+      "#45464a",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-198571453-2": {
+   "make": "film",
+   "metres": 2.0,
+   "w": 2.0,
+   "h": 0.35,
+   "y": 2.2,
+   "lines": [
+    [
+     [
+      "Fachgeschäft für Schirme & Taschen",
+      "#c29a45",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-198672036-1": {
+   "make": "letters",
+   "metres": 13.0,
+   "w": 4.2,
+   "h": 0.5,
+   "y": 4.0,
+   "lines": [
+    [
+     [
+      "BRIEFMARKEN",
+      "#24221f",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-198672036-2": {
+   "make": "film",
+   "metres": 13.0,
+   "w": 2.0,
+   "h": 0.3,
+   "y": 2.3,
+   "lines": [
+    [
+     [
+      "BRIEFMARKEN RODE",
+      "#c29a45",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-170928611-1": {
+   "make": "letters",
+   "metres": 21.27,
+   "w": 9.0,
+   "h": 0.5,
+   "y": 8.5,
+   "lines": [
+    [
+     [
+      "GRAND-HOTEL RUSSISCHER HOF WEIMAR",
+      "#3f7a5c",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-170928611-2": {
+   "make": "letters",
+   "metres": 40.0,
+   "w": 3.0,
+   "h": 0.35,
+   "y": 3.5,
+   "lines": [
+    [
+     [
+      "KAFFEEHAUS",
+      "#3f7a5c",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-230852067-1": {
+   "make": "letters",
+   "metres": 2.88,
+   "w": 3.4,
+   "h": 0.45,
+   "y": 3.4,
+   "back": "#efeee8",
+   "lines": [
+    [
+     [
+      "Zur alten Laterne",
+      "#2f2a28",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-1499608258-1": {
+   "make": "letters",
+   "metres": 16.6,
+   "w": 1.9,
+   "h": 1.0,
+   "y": 4.0,
+   "lines": [
+    [
+     [
+      "Benediktiner",
+      "#1c1c1c",
+      "serif"
+     ]
+    ],
+    [
+     [
+      "im",
+      "#1c1c1c",
+      "serif"
+     ]
+    ],
+    [
+     [
+      "JOHANNS HOF",
+      "#1c1c1c",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-223404235-1": {
+   "make": "letters",
+   "metres": 11.85,
+   "w": 0.95,
+   "h": 0.38,
+   "y": 2.6,
+   "lines": [
+    [
+     [
+      "WATZDORFER",
+      "#c29a45",
+      "sans"
+     ]
+    ],
+    [
+     [
+      "Geleitschenke",
+      "#c29a45",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-223404232-1": {
+   "make": "panel",
+   "metres": 11.35,
+   "w": 4.7,
+   "h": 0.55,
+   "y": 3.3,
+   "lines": [
+    [
+     [
+      "BAR  RESTAURANT  TEXAS   BAR  RESTAURANT",
+      "#b8231f",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true,
+   "back": "#efe6cf"
+  },
+  "sign-198571463-1": {
+   "make": "letters",
+   "metres": 4.0,
+   "w": 3.6,
+   "h": 0.45,
+   "y": 3.6,
+   "lines": [
+    [
+     [
+      "Gasthaus „Scharfe Ecke“",
+      "#7a2420",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-198571454-1": {
+   "make": "blade",
+   "metres": 7.04,
+   "w": 0.8,
+   "h": 0.8,
+   "y": 3.0,
+   "lines": [
+    [
+     [
+      "San",
+      "#e8c230",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true,
+   "back": "#1c1c1c",
+   "shape": "round"
+  },
+  "sign-198631020-1": {
+   "make": "letters",
+   "metres": 11.29,
+   "w": 6.4,
+   "h": 0.75,
+   "y": 6.3,
+   "lines": [
+    [
+     [
+      "LÖWEN-APOTHEKE",
+      "#4a2f2a",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-198631020-2": {
+   "make": "panel",
+   "metres": 14.45,
+   "w": 2.4,
+   "h": 0.5,
+   "y": 3.4,
+   "back": "#cfc6b4",
+   "lines": [
+    [
+     [
+      "LÖWENAPOTHEKE",
+      "#6a5a2c",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-230122151-1": {
+   "make": "letters",
+   "metres": 4.4,
+   "w": 3.6,
+   "h": 0.4,
+   "y": 3.7,
+   "lines": [
+    [
+     [
+      "CAFÉ LADEN",
+      "#3f2a1e",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-198590689-1-more-1": {
+   "make": "plate",
+   "metres": 4.3,
+   "w": 1.6,
+   "h": 0.35,
+   "y": 3.0,
+   "lines": [
+    [
+     [
+      "RAD DOKTOR",
+      "#3b3d40",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true,
+   "back": "#f2f0ea"
+  },
+  "sign-198590689-1-more-2": {
+   "make": "plate",
+   "metres": 1.2,
+   "w": 1.6,
+   "h": 0.35,
+   "y": 3.0,
+   "lines": [
+    [
+     [
+      "RAD DOKTOR",
+      "#3b3d40",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true,
+   "back": "#f2f0ea"
+  },
+  "map-297959517": {
+   "make": "plate",
+   "w": 0.5,
+   "h": 0.3,
+   "y": 1.7,
+   "lines": [
+    [
+     [
+      "Burkhardt",
+      "#7a4a2a",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "guess",
+   "isPhoto": false,
+   "metres": 9.4,
+   "back": "#f2f0ea"
+  },
+  "map-450625232": {
+   "make": "letters",
+   "metres": 14.7,
+   "w": 1.8,
+   "h": 0.35,
+   "y": 3.2,
+   "lines": [
+    [
+     [
+      "RISTORANTE",
+      "#b8231f",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "map-450625232-more-1": {
+   "make": "letters",
+   "metres": 8.4,
+   "w": 1.9,
+   "h": 0.35,
+   "y": 3.2,
+   "lines": [
+    [
+     [
+      "POMODORO",
+      "#b8231f",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "map-450625237": {
+   "make": "letters",
+   "metres": 15.15,
+   "w": 2.6,
+   "h": 0.45,
+   "y": 3.6,
+   "lines": [
+    [
+     [
+      "CITY KEBAP",
+      "#b8231f",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "map-683447978": {
+   "make": "plate",
+   "w": 0.45,
+   "h": 0.3,
+   "y": 1.65,
+   "back": "#eceae2",
+   "lines": [
+    [
+     [
+      "Bibliothek der Materialforschungs-",
+      "#2b2a28",
+      "sans"
+     ]
+    ],
+    [
+     [
+      "und -prüfanstalt (MFPA)",
+      "#2b2a28",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-1691252861": {
+   "make": "letters",
+   "metres": 2.0,
+   "w": 3.3,
+   "h": 0.35,
+   "y": 4.0,
+   "lines": [
+    [
+     [
+      "MUNZUR KEBAP HAUS",
+      "#7d3325",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "map-2141930826": {
+   "make": "film",
+   "metres": 4.24,
+   "w": 0.5,
+   "h": 0.25,
+   "y": 1.8,
+   "lines": [
+    [
+     [
+      "MASSON",
+      "#f2f0ea",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "map-2789167653": {
+   "make": "letters",
+   "metres": 8.4,
+   "w": 2.8,
+   "h": 0.4,
+   "y": 3.3,
+   "lines": [
+    [
+     [
+      "TARGOBANK",
+      "#1f2f5c",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "map-3120515872": {
+   "make": "letters",
+   "w": 3,
+   "h": 0.32,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "Bäckerei & Konditorei Rost",
+      "#5a3420",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.15,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-3196694355": {
+   "make": "film",
+   "metres": 2.7,
+   "w": 1.2,
+   "h": 0.7,
+   "y": 2.6,
+   "lines": [
+    [
+     [
+      "AUF DIE",
+      "#b8231f",
+      "sans"
+     ]
+    ],
+    [
+     [
+      "SCHNELLE",
+      "#b8231f",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "map-3628597099": {
+   "make": "letters",
+   "metres": 5.4,
+   "w": 3.3,
+   "h": 0.45,
+   "y": 3.3,
+   "lines": [
+    [
+     [
+      "House of India",
+      "#8a3324",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "map-3629214289": {
+   "make": "plate",
+   "w": 0.45,
+   "h": 0.3,
+   "y": 1.65,
+   "back": "#eceae2",
+   "lines": [
+    [
+     [
+      "Max Schössler",
+      "#2b2a28",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-4863871521": {
+   "make": "plate",
+   "w": 0.45,
+   "h": 0.3,
+   "y": 1.65,
+   "back": "#eceae2",
+   "lines": [
+    [
+     [
+      "HELIOS MVZ Weimar",
+      "#2b2a28",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-5031826821": {
+   "make": "letters",
+   "metres": 7.7,
+   "w": 2.4,
+   "h": 0.45,
+   "y": 4.0,
+   "lines": [
+    [
+     [
+      "vodafone",
+      "#f2f0ea",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "map-5093569521": {
+   "make": "letters",
+   "metres": 10.2,
+   "w": 1.9,
+   "h": 0.5,
+   "y": 5.0,
+   "lines": [
+    [
+     [
+      "Tchibo",
+      "#f2f0ea",
+      "script"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "map-5207222478": {
+   "make": "letters",
+   "w": 2.0,
+   "h": 0.32,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "Tom Tailor",
+      "#2c2c2c",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.15,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-5207222479": {
+   "make": "film",
+   "metres": 8.7,
+   "w": 1.4,
+   "h": 0.35,
+   "y": 2.6,
+   "lines": [
+    [
+     [
+      "Wiener Feinbäcker",
+      "#b8231f",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "map-5207222480": {
+   "make": "letters",
+   "w": 3,
+   "h": 0.32,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "Box'n Rolls Asian Food",
+      "#2f3a30",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.15,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-5499437545": {
+   "make": "blade",
+   "metres": 14.2,
+   "w": 0.7,
+   "h": 0.7,
+   "y": 4.6,
+   "lines": [
+    [
+     [
+      "O2",
+      "#f2f0ea",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true,
+   "back": "#1f4fa0",
+   "shape": "round"
+  },
+  "map-5499440162": {
+   "make": "letters",
+   "w": 1.4,
+   "h": 0.32,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "Rituals",
+      "#4a3a30",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.15,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-5499872548": {
+   "make": "plate",
+   "w": 0.45,
+   "h": 0.3,
+   "y": 1.65,
+   "back": "#eceae2",
+   "lines": [
+    [
+     [
+      "Susanne Flatau",
+      "#2b2a28",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-5499882306": {
+   "make": "letters",
+   "w": 1,
+   "h": 0.32,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "O2",
+      "#4a3a30",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.15,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-5499882308": {
+   "make": "plate",
+   "w": 0.45,
+   "h": 0.3,
+   "y": 1.65,
+   "back": "#eceae2",
+   "lines": [
+    [
+     [
+      "Dr. med. Kristin Runkewitz",
+      "#2b2a28",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-5499882727": {
+   "make": "plate",
+   "w": 0.45,
+   "h": 0.3,
+   "y": 1.65,
+   "back": "#eceae2",
+   "lines": [
+    [
+     [
+      "Dr. med. Kristine Ziemer",
+      "#2b2a28",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-5501921157": {
+   "make": "plate",
+   "w": 0.45,
+   "h": 0.3,
+   "y": 1.65,
+   "back": "#eceae2",
+   "lines": [
+    [
+     [
+      "Daiva Seifert",
+      "#2b2a28",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-5501921158": {
+   "make": "plate",
+   "w": 0.45,
+   "h": 0.3,
+   "y": 1.65,
+   "back": "#eceae2",
+   "lines": [
+    [
+     [
+      "Zahnarztpraxis Basche",
+      "#2b2a28",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-5501921160": {
+   "make": "plate",
+   "w": 0.45,
+   "h": 0.3,
+   "y": 1.65,
+   "back": "#eceae2",
+   "lines": [
+    [
+     [
+      "Tinti To",
+      "#2b2a28",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-10273678573": {
+   "make": "film",
+   "w": 1.1,
+   "h": 0.36,
+   "y": 1.6,
+   "lines": [
+    [
+     [
+      "Beauty Lounge",
+      "#f2f0ea",
+      "serif"
+     ]
+    ],
+    [
+     [
+      "Verena Labidi",
+      "#f2f0ea",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-10280248497": {
+   "make": "letters",
+   "w": 3,
+   "h": 0.64,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "Friseursalon",
+      "#2c2c2c",
+      "sans"
+     ]
+    ],
+    [
+     [
+      "\"Chaarmant\" Katrin Kraft",
+      "#2c2c2c",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.15,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-10280315470": {
+   "make": "letters",
+   "metres": 14.7,
+   "w": 2.8,
+   "h": 0.45,
+   "y": 3.9,
+   "lines": [
+    [
+     [
+      "NANU-NANA",
+      "#e0522a",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "map-10280334278": {
+   "make": "letters",
+   "w": 2.0,
+   "h": 0.32,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "Tom Tailor",
+      "#26282b",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.15,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-10280466393": {
+   "make": "letters",
+   "w": 3,
+   "h": 0.32,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "TaschenLiebelei by Cora",
+      "#26282b",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.15,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-11083188648": {
+   "make": "letters",
+   "w": 1.8,
+   "h": 0.32,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "eyes+more",
+      "#24405a",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.15,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-11690098982": {
+   "make": "plate",
+   "w": 0.45,
+   "h": 0.3,
+   "y": 1.65,
+   "back": "#eceae2",
+   "lines": [
+    [
+     [
+      "Dr. Bettina Klier - Praxis",
+      "#2b2a28",
+      "sans"
+     ]
+    ],
+    [
+     [
+      "für Kieferorthopädie",
+      "#2b2a28",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-12064928372": {
+   "make": "letters",
+   "metres": 9.45,
+   "w": 3.4,
+   "h": 0.4,
+   "y": 3.6,
+   "lines": [
+    [
+     [
+      "AUTOMATENKIOSK",
+      "#b8231f",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "map-12200091301": {
+   "make": "letters",
+   "w": 1.2,
+   "h": 0.32,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "mascha",
+      "#5e2a25",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.15,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-13361406601": {
+   "make": "blade",
+   "metres": 2.4,
+   "w": 1.2,
+   "h": 0.8,
+   "y": 3.9,
+   "lines": [
+    [
+     [
+      "Post",
+      "#2b2a28",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true,
+   "back": "#f5c400"
+  },
+  "map-14289669716": {
+   "make": "letters",
+   "w": 1.4,
+   "h": 0.32,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "kiosk.6",
+      "#2c2c2c",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.15,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-14372969286": {
+   "make": "letters",
+   "w": 3,
+   "h": 0.64,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "Bürofachhandel",
+      "#4a3a30",
+      "serif"
+     ]
+    ],
+    [
+     [
+      "Wersig Papeterie",
+      "#4a3a30",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.15,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-3121754128": {
+   "make": "letters",
+   "w": 2.2,
+   "h": 0.32,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "Fritz Mitte",
+      "#5a2c28",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.15,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-10280228256": {
+   "make": "letters",
+   "w": 2.8,
+   "h": 0.32,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "Design We.Love",
+      "#3a3f45",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.15,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-3629214290": {
+   "make": "letters",
+   "metres": 2.0,
+   "w": 3.0,
+   "h": 0.5,
+   "y": 4.2,
+   "lines": [
+    [
+     [
+      "STEGMANN",
+      "#45464a",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "map-3629214290-more-1": {
+   "make": "letters",
+   "metres": 10.2,
+   "w": 1.6,
+   "h": 0.45,
+   "y": 3.6,
+   "lines": [
+    [
+     [
+      "OPTIK",
+      "#45464a",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "map-3629214290-more-2": {
+   "make": "film",
+   "metres": 8.6,
+   "w": 1.2,
+   "h": 0.3,
+   "y": 1.7,
+   "lines": [
+    [
+     [
+      "OPTIK STEGMANN",
+      "#f2f0ea",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "map-12304688594": {
+   "make": "letters",
+   "w": 2.0,
+   "h": 0.32,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "Alte Liebe",
+      "#26282b",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.15,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-12304708146": {
+   "make": "letters",
+   "w": 2.0,
+   "h": 0.32,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "Xinh Nails",
+      "#2c3440",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.15,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-9657759773": {
+   "make": "letters",
+   "w": 3,
+   "h": 0.32,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "Hotel Schillerhof",
+      "#6a5228",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.15,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-10280237018": {
+   "make": "plate",
+   "w": 0.45,
+   "h": 0.3,
+   "y": 1.65,
+   "back": "#eceae2",
+   "lines": [
+    [
+     [
+      "Zahnmedizin",
+      "#2b2a28",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-10280190480": {
+   "make": "plate",
+   "w": 0.45,
+   "h": 0.3,
+   "y": 1.65,
+   "back": "#eceae2",
+   "lines": [
+    [
+     [
+      "Frauenheilkunde",
+      "#2b2a28",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-10280271112": {
+   "make": "plate",
+   "w": 0.45,
+   "h": 0.3,
+   "y": 1.65,
+   "back": "#eceae2",
+   "lines": [
+    [
+     [
+      "Kieferorthopädie",
+      "#2b2a28",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-13732279736": {
+   "make": "plate",
+   "w": 0.45,
+   "h": 0.3,
+   "y": 1.65,
+   "back": "#eceae2",
+   "lines": [
+    [
+     [
+      "Pavillon-Presse",
+      "#2b2a28",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-10280223481": {
+   "make": "plate",
+   "metres": 4.64,
+   "w": 1.0,
+   "h": 0.25,
+   "y": 2.7,
+   "lines": [
+    [
+     [
+      "Galerie Profil Weimar",
+      "#2b2a28",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "map-11569194323": {
+   "make": "letters",
+   "w": 2.2,
+   "h": 0.32,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "Jeans Fritz",
+      "#26282b",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.15,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-12312343688": {
+   "make": "letters",
+   "w": 1.6,
+   "h": 0.32,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "Al dente",
+      "#2f3a30",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.15,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-11476728278": {
+   "make": "plate",
+   "metres": 4.1,
+   "w": 1.4,
+   "h": 0.6,
+   "y": 2.7,
+   "lines": [
+    [
+     [
+      "SEN",
+      "#f2f0ea",
+      "sans"
+     ]
+    ],
+    [
+     [
+      "Vietnamese street food",
+      "#f2f0ea",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true,
+   "back": "#1c1c1c"
+  },
+  "map-12108816538": {
+   "make": "letters",
+   "w": 1.4,
+   "h": 0.32,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "Liberté",
+      "#2c2c2c",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.15,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-2368420771": {
+   "make": "blade",
+   "metres": 0.5,
+   "w": 0.7,
+   "h": 0.9,
+   "y": 3.3,
+   "lines": [
+    [
+     [
+      "EL BURRITO",
+      "#2b2a28",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "map-10773301002": {
+   "make": "letters",
+   "w": 3,
+   "h": 0.32,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "Villa Taschenwerk",
+      "#2c2c2c",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.15,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-450626446": {
+   "make": "panel",
+   "metres": 11.2,
+   "w": 2.4,
+   "h": 1.0,
+   "y": 2.8,
+   "lines": [
+    [
+     [
+      "WEIMAR HAUS",
+      "#2b2a28",
+      "sans"
+     ]
+    ],
+    [
+     [
+      "DAS ZEITREISE-ERLEBNIS",
+      "#2b2a28",
+      "sans"
+     ]
+    ],
+    [
+     [
+      "Sehen - Hören - Wahrnehmen - STAUNEN",
+      "#2b2a28",
+      "sans"
+     ]
+    ],
+    [
+     [
+      "Der ideale Einstieg für Ihren Besuch in Weimar!",
+      "#2b2a28",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true,
+   "back": "#f2f0ea"
+  },
+  "map-2088526795": {
+   "make": "letters",
+   "metres": 14.5,
+   "w": 2.6,
+   "h": 0.4,
+   "y": 4.3,
+   "lines": [
+    [
+     [
+      "DOUGLAS",
+      "#24221f",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "map-12304742709": {
+   "make": "film",
+   "metres": 10.3,
+   "w": 0.9,
+   "h": 0.35,
+   "y": 2.9,
+   "lines": [
+    [
+     [
+      "högl",
+      "#f2f0ea",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "map-12304742709-more-1": {
+   "make": "film",
+   "metres": 8.6,
+   "w": 0.9,
+   "h": 0.35,
+   "y": 2.9,
+   "lines": [
+    [
+     [
+      "högl",
+      "#f2f0ea",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "map-10280454844": {
+   "make": "film",
+   "metres": 2.3,
+   "w": 2.4,
+   "h": 0.4,
+   "y": 3.2,
+   "lines": [
+    [
+     [
+      "… UND 2ND HAND!",
+      "#f2f0ea",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "map-12304742708": {
+   "make": "letters",
+   "w": 3,
+   "h": 0.32,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "The Comfy Club Weimar",
+      "#26282b",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.15,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-10753435424": {
+   "make": "letters",
+   "w": 3,
+   "h": 0.32,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "Bäckerei im Erbenhof",
+      "#7a4a2a",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.15,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-5470792355": {
+   "make": "letters",
+   "w": 3,
+   "h": 0.32,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "Lieblingsstücke Weimar",
+      "#26282b",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.15,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-4159571939": {
+   "make": "film",
+   "metres": 15.0,
+   "w": 1.2,
+   "h": 0.2,
+   "y": 1.2,
+   "lines": [
+    [
+     [
+      "LOVE AFAIR",
+      "#e6e2d6",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "map-5470798455": {
+   "make": "letters",
+   "w": 1.8,
+   "h": 0.32,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "Keraminka",
+      "#4a3a30",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.15,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-5454525027": {
+   "make": "letters",
+   "w": 3,
+   "h": 0.64,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "Die Zwillingsnadeln",
+      "#2c2c2c",
+      "serif"
+     ]
+    ],
+    [
+     [
+      "- hat couture",
+      "#2c2c2c",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.15,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-4159582563": {
+   "make": "letters",
+   "w": 3,
+   "h": 0.64,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "LebensArt am Palais - Überregionaler",
+      "#2c2c2c",
+      "sans"
+     ]
+    ],
+    [
+     [
+      "Laden für Kunst und Kultur",
+      "#2c2c2c",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.15,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-5470796392": {
+   "make": "letters",
+   "w": 3,
+   "h": 0.64,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "Biebereis - Eismanufaktur",
+      "#2f2925",
+      "sans"
+     ]
+    ],
+    [
+     [
+      "& Patisserie",
+      "#2f2925",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.15,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-5043466321": {
+   "make": "letters",
+   "w": 3,
+   "h": 0.64,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "Eckermanns Töchter",
+      "#3a3f45",
+      "sans"
+     ]
+    ],
+    [
+     [
+      "/ Steinboss",
+      "#3a3f45",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.15,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-3500703413": {
+   "make": "film",
+   "metres": 1.0,
+   "w": 1.2,
+   "h": 0.35,
+   "y": 1.8,
+   "lines": [
+    [
+     [
+      "Franz & Willi",
+      "#f2f0ea",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "map-5470799104": {
+   "make": "letters",
+   "w": 3,
+   "h": 0.64,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "Kaffee, Delikates",
+      "#2f6b3c",
+      "sans"
+     ]
+    ],
+    [
+     [
+      "& Teeboutique",
+      "#2f6b3c",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.15,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-5470693548": {
+   "make": "letters",
+   "w": 3,
+   "h": 0.32,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "Weltladen Weimar",
+      "#3a3f45",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.15,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-9676424873": {
+   "make": "letters",
+   "w": 1.8,
+   "h": 0.32,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "Zünftiges",
+      "#4a3a30",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.15,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-5470796393": {
+   "make": "letters",
+   "w": 3,
+   "h": 0.32,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "fama - Café & Bücher",
+      "#2f3a30",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.15,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-5470794063": {
+   "make": "letters",
+   "w": 3,
+   "h": 0.32,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "Schuhladen Damen & Kinder",
+      "#2c2c2c",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.15,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-13040773433": {
+   "make": "film",
+   "metres": 3.6,
+   "w": 0.9,
+   "h": 0.25,
+   "y": 2.0,
+   "lines": [
+    [
+     [
+      "Schirmmuseum",
+      "#c29a45",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "map-5470799201": {
+   "make": "letters",
+   "w": 3,
+   "h": 0.64,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "Tusche-Kunst -",
+      "#2c2c2c",
+      "sans"
+     ]
+    ],
+    [
+     [
+      "Atelier und Galerie",
+      "#2c2c2c",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.15,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-5470799200": {
+   "make": "letters",
+   "w": 2.6,
+   "h": 0.32,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "Blumen Welzel",
+      "#3f6a4c",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.15,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-3475627396": {
+   "make": "plate",
+   "w": 0.45,
+   "h": 0.3,
+   "y": 1.65,
+   "back": "#eceae2",
+   "lines": [
+    [
+     [
+      "Erbenhof Hotel",
+      "#2b2a28",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-10280441803": {
+   "make": "film",
+   "metres": 2.0,
+   "w": 1.2,
+   "h": 0.5,
+   "y": 1.6,
+   "lines": [
+    [
+     [
+      "Handarbeiten",
+      "#f2f0ea",
+      "sans"
+     ]
+    ],
+    [
+     [
+      "Tischwäsche",
+      "#f2f0ea",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "map-11955806669": {
+   "make": "plate",
+   "w": 0.45,
+   "h": 0.3,
+   "y": 1.65,
+   "back": "#eceae2",
+   "lines": [
+    [
+     [
+      "Die Linke",
+      "#2b2a28",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-9657690981": {
+   "make": "letters",
+   "w": 3,
+   "h": 0.64,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "Museumsshop",
+      "#4a3a30",
+      "serif"
+     ]
+    ],
+    [
+     [
+      "Weimarer Klassik",
+      "#4a3a30",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.15,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "new-map-5569155614": {
+   "make": "letters",
+   "metres": 4.5,
+   "w": 3.0,
+   "h": 0.45,
+   "y": 2.9,
+   "lines": [
+    [
+     [
+      "FUNDUS",
+      "#d2405e",
+      "sans"
+     ]
+    ],
+    [
+     [
+      "EXKLUSIV • SECOND HAND",
+      "#d2405e",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "map-3481020923": {
+   "make": "letters",
+   "w": 1.6,
+   "h": 0.32,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "Erbenhof",
+      "#5e2a25",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.15,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-10280260935": {
+   "make": "film",
+   "metres": 3.8,
+   "w": 1.4,
+   "h": 0.25,
+   "y": 2.9,
+   "lines": [
+    [
+     [
+      "HAIR FACTORY",
+      "#eceae2",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "map-10280260935-more-1": {
+   "make": "film",
+   "metres": 5.8,
+   "w": 1.4,
+   "h": 0.25,
+   "y": 2.9,
+   "lines": [
+    [
+     [
+      "HAIR FACTORY",
+      "#eceae2",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "map-10280260935-more-2": {
+   "make": "film",
+   "metres": 8.0,
+   "w": 1.4,
+   "h": 0.25,
+   "y": 2.9,
+   "lines": [
+    [
+     [
+      "HAIR FACTORY",
+      "#eceae2",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "map-10280442498": {
+   "make": "plate",
+   "w": 0.45,
+   "h": 0.3,
+   "y": 1.65,
+   "back": "#eceae2",
+   "lines": [
+    [
+     [
+      "Rechtsanwältin",
+      "#2b2a28",
+      "sans"
+     ]
+    ],
+    [
+     [
+      "Sabine Häußler",
+      "#2b2a28",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-6572313565": {
+   "make": "plate",
+   "metres": 3.6,
+   "w": 0.4,
+   "h": 0.3,
+   "y": 1.6,
+   "lines": [
+    [
+     [
+      "Profilogische Praxis Silke Karafiat",
+      "#2b2a28",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "map-5487256403": {
+   "make": "plate",
+   "metres": 3.6,
+   "w": 0.4,
+   "h": 0.3,
+   "y": 2.0,
+   "lines": [
+    [
+     [
+      "IKK classic",
+      "#2b2a28",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "map-3982870510": {
+   "make": "letters",
+   "w": 2.2,
+   "h": 0.32,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "Schuh Profi",
+      "#2c2c2c",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.15,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-6572321062": {
+   "make": "letters",
+   "w": 3,
+   "h": 0.32,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "Antiquariat Zwiebelfisch",
+      "#4a3a30",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.15,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-11955778368": {
+   "make": "box",
+   "metres": 1.0,
+   "w": 0.8,
+   "h": 0.4,
+   "y": 2.7,
+   "lines": [
+    [
+     [
+      "CAFÉ",
+      "#24221f",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true,
+   "back": "#efe6cf"
+  },
+  "map-5569155612": {
+   "make": "film",
+   "metres": 11.0,
+   "w": 1.6,
+   "h": 0.7,
+   "y": 2.6,
+   "lines": [
+    [
+     [
+      "unartig",
+      "#f2f0ea",
+      "sans"
+     ]
+    ],
+    [
+     [
+      "KUNST • KURIOSES • KREATIVES",
+      "#f2f0ea",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "map-5569155612-more-1": {
+   "make": "film",
+   "metres": 12.2,
+   "w": 0.25,
+   "h": 1.3,
+   "y": 1.7,
+   "lines": [
+    [
+     [
+      "GALERIE",
+      "#f2f0ea",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "new-map-951456017": {
+   "make": "blade",
+   "metres": 0.3,
+   "w": 0.8,
+   "h": 0.8,
+   "y": 2.9,
+   "lines": [
+    [
+     [
+      "Nem & Pho",
+      "#eceae2",
+      "sans"
+     ]
+    ],
+    [
+     [
+      "VIETNAM",
+      "#eceae2",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true,
+   "back": "#1c1c1c",
+   "shape": "round"
+  },
+  "map-5887595985": {
+   "make": "plate",
+   "w": 0.45,
+   "h": 0.3,
+   "y": 1.65,
+   "back": "#eceae2",
+   "lines": [
+    [
+     [
+      "Reformhaus Dr. Geller",
+      "#2b2a28",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-5569155617": {
+   "make": "blade",
+   "metres": 2.36,
+   "w": 0.5,
+   "h": 0.5,
+   "y": 2.8,
+   "lines": [
+    [
+     [
+      "No10",
+      "#2b2a28",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true,
+   "back": "#d9c9a8",
+   "shape": "round"
+  },
+  "map-2718586121": {
+   "make": "letters",
+   "w": 2.4,
+   "h": 0.32,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "LocalFairBio",
+      "#26282b",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.15,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-5569155618": {
+   "make": "letters",
+   "w": 1,
+   "h": 0.32,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "sassa",
+      "#2c2c2c",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.15,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-5473263029": {
+   "make": "letters",
+   "w": 3,
+   "h": 0.64,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "Moksha - Concept Store",
+      "#5e2a25",
+      "serif"
+     ]
+    ],
+    [
+     [
+      "- Health Food Deli",
+      "#5e2a25",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.15,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-4047593567": {
+   "make": "plate",
+   "w": 0.45,
+   "h": 0.3,
+   "y": 1.65,
+   "back": "#eceae2",
+   "lines": [
+    [
+     [
+      "VITRUVIUS GmbH",
+      "#2b2a28",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-3161573164": {
+   "make": "letters",
+   "w": 3,
+   "h": 0.64,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "Cara Apfelkern -",
+      "#2f3a4a",
+      "sans"
+     ]
+    ],
+    [
+     [
+      "Gewandschneiderei",
+      "#2f3a4a",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.15,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "new-map-5569155616": {
+   "make": "letters",
+   "metres": 3.29,
+   "w": 2.0,
+   "h": 0.4,
+   "y": 2.9,
+   "lines": [
+    [
+     [
+      "OSTSHOP",
+      "#e0702a",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "map-5501921162": {
+   "make": "letters",
+   "w": 3,
+   "h": 0.64,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "Ginkgo Geschenke",
+      "#4a3a30",
+      "serif"
+     ]
+    ],
+    [
+     [
+      "aus Weimar",
+      "#4a3a30",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.15,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-3161573163": {
+   "make": "letters",
+   "w": 3,
+   "h": 0.32,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "Pudelwohl & Mopsfidel",
+      "#4a3a30",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.15,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-12304738372": {
+   "make": "letters",
+   "w": 1.4,
+   "h": 0.32,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "Leguano",
+      "#2c2c2c",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.15,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-10280439972": {
+   "make": "plate",
+   "w": 0.45,
+   "h": 0.3,
+   "y": 1.65,
+   "back": "#eceae2",
+   "lines": [
+    [
+     [
+      "Ergotherapie \"ergo.bravo\"",
+      "#2b2a28",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-9691671013": {
+   "make": "plate",
+   "w": 0.45,
+   "h": 0.3,
+   "y": 1.65,
+   "back": "#eceae2",
+   "lines": [
+    [
+     [
+      "Quaas Stadtplaner_innen",
+      "#2b2a28",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "guess",
+   "isPhoto": false
+  },
+  "map-3629256171": {
+   "make": "film",
+   "metres": 0.8,
+   "w": 0.9,
+   "h": 0.6,
+   "y": 2.3,
+   "lines": [
+    [
+     [
+      "JOKERS",
+      "#b8231f",
+      "sans"
+     ]
+    ],
+    [
+     [
+      "IRISH PUB",
+      "#b8231f",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-223404235-1-more-1": {
+   "make": "blade",
+   "metres": 13.6,
+   "w": 0.8,
+   "h": 0.9,
+   "y": 4.5,
+   "lines": [
+    [
+     [
+      "WATZDORFER",
+      "#2b2a28",
+      "sans"
+     ]
+    ],
+    [
+     [
+      "Geleitschenke",
+      "#2b2a28",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true,
+   "back": "#efe6cf"
+  },
+  "sign-198571454-1-more-1": {
+   "make": "letters",
+   "metres": 5.4,
+   "w": 2.4,
+   "h": 0.25,
+   "y": 3.0,
+   "lines": [
+    [
+     [
+      "Koreanisches Restaurant",
+      "#f2f0ea",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-198571426-1-more-1": {
+   "make": "film",
+   "metres": 5.5,
+   "w": 1.3,
+   "h": 0.3,
+   "y": 1.6,
+   "lines": [
+    [
+     [
+      "GEFLÜGEL",
+      "#f2f0ea",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-198749036-1-more-1": {
+   "make": "film",
+   "metres": 12.5,
+   "w": 1.6,
+   "h": 0.45,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "ITALIENISCHE SPEZIALITÄTEN",
+      "#f2f0ea",
+      "sans"
+     ]
+    ],
+    [
+     [
+      "PIZZA AUS DEM STEINOFEN",
+      "#f2f0ea",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-198749036-1-more-2": {
+   "make": "film",
+   "metres": 8.0,
+   "w": 1.6,
+   "h": 0.45,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "ZUM MITNEHMEN",
+      "#f2f0ea",
+      "sans"
+     ]
+    ],
+    [
+     [
+      "NUDELN • PIZZA • SALATE",
+      "#f2f0ea",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "sign-198749036-1-more-3": {
+   "make": "film",
+   "metres": 5.2,
+   "w": 1.6,
+   "h": 0.45,
+   "y": 3.1,
+   "lines": [
+    [
+     [
+      "NAPOLI",
+      "#f2f0ea",
+      "sans"
+     ]
+    ],
+    [
+     [
+      "PIZZERIA • RISTORANTE",
+      "#f2f0ea",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "seen-west-1": {
+   "make": "letters",
+   "metres": 6.1,
+   "w": 1.92,
+   "h": 0.4,
+   "y": 3.3,
+   "lines": [
+    [
+     [
+      "BARMER",
+      "#2f7a3f",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "seen-west-2": {
+   "make": "letters",
+   "metres": 2.5,
+   "w": 3,
+   "h": 0.4,
+   "y": 3.5,
+   "lines": [
+    [
+     [
+      "RESTAURANT",
+      "#2f5f47",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "seen-west-7": {
+   "make": "blade",
+   "metres": 7.5,
+   "w": 1.6,
+   "h": 0.4,
+   "y": 5.0,
+   "lines": [
+    [
+     [
+      "MUSIK",
+      "#f2f0ea",
+      "sans"
+     ]
+    ],
+    [
+     [
+      "NOTEN",
+      "#f2f0ea",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true,
+   "back": "#1c1c1c"
+  },
+  "seen-west-11": {
+   "make": "film",
+   "metres": 20.3,
+   "w": 1.4,
+   "h": 0.3,
+   "y": 3.9,
+   "lines": [
+    [
+     [
+      "IMMOBILIEN",
+      "#f2f0ea",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "seen-west-12": {
+   "make": "film",
+   "metres": 17.5,
+   "w": 1.4,
+   "h": 0.3,
+   "y": 3.9,
+   "lines": [
+    [
+     [
+      "FINANZ",
+      "#f2f0ea",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "seen-west-13": {
+   "make": "film",
+   "metres": 14.7,
+   "w": 1.4,
+   "h": 0.3,
+   "y": 3.9,
+   "lines": [
+    [
+     [
+      "CENTER",
+      "#f2f0ea",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "seen-west-16": {
+   "make": "letters",
+   "metres": 11.5,
+   "w": 1.6,
+   "h": 0.4,
+   "y": 3.2,
+   "lines": [
+    [
+     [
+      "CECIL",
+      "#2b2a28",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "seen-west-21": {
+   "make": "blade",
+   "metres": 4.7,
+   "w": 1.6,
+   "h": 0.4,
+   "y": 3.7,
+   "lines": [
+    [
+     [
+      "SUSHI",
+      "#f2f0ea",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true,
+   "back": "#b8231f",
+   "shape": "round"
+  },
+  "seen-west-22": {
+   "make": "film",
+   "metres": 7.3,
+   "w": 3,
+   "h": 0.4,
+   "y": 3.2,
+   "lines": [
+    [
+     [
+      "Europabüro",
+      "#f2f0ea",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "seen-east-3": {
+   "make": "letters",
+   "metres": 17.0,
+   "w": 3.0,
+   "h": 0.9,
+   "y": 6.0,
+   "lines": [
+    [
+     [
+      "Schiller",
+      "#b8231f",
+      "sans"
+     ]
+    ],
+    [
+     [
+      "KAUFHAUS",
+      "#b8231f",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "seen-east-10": {
+   "make": "letters",
+   "metres": 3.0,
+   "w": 3.6,
+   "h": 0.45,
+   "y": 3.6,
+   "lines": [
+    [
+     [
+      "Gasthaus „Scharfe Ecke“",
+      "#7a2420",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "seen-east-11": {
+   "make": "letters",
+   "metres": 5.8,
+   "w": 2.2,
+   "h": 0.25,
+   "y": 4.2,
+   "lines": [
+    [
+     [
+      "CHARLOTTENHOF",
+      "#efe6cf",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "seen-east-12": {
+   "make": "film",
+   "metres": 6.0,
+   "w": 1.6,
+   "h": 0.5,
+   "y": 1.7,
+   "lines": [
+    [
+     [
+      "Gebrüder Hopf",
+      "#f2f0ea",
+      "sans"
+     ]
+    ],
+    [
+     [
+      "Nähtechnik - Fachhandel",
+      "#f2f0ea",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "seen-east-17": {
+   "make": "letters",
+   "metres": 3.8,
+   "w": 3.0,
+   "h": 0.45,
+   "y": 3.6,
+   "lines": [
+    [
+     [
+      "Sächsischer Hof",
+      "#2b2a28",
+      "serif"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "seen-east-19": {
+   "make": "plate",
+   "metres": 3.6,
+   "w": 0.5,
+   "h": 0.35,
+   "y": 2.3,
+   "lines": [
+    [
+     [
+      "PHYSIOTHERAPIE",
+      "#2b2a28",
+      "sans"
+     ]
+    ]
+   ],
+   "glow": 0,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  },
+  "seen-east-23": {
+   "make": "blade",
+   "metres": 1.3,
+   "w": 0.6,
+   "h": 1.2,
+   "y": 2.3,
+   "lines": [
+    [
+     [
+      "Biebereis",
+      "#b8231f",
+      "script"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true,
+   "back": "#a9c8de"
+  },
+  "seen-east-24": {
+   "make": "letters",
+   "metres": 1.8,
+   "w": 2.4,
+   "h": 0.5,
+   "y": 4.4,
+   "lines": [
+    [
+     [
+      "Donndorf",
+      "#8a8b8a",
+      "script"
+     ]
+    ]
+   ],
+   "glow": 0.2,
+   "look": "photo",
+   "isPlaced": true,
+   "isPhoto": true
+  }
+ },
+ "brands": {},
+ "trades": {
+  "food": {
+   "name": "LEBENSMITTEL",
+   "window": "food",
+   "make": [
+    "fascia",
+    "channel"
+   ],
+   "looks": [
+    [
+     "#2f6b3c",
+     "#f4f2e6"
+    ],
+    [
+     "#a5322c",
+     "#f8f0e2"
+    ]
+   ],
+   "fonts": [
+    "sans",
+    "mont"
+   ]
+  },
+  "bakery": {
+   "name": "BÄCKEREI",
+   "window": "food",
+   "make": [
+    "fascia",
+    "letters"
+   ],
+   "looks": [
+    [
+     "#7a4a2a",
+     "#f8ecd0"
+    ],
+    [
+     "#e9dcc0",
+     "#5a3420"
+    ]
+   ],
+   "fonts": [
+    "serif",
+    "script"
+   ]
+  },
+  "cafe": {
+   "name": "CAFÉ",
+   "window": "cafe",
+   "make": [
+    "letters",
+    "panel"
+   ],
+   "looks": [
+    [
+     "#2f2925",
+     "#f2dfb6"
+    ],
+    [
+     "#5e2a25",
+     "#f8ecd0"
+    ]
+   ],
+   "fonts": [
+    "serif",
+    "script"
+   ]
+  },
+  "restaurant": {
+   "name": "RESTAURANT",
+   "window": "cafe",
+   "make": [
+    "letters",
+    "panel"
+   ],
+   "looks": [
+    [
+     "#2f3a30",
+     "#efe4c4"
+    ],
+    [
+     "#5a2c28",
+     "#f4e8cc"
+    ]
+   ],
+   "fonts": [
+    "serif",
+    "script"
+   ]
+  },
+  "clothes": {
+   "name": "MODE",
+   "window": "clothes",
+   "make": [
+    "letters",
+    "panel"
+   ],
+   "looks": [
+    [
+     "#26282b",
+     "#f1efe8"
+    ],
+    [
+     "#e9e6de",
+     "#2c2c2c"
+    ]
+   ],
+   "fonts": [
+    "sans",
+    "serif"
+   ]
+  },
+  "pharmacy": {
+   "name": "APOTHEKE",
+   "window": "pharmacy",
+   "make": [
+    "letters"
+   ],
+   "looks": [
+    [
+     "#efeee8",
+     "#b03030"
+    ]
+   ],
+   "fonts": [
+    "serif"
+   ]
+  },
+  "flowers": {
+   "name": "BLUMEN",
+   "window": "flowers",
+   "make": [
+    "fascia",
+    "letters"
+   ],
+   "looks": [
+    [
+     "#3f6a4c",
+     "#f4f2e6"
+    ]
+   ],
+   "fonts": [
+    "script",
+    "round"
+   ]
+  },
+  "goods": {
+   "name": "GESCHENKE",
+   "window": "goods",
+   "make": [
+    "letters",
+    "panel"
+   ],
+   "looks": [
+    [
+     "#3a3f45",
+     "#f1efe8"
+    ],
+    [
+     "#efe8da",
+     "#4a3a30"
+    ]
+   ],
+   "fonts": [
+    "serif",
+    "sans"
+   ]
+  },
+  "optician": {
+   "name": "OPTIKER",
+   "window": "goods",
+   "make": [
+    "letters",
+    "channel"
+   ],
+   "looks": [
+    [
+     "#24405a",
+     "#f1efe8"
+    ]
+   ],
+   "fonts": [
+    "sans"
+   ]
+  },
+  "hairdresser": {
+   "name": "FRISEUR",
+   "window": "service",
+   "make": [
+    "letters",
+    "panel"
+   ],
+   "looks": [
+    [
+     "#2c2c2c",
+     "#f1efe8"
+    ]
+   ],
+   "fonts": [
+    "sans",
+    "round"
+   ]
+  },
+  "bank": {
+   "name": "BANK",
+   "window": "service",
+   "make": [
+    "channel"
+   ],
+   "looks": [
+    [
+     "#24405a",
+     "#f1efe8"
+    ]
+   ],
+   "fonts": [
+    "sans"
+   ]
+  },
+  "hotel": {
+   "name": "HOTEL",
+   "window": "none",
+   "make": [
+    "letters"
+   ],
+   "looks": [
+    [
+     "#efe8da",
+     "#6a5228"
+    ]
+   ],
+   "fonts": [
+    "serif"
+   ]
+  },
+  "culture": {
+   "name": "GALERIE",
+   "window": "goods",
+   "make": [
+    "panel",
+    "letters"
+   ],
+   "looks": [
+    [
+     "#efeee8",
+     "#2c2c2c"
+    ]
+   ],
+   "fonts": [
+    "serif",
+    "sans"
+   ]
+  },
+  "service": {
+   "name": "",
+   "window": "service",
+   "make": [
+    "panel"
+   ],
+   "looks": [
+    [
+     "#e9e6de",
+     "#2f3a4a"
+    ],
+    [
+     "#2c3440",
+     "#eceae4"
+    ]
+   ],
+   "fonts": [
+    "sans",
+    "mont"
+   ]
+  },
+  "other": {
+   "name": "",
+   "window": "service",
+   "make": [
+    "panel",
+    "letters"
+   ],
+   "looks": [
+    [
+     "#e9e6de",
+     "#2f3a4a"
+    ],
+    [
+     "#2c3440",
+     "#eceae4"
+    ]
+   ],
+   "fonts": [
+    "sans",
+    "serif"
+   ]
+  }
+ }
+}

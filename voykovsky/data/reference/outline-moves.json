@@ -1,0 +1,104 @@
+{
+ "about": "Outlines that a solved photo shows to be longer than the map draws them; corner numbers follow ring 0 of area.json, moves in metres (x east, z south).",
+ "corners": [
+  {
+   "building": 283113697,
+   "corner": 0,
+   "move": [
+    -5.35,
+    2.5
+   ],
+   "source": "Mapillary 455812255488308 and 397340648285171, solved cameras: the front measures 23.1 m, the map has 17.2 m. The east end is kept, the west end is moved"
+  },
+  {
+   "building": 283113697,
+   "corner": 9,
+   "move": [
+    -5.35,
+    2.5
+   ],
+   "source": "Mapillary 455812255488308 and 397340648285171, solved cameras: the front measures 23.1 m, the map has 17.2 m. The east end is kept, the west end is moved"
+  },
+  {
+   "building": 396795660,
+   "corner": 5,
+   "move": [
+    1.96,
+    4.21
+   ],
+   "source": "Photo-measured front of 8 к1 (footprint-fix facts): the wing towards the lane is longer than mapped"
+  },
+  {
+   "building": 396795660,
+   "corner": 6,
+   "move": [
+    1.96,
+    4.21
+   ],
+   "source": "Photo-measured front of 8 к1 (footprint-fix facts): the wing towards the lane is longer than mapped"
+  },
+  {
+   "building": 1189351060,
+   "corner": 2,
+   "move": [
+    -1.3,
+    -2.94
+   ],
+   "source": "Photo-measured street front (footprint-fix facts); both houses share this corner"
+  },
+  {
+   "building": 1189340161,
+   "corner": 5,
+   "move": [
+    -1.3,
+    -2.94
+   ],
+   "source": "Photo-measured street front (footprint-fix facts); both houses share this corner"
+  },
+  {
+   "building": 1189351060,
+   "corner": 3,
+   "move": [
+    0.86,
+    -3.73
+   ],
+   "source": "Photo-measured street front (footprint-fix facts); both houses share this corner"
+  },
+  {
+   "building": 1189351061,
+   "corner": 0,
+   "move": [
+    0.86,
+    -3.73
+   ],
+   "source": "Photo-measured street front (footprint-fix facts); both houses share this corner"
+  },
+  {
+   "building": 358536193,
+   "corner": 3,
+   "move": [
+    -0.69,
+    -1.44
+   ],
+   "source": "Mapillary 217320923303438 and 749826832351281: the west end of the south wall stands about 1.6 m behind the map line; the north corner is moved along with it, no photo shows it"
+  },
+  {
+   "building": 358536193,
+   "corner": 0,
+   "move": [
+    -0.69,
+    -1.44
+   ],
+   "source": "Mapillary 217320923303438 and 749826832351281: the west end of the south wall stands about 1.6 m behind the map line; the north corner is moved along with it, no photo shows it"
+  }
+ ],
+ "replacedPoints": [
+  {
+   "at": [
+    -247.2,
+    -322.5
+   ],
+   "source": "OSM node 4846565492: the photo of 2021-06-21 (Mapillary 455812255488308) shows empty pavement here; the ticket kiosk stands at -241, -316 in street-objects.json"
+  }
+ ]
+}

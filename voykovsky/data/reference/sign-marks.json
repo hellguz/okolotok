@@ -1,0 +1,1191 @@
+{
+ "about": "Marks for the cameras of shop fronts, format of photo-marks.json. cuts: flat pictures taken out of 360° photos by scripts/cut-panorama.py, named <photo>-<heading>. at, height and out (metres in front of the wall) may be names of unknowns; guess is where the search starts.",
+ "cuts": [
+  {
+   "photo": "497061368281801",
+   "heading": 65,
+   "width": 90
+  },
+  {
+   "photo": "1807465222789304",
+   "heading": 65,
+   "width": 90
+  },
+  {
+   "photo": "2961039667500395",
+   "heading": 65,
+   "width": 90
+  },
+  {
+   "photo": "267575158492654",
+   "heading": 65,
+   "width": 90
+  },
+  {
+   "photo": "5657607124314440",
+   "heading": 65,
+   "width": 90
+  },
+  {
+   "photo": "718908735469599",
+   "heading": 65,
+   "width": 90
+  },
+  {
+   "photo": "980377726083508",
+   "heading": 65,
+   "width": 90
+  }
+ ],
+ "groups": [
+  {
+   "name": "8k2",
+   "track": {
+    "stray": 0.25,
+    "move": 12
+   },
+   "mapSpread": 0.01,
+   "cameraHeight": [
+    2.2,
+    0.4
+   ],
+   "views": {
+    "497061368281801-65": {
+     "name": "8k2-south",
+     "shows": "8 к2, metres 0 to 30",
+     "subjects": [
+      "8k2"
+     ],
+     "keepTop": 1,
+     "weather": {
+      "cloudCover": 0
+     }
+    },
+    "1807465222789304-65": {
+     "name": "8k2-arch",
+     "shows": "8 к2, arch and stele",
+     "subjects": [
+      "8k2"
+     ],
+     "keepTop": 1,
+     "weather": {
+      "cloudCover": 0
+     }
+    },
+    "2961039667500395-65": {
+     "name": "8k2-post",
+     "shows": "8 к2, post office and shoes",
+     "subjects": [
+      "8k2"
+     ],
+     "keepTop": 1,
+     "weather": {
+      "cloudCover": 0
+     }
+    },
+    "267575158492654-65": {
+     "name": "8k2-pharmacy",
+     "shows": "8 к2, pharmacy, bank, sweets",
+     "subjects": [
+      "8k2"
+     ],
+     "keepTop": 1,
+     "weather": {
+      "cloudCover": 0
+     }
+    },
+    "5657607124314440-65": {
+     "name": "8k2-bank",
+     "shows": "8 к2, bank",
+     "subjects": [
+      "8k2"
+     ],
+     "keepTop": 1,
+     "weather": {
+      "cloudCover": 0
+     }
+    },
+    "718908735469599-65": {
+     "name": "8k2-north",
+     "shows": "8 к2, pharmacy and bank",
+     "subjects": [
+      "8k2"
+     ],
+     "keepTop": 1,
+     "weather": {
+      "cloudCover": 0
+     }
+    },
+    "980377726083508-65": {
+     "name": "8k2-metro",
+     "shows": "8 к2, north end and metro",
+     "subjects": [
+      "8k2"
+     ],
+     "keepTop": 1,
+     "weather": {
+      "cloudCover": 0
+     }
+    }
+   },
+   "photos": {
+    "497061368281801-65": [
+     {
+      "what": "south corner",
+      "building": 396795661,
+      "edge": 2,
+      "at": -17.12,
+      "pixels": [
+       [
+        1313.1,
+        991.4
+       ],
+       [
+        1313.1,
+        1051.4
+       ]
+      ]
+     },
+     {
+      "what": "door 2 north edge",
+      "building": 396795661,
+      "edge": 2,
+      "at": "door2",
+      "guess": 26.4,
+      "height": "door2top",
+      "pixels": [
+       [
+        44.4,
+        1042.3
+       ]
+      ]
+     },
+     {
+      "what": "window over door 2",
+      "building": 396795661,
+      "edge": 2,
+      "at": "win2",
+      "guess": 26.6,
+      "height": "win2top",
+      "pixels": [
+       [
+        36.5,
+        827.7
+       ]
+      ]
+     },
+     {
+      "what": "grey door",
+      "building": 396795661,
+      "edge": 2,
+      "at": "grey",
+      "guess": 16.3,
+      "height": "greytop",
+      "pixels": [
+       [
+        360.3,
+        1042.3
+       ]
+      ]
+     },
+     {
+      "what": "window over grey door",
+      "building": 396795661,
+      "edge": 2,
+      "at": "wing",
+      "guess": 16.2,
+      "height": "wingtop",
+      "pixels": [
+       [
+        363.7,
+        829.9
+       ]
+      ]
+     }
+    ],
+    "1807465222789304-65": [
+     {
+      "what": "door 2 north edge",
+      "building": 396795661,
+      "edge": 2,
+      "at": "door2",
+      "guess": 24.7,
+      "height": "door2top",
+      "pixels": [
+       [
+        1041.2,
+        1023.1
+       ]
+      ]
+     },
+     {
+      "what": "window over door 2",
+      "building": 396795661,
+      "edge": 2,
+      "at": "win2",
+      "guess": 24.5,
+      "height": "win2top",
+      "pixels": [
+       [
+        1046.8,
+        808.7
+       ]
+      ]
+     },
+     {
+      "what": "grey door",
+      "building": 396795661,
+      "edge": 2,
+      "at": "grey",
+      "guess": 14.3,
+      "height": "greytop",
+      "pixels": [
+       [
+        1365.1,
+        1026.5
+       ]
+      ]
+     },
+     {
+      "what": "window over grey door",
+      "building": 396795661,
+      "edge": 2,
+      "at": "wing",
+      "guess": 14.2,
+      "height": "wingtop",
+      "pixels": [
+       [
+        1370.8,
+        813.2
+       ]
+      ]
+     },
+     {
+      "what": "window beside post",
+      "building": 396795661,
+      "edge": 2,
+      "at": "wp",
+      "guess": 47.9,
+      "height": "wptop",
+      "pixels": [
+       [
+        314.2,
+        904.8
+       ]
+      ]
+     },
+     {
+      "what": "post pair",
+      "building": 396795661,
+      "edge": 2,
+      "at": "pp",
+      "guess": 44.3,
+      "height": "pptop",
+      "pixels": [
+       [
+        426.9,
+        904.7
+       ]
+      ]
+     },
+     {
+      "what": "post window",
+      "building": 396795661,
+      "edge": 2,
+      "at": "pw",
+      "guess": 48.1,
+      "height": "pwtop",
+      "pixels": [
+       [
+        306.4,
+        1014.1
+       ]
+      ]
+     },
+     {
+      "what": "post window 2",
+      "building": 396795661,
+      "edge": 2,
+      "at": "pw2",
+      "guess": 40.7,
+      "height": "pw2top",
+      "pixels": [
+       [
+        539.5,
+        1014.1
+       ]
+      ]
+     }
+    ],
+    "2961039667500395-65": [
+     {
+      "what": "window beside post",
+      "building": 396795661,
+      "edge": 2,
+      "at": "wp",
+      "guess": 45.6,
+      "height": "wptop",
+      "pixels": [
+       [
+        1329.2,
+        894.9
+       ]
+      ]
+     },
+     {
+      "what": "post pair",
+      "building": 396795661,
+      "edge": 2,
+      "at": "pp",
+      "guess": 42.1,
+      "height": "pptop",
+      "pixels": [
+       [
+        1441.2,
+        894.9
+       ]
+      ]
+     },
+     {
+      "what": "post window",
+      "building": 396795661,
+      "edge": 2,
+      "at": "pw",
+      "guess": 46.0,
+      "height": "pwtop",
+      "pixels": [
+       [
+        1316.5,
+        1008.1
+       ]
+      ]
+     },
+     {
+      "what": "post window 2",
+      "building": 396795661,
+      "edge": 2,
+      "at": "pw2",
+      "guess": 38.6,
+      "height": "pw2top",
+      "pixels": [
+       [
+        1554.5,
+        1008.1
+       ]
+      ]
+     },
+     {
+      "what": "window over bank",
+      "building": 396795661,
+      "edge": 2,
+      "at": "sk",
+      "guess": 76.4,
+      "height": "sktop",
+      "pixels": [
+       [
+        341.6,
+        883.5
+       ]
+      ]
+     },
+     {
+      "what": "bank window",
+      "building": 396795661,
+      "edge": 2,
+      "at": "ss",
+      "guess": 76.8,
+      "height": "sstop",
+      "pixels": [
+       [
+        327.8,
+        997.7
+       ]
+      ]
+     }
+    ],
+    "267575158492654-65": [
+     {
+      "what": "window over bank",
+      "building": 396795661,
+      "edge": 2,
+      "at": "sk",
+      "guess": 74.4,
+      "height": "sktop",
+      "pixels": [
+       [
+        1365.1,
+        887.6
+       ]
+      ]
+     },
+     {
+      "what": "bank window",
+      "building": 396795661,
+      "edge": 2,
+      "at": "ss",
+      "guess": 74.8,
+      "height": "sstop",
+      "pixels": [
+       [
+        1351.3,
+        1003.4
+       ]
+      ]
+     },
+     {
+      "what": "stair window",
+      "building": 396795661,
+      "edge": 2,
+      "at": "st",
+      "guess": 105.4,
+      "height": "sttop",
+      "out": "rise",
+      "pixels": [
+       [
+        378.1,
+        929.0
+       ]
+      ]
+     },
+     {
+      "what": "sweet shop window",
+      "building": 396795661,
+      "edge": 2,
+      "at": "cs",
+      "guess": 97.8,
+      "height": "cstop",
+      "pixels": [
+       [
+        620.6,
+        991.9
+       ]
+      ]
+     }
+    ],
+    "5657607124314440-65": [
+     {
+      "what": "stair window",
+      "building": 396795661,
+      "edge": 2,
+      "at": "st",
+      "guess": 102.1,
+      "height": "sttop",
+      "out": "rise",
+      "pixels": [
+       [
+        2001.4,
+        720.0
+       ]
+      ]
+     },
+     {
+      "what": "window over smp",
+      "building": 396795661,
+      "edge": 2,
+      "at": "bk",
+      "guess": 119.5,
+      "height": "bktop",
+      "pixels": [
+       [
+        760.9,
+        605.6
+       ]
+      ]
+     },
+     {
+      "what": "smp window",
+      "building": 396795661,
+      "edge": 2,
+      "at": "bs",
+      "guess": 119.9,
+      "height": "bstop",
+      "pixels": [
+       [
+        735.4,
+        863.6
+       ]
+      ]
+     },
+     {
+      "what": "stair window 2",
+      "building": 396795661,
+      "edge": 2,
+      "at": "su",
+      "guess": 123.6,
+      "height": "sutop",
+      "pixels": [
+       [
+        467.4,
+        736.0
+       ]
+      ]
+     },
+     {
+      "what": "smp door",
+      "building": 396795661,
+      "edge": 2,
+      "at": "bd",
+      "guess": 115.8,
+      "height": "bstop",
+      "pixels": [
+       [
+        1024.0,
+        863.5
+       ]
+      ]
+     },
+     {
+      "what": "grey portal door",
+      "building": 396795661,
+      "edge": 2,
+      "at": "gp",
+      "guess": 123.9,
+      "height": "gptop",
+      "pixels": [
+       [
+        452.1,
+        968.3
+       ]
+      ]
+     },
+     {
+      "what": "voykovskaya window",
+      "building": 396795661,
+      "edge": 2,
+      "at": "vo",
+      "guess": 128.4,
+      "height": "votop",
+      "pixels": [
+       [
+        130.8,
+        863.7
+       ]
+      ]
+     },
+     {
+      "what": "window over voykovskaya",
+      "building": 396795661,
+      "edge": 2,
+      "at": "vw",
+      "guess": 128.2,
+      "height": "vwtop",
+      "pixels": [
+       [
+        146.1,
+        600.8
+       ]
+      ]
+     },
+     {
+      "what": "pharmacy door",
+      "building": 396795661,
+      "edge": 2,
+      "at": "ap",
+      "guess": 132.4,
+      "height": "votop",
+      "pixels": [
+       [
+        -152.1,
+        866.3
+       ]
+      ]
+     }
+    ],
+    "718908735469599-65": [
+     {
+      "what": "window over smp",
+      "building": 396795661,
+      "edge": 2,
+      "at": "bk",
+      "guess": 118.6,
+      "height": "bktop",
+      "pixels": [
+       [
+        1171.4,
+        753.3
+       ]
+      ]
+     },
+     {
+      "what": "smp window",
+      "building": 396795661,
+      "edge": 2,
+      "at": "bs",
+      "guess": 119.0,
+      "height": "bstop",
+      "pixels": [
+       [
+        1155.0,
+        933.9
+       ]
+      ]
+     },
+     {
+      "what": "stair window 2",
+      "building": 396795661,
+      "edge": 2,
+      "at": "su",
+      "guess": 122.5,
+      "height": "sutop",
+      "pixels": [
+       [
+        974.4,
+        844.6
+       ]
+      ]
+     },
+     {
+      "what": "smp door",
+      "building": 396795661,
+      "edge": 2,
+      "at": "bd",
+      "guess": 115.1,
+      "height": "bstop",
+      "pixels": [
+       [
+        1350.2,
+        933.9
+       ]
+      ]
+     },
+     {
+      "what": "grey portal door",
+      "building": 396795661,
+      "edge": 2,
+      "at": "gp",
+      "guess": 122.7,
+      "height": "gptop",
+      "pixels": [
+       [
+        965.3,
+        999.6
+       ]
+      ]
+     },
+     {
+      "what": "voykovskaya window",
+      "building": 396795661,
+      "edge": 2,
+      "at": "vo",
+      "guess": 127.2,
+      "height": "votop",
+      "pixels": [
+       [
+        737.5,
+        928.5
+       ]
+      ]
+     },
+     {
+      "what": "window over voykovskaya",
+      "building": 396795661,
+      "edge": 2,
+      "at": "vw",
+      "guess": 126.7,
+      "height": "vwtop",
+      "pixels": [
+       [
+        761.2,
+        751.7
+       ]
+      ]
+     },
+     {
+      "what": "pharmacy door",
+      "building": 396795661,
+      "edge": 2,
+      "at": "ap",
+      "guess": 131.0,
+      "height": "votop",
+      "pixels": [
+       [
+        544.4,
+        928.5
+       ]
+      ]
+     }
+    ],
+    "980377726083508-65": [
+     {
+      "what": "voykovskaya window",
+      "building": 396795661,
+      "edge": 2,
+      "at": "vo",
+      "guess": 125.7,
+      "height": "votop",
+      "pixels": [
+       [
+        1494.8,
+        948.0
+       ]
+      ]
+     },
+     {
+      "what": "window over voykovskaya",
+      "building": 396795661,
+      "edge": 2,
+      "at": "vw",
+      "guess": 125.4,
+      "height": "vwtop",
+      "pixels": [
+       [
+        1512.1,
+        766.7
+       ]
+      ]
+     },
+     {
+      "what": "pharmacy door",
+      "building": 396795661,
+      "edge": 2,
+      "at": "ap",
+      "guess": 129.6,
+      "height": "votop",
+      "pixels": [
+       [
+        1296.1,
+        945.9
+       ]
+      ]
+     },
+     {
+      "what": "north corner",
+      "building": 396795661,
+      "edge": 2,
+      "at": 159.48,
+      "pixels": [
+       [
+        78.4,
+        698.2
+       ],
+       [
+        78.4,
+        758.2
+       ]
+      ]
+     }
+    ]
+   },
+   "clockFast": 3
+  },
+  {
+   "name": "metro",
+   "shifts": [
+    [
+     0,
+     0
+    ],
+    [
+     12,
+     -5
+    ]
+   ],
+   "mapSpread": 0.01,
+   "cameraHeight": [
+    1.4,
+    0.1
+   ],
+   "views": {
+    "455812255488308": {
+     "name": "metro-pavilion-front",
+     "shows": "pavilion by the metro, cinema behind",
+     "subjects": [
+      "pavilion"
+     ],
+     "keepTop": 1,
+     "weather": {
+      "cloudCover": 0.35
+     },
+     "hide": [
+      "cars"
+     ]
+    },
+    "397340648285171": {
+     "name": "metro-cinema",
+     "shows": "former cinema and end of the pavilion",
+     "subjects": [
+      "cinema"
+     ],
+     "keepTop": 1,
+     "weather": {
+      "cloudCover": 0.05
+     }, "hide": ["cars"]
+    }
+   },
+   "photos": {
+    "455812255488308": [
+     {
+      "what": "pavilion far corner",
+      "building": 283113697,
+      "edge": 0,
+      "at": 17.23,
+      "pixels": [
+       [
+        1382.7,
+        1006.7
+       ],
+       [
+        1383.0,
+        1074.2
+       ]
+      ]
+     },
+     {
+      "what": "window far edge",
+      "building": 283113697,
+      "edge": 0,
+      "at": "winFar",
+      "guess": 15.75,
+      "pixels": [
+       [
+        1401.2,
+        1020.9
+       ],
+       [
+        1401.5,
+        1052.9
+       ]
+      ]
+     },
+     {
+      "what": "window near edge",
+      "building": 283113697,
+      "edge": 0,
+      "at": "winNear",
+      "guess": 14.75,
+      "pixels": [
+       [
+        1414.7,
+        1020.9
+       ],
+       [
+        1414.3,
+        1052.9
+       ]
+      ]
+     },
+     {
+      "what": "door frame far edge",
+      "building": 283113697,
+      "edge": 0,
+      "at": "door",
+      "guess": 14.3,
+      "pixels": [
+       [
+        1421.8,
+        1020.9
+       ],
+       [
+        1421.4,
+        1074.2
+       ]
+      ]
+     },
+     {
+      "what": "window head",
+      "building": 283113697,
+      "edge": 0,
+      "at": "winNear",
+      "height": "winTop",
+      "pixels": [
+       [
+        1414.7,
+        1017.3
+       ]
+      ],
+      "heightGuess": 5.2
+     },
+     {
+      "what": "window sill",
+      "building": 283113697,
+      "edge": 0,
+      "at": "winNear",
+      "height": "winLow",
+      "pixels": [
+       [
+        1414.3,
+        1056.1
+       ]
+      ],
+      "heightGuess": 3.8
+     },
+     {
+      "what": "foot of the wall",
+      "building": 283113697,
+      "edge": 0,
+      "at": "door",
+      "height": 2.99,
+      "sigma": 3,
+      "pixels": [
+       [
+        1421.4,
+        1080.3
+       ]
+      ]
+     },
+     {
+      "what": "cinema far roof corner",
+      "building": 28609004,
+      "edge": 7,
+      "at": "cinemaFar",
+      "out": 2.9,
+      "height": "cinemaTop",
+      "sigma": 2,
+      "pixels": [
+       [
+        1416.4,
+        933.8
+       ]
+      ],
+      "heightGuess": 11,
+      "guess": 30
+     }
+    ],
+    "397340648285171": [
+     {
+      "what": "window far edge",
+      "building": 283113697,
+      "edge": 0,
+      "at": "winFar",
+      "guess": 15.75,
+      "pixels": [
+       [
+        1925.2,
+        980.8
+       ],
+       [
+        1925.2,
+        1057.8
+       ]
+      ]
+     },
+     {
+      "what": "window near edge",
+      "building": 283113697,
+      "edge": 0,
+      "at": "winNear",
+      "guess": 14.75,
+      "pixels": [
+       [
+        1990.9,
+        977.0
+       ],
+       [
+        1990.9,
+        1061.6
+       ]
+      ]
+     },
+     {
+      "what": "door frame far edge",
+      "building": 283113697,
+      "edge": 0,
+      "at": "door",
+      "guess": 14.3,
+      "pixels": [
+       [
+        2022.7,
+        974.3
+       ],
+       [
+        2022.7,
+        1119.8
+       ]
+      ]
+     },
+     {
+      "what": "window head",
+      "building": 283113697,
+      "edge": 0,
+      "at": "winNear",
+      "height": "winTop",
+      "pixels": [
+       [
+        1990.9,
+        974.8
+       ]
+      ],
+      "heightGuess": 5.2
+     },
+     {
+      "what": "window sill",
+      "building": 283113697,
+      "edge": 0,
+      "at": "winNear",
+      "height": "winLow",
+      "pixels": [
+       [
+        1990.9,
+        1063.7
+       ]
+      ],
+      "heightGuess": 3.8
+     },
+     {
+      "what": "foot of the wall",
+      "building": 283113697,
+      "edge": 0,
+      "at": "door",
+      "height": 2.99,
+      "sigma": 3,
+      "pixels": [
+       [
+        2022.1,
+        1125.1
+       ]
+      ]
+     },
+     {
+      "what": "pavilion far corner",
+      "building": 283113697,
+      "edge": 0,
+      "at": 17.23,
+      "sigma": 4,
+      "pixels": [
+       [
+        1836.8,
+        952.7
+       ]
+      ]
+     },
+     {
+      "what": "cinema near roof corner",
+      "building": 28609004,
+      "edge": 7,
+      "at": "cinemaNear",
+      "out": 2.9,
+      "height": "cinemaTop",
+      "sigma": 2,
+      "pixels": [
+       [
+        1916.0,
+        792.2
+       ]
+      ],
+      "heightGuess": 11,
+      "guess": -5
+     },
+     {
+      "what": "cinema far roof corner",
+      "building": 28609004,
+      "edge": 7,
+      "at": "cinemaFar",
+      "out": 2.9,
+      "height": "cinemaTop",
+      "sigma": 2,
+      "pixels": [
+       [
+        1555.0,
+        896.2
+       ]
+      ],
+      "heightGuess": 11,
+      "guess": 30
+     },
+     {
+      "what": "cinema far foot of the leaning wall",
+      "building": 28609004,
+      "edge": 7,
+      "at": "cinemaFar",
+      "out": 1.1,
+      "height": "cinemaFoot",
+      "sigma": 2,
+      "pixels": [
+       [
+        1584.7,
+        967.8
+       ]
+      ],
+      "heightGuess": 8.6,
+      "guess": 30
+     },
+     {
+      "what": "cinema roof line",
+      "building": 28609004,
+      "edge": 7,
+      "out": 2.9,
+      "height": "cinemaTop",
+      "pixels": [
+       [
+        1673.6,
+        862.2
+       ],
+       [
+        1794.8,
+        827.2
+       ]
+      ]
+     },
+     {
+      "what": "cinema foot line",
+      "building": 28609004,
+      "edge": 7,
+      "out": 1.1,
+      "height": "cinemaFoot",
+      "pixels": [
+       [
+        1708.6,
+        949.0
+       ],
+       [
+        1832.5,
+        930.6
+       ]
+      ]
+     },
+     {
+      "what": "eave line",
+      "building": 283113697,
+      "edge": 0,
+      "out": 0.5,
+      "height": "eave",
+      "heightGuess": 6,
+      "pixels": [
+       [
+        1813.6,
+        942.0
+       ],
+       [
+        1929.5,
+        926.9
+       ],
+       [
+        2004.9,
+        916.6
+       ]
+      ]
+     },
+     {
+      "what": "foot line",
+      "building": 283113697,
+      "edge": 0,
+      "height": 2.99,
+      "pixels": [
+       [
+        1875.6,
+        1104.1
+       ],
+       [
+        1951.0,
+        1114.9
+       ],
+       [
+        2021.1,
+        1125.1
+       ]
+      ]
+     }
+    ]
+   },
+   "recordedSpread": 8,
+   "sizes": [
+    {
+     "upper": "winTop",
+     "lower": "winLow",
+     "metres": 1.45,
+     "sigma": 0.03
+    }
+   ]
+  }
+ ]
+}

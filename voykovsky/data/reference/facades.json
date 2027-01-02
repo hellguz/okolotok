@@ -1,0 +1,1593 @@
+{
+  "attribution": "Mapillary contributors, CC BY-SA 4.0",
+  "about": "Facades as seen in street photos, keyed by OSM element id. Buildings and fields that were not seen are left out. Colours are estimates: sampled in the photos, then corrected by eye for exposure and light. Open a photo at https://www.mapillary.com/app/?pKey=<id>. v2 additions: floorsSeen is what was counted in photos; function, groundFloor (units with sign text and the year seen), entrances and details come from photos too. mapConflict says where a photo and OSM disagree: the photo wins. Shop signs change often, so treat units as typical for the year given. Photo dates are in data/sources/street-level.json.",
+  "buildings": {
+    "2814223": {
+      "address": "улица Зои и Александра Космодемьянских 8 к1",
+      "material": "stone tile, pinkish-tan",
+      "wall": "#b99f88",
+      "floors": 7,
+      "plinth": "#6e4a40",
+      "windows": "regular single, dark frames",
+      "balconies": "none",
+      "cornice": "strong",
+      "note": "The street front ends flush between the taller houses 8 к2 and 8 к3; its own cornice is level (commons-39884051, commons-40770933). This is the building OSM calls way 1189351060",
+      "confidence": "high",
+      "latestPhoto": "2021-03-21",
+      "photos": [
+        "371499644545292",
+        "1240772859714641",
+        "3142628259304508",
+        "315423910190257",
+        "commons-39884051",
+        "commons-39884052",
+        "commons-40770933",
+        "commons-59510584"
+      ]
+    },
+    "7173369": {
+      "address": "Ленинградское шоссе 13А",
+      "material": "plaster, cream-yellow",
+      "wall": "#dfd0ad",
+      "windows": "large, regular",
+      "cornice": "yellowish, thin",
+      "note": "Seen in one photo, partly behind trees",
+      "confidence": "low",
+      "latestPhoto": "2020-03-21",
+      "photos": [
+        "478516850052558"
+      ]
+    },
+    "28161731": {
+      "address": "улица Зои и Александра Космодемьянских 7 к1",
+      "material": "panel, grey exposed aggregate with white seams",
+      "wall": "#a3a5a3",
+      "base": "#3f5a4c",
+      "trim": "#e4e2da",
+      "balconies": "white loggia bands, mostly glazed",
+      "shops": true,
+      "roof": "flat",
+      "note": "White vertical and horizontal seams are the main visual feature",
+      "confidence": "high",
+      "latestPhoto": "2021-05-04",
+      "photos": [
+        "592805281708528",
+        "3598745523683358",
+        "336918241334875",
+        "517096322701732"
+      ]
+    },
+    "28161735": {
+      "address": "улица Зои и Александра Космодемьянских 10",
+      "material": "tile, off-white, with purple-brown stripes and frames",
+      "wall": "#dcd9cb",
+      "strip": "#a08a72",
+      "windows": "ribbon-like groups of white-framed windows",
+      "balconies": "glazed loggias",
+      "roof": "flat",
+      "note": "Brown vertical strips and thin brown frame lines divide the facade",
+      "floorsSeen": "lowest 3-4 floors seen close up",
+      "function": "housing",
+      "plinth": "#4d4643",
+      "trim": "#8a6f6b",
+      "entrances": "NW side: grey metal door under a flat white canopy, side wall of yellow brick, bin beside it",
+      "details": {
+        "stripes": "3 purple-brown horizontal stripes on each of floors 1-2",
+        "stairBay": "beige, framed by two purple-brown vertical strips",
+        "gasPipe": "yellow-orange, above floor 1",
+        "addressPlate": "blue, right end"
+      },
+      "confidence": "high",
+      "latestPhoto": "2021-04-07",
+      "photos": [
+        "4561080263958380",
+        "3724309894335408",
+        "1454921434873724"
+      ]
+    },
+    "28161739": {
+      "address": "2-й Новоподмосковный переулок 8",
+      "material": "panel, light grey-white with visible seams",
+      "wall": "#cbc6ba",
+      "balcony": "#3b3634",
+      "windows": "regular single windows",
+      "balconies": "stacked glazed loggias, dark",
+      "shops": true,
+      "canopy": "#5b4438",
+      "roof": "flat",
+      "function": "housing, shops on the ground floor",
+      "floorsSeen": 9,
+      "groundFloor": [
+        {
+          "use": "shops under one dark canopy, red signs",
+          "seen": "2021"
+        }
+      ],
+      "details": {
+        "shopWing": "one floor, projects from the end, dark flat canopy with small lights",
+        "facadeSeams": "grey, one per panel"
+      },
+      "confidence": "high",
+      "latestPhoto": "2021-05-03",
+      "photos": [
+        "335526354931433",
+        "150401483732376",
+        "486343696012949",
+        "1955285544640901",
+        "155631346648040",
+        "170750261641589"
+      ]
+    },
+    "28171585": {
+      "address": "улица Космонавта Волкова 5 к1",
+      "material": "ceramic tile, yellow-beige",
+      "wall": "#d3c19c",
+      "base": "#8d7a5c",
+      "plinth": "#7a3b36",
+      "trim": "#e2d6ba",
+      "windows": "regular single windows, arched ones at the top and in bays",
+      "balconies": "small, some glazed",
+      "cornice": "wide, projecting",
+      "roof": "pitched, metal, with railing, chimneys and small dormers; turrets and finials on the skyline",
+      "note": "base is the browner rusticated lower floors on the yard side; arched portals",
+      "floors": "10",
+      "floorsSeen": "10 on the north end: 7 light rows and 3 brown ones, counted in 517697502819751 and 932496267607679 together",
+      "function": "housing",
+      "entrances": "yard side: red doors, arched portals with an arched window above; small porch on the end wall",
+      "details": {
+        "lowerFloors": "3 lowest floors browner and rusticated, with a string course above",
+        "fireLadder": "brown steel, zigzag, with 4 platforms on the north end",
+        "stairWindows": "oval and round on the yard side",
+        "drainpipes": "light grey, full height"
+      },
+      "mapConflict": "OSM says 13 floors, 44 m. The north end shows 10 floors, so about 34 m. The middle was not counted",
+      "confidence": "high",
+      "latestPhoto": "2021-04-19",
+      "photos": [
+        "517697502819751",
+        "363804551909949",
+        "188603776440707",
+        "566865411423306",
+        "292337675639390",
+        "413305606784348",
+        "961725664674526",
+        "568147984209517",
+        "932496267607679",
+        "629469118024183",
+        "490688472168618"
+      ]
+    },
+    "28171586": {
+      "address": "улица Космонавта Волкова 7",
+      "material": "ceramic tile on the street side, brick on the yard side",
+      "wall": "#d2bd8f",
+      "base": "#dccba6",
+      "plinth": "#7d3431",
+      "yardWall": "#a5795a",
+      "yardBase": "#cfc3ab",
+      "balconies": "yard side, small, some glazed",
+      "cornice": "yes",
+      "roof": "finials and small turrets",
+      "note": "base is the cream rusticated lower 2 floors on the street side; brown tile above, dark deep eaves, 3-4 domed lanterns along the roof (892318041345542, 943307229806011, 4551850628166461)",
+      "function": "housing",
+      "details": {
+        "base": "cream, rusticated",
+        "gate": "white posts and balustrade wall by the street",
+        "chimneys": "on the yard side of the roof",
+        "turret": "small round domed lantern with finial on the west end of the roof (892318041345542, 2015)"
+      },
+      "confidence": "high",
+      "latestPhoto": "2021-02-24",
+      "photos": [
+        "5876476505758674",
+        "3862195850494396",
+        "3979907872130442",
+        "377306677199169",
+        "943307229806011",
+        "250863733461228",
+        "606558896969349",
+        "892318041345542"
+      ]
+    },
+    "28171587": {
+      "address": "улица Космонавта Волкова 3",
+      "material": "ceramic tile, grey-beige",
+      "wall": "#b0a796",
+      "base": "#7d4436",
+      "windows": "regular, with bay windows",
+      "cornice": "wide, projecting",
+      "note": "Dark-red rusticated lower 2 floors",
+      "function": "housing",
+      "plinth": "#7d3431",
+      "entrances": "yard side: brick cellar entrance",
+      "details": {
+        "streetBase": "two lowest floors red-brown and rusticated",
+        "yardBase": "white-painted ground floor",
+        "gasPipe": "yellow"
+      },
+      "confidence": "high",
+      "latestPhoto": "2021-04-28",
+      "photos": [
+        "372587474040810",
+        "1337415389964685",
+        "938982513586717",
+        "198219452281419",
+        "1535665996777278",
+        "377053677414676",
+        "259175319065879",
+        "3810690399036741",
+        "213921243660696"
+      ],
+      "yardBase": "#e6d6ac",
+      "yardWall": "#8d8278"
+    },
+    "28171588": {
+      "address": "2-й Новоподмосковный переулок 3А",
+      "material": "brick or tile, grey",
+      "wall": "#a39c8e",
+      "floors": 8,
+      "plinth": "#7a3b36",
+      "trim": "#d2cbbd",
+      "windows": "regular single windows",
+      "balconies": "yes, some glazed",
+      "cornice": "light, with thin string courses",
+      "function": "housing",
+      "entrances": "white porch with a small canopy at the stair bay, W side",
+      "details": {
+        "stringCourse": "light, about two thirds up",
+        "drainpipes": "light, beside the stair bay",
+        "balconies": "cream parapets, one stack"
+      },
+      "confidence": "high",
+      "latestPhoto": "2021-02-24",
+      "photos": [
+        "670631330519914",
+        "365167695069189",
+        "1059039414832772"
+      ]
+    },
+    "28609004": {
+      "address": "площадь Ганецкого 1",
+      "material": "covered",
+      "wall": "#b9bfae",
+      "note": "In 2020 wrapped in construction mesh printed with trees, behind green hoarding. wall is the mesh, not the building: do not use it as the finished facade colour",
+      "function": "cinema, being rebuilt in 2020",
+      "mapConflict": "2020 photos show it wrapped for rebuilding. 2026 photos show new faceted glass volumes near the KFC; whether they are this building was not settled",
+      "confidence": "low",
+      "latestPhoto": "2026-07-19",
+      "photos": [
+        "1246612719126978",
+        "2830590513921915",
+        "1023994788431949",
+        "1392252819458271",
+        "2090786318455871"
+      ]
+    },
+    "30790581": {
+      "address": "улица Зои и Александра Космодемьянских 3/2",
+      "material": "panel cladding, light grey-white",
+      "wall": "#d6d7d2",
+      "windowFrame": "#7a5232",
+      "windows": "regular, brown frames; a column of round windows",
+      "balconies": "none",
+      "confidence": "high",
+      "latestPhoto": "2026-03-27",
+      "photos": [
+        "307695750875232",
+        "511463580262923",
+        "299278258495653",
+        "219573119972373",
+        "commons-174988859",
+        "commons-199219615"
+      ],
+      "floors": 3,
+      "floorsSeen": 3,
+      "note": "3 window rows and a blank band above; the middle block has 6 tall windows over two floors between white pilasters. Colour between a measured #c4c8c8 and the sunlit #dcdbd7"
+    },
+    "36814761": {
+      "address": "Ленинградское шоссе 8 к3",
+      "material": "tile blocks, pinkish cream, rusticated with dark joints",
+      "wall": "#d6c8b8",
+      "floors": 8,
+      "trim": "#e2d8ca",
+      "windows": "regular single windows",
+      "balconies": "yes",
+      "shops": true,
+      "cornice": "yes",
+      "note": "Rusticated lower floors",
+      "function": "housing, shops on the ground floor",
+      "groundFloor": [
+        {
+          "use": "book shop, teal arched canopy and window film",
+          "sign": "Дом книги",
+          "seen": "2017"
+        }
+      ],
+      "plinth": "#8f8a82",
+      "entrances": "NW side, about 10 m from the left end: shop door under the canopy; next to it a tall stone portal with a rough surround",
+      "details": {
+        "portal": "window with pediment above it on floor 2"
+      },
+      "confidence": "high",
+      "latestPhoto": "2021-04-28",
+      "photos": [
+        "4053220181408181",
+        "112972284166235",
+        "342656797350359",
+        "156456929815126",
+        "308900580730362",
+        "515170666408375",
+        "549280682881985",
+        "4425309080832079",
+        "166541125371048"
+      ]
+    },
+    "36814762": {
+      "address": "1-й Новоподмосковный переулок 2/1",
+      "material": "stone-look tile, warm beige",
+      "wall": "#cdbda1",
+      "trim": "#e2d6c0",
+      "shops": true,
+      "cornice": "yes, with reliefs",
+      "roof": "flat with corner turret and a crown-like lantern",
+      "note": "Main block three floors above the wings, two belvederes, two half-round pediments, four half-octagon bays (commons-202384523 of 2026). Colour between the sunlit #d2b999 of 2026 and the neutral #c2beb1 of 2011",
+      "function": "housing, shops, a local government office",
+      "groundFloor": [
+        {
+          "use": "pharmacy, green sign",
+          "sign": "Аптека",
+          "seen": "2020"
+        },
+        {
+          "use": "beauty salon, black sign with white and yellow letters",
+          "sign": "Студия красоты",
+          "seen": "2020"
+        },
+        {
+          "use": "food shop, purple sign, yard side",
+          "sign": "Продукты"
+        },
+        {
+          "use": "district administration, blue notice board, flags on the canopy",
+          "sign": "Управа Войковского района"
+        }
+      ],
+      "entrances": "carved arched portal; entrance with canopy and flags",
+      "windows": "regular single; tall arched ones on the ground floor",
+      "details": {
+        "arches": "about 2.4 m wide and 5 m high, white frames",
+        "balconies": "balustrade parapets, floors 3 and up",
+        "baseColour": "#d9c9a8 on the ground floor, SW side"
+      },
+      "confidence": "high",
+      "latestPhoto": "2026-10-24",
+      "photos": [
+        "4300451496683129",
+        "435302537587337",
+        "1178171499362526",
+        "1159775131165326",
+        "853797538872335",
+        "1053915925143073",
+        "148098370563325",
+        "2965982580322340",
+        "774796429906838",
+        "270038594821702",
+        "519550729042947",
+        "commons-202384523",
+        "commons-113601549",
+        "commons-70317341"
+      ],
+      "floorsSeen": "main block about 11, wings about 8"
+    },
+    "36814766": {
+      "address": "улица Зои и Александра Космодемьянских 4 к3",
+      "material": "brick, orange-tan",
+      "wall": "#b98f6b",
+      "floors": 8,
+      "base": "#d6d0c4",
+      "balcony": "#4e4540",
+      "windows": "regular single, white frames",
+      "balconies": "dark",
+      "shops": true,
+      "cornice": "yes",
+      "function": "housing",
+      "confidence": "high",
+      "latestPhoto": "2020-11-21",
+      "photos": [
+        "957172138452264",
+        "306019104449943",
+        "1172047213218367"
+      ]
+    },
+    "36814767": {
+      "address": "улица Зои и Александра Космодемьянских 4А",
+      "material": "plaster or tile, tan-beige",
+      "wall": "#b5a88f",
+      "windows": "large, regular",
+      "cornice": "small",
+      "note": "School, partly behind trees, about 90 m away",
+      "confidence": "medium",
+      "latestPhoto": "2021-02-24",
+      "photos": [
+        "354797646360469"
+      ]
+    },
+    "36814768": {
+      "address": "улица Зои и Александра Космодемьянских 6А",
+      "material": "not recognisable, yellow",
+      "wall": "#cdb27c",
+      "note": "Glimpse behind trees",
+      "confidence": "low",
+      "latestPhoto": "2021-05-04",
+      "photos": [
+        "2969710879953576",
+        "896322690918016"
+      ]
+    },
+    "36814769": {
+      "address": "1-й Новоподмосковный переулок 4",
+      "material": "plaster or tile, pale yellow",
+      "wall": "#d9c896",
+      "base": "#a8504a",
+      "upperStorey": "#8d7560",
+      "windows": "regular single, white frames",
+      "balconies": "few, dark",
+      "cornice": "deep",
+      "roof": "hipped",
+      "note": "Rusticated pinkish-grey ground floor; brown top storey under the cornice",
+      "function": "housing",
+      "confidence": "high",
+      "latestPhoto": "2021-04-30",
+      "photos": [
+        "343558007167087",
+        "204551824599450",
+        "435302537587337",
+        "171315411480650",
+        "1082602072230661",
+        "520960072403319",
+        "658125242237916"
+      ]
+    },
+    "36814770": {
+      "address": "улица Зои и Александра Космодемьянских 6",
+      "material": "brick or tile, tan-beige",
+      "wall": "#b3a184",
+      "base": "#d3cbbb",
+      "trim": "#cfc4ae",
+      "balcony": "#8a3f3a",
+      "balconies": "many small ones, dark-red parapets",
+      "cornice": "light, with thin string courses",
+      "note": "Glazed lift shafts on the yard side",
+      "function": "housing",
+      "plinth": "#8a3a36",
+      "details": {
+        "liftShaft": "white glazed, on a red base, outside the yard wall",
+        "groundWindows": "barred",
+        "rails": "low, green"
+      },
+      "confidence": "high",
+      "latestPhoto": "2021-02-24",
+      "photos": [
+        "4564085236948654",
+        "1076345886105014",
+        "1179563242466163",
+        "279226987223542",
+        "497607921560661"
+      ]
+    },
+    "38749491": {
+      "address": "2-й Новоподмосковный переулок 5",
+      "material": "brick, yellow-beige",
+      "wall": "#c0ab8e",
+      "base": "#dcdbd4",
+      "plinth": "#7d5653",
+      "windows": "white frames",
+      "note": "Only the lowest floors and one corner seen clearly; white-painted ground floor",
+      "confidence": "medium",
+      "latestPhoto": "2021-02-12",
+      "photos": [
+        "175422441167343",
+        "507825460321014"
+      ]
+    },
+    "38749492": {
+      "address": "2-й Новоподмосковный переулок 3",
+      "material": "brick, orange-tan",
+      "wall": "#ad8468",
+      "windows": "regular single windows",
+      "cornice": "light, thin",
+      "roof": "flat",
+      "note": "Seen only from 120 m or more through bare trees; near photos have unreliable headings",
+      "confidence": "low",
+      "latestPhoto": "2021-02-24",
+      "photos": [
+        "190376333129110",
+        "1238344939937279",
+        "223215596251479"
+      ]
+    },
+    "38749493": {
+      "address": "улица Космонавта Волкова 5 к2",
+      "material": "brick, pinkish tan",
+      "wall": "#b8957a",
+      "trim": "#dedbd2",
+      "windows": "small, paired",
+      "balconies": "stacked loggias with white parapets, many glazed",
+      "roof": "flat",
+      "floors": "14",
+      "floorsSeen": "13 rows counted, the top is cut off",
+      "function": "housing",
+      "entrances": "white-painted brick entrance block on the yard side",
+      "details": {
+        "loggias": "two stacks on the SE side, white parapets, nearly all glazed",
+        "windows": "pairs, white frames",
+        "yard": "green benches and bins, bollards"
+      },
+      "confidence": "high",
+      "latestPhoto": "2021-05-04",
+      "photos": [
+        "1004875240340867",
+        "1279935905773502",
+        "510839333685502",
+        "2969710879953576",
+        "413305606784348"
+      ]
+    },
+    "38749494": {
+      "address": "улица Космонавта Волкова 5А",
+      "material": "plaster, yellow",
+      "wall": "#d3bd7d",
+      "floors": 2,
+      "roof": "low hipped, light",
+      "details": {
+        "wall": "brown and white zigzag panels"
+      },
+      "confidence": "medium",
+      "latestPhoto": "2021-02-24",
+      "photos": [
+        "1816310815208805",
+        "348168333635341"
+      ]
+    },
+    "38749495": {
+      "address": "Ленинградское шоссе 9 к1",
+      "material": "brick, pinkish to yellow-beige",
+      "wall": "#d2c0a8",
+      "floors": 9,
+      "balcony": "#b5b3ac",
+      "windows": "dense regular grid, white frames",
+      "balconies": "stacks of 2-window balconies, grey metal parapets, most glazed",
+      "shops": true,
+      "cornice": "none",
+      "roof": "flat",
+      "note": "Continuous glazed shop front on the ground floor",
+      "function": "housing, shops on the ground floor",
+      "floorsSeen": 9,
+      "groundFloor": [
+        {
+          "use": "pharmacy, green cross",
+          "sign": "Социальная аптека",
+          "seen": "2021"
+        },
+        {
+          "use": "pawnshop, orange sign",
+          "sign": "Ломбард",
+          "seen": "2021"
+        },
+        {
+          "use": "food shop, black with green sign",
+          "sign": "ВкусВилл",
+          "seen": "2021"
+        },
+        {
+          "use": "tobacco",
+          "sign": "Табачная",
+          "seen": "2021"
+        },
+        {
+          "use": "kiosks for coffee, bread and shawarma"
+        }
+      ],
+      "entrances": "glazed shop gallery along the street, one floor, dark frames",
+      "confidence": "high",
+      "latestPhoto": "2021-04-14",
+      "photos": [
+        "887532105429287",
+        "323712309205859",
+        "1421563528219384",
+        "253552409880217",
+        "489508748919109",
+        "1023913248377003",
+        "912766016176526",
+        "1177982409345610",
+        "927287604849279",
+        "990783741723066"
+      ]
+    },
+    "38749496": {
+      "address": "Ленинградское шоссе 9 к3",
+      "material": "panel, white",
+      "wall": "#d3d6d6",
+      "base": "#5e3a3c",
+      "windows": "regular; barred on the ground floor",
+      "balconies": "loggias and balconies, white parapets, partly glazed",
+      "confidence": "high",
+      "latestPhoto": "2020-08-26",
+      "photos": [
+        "531432527849908",
+        "910511883103640",
+        "177658910920078"
+      ]
+    },
+    "38749497": {
+      "address": "Ленинградское шоссе 9 к2",
+      "material": "brick, tan-pinkish",
+      "wall": "#c0a58c",
+      "floors": 9,
+      "windows": "regular single windows",
+      "balconies": "yes, small",
+      "roof": "flat",
+      "note": "Grey and white horizontal stripes on the ground floor at the corner",
+      "base": "#5f8f63",
+      "function": "housing",
+      "details": {
+        "bands": "concrete with pebbles between ribbon windows",
+        "base": "painted green"
+      },
+      "confidence": "high",
+      "latestPhoto": "2021-01-26",
+      "photos": [
+        "2854981718047751",
+        "211995000860080",
+        "967364930769622",
+        "176911484337661"
+      ]
+    },
+    "38749499": {
+      "address": "1-й Войковский проезд 4 к1",
+      "material": "brick, orange-tan",
+      "wall": "#bd9375",
+      "floors": 5,
+      "base": "#d3ccbe",
+      "balcony": "#54443c",
+      "windows": "regular single windows",
+      "balconies": "dark balconies and loggias",
+      "shops": true,
+      "cornice": "small",
+      "roof": "flat",
+      "function": "housing, services on the ground floor",
+      "groundFloor": [
+        {
+          "use": "household services",
+          "sign": "Дом быта",
+          "seen": "2019"
+        }
+      ],
+      "floorsSeen": 5,
+      "confidence": "high",
+      "latestPhoto": "2021-04-05",
+      "photos": [
+        "2854981718047751",
+        "976170519902084",
+        "536780297638231",
+        "196348362335516"
+      ]
+    },
+    "38749507": {
+      "address": "2-й Войковский проезд 2/11",
+      "material": "tile, brick-shaped, pinkish brown, mixed tones",
+      "wall": "#bda798",
+      "floors": 6,
+      "base": "#e6d3a8",
+      "plinth": "#8f2a2c",
+      "door": "#8f1f22",
+      "windows": "regular single, white frames",
+      "balconies": "few, white and brown parapets, some glazed",
+      "shops": true,
+      "note": "Cream-painted ground floor; shops at the boulevard side",
+      "function": "housing",
+      "entrances": "NW side: red metal door with a small dark canopy, notice boards beside it",
+      "details": {
+        "balconies": "white corrugated metal parapets",
+        "gasPipe": "yellow, above the ground floor",
+        "groundWindows": "some with white bars",
+        "airConditioners": "at ground-floor level"
+      },
+      "confidence": "high",
+      "latestPhoto": "2020-09-15",
+      "photos": [
+        "962427324527825",
+        "478901429984123",
+        "145738584237626",
+        "192132766109780",
+        "374640037287545",
+        "912136206305317"
+      ]
+    },
+    "38749508": {
+      "address": "Ленинградское шоссе 13 к1",
+      "material": "ceramic tile, yellow-beige",
+      "wall": "#cdb990",
+      "base": "#bfa77d",
+      "trim": "#ddd0b0",
+      "windows": "regular, with bay windows",
+      "balconies": "yes",
+      "shops": true,
+      "cornice": "strong, on towers and middle part",
+      "note": "End towers are taller than the middle part of about 9-10 floors; rusticated base of 2-3 floors",
+      "function": "housing",
+      "details": {
+        "turrets": "on the end towers",
+        "arch": "tall arch portal (536801223977134)"
+      },
+      "confidence": "high",
+      "latestPhoto": "2021-05-07",
+      "photos": [
+        "905140810331253",
+        "771850056838851",
+        "1447715448913745",
+        "825052091467279",
+        "299320255108352",
+        "345696543772483",
+        "1147881205686166",
+        "374640037287545",
+        "193504955944072",
+        "1385043525202581",
+        "191060912870239",
+        "129325392481993",
+        "229246392408500",
+        "536801223977134"
+      ]
+    },
+    "38749525": {
+      "address": "Ленинградское шоссе 15",
+      "material": "ceramic tile, beige-yellow",
+      "wall": "#dcc69a",
+      "floors": 9,
+      "trim": "#e6d6b0",
+      "windows": "dense regular grid, arched windows on top",
+      "shops": true,
+      "cornice": "heavy, bracketed",
+      "roof": "small pediments above the cornice",
+      "floorsSeen": 9,
+      "function": "housing, shops on the ground floor",
+      "groundFloor": [
+        {
+          "use": "bank branch, red and white sign, light panels",
+          "seen": "2021"
+        }
+      ],
+      "entrances": "street side: shop doors at pavement level",
+      "details": {
+        "niche": "arched window with small balustrade balcony on a carved frame, floors 7-8",
+        "stringCourse": "toothed, below floor 7",
+        "drainpipes": "light grey, every 14 m or so",
+        "tile": "large, joints visible",
+        "windows": "about 1.4 m wide, a third with old dark frames"
+      },
+      "confidence": "high",
+      "latestPhoto": "2021-04-12",
+      "photos": [
+        "530051394713725",
+        "363490288415096",
+        "1926503324185530",
+        "129325392481993",
+        "1146129209190133"
+      ]
+    },
+    "45741435": {
+      "address": "Ленинградское шоссе 5А",
+      "material": "concrete, dark grey",
+      "wall": "#7b7e7c",
+      "windows": "few on this side; blank panels between vertical piers",
+      "balconies": "none",
+      "shops": false,
+      "roof": "flat",
+      "note": "White entrance canopy",
+      "function": "offices",
+      "confidence": "high",
+      "latestPhoto": "2021-06-18",
+      "photos": [
+        "245210394048019",
+        "368056731608371",
+        "379126223463916",
+        "1820322598149456",
+        "539332743760398"
+      ]
+    },
+    "48263171": {
+      "address": "Ленинградское шоссе 14 с1",
+      "material": "metal panels, light grey, glazed ground floor",
+      "wall": "#c4c8c9",
+      "trim": "#5a463c",
+      "windows": "large shop glazing",
+      "shops": true,
+      "roof": "flat",
+      "note": "KFC restaurant; brown top band",
+      "function": "fast-food restaurant (KFC)",
+      "confidence": "high",
+      "latestPhoto": "2021-04-26",
+      "photos": [
+        "482496099503610",
+        "584405722561367",
+        "377917617101070",
+        "1023994788431949"
+      ]
+    },
+    "52657948": {
+      "address": "улица Зои и Александра Космодемьянских 5",
+      "material": "brick, yellow with orange-pink tone",
+      "wall": "#d6b184",
+      "floors": 7,
+      "windows": "paired, white frames, between projecting vertical piers",
+      "balconies": "none",
+      "shops": false,
+      "roof": "flat",
+      "floorsSeen": "7 plus a low attic",
+      "function": "institution or offices",
+      "plinth": "#8d5a50",
+      "entrances": "SE side: two-floor portal of polished brown granite with a flag, in the middle",
+      "details": {
+        "piers": "yellow brick, full height, projecting",
+        "spandrels": "ribbed panels with vertical fins between the windows",
+        "windows": "pairs, about 1.3 m wide each; taller on floor 2",
+        "bay": "about 5.5 m",
+        "fence": "black steel bars, square posts, low pinkish-red base, clipped hedge behind"
+      },
+      "confidence": "high",
+      "latestPhoto": "2021-02-10",
+      "photos": [
+        "869612503769905",
+        "141625144656067",
+        "517096322701732",
+        "533444801196303"
+      ]
+    },
+    "100651937": {
+      "material": "glass and grey-silver panels on dark granite",
+      "wall": "#b9bcbc",
+      "floors": 1,
+      "roof": "flat, slightly sloped, light, wide overhang",
+      "note": "Metro entrance pavilion",
+      "plinth": "#3f3c3c",
+      "function": "metro entrance (Войковская, entrance 6)",
+      "entrances": "4 glass doors in a row, one step with ramp",
+      "details": {
+        "sign": "red letter M"
+      },
+      "confidence": "high",
+      "latestPhoto": "2023-12-03",
+      "photos": [
+        "937180853683060",
+        "177089324278644",
+        "375081691714301",
+        "195967598972827"
+      ]
+    },
+    "110086651": {
+      "address": "МАИ корпус №24 зона Б",
+      "material": "concrete, grey-brown",
+      "wall": "#857a68",
+      "floors": "6-7",
+      "windows": "regular, set between vertical fins",
+      "balconies": "none",
+      "roof": "flat",
+      "note": "Colour lightened: the photos are strongly underexposed",
+      "confidence": "high",
+      "latestPhoto": "2021-04-29",
+      "photos": [
+        "1139446843207803",
+        "356661549232213"
+      ]
+    },
+    "128272807": {
+      "address": "улица Космонавта Волкова 5 с3",
+      "material": "plaster or painted brick, pinkish white",
+      "wall": "#d6cbc3",
+      "floors": 1,
+      "base": "#4a5560",
+      "roof": "flat",
+      "confidence": "high",
+      "latestPhoto": "2021-02-24",
+      "photos": [
+        "2845505189003555"
+      ]
+    },
+    "129435136": {
+      "material": "brick, yellow-tan",
+      "wall": "#b08a56",
+      "windows": "dark horizontal bands",
+      "windowBand": "#4c5054",
+      "roof": "flat, stepped volume",
+      "note": "Seen from the railway above trees. A tall chimney with red and white stripes stands beside it",
+      "confidence": "medium",
+      "latestPhoto": "2017-06-25",
+      "photos": [
+        "324138079356634",
+        "283713270065022",
+        "486292885944229"
+      ]
+    },
+    "161938725": {
+      "address": "1-й Войковский проезд 4 к2",
+      "material": "panel, white to light grey",
+      "wall": "#d6d3ca",
+      "base": "#5e3a3c",
+      "accent": "#7f9aa8",
+      "windows": "regular; accent panels sit beside windows in loggia recesses",
+      "balconies": "full-width loggia bands, mostly glazed",
+      "roof": "flat",
+      "note": "Blank white end wall White and blue stripes on the panels",
+      "function": "housing",
+      "confidence": "high",
+      "latestPhoto": "2020-08-26",
+      "photos": [
+        "901125600445013",
+        "177658910920078",
+        "327381605474419",
+        "588258895387240",
+        "910511883103640"
+      ]
+    },
+    "178941680": {
+      "material": "light-grey panels and glass",
+      "wall": "#bcc3c4",
+      "floors": 1,
+      "roof": "flat, light",
+      "note": "Metro entrance pavilion as rebuilt by 2021; it was an open concrete canopy in 2015",
+      "function": "metro entrance",
+      "confidence": "high",
+      "latestPhoto": "2021-05-25",
+      "photos": [
+        "4027973340604551",
+        "905140810331253",
+        "2258919270904612"
+      ]
+    },
+    "283113697": {
+      "address": "площадь Ганецкого 1Б",
+      "material": "tile, beige",
+      "wall": "#c3b59c",
+      "floors": 1,
+      "trim": "#6b4c3c",
+      "shops": true,
+      "roof": "sloped brown fascia",
+      "function": "shop",
+      "groundFloor": [
+        {
+          "use": "phone shop, brown fascia",
+          "sign": "TELE2"
+        }
+      ],
+      "confidence": "high",
+      "latestPhoto": "2021-05-07",
+      "photos": [
+        "1113388929162880",
+        "525394008630700"
+      ]
+    },
+    "312131702": {
+      "address": "Ленинградское шоссе 7",
+      "material": "brick, brown-tan",
+      "wall": "#b59a6e",
+      "floors": 2,
+      "windows": "few, small",
+      "balconies": "none",
+      "roof": "flat",
+      "note": "The tall ribbon-window block in its photos is way 38749498; this footprint is the low brick annex in front of it (217475016959941, 260732312240237)",
+      "floorsSeen": "low brick volume beside the tall block, about 2 levels, estimated",
+      "function": "offices",
+      "entrances": "not seen",
+      "plinth": "#8a5f50",
+      "confidence": "medium",
+      "latestPhoto": "2021-03-28",
+      "photos": [
+        "141413864672956",
+        "557071359031621",
+        "375466690972292",
+        "1192588731184535",
+        "967543460761101"
+      ]
+    },
+    "329430998": {
+      "material": "painted garage back wall, white and grey",
+      "wall": "#bfc0ba",
+      "floors": 1,
+      "trim": "#6b4a40",
+      "roof": "flat, brown-red edge",
+      "note": "Large coloured graffiti along the railway side",
+      "confidence": "medium",
+      "latestPhoto": "2019-11-23",
+      "photos": [
+        "939449406789166",
+        "794684298144275",
+        "2903090286686506"
+      ]
+    },
+    "329430999": {
+      "material": "painted wall, white",
+      "wall": "#c9c9c0",
+      "floors": 1,
+      "windows": "none on the street side",
+      "roof": "flat, dark edge",
+      "note": "Garage row; its back is one long wall along the street",
+      "confidence": "high",
+      "latestPhoto": "2021-05-03",
+      "photos": [
+        "765409237500966",
+        "189159986395384",
+        "310357610663480",
+        "6352331531459797"
+      ]
+    },
+    "336741937": {
+      "material": "concrete panel, light grey, horizontal ribs",
+      "wall": "#a3a199",
+      "railSideWall": "#8d958c",
+      "windowBand": "#4d5658",
+      "windows": "one long strip band",
+      "balconies": "none",
+      "roof": "flat",
+      "note": "Grey-green on the railway side",
+      "function": "industrial or offices",
+      "floorsSeen": 5,
+      "details": {
+        "fence": "green concrete panels with relief"
+      },
+      "confidence": "high",
+      "latestPhoto": "2021-04-24",
+      "photos": [
+        "1123397204838555",
+        "356996599261147",
+        "465569614520405",
+        "790116328565869"
+      ]
+    },
+    "336745370": {
+      "address": "Ленинградское шоссе 6",
+      "material": "concrete panel",
+      "wall": "#9a9d9e",
+      "floors": "about 14",
+      "windows": "continuous horizontal ribbons",
+      "windowBand": "#5a6066",
+      "balconies": "none",
+      "shops": false,
+      "roof": "flat",
+      "confidence": "high",
+      "latestPhoto": "2021-04-24",
+      "photos": [
+        "495941654944158",
+        "465569614520405",
+        "269084584951006",
+        "1688985347951568",
+        "356996599261147"
+      ]
+    },
+    "358536193": {
+      "address": "улица Зои и Александра Космодемьянских 4 с2",
+      "material": "painted brick or siding, white",
+      "wall": "#ecebe2",
+      "floors": 1,
+      "base": "#b8968e",
+      "trim": "#5a463c",
+      "shops": true,
+      "note": "One end is clad in red and white",
+      "confidence": "high",
+      "latestPhoto": "2020-07-11",
+      "photos": [
+        "767323343939150",
+        "186947713308377",
+        "914927439294956"
+      ]
+    },
+    "377298916": {
+      "material": "painted brick, grey",
+      "wall": "#a5a8a8",
+      "floors": "1-2",
+      "roof": "hipped metal, grey",
+      "roofColor": "#8d9194",
+      "note": "Substation; it was yellow in 2016 and grey later",
+      "confidence": "high",
+      "latestPhoto": "2021-04-05",
+      "photos": [
+        "1244663332617652",
+        "309740293941180",
+        "976170519902084",
+        "3857922540910227"
+      ]
+    },
+    "391198583": {
+      "material": "brick and plaster, painted light grey",
+      "wall": "#a9b1ae",
+      "floors": 1,
+      "windows": "three tall barred ones on one long side",
+      "roof": "low pitched, taller gabled middle",
+      "confidence": "high",
+      "latestPhoto": "2020-08-27",
+      "photos": [
+        "940883779788731",
+        "commons-70317308",
+        "commons-70317318",
+        "commons-103722191"
+      ],
+      "note": "Tram stop pavilion of 1926. Shape from photos of 2013-2016, colour from the street photo of 2020"
+    },
+    "396795660": {
+      "address": "Ленинградское шоссе 8 к1",
+      "material": "plaster, white to pale beige",
+      "wall": "#e6d9c2",
+      "floors": 9,
+      "trim": "#e8e5de",
+      "windows": "regular single windows",
+      "balconies": "small, on brackets",
+      "cornice": "yes, with reliefs",
+      "roof": "corner turrets with finials",
+      "function": "housing, shops on the ground floor",
+      "groundFloor": [
+        {
+          "use": "hairdresser",
+          "sign": "Парикмахерская",
+          "seen": "2020"
+        },
+        {
+          "use": "shops with awnings",
+          "seen": "2020"
+        }
+      ],
+      "details": {
+        "turret": "on the corner, with balustrade and finials; best photo 261750362107198"
+      },
+      "confidence": "high",
+      "latestPhoto": "2021-04-11",
+      "photos": [
+        "129358432520067",
+        "1184139258728889",
+        "261750362107198",
+        "890736641473543",
+        "336243977921939",
+        "520073292588208",
+        "2584828854995702"
+      ]
+    },
+    "396795661": {
+      "address": "Ленинградское шоссе 8 к2",
+      "material": "plaster or tile, warm off-white",
+      "wall": "#d6c9b0",
+      "floors": 8,
+      "trim": "#e2d8c4",
+      "balcony": "#8f8b84",
+      "windows": "regular single windows between pilasters",
+      "balconies": "many, grey parapets, some glazed",
+      "shops": true,
+      "cornice": "yes, plus a string course",
+      "floorsSeen": "7 floors of windows including the shops, then a low attic with small vents and a few windows; about 9 floors in the end section by the arch",
+      "function": "housing, shops on the ground floor",
+      "plinth": "#8b857b",
+      "groundFloor": [
+        {
+          "use": "bank with blue door",
+          "seen": "2018"
+        },
+        {
+          "use": "pharmacy",
+          "sign": "Горздрав, Аптека",
+          "seen": "2018"
+        },
+        {
+          "use": "bank",
+          "sign": "Совкомбанк",
+          "seen": "2018"
+        },
+        {
+          "use": "wine supermarket, dark red fronts",
+          "sign": "винный супермаркет",
+          "seen": "2018"
+        },
+        {
+          "use": "optician, photo shop, repairs",
+          "sign": "Оптика, Фото, Ремонт",
+          "seen": "2018"
+        },
+        {
+          "use": "fur shop",
+          "sign": "Меха",
+          "seen": "2018"
+        },
+        {
+          "use": "food shop, red and white striped awnings, green door",
+          "seen": "2018"
+        }
+      ],
+      "entrances": "arch about 5 m wide with an iron gate, 137-142 m from the left end of the SW side; shop doors at street level",
+      "details": {
+        "stringCourses": "one above floor 4, one below the attic",
+        "pilasters": "giant ones on floors 1-4 with Corinthian capitals",
+        "pediments": "over some upper windows",
+        "balconies": "small, ribbed grey metal parapets, about a third glazed",
+        "arch": "semicircular, stone surround"
+      },
+      "mapConflict": "OSM says 8 floors all over. Photos show 7 full floors and a low attic, and a higher section by the arch",
+      "confidence": "high",
+      "latestPhoto": "2021-04-28",
+      "photos": [
+        "188422706529348",
+        "329345205607651",
+        "4855537284462256",
+        "195665798915831",
+        "505834967226869",
+        "250306066880587",
+        "234558201802954",
+        "1807465222789304",
+        "1431668720519270",
+        "256783099331384"
+      ]
+    },
+    "399621628": {
+      "material": "glass with grey cladding",
+      "wall": "#a9b0b2",
+      "floors": 1,
+      "glass": "#4d5f64",
+      "base": "#8a8784",
+      "roof": "light sloped edge",
+      "note": "Metro entrance pavilion, granite base",
+      "confidence": "high",
+      "latestPhoto": "2021-05-09",
+      "photos": [
+        "1239671159845614",
+        "183337376904493",
+        "1125146477985215"
+      ]
+    },
+    "399621630": {
+      "material": "glass with grey cladding",
+      "wall": "#a9b0b2",
+      "floors": 1,
+      "glass": "#4d5f64",
+      "base": "#8a8784",
+      "roof": "light sloped edge",
+      "note": "Metro entrance pavilion, granite base",
+      "confidence": "high",
+      "latestPhoto": "2021-05-09",
+      "photos": [
+        "1239671159845614",
+        "183337376904493",
+        "1125146477985215"
+      ]
+    },
+    "451113092": {
+      "material": "white cabin",
+      "wall": "#e6e3da",
+      "floors": 1,
+      "roof": "flat",
+      "function": "white cabin at the park gate",
+      "confidence": "low",
+      "latestPhoto": "2018-05-08",
+      "photos": [
+        "508155503549074",
+        "928449507699940",
+        "754223448601709"
+      ]
+    },
+    "515697455": {
+      "material": "plaster, white",
+      "wall": "#c9c9c7",
+      "floors": 2,
+      "windows": "regular single, white frames",
+      "balconies": "one small",
+      "roof": "pitched metal, blue",
+      "roofColor": "#56728f",
+      "confidence": "high",
+      "latestPhoto": "2017-06-25",
+      "photos": [
+        "486292885944229"
+      ]
+    },
+    "577853454": {
+      "address": "улица Зои и Александра Космодемьянских 4 к2",
+      "material": "brick, orange-tan",
+      "wall": "#b98a6a",
+      "base": "#d0cbc0",
+      "balcony": "#5c4a40",
+      "windows": "regular single windows",
+      "balconies": "dark parapets",
+      "confidence": "high",
+      "latestPhoto": "2021-04-24",
+      "photos": [
+        "332182428604244",
+        "223885036210490",
+        "2411265699018027"
+      ]
+    },
+    "577853458": {
+      "address": "улица Зои и Александра Космодемьянских 4 к1",
+      "material": "brick, orange-tan",
+      "wall": "#c0977a",
+      "base": "#e0ded6",
+      "balcony": "#5a463c",
+      "windows": "regular single, white frames",
+      "balconies": "dark parapets",
+      "shops": true,
+      "note": "White-painted ground floor",
+      "function": "housing, shops on the ground floor",
+      "groundFloor": [
+        {
+          "use": "pharmacy",
+          "sign": "Аптека"
+        },
+        {
+          "use": "photo shop",
+          "sign": "Фото"
+        }
+      ],
+      "confidence": "high",
+      "latestPhoto": "2023-12-03",
+      "photos": [
+        "1036849873804595",
+        "767323343939150",
+        "165088618899662",
+        "1023330801532324",
+        "1190077938160343",
+        "736043361756455"
+      ]
+    },
+    "691524456": {
+      "address": "улица Космонавта Волкова 7 с2",
+      "material": "panels, white",
+      "wall": "#dcdad0",
+      "floors": 1,
+      "accent": "#2f5f9e",
+      "roof": "gabled",
+      "note": "Blue corner panels",
+      "confidence": "high",
+      "latestPhoto": "2021-02-24",
+      "photos": [
+        "377306677199169"
+      ]
+    },
+    "714385844": {
+      "address": "улица Космонавта Волкова 5 к1 с23",
+      "material": "panels, white",
+      "wall": "#dcdad0",
+      "floors": 1,
+      "accent": "#2f5f9e",
+      "roof": "low gabled",
+      "note": "Blue corner panels",
+      "confidence": "high",
+      "latestPhoto": "2021-02-24",
+      "photos": [
+        "517697502819751"
+      ]
+    },
+    "733117111": {
+      "address": "улица Космонавта Волкова 3 с3",
+      "material": "white with blue",
+      "wall": "#d6d6d0",
+      "accent": "#2f5f9e",
+      "note": "Glimpse",
+      "confidence": "low",
+      "latestPhoto": "2021-05-19",
+      "photos": [
+        "499091051306516",
+        "640275627372666"
+      ]
+    },
+    "771253523": {
+      "material": "glass with pattern, light frame",
+      "wall": "#c3c8c8",
+      "floors": 1,
+      "note": "A 2020 photo shows new light pavilions with curved white roofs here. The turquoise canopy of 2016-2017 is gone",
+      "roof": "curved, white",
+      "function": "metro entrance",
+      "confidence": "medium",
+      "latestPhoto": "2020-01-28",
+      "photos": [
+        "819570665333099",
+        "797448181192845",
+        "144565370955371",
+        "2258919270904612"
+      ]
+    },
+    "904962399": {
+      "material": "beige-grey",
+      "wall": "#a59c8c",
+      "floors": 1,
+      "roof": "flat",
+      "note": "Seen at the edge of one photo",
+      "confidence": "low",
+      "latestPhoto": "2017-06-25",
+      "photos": [
+        "486292885944229"
+      ]
+    },
+    "1092721251": {
+      "address": "улица Зои и Александра Космодемьянских 8 с5",
+      "material": "brick, beige",
+      "wall": "#bda890",
+      "floors": 1,
+      "note": "Guardhouse with a roller shutter, photo partly dark",
+      "confidence": "low",
+      "latestPhoto": "2020-09-20",
+      "photos": [
+        "4079458775506404"
+      ]
+    },
+    "1092721253": {
+      "material": "metal garages, light grey",
+      "wall": "#a9adac",
+      "floors": 1,
+      "confidence": "low",
+      "latestPhoto": "2019-10-10",
+      "photos": [
+        "1058933868276522"
+      ]
+    },
+    "1189340161": {
+      "address": "улица Зои и Александра Космодемьянских 8 k3",
+      "material": "stone tile, tan-beige",
+      "wall": "#c2ae93",
+      "plinth": "#6e4a40",
+      "windowFrame": "#4a3a30",
+      "windows": "regular single, dark frames; tall barred windows on the ground floor",
+      "balconies": "none",
+      "cornice": "yes",
+      "note": "Air-conditioner boxes",
+      "confidence": "high",
+      "latestPhoto": "2020-11-21",
+      "photos": [
+        "303291368108909",
+        "1179563242466163"
+      ]
+    },
+    "1189351061": {
+      "address": "улица Зои и Александра Космодемьянских 8 к2",
+      "material": "stone tile, pinkish-tan",
+      "wall": "#b99f88",
+      "plinth": "#6e4a40",
+      "windowFrame": "#4a3a30",
+      "windows": "regular single, dark frames; tall barred windows on the ground floor",
+      "balconies": "none",
+      "cornice": "yes",
+      "floorsSeen": "7-8",
+      "function": "offices or institution",
+      "confidence": "high",
+      "latestPhoto": "2021-02-10",
+      "photos": [
+        "1955285544640901",
+        "209957701141024",
+        "463017918130990",
+        "3009784502626445"
+      ]
+    },
+    "1189351060": {
+      "address": "улица Зои и Александра Космодемьянских 8 к1",
+      "material": "stone tile, pinkish-tan",
+      "wall": "#b99f88",
+      "plinth": "#6e4a40",
+      "floors": 7,
+      "floorsSeen": 7,
+      "windows": "regular single, dark frames",
+      "balconies": "none",
+      "cornice": "strong",
+      "shops": false,
+      "function": "offices or institution",
+      "entrances": "street side: large arched portal on the ground floor",
+      "note": "The street front ends flush between the taller houses 8 к2 and 8 к3; its own cornice is level (commons-39884051, commons-40770933). Same building as entry 2814223",
+      "confidence": "high",
+      "latestPhoto": "2021-04-13",
+      "photos": [
+        "371499644545292",
+        "3142628259304508",
+        "1240772859714641",
+        "315423910190257",
+        "365879851789456",
+        "349910363281631",
+        "851874605767982",
+        "486428659250043",
+        "271556138082169",
+        "526944701856496",
+        "359837715713806",
+        "commons-39884051",
+        "commons-39884052",
+        "commons-40770933",
+        "commons-59510584"
+      ]
+    },
+    "38749498": {
+      "address": "Ленинградское шоссе 7",
+      "material": "brick end walls, dark metal and glass long sides",
+      "wall": "#b59a6e",
+      "function": "offices",
+      "entrances": "low brick entrance part with a sloped green metal canopy, brown glazing, paved forecourt",
+      "windows": "continuous ribbons in dark horizontal strips on the long sides, single column of small windows on the end wall",
+      "roof": "flat",
+      "canopy": "#3f7a5a",
+      "note": "Part of the same complex as 312131702; green mesh fence in front",
+      "confidence": "high",
+      "latestPhoto": "2021-03-28",
+      "photos": [
+        "260732312240237",
+        "420296622637284",
+        "217475016959941"
+      ],
+      "windowBand": "#34393b",
+      "balconies": "none",
+      "floors": 8,
+      "floorsSeen": "7 rows of ribbon windows over a glazed base; 8 windows in the end wall",
+      "details": {
+        "spandrels": "brown pebble-faced or aged metal bands, about half as high as the windows",
+        "windows": "ribbons split into bays by dark posts; 6 bays on the 29 m SE side",
+        "endWall": "plain brick with one column of small windows",
+        "airConditioners": "white boxes, one or two per bay"
+      },
+      "mapConflict": "OSM says 9 floors, 31.6 m on both footprints of no. 7. Photos show 7 window floors over a glazed base here, and a low annex on 312131702"
+    },
+    "38749540": {
+      "address": "2-й Новоподмосковный переулок 10 к1",
+      "material": "brick, orange-brown",
+      "wall": "#b07f5c",
+      "note": "Only a bit of wall seen between trees",
+      "confidence": "low",
+      "latestPhoto": "2021-06-21",
+      "photos": [
+        "1171580503307614"
+      ]
+    },
+    "178941681": {
+      "material": "glass and light panels",
+      "wall": "#c3c8c8",
+      "floors": 1,
+      "roof": "flat, light",
+      "function": "metro entrance",
+      "confidence": "medium",
+      "latestPhoto": "2021-03-31",
+      "photos": [
+        "604543377372972",
+        "1170262400113011"
+      ]
+    },
+    "386148495": {
+      "material": "cream stone or plaster",
+      "wall": "#d9ccb0",
+      "floors": 1,
+      "function": "gate lodge",
+      "entrances": "between cream pillars with black iron gates",
+      "confidence": "medium",
+      "latestPhoto": "2023-12-03",
+      "photos": [
+        "1514728492683597",
+        "256783099331384"
+      ]
+    },
+    "36814764": {
+      "address": "Ленинградское шоссе 10",
+      "material": "plaster, painted, grooved ground floor",
+      "wall": "#a9c0c4",
+      "trim": "#eef0ec",
+      "floors": 3,
+      "floorsSeen": 3,
+      "windows": "dark brown frames; second floor tall, third floor small and square",
+      "windowFrame": "#4a3226",
+      "balconies": "none",
+      "roof": "low pitched, wide gables on the short sides, dormer gable over the entrance",
+      "cornice": "dentil cornice between floors 2 and 3",
+      "function": "children's and youth centre",
+      "note": "Pale blue taken by eye from shaded photos; cream panels between the windows only in the 2018 photo, not in 2007",
+      "confidence": "high",
+      "latestPhoto": "2020-03-03",
+      "photos": [
+        "commons-178132673",
+        "commons-178132676",
+        "commons-39289870",
+        "commons-176544894"
+      ]
+    }
+  },
+  "notSeen": {
+    "1190127791": "no photo shows it",
+    "38749501": "no photo shows it",
+    "38749500": "only behind trees (531432527849908, 1448019802206481)",
+    "7173367": "hidden by trees",
+    "36814764": "hidden behind the park fence and trees (176445934347880, 382394576228413)",
+    "38749492": "v1 entry kept, nothing useful added"
+  }
+}

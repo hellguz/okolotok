@@ -1,0 +1,112 @@
+{
+ "about": "An old town: yards between houses are asphalt, lamps only where photos or the rows of gen.py put them",
+ "zebra": {
+  "length": 4.0,
+  "bar": 0.5,
+  "gap": 0.5,
+  "yellowBetween": false,
+  "kerbToKerb": true
+ },
+ "yards": "asphalt",
+ "lampsOnlyMapped": true,
+ "streetTrees": "mapped",
+ "far": {
+  "lawnReach": 0,
+  "yards": {
+   "around": 80
+  },
+  "land": {
+   "yard": [
+    "#6b6966"
+   ]
+  },
+  "hallFrom": 40000,
+  "groups": {
+   "hall": [
+    "industrial",
+    "warehouse",
+    "supermarket",
+    "manufacture",
+    "train_station",
+    "sports_hall"
+   ],
+   "block": [
+    "apartments",
+    "dormitory",
+    "hospital",
+    "hotel",
+    "office",
+    "public",
+    "school",
+    "kindergarten",
+    "university",
+    "civic",
+    "government",
+    "commercial",
+    "retail"
+   ]
+  },
+  "looks": {
+   "small": {
+    "levels": 2,
+    "storey": 3.3,
+    "forms": [
+     "hipped",
+     "gabled"
+    ],
+    "walls": [
+     "#d8c9a6",
+     "#c9c6bc",
+     "#d9b9a0",
+     "#cfc8b4",
+     "#dcd3c0",
+     "#b9c2b0"
+    ]
+   },
+   "block": {
+    "levels": 4,
+    "storey": 3.3,
+    "walls": [
+     "#d8c9a6",
+     "#c9c6bc",
+     "#d9b9a0",
+     "#cfc8b4",
+     "#c7b79c",
+     "#dcd3c0",
+     "#b9c2b0"
+    ]
+   }
+  }
+ },
+ "guessedTrees": {
+  "kinds": {
+   "linden": 4,
+   "maple": 3,
+   "ash": 2,
+   "poplar": 1,
+   "birch": 1,
+   "boxelder": 1,
+   "spruce": 0,
+   "bird-cherry": 1
+  }
+ },
+ "pavingTones": {
+  "slabs": 0,
+  "setts": 128,
+  "redPavers": 190,
+  "pavers": 255
+ },
+ "lampRows": {
+  "roads": {
+   "every": 32,
+   "aside": 0.8,
+   "kind": "iron-bells"
+  },
+  "paths": {
+   "every": 26,
+   "aside": 1.9,
+   "kind": "iron-pair",
+   "onlyLit": true
+  }
+ }
+}
