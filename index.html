@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0b0b0b" />
+    <link rel="icon" href="data:," />
+    <title>Okolotok · real places you can walk through</title>
+    <meta name="description" content="Real neighbourhoods rebuilt in 3D from open data, to walk through in the browser." />
+    <meta property="og:title" content="Okolotok" />
+    <meta property="og:description" content="Real places you can walk through" />
+    <meta property="og:image" content="https://hellguz.github.io/okolotok/voykovsky.jpg" />
+    <style>
+      * { box-sizing: border-box; }
+      html { color-scheme: dark; background: #0b0b0b; }
+      body { margin: 0; color: #f2f1ee; font: 16px/1.4 system-ui, sans-serif; -webkit-text-size-adjust: 100%; }
+      main { max-width: 1600px; margin: 0 auto; padding: clamp(20px, 4vw, 48px) max(clamp(14px, 3.4vw, 48px), env(safe-area-inset-right)) 28px max(clamp(14px, 3.4vw, 48px), env(safe-area-inset-left)); }
+      header { margin-bottom: clamp(18px, 2.6vw, 36px); }
+      h1 { margin: 0; font-size: clamp(34px, 4.4vw, 60px); font-weight: 650; line-height: 1.05; letter-spacing: -0.03em; }
+      header p { margin: 6px 0 0; font-size: clamp(16px, 1.5vw, 20px); color: #b3b1ac; }
+      /* the cards keep their shape however many there are, and the page grows */
+      .places { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+      .place { overflow: hidden; padding-bottom: 11px; border-radius: 10px; color: inherit; text-decoration: none; background: #1b1b1a; }
+      .place img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #262625; }
+      .place h2 { margin: 10px 11px 0; font-size: 16px; font-weight: 600; line-height: 1.22; overflow-wrap: break-word; }
+      .place p { margin: 2px 11px 0; font-size: 14px; color: #b3b1ac; }
+      .place:hover { background: #2a2a28; }
+      .place:focus-visible { outline: 3px solid #f3b562; outline-offset: 3px; }
+      dialog { width: min(1060px, calc(100vw - 28px)); max-height: calc(100dvh - 28px); padding: 0 clamp(14px, 2vw, 24px) clamp(14px, 2vw, 24px); overflow: auto; border: 0; border-radius: 14px; color: inherit; background: #121212; }
+      dialog::backdrop { background: rgb(0 0 0 / 0.72); }
+      .top { display: flex; align-items: center; justify-content: space-between; padding: 10px 0; }
+      .top h2 { margin: 0; font-size: 26px; }
+      .top button { width: 44px; height: 44px; margin-right: -10px; border: 0; color: inherit; background: none; font-size: 30px; line-height: 1; cursor: pointer; }
+      .choices { display: grid; gap: 12px; }
+      @media (min-width: 640px) { .choices { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+      footer { max-width: 900px; margin-top: 30px; color: #a3a19c; font-size: 13px; line-height: 1.5; }
+      footer p { margin: 0 0 8px; }
+      footer a { color: inherit; }
+      footer a:focus-visible { outline: 2px solid #f3b562; outline-offset: 2px; }
+      @media (min-width: 640px) {
+        .places { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(14px, 1.7vw, 24px); }
+        .place { padding-bottom: 15px; }
+        .place img { aspect-ratio: 3 / 2; }
+        .place h2 { margin: 13px 15px 0; font-size: 19px; }
+        .place p { margin: 2px 15px 0; font-size: 15px; }
+      }
+      @media (min-width: 1200px) { .places { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+      @media (max-width: 299px) { .places { grid-template-columns: minmax(0, 1fr); } }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header><h1>Okolotok</h1><p>Real places you can walk through</p></header>
+      <div class="places">
+        <a class="place" href="./voykovsky/">
+          <img src="./cards/voykovsky-800.webp" srcset="./cards/voykovsky-400.webp 400w, ./cards/voykovsky-800.webp 800w" sizes="(min-width: 1200px) 25vw, (min-width: 640px) 33vw, 50vw" alt="The 3D model of Voykovsky district" width="800" height="450" />
+          <h2>Voykovsky</h2><p>Moscow</p>
+        </a>
+        <a class="place" href="./weimar/">
+          <img src="./cards/weimar-800.webp" srcset="./cards/weimar-400.webp 400w, ./cards/weimar-800.webp 800w" sizes="(min-width: 1200px) 25vw, (min-width: 640px) 33vw, 50vw" alt="The 3D model of Theaterplatz in Weimar" width="800" height="450" />
+          <h2>Theaterplatz</h2><p>Weimar</p>
+        </a>
+        <a class="place" href="#kubinka" id="open-kubinka">
+          <img src="./cards/kubinka-800.webp" srcset="./cards/kubinka-400.webp 400w, ./cards/kubinka-800.webp 800w" sizes="(min-width: 1200px) 25vw, (min-width: 640px) 33vw, 50vw" alt="The 3D model of Kubinka" width="800" height="450" />
+          <h2>Kubinka</h2><p>3 places to choose from</p>
+        </a>
+        <a class="place" href="./pihlajamaki/">
+          <img src="./cards/pihlajamaki-800.webp" srcset="./cards/pihlajamaki-400.webp 400w, ./cards/pihlajamaki-800.webp 800w" sizes="(min-width: 1200px) 25vw, (min-width: 640px) 33vw, 50vw" alt="The 3D model of Pihlajamäki in Helsinki" width="800" height="450" loading="lazy" />
+          <h2>Pihlajamäki</h2><p>Helsinki</p>
+        </a>
+        <a class="place" href="./marhi/">
+          <img src="./cards/marhi-800.webp" srcset="./cards/marhi-400.webp 400w, ./cards/marhi-800.webp 800w" sizes="(min-width: 1200px) 25vw, (min-width: 640px) 33vw, 50vw" alt="The 3D model of the Moscow Architectural Institute and the streets around it" width="800" height="450" loading="lazy" />
+          <h2>MARHI</h2><p>Moscow</p>
+        </a>
+      </div>
+      <footer>
+        <p>Needs a browser with WebGPU, such as a recent Chrome. The first visit to a place loads about 25 to 35 MB, MARHI up to 70 MB, so Wi-Fi is best.</p>
+        <p>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, ODbL · Weimar: <a href="https://geoportal.thueringen.de/gdi-th">© GDI-Th</a> / <a href="https://creativecommons.org/licenses/by/4.0/legalcode.de">CC BY 4.0</a>, changed · Helsinki: <a href="https://hri.fi/en_gb/">City of Helsinki</a>, CC BY 4.0, changed · Sources of terrain, trees and photos are listed under “Credits” in each place · <a href="https://github.com/hellguz/okolotok">Code and sources</a></p>
+      </footer>
+    </main>
+    <dialog id="kubinka" aria-labelledby="kubinka-title">
+      <div class="top"><h2 id="kubinka-title">Kubinka</h2><form method="dialog"><button aria-label="Close">×</button></form></div>
+      <div class="choices">
+        <a class="place" href="./kubinka/">
+          <img src="./cards/kubinka-800.webp" srcset="./cards/kubinka-400.webp 400w, ./cards/kubinka-800.webp 800w" sizes="(min-width: 640px) 320px, 92vw" alt="The 3D model of the station quarter of Kubinka" width="800" height="450" loading="lazy" />
+          <h2>Station quarter</h2>
+        </a>
+        <a class="place" href="./kubinka-village/">
+          <img src="./cards/kubinka-village-800.webp" srcset="./cards/kubinka-village-400.webp 400w, ./cards/kubinka-village-800.webp 800w" sizes="(min-width: 640px) 320px, 92vw" alt="The 3D model of the village in Kubinka" width="800" height="450" loading="lazy" />
+          <h2>Village</h2>
+        </a>
+        <a class="place" href="./kubinka-school/">
+          <img src="./cards/kubinka-school-800.webp" srcset="./cards/kubinka-school-400.webp 400w, ./cards/kubinka-school-800.webp 800w" sizes="(min-width: 640px) 320px, 92vw" alt="The 3D model of the school quarter of Kubinka" width="800" height="450" loading="lazy" />
+          <h2>School quarter</h2>
+        </a>
+      </div>
+    </dialog>
+    <script>
+      const choice = document.querySelector('#kubinka')
+      document.querySelector('#open-kubinka').addEventListener('click', (event) => { event.preventDefault(); location.hash = 'kubinka' })
+      // the choice has its own address, so that the back button closes it
+      const follow = () => { if (location.hash === '#kubinka') { if (!choice.open) choice.showModal() } else choice.close() }
+      addEventListener('hashchange', follow)
+      choice.addEventListener('click', (event) => { if (event.target === choice) choice.close() })
+      choice.addEventListener('close', () => { if (location.hash === '#kubinka') history.replaceState(null, '', location.pathname) })
+      follow()
+    </script>
+  </body>
+</html>
